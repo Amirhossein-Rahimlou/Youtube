@@ -33,9 +33,17 @@ jobs:
           python3 pipeline/voice/generate.py "${{ inputs.video }}"
           git config user.name "Amirhossein Rahimlou"
           git config user.email "a.rahimlou81@gmail.com"
-          git add -f "${{ inputs.video }}/build/narration.mp3" "${{ inputs.video }}/build/timeline.json" "${{ inputs.video }}/build/captions.srt"
+          git add -f "${{ inputs.video }}/build/"
           git commit -m "build: voice-over for $(basename ${{ inputs.video }})"
           git push
+
+      - name: Pacing (keep long videos over 8:00 for mid-roll ads)
+        run: |
+          python3 pipeline/voice/generate.py "${{ inputs.video }}" --pace-only
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "a.rahimlou81@gmail.com"
+          git add -f "${{ inputs.video }}/build/"
+          git diff --cached --quiet || { git commit -m "build: pacing for $(basename ${{ inputs.video }})"; git push; }
 
       - uses: actions/setup-node@v5
         with:

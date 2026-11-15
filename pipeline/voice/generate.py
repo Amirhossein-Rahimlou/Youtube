@@ -1,6 +1,7 @@
 """Generate the voice-over for one video with ElevenLabs.
 
-Usage: python3 pipeline/voice/generate.py videos/economics/001-qvc-bankruptcy
+Usage: python3 pipeline/voice/generate.py videos/economics/001-qvc-bankruptcy [--pace-only]
+--pace-only re-applies pacing to an existing build without calling ElevenLabs.
 
 Reads <video>/script.md and channels/<channel>/channel.yaml.
 Writes into <video>/build/:
@@ -19,6 +20,10 @@ from pathlib import Path
 
 MODEL_ID = "eleven_multilingual_v2"
 SECTION_GAP = 0.6  # seconds of silence between sections
+# Long videos must pass 8:00 so YouTube allows mid-roll ads. Short narration is slowed
+# (pitch kept) up to MAX_SLOWDOWN to reach MIN_SECONDS, at no extra ElevenLabs cost.
+MIN_SECONDS = 492
+MAX_SLOWDOWN = 0.90
 VOICE_SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True}
 
 
@@ -89,6 +94,9 @@ def duration(path):
 
 def main():
     video_dir = Path(sys.argv[1])
+    if "--pace-only" in sys.argv:
+        pace(video_dir / "build")
+        return
     build = video_dir / "build"
     build.mkdir(exist_ok=True)
     sections = parse_script((video_dir / "script.md").read_text())
@@ -120,10 +128,38 @@ def main():
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(listfile),
                     "-c:a", "libmp3lame", "-b:a", "128k", str(out)], check=True)
     total = duration(out)
-    (build / "timeline.json").write_text(json.dumps(
-        {"duration": round(total, 3), "model": MODEL_ID, "voice_id": voice_id, "sections": timeline}, indent=1))
-    write_srt(build / "captions.srt", [w for sec in timeline for w in sec["words"]])
-    print(f"Done: {out} {total / 60:.2f} min")
+    data = {"duration": round(total, 3), "model": MODEL_ID, "voice_id": voice_id, "tempo": 1.0, "sections": timeline}
+    (build / "timeline.json").write_text(json.dumps(data, indent=1))
+    pace(build)
+
+
+def pace(build):
+    """Slow the narration so the video passes MIN_SECONDS; rescale every timing. Idempotent."""
+    tl_path = build / "timeline.json"
+    data = json.loads(tl_path.read_text())
+    raw = data["duration"] * data.get("tempo", 1.0)  # duration at normal speed
+    tempo = 1.0
+    if raw < MIN_SECONDS:
+        tempo = max(MAX_SLOWDOWN, raw / MIN_SECONDS)
+    if abs(tempo - data.get("tempo", 1.0)) > 1e-4:
+        mp3 = build / "narration.mp3"
+        src = build / "narration.raw.mp3"
+        if not src.exists():
+            mp3.rename(src)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-filter:a", f"atempo={tempo:.4f}",
+                        "-c:a", "libmp3lame", "-b:a", "128k", str(mp3)], check=True)
+        k = data.get("tempo", 1.0) / tempo
+        for sec in data["sections"]:
+            sec["start"] = round(sec["start"] * k, 3)
+            sec["end"] = round(sec["end"] * k, 3)
+            for w in sec["words"]:
+                w["s"] = round(w["s"] * k, 3)
+                w["e"] = round(w["e"] * k, 3)
+        data["tempo"] = round(tempo, 4)
+        data["duration"] = round(duration(mp3), 3)
+        tl_path.write_text(json.dumps(data, indent=1))
+    write_srt(build / "captions.srt", [w for sec in data["sections"] for w in sec["words"]])
+    print(f"Done: {data['duration'] / 60:.2f} min at tempo {data.get('tempo', 1.0)}")
 
 
 def srt_time(t):
