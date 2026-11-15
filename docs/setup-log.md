@@ -16,6 +16,7 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 6. **Channel decisions** recorded in `docs/01-channel-decisions.md`: name Priced In, voice Brian.
 7. **Google Cloud guide** written: `docs/02-google-cloud-youtube-api.md`.
 8. **Privacy policy** Google Doc created in `brand-assets/` and shared by link. Needed to publish the OAuth app to production.
+9. **OAuth branding** saved with home page, privacy link, authorized domains `youtube.com` and `google.com`.
 
 ## Next
 
