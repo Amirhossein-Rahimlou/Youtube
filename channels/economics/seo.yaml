@@ -43,6 +43,10 @@ keywords:
   - how the economy works
 
 banner: channels/economics/brand/banner.png
+watermark: channels/economics/brand/watermark.png
+
+# false keeps personalized ads on (much higher revenue).
+made_for_kids: false
 
 # Created if missing, matched by title. Descriptions are updated each run.
 playlists:

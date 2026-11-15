@@ -20,7 +20,7 @@ Tick **dry_run** to validate the config only. The refresh token needs the
 ## Manual part (YouTube Studio, no API exists)
 
 1. **Customization > Branding > Picture**: upload `brand/logo.png`.
-2. **Customization > Branding > Video watermark**: upload `brand/logo.png`, display "Entire video". It adds a subscribe button on every video.
+2. Watermark and "not made for kids" are set by the workflow (`watermark`, `made_for_kids` in seo.yaml).
 3. **Customization > Basic info > Links**: add a link titled "Sources and data" to the channel home page. Add a contact email for business inquiries.
 4. **Settings > Upload defaults > Basic info**:
    - Description: paste `channels/economics/upload-description.md`.
@@ -29,8 +29,6 @@ Tick **dry_run** to validate the config only. The refresh token needs the
    - License: Standard YouTube License. Category: Education.
    - Language and caption language: English.
    - Comments: On, hold potentially inappropriate comments for review.
-6. **Settings > Channel > Advanced settings**:
-   - Audience: "No, set this channel as not made for kids". Made-for-kids disables personalized ads.
 7. **Settings > Channel > Feature eligibility**: verify the phone number. It unlocks custom thumbnails and videos longer than 15 minutes.
 8. **Customization > Layout**: after 3 videos exist, add sections "Popular videos" and each playlist.
 

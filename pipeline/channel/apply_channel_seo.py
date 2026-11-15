@@ -96,6 +96,24 @@ def main():
          body={"id": ch["id"], "brandingSettings": branding})
     print(f"Channel {ch['id']}: description, keywords, country, language set.")
 
+    if "made_for_kids" in cfg:
+        status = http("GET", f"{API}/channels?part=status&mine=true", headers=h)["items"][0]["status"]
+        status["selfDeclaredMadeForKids"] = bool(cfg["made_for_kids"])
+        http("PUT", f"{API}/channels?part=status", headers=h, body={"id": ch["id"], "status": status})
+        print(f"Made for kids: {cfg['made_for_kids']}")
+
+    wm = cfg.get("watermark")
+    if wm and os.path.exists(wm):
+        boundary = "pricedinwatermark"
+        meta = json.dumps({"timing": {"type": "offsetFromStart", "offsetMs": 0}, "position": {"type": "corner", "cornerPosition": "topRight"}})
+        with open(wm, "rb") as f:
+            img = f.read()
+        raw = (f"--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n{meta}\r\n"
+               f"--{boundary}\r\nContent-Type: image/png\r\n\r\n").encode() + img + f"\r\n--{boundary}--".encode()
+        http("POST", f"https://www.googleapis.com/upload/youtube/v3/watermarks/set?channelId={ch['id']}&uploadType=multipart",
+             raw=raw, headers={**h, "Content-Type": f"multipart/related; boundary={boundary}"})
+        print("Watermark set (subscribe button on every video).")
+
     existing = {}
     page = ""
     while True:
