@@ -1,0 +1,62 @@
+name: Produce video
+
+# Voice-over (ElevenLabs) + render (Remotion). Output: a GitHub release with the MP4 and captions.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder, e.g. videos/economics/001-qvc-bankruptcy"
+        required: true
+      regenerate_voice:
+        description: "Generate the voice-over again even if it exists"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Install ffmpeg
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Voice-over
+        if: ${{ inputs.regenerate_voice || hashFiles(format('{0}/build/timeline.json', inputs.video)) == '' }}
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+        run: |
+          python3 pipeline/voice/generate.py "${{ inputs.video }}"
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "a.rahimlou81@gmail.com"
+          git add -f "${{ inputs.video }}/build/narration.mp3" "${{ inputs.video }}/build/timeline.json" "${{ inputs.video }}/build/captions.srt"
+          git commit -m "build: voice-over for $(basename ${{ inputs.video }})"
+          git push
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: pipeline/render/package-lock.json
+
+      - name: Render
+        working-directory: pipeline/render
+        run: |
+          npm ci --no-audit --no-fund
+          node prepare.mjs "../../${{ inputs.video }}"
+          npx remotion render src/index.ts Video out/video.mp4 --props=public/props.json --codec=h264 --crf=20 --log=info
+
+      - name: Publish release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          name=$(basename "${{ inputs.video }}")
+          tag="render-${name}-${{ github.run_number }}"
+          cp pipeline/render/out/video.mp4 "${name}.mp4"
+          gh release create "$tag" "${name}.mp4" "${{ inputs.video }}/build/captions.srt" \
+            --title "Render: ${name} (#${{ github.run_number }})" \
+            --notes "Preview render. Download the MP4 to review." --prerelease

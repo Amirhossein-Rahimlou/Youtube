@@ -22,6 +22,11 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 12. **Secret check workflow** added: GitHub **Actions > Check secrets > Run workflow**. It prints the channel name and the Brian voice id, never secret values.
 13. **Secret check passed** (2026-11-15): ElevenLabs free tier OK, voice Brian `nPczCjzI2devNBz1zQrb`, OAuth scopes OK, channel Priced In `@pricedinecono` found.
 14. **Video 001 drafted** (QVC bankruptcy): `videos/economics/001-qvc-bankruptcy/` holds `script.md`, `sources.md`, `metadata.md`. Script is 1,262 words, about 8.5 minutes, 7,079 characters for ElevenLabs.
+15. **Production pipeline** added:
+    - `pipeline/voice/generate.py`: script.md to ElevenLabs voice-over with word timings (`build/narration.mp3`, `build/timeline.json`, `build/captions.srt`).
+    - `pipeline/render/`: Remotion project. Reusable scene types (counter, bars, line, stat, quote, split, timeline, balance, cards, shrink, title). Each video describes its visuals in `scenes.json`; each scene starts on an anchor phrase from the narration.
+    - `.github/workflows/produce-video.yml`: **Actions > Produce video > Run workflow**, input the video folder. Output: a pre-release under **Releases** with the MP4 and SRT.
+    - Local test without audio: `cd pipeline/render && npm ci && node prepare.mjs ../../videos/<channel>/<id> --fake && npx remotion render src/index.ts Video out/test.mp4 --props=public/props.json --frames=0-299`.
 
 14. **Channel SEO** added: `channels/economics/seo.yaml`, brand images in `channels/economics/brand/`, workflow **Channel setup**, guide `docs/03-channel-seo.md`.
 15. **OAuth scope** `youtube.force-ssl` added to guide 02 step 8. The refresh token must be created again with it, and the `YOUTUBE_REFRESH_TOKEN` secret updated.
