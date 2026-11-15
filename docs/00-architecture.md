@@ -6,18 +6,18 @@
 |---|-------|-----|------|
 | 1 | Topic research: trends, news, economic data | automatic | Google Trends, YouTube search, news, FRED |
 | 2 | Pick one topic from a shortlist of 5 | **human** | project chat |
-| 3 | Script with sources and real numbers | automatic | Claude |
+| 3 | Script with sources and real numbers | automatic | AI assistant |
 | 4 | Approve or edit the script | **human** | project chat / `script.md` |
 | 5 | Voice-over | automatic | ElevenLabs API |
 | 6 | Visuals: data charts, stock footage, captions, final render | automatic | Remotion, Pexels API |
 | 7 | Review the preview; request changes or edit manually | **human** | Google Drive / CapCut |
-| 8 | Publish pack: thumbnail, title, description, tags, chapters, SRT | automatic | Claude, image generation |
+| 8 | Publish pack: thumbnail, title, description, tags, chapters, SRT | automatic | AI assistant, image generation |
 | 9 | Upload and schedule | automatic | YouTube Data API v3 |
 | 10 | Weekly analytics and comment summary | automatic | YouTube Analytics API |
 
 ## Where each stage runs
 
-- Research and script writing: scheduled Claude sessions.
+- Research and script writing: scheduled AI assistant sessions.
 - Render, upload, reports: GitHub Actions (2,000 free minutes per month on private repos).
 - Approvals: the project chat.
 
