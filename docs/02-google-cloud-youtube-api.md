@@ -21,7 +21,8 @@ Goal: a refresh token that lets the pipeline upload to the channel without a log
 7. Open https://developers.google.com/oauthplayground.
    Click the gear icon, tick **Use your own OAuth credentials**, paste Client ID and secret.
 8. In **Step 1**, paste these scopes, separated by spaces, then click **Authorize APIs**:
-   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly`
+   `https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.force-ssl`
+   `youtube.force-ssl` lets the pipeline edit channel settings, playlists, captions and comments.
    When Google asks which account or channel, pick the channel account.
    On "Google hasn't verified this app", click **Advanced > Go to youtube-automation (unsafe)**, then tick every permission box.
 9. In **Step 2**, click **Exchange authorization code for tokens**. Copy the **Refresh token**.

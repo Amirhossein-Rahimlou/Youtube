@@ -23,6 +23,9 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 13. **Secret check passed** (2026-11-15): ElevenLabs free tier OK, voice Brian `nPczCjzI2devNBz1zQrb`, OAuth scopes OK, channel Priced In `@pricedinecono` found.
 14. **Video 001 drafted** (QVC bankruptcy): `videos/economics/001-qvc-bankruptcy/` holds `script.md`, `sources.md`, `metadata.md`. Script is 1,262 words, about 8.5 minutes, 7,079 characters for ElevenLabs.
 
+14. **Channel SEO** added: `channels/economics/seo.yaml`, brand images in `channels/economics/brand/`, workflow **Channel setup**, guide `docs/03-channel-seo.md`.
+15. **OAuth scope** `youtube.force-ssl` added to guide 02 step 8. The refresh token must be created again with it, and the `YOUTUBE_REFRESH_TOKEN` secret updated.
+
 ## Next
 
 - Google Cloud project, enable YouTube Data API v3, OAuth client.

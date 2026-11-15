@@ -1,0 +1,68 @@
+# Channel SEO settings. Applied by .github/workflows/channel-setup.yml.
+# Limits: description 1000 chars, keywords 500 chars total.
+
+country: US
+default_language: en
+
+# First 150 characters show in search results, so keywords go first.
+description: |-
+  Priced In explains the economics behind the headlines with real data and clear charts. Why prices rise and never come back down, why big companies go bankrupt, how inflation, interest rates and the stock market actually work, and what it all means for your money.
+
+  Every video is built on primary sources: government statistics, company filings and central bank data. Sources are linked in every description.
+
+  What you will find here:
+  • Business breakdowns: how famous companies rise and fall
+  • Economics explained: inflation, recessions, debt, housing, jobs
+  • Markets explained: bubbles, crashes and what moves stock prices
+  • Data stories: the numbers behind the news
+
+  Subscribe to understand the economy in 10 minutes a week.
+
+  Priced In is for education only. Nothing on this channel is financial or investment advice.
+
+keywords:
+  - Priced In
+  - economics
+  - economics explained
+  - business explained
+  - economy explained
+  - inflation
+  - why prices are rising
+  - stock market explained
+  - recession
+  - interest rates
+  - bankruptcy
+  - business documentary
+  - company breakdown
+  - finance explained
+  - economic news
+  - federal reserve
+  - housing market
+  - AI bubble
+  - data visualization
+  - how the economy works
+
+banner: channels/economics/brand/banner.png
+
+# Created if missing, matched by title. Descriptions are updated each run.
+playlists:
+  - title: "Business Breakdowns: Why Companies Rise and Fall"
+    description: >-
+      How famous companies grew, failed or went bankrupt, explained with real
+      financial data. Retail, tech, media and consumer brands.
+  - title: "Economics Explained Simply"
+    description: >-
+      Inflation, recessions, debt, jobs and housing explained in plain English
+      with charts and primary sources.
+  - title: "Stock Market, Bubbles and Crashes Explained"
+    description: >-
+      What moves stock prices, how bubbles form and why markets crash.
+      Education only, not investment advice.
+  - title: "Prices and Inflation: Why Everything Costs More"
+    description: >-
+      Why prices rise, why they rarely fall, and who really sets what you pay
+      for groceries, rent and cars.
+  - title: "Economics in 60 Seconds (Shorts)"
+    description: >-
+      One chart, one idea, one minute. Short economics and business facts
+      from the Priced In long videos.

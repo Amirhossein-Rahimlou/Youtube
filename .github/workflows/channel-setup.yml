@@ -1,0 +1,28 @@
+name: Channel setup
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: Channel folder under channels/
+        default: economics
+      dry_run:
+        description: Only validate the config
+        type: boolean
+        default: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install pyyaml
+      - name: Apply channel SEO settings
+        run: >-
+          python3 pipeline/channel/apply_channel_seo.py
+          channels/${{ inputs.channel }}/seo.yaml
+          ${{ inputs.dry_run && '--dry-run' || '' }}
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
