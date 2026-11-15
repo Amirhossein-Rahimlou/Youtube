@@ -5,7 +5,14 @@ Goal: a refresh token that lets the pipeline upload to the channel without a log
 1. Open https://console.cloud.google.com and sign in with the Google account that owns the channel.
 2. Create a project named `youtube-automation`.
 3. Go to **APIs & Services > Library**. Enable **YouTube Data API v3** and **YouTube Analytics API**.
-4. Go to **Google Auth Platform > Branding** (OAuth consent screen). Choose **External**. App name `youtube-automation`, your email as support and developer contact.
+4. Go to **Google Auth Platform > Branding** (OAuth consent screen). Choose **External**. Fill in:
+   - App name: `youtube-automation`
+   - User support email and developer contact: your email
+   - Application home page: the channel URL, `https://www.youtube.com/@PricedIn`
+   - Application privacy policy link: a public privacy policy. Ours is a Google Doc in Drive `YouTube Automation/brand-assets/Priced In - Privacy Policy`, shared as "anyone with the link can view":
+     `https://docs.google.com/document/d/1Nnfc6Y28u8W0JAX-hs45MjYR5t7S64MNusMRT7mk56s/view`
+   - Leave authorized domains empty. Save.
+   Publishing in step 5 fails with "Valid app name, support email, homepage url, and privacy policy url are required" if any of these are missing.
 5. Go to **Audience**. Click **Publish app** so the status is **In production**.
    Testing mode refresh tokens expire after 7 days. Production mode without verification is fine for your own account; you see an "unverified app" warning once.
 6. Go to **Clients > Create client**. Type **Web application**.
