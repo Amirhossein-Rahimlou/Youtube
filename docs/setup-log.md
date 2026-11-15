@@ -1,0 +1,20 @@
+# Setup log
+
+Every manual step taken to build this system, in order. Repeat these to rebuild.
+
+## 2026-11-15
+
+1. **ElevenLabs account** created by the owner. API key not yet stored.
+2. **YouTube channel** created by the owner for the economics niche.
+3. **GitHub repository** `youtube` created (private, empty).
+4. **Google Drive** connected to the assistant. Folders created:
+   - `YouTube Automation/`
+     - `economics/` one subfolder per video, named `<id>-<slug>`
+     - `brand-assets/` logo, banner, fonts, intro/outro
+5. **Repository scaffold** pushed: README, architecture doc, channel config, layout.
+
+## Next
+
+- Google Cloud project, enable YouTube Data API v3, OAuth client.
+- Store secrets: `ELEVENLABS_API_KEY`, `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`, Google Drive service account.
+- Channel branding: name, logo, banner, voice choice.

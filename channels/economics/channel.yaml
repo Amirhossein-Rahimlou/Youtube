@@ -1,0 +1,21 @@
+# Channel identity and production settings.
+name: TBD
+language: en
+niche: economics and business explained with real data
+audience: curious adults, US/UK/CA/AU
+format:
+  long_form_minutes: [8, 12]
+  shorts_per_long: 2
+schedule:
+  long_per_week: 2
+voice:
+  provider: elevenlabs
+  voice_id: TBD
+style:
+  visuals: data charts, maps, stock footage; no AI faces
+  tone: calm, clear, slightly witty
+rules:
+  - cite every number in the description
+  - no investment advice
+  - no shock or clickbait thumbnails
+drive_folder_id: 1t6YrZFE8xz2YBDdGiY1f7Z-tmXg8jEQn
