@@ -51,8 +51,9 @@ jobs:
           cache: npm
           cache-dependency-path: pipeline/render/package-lock.json
 
-      - name: B-roll from Pexels
+      - name: B-roll (Pixabay, Pexels, Wikimedia Commons)
         env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python3 pipeline/footage/fetch.py "${{ inputs.video }}" pipeline/render/public
 
@@ -88,7 +89,7 @@ jobs:
           f = pub / "footage.json"
           if f.exists():
               cr = json.loads(f.read_text()).get("credits", [])
-              lines += ["Stock footage from Pexels:"] + [f"- {c['author']}: {c['url']}" for c in cr]
+              lines += ["Footage and photos:"] + [f"- {c['credit']}" for c in cr]
           (v / "build").mkdir(exist_ok=True)
           (v / "build" / "credits.md").write_text("\n".join(lines) + "\n")
           PY
