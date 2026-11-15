@@ -7,7 +7,7 @@ import urllib.request
 
 
 def http(url, data=None, headers=None):
-    req = urllib.request.Request(url, data=data, headers=headers or {})
+    req = urllib.request.Request(url, data=data, headers={"User-Agent": "Mozilla/5.0", **(headers or {})})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.loads(resp.read())
 
@@ -55,8 +55,36 @@ def check_youtube():
     return None
 
 
+def check_unsplash():
+    key = os.environ.get("UNSPLASH_ACCESS_KEY")
+    if not key:
+        return "UNSPLASH_ACCESS_KEY missing (optional source)"
+    d = http("https://api.unsplash.com/search/photos?query=money&per_page=1&client_id=" + key)
+    print(f"Unsplash OK. Results for 'money': {d.get('total')}")
+    return None
+
+
+def check_pixabay():
+    key = os.environ.get("PIXABAY_API_KEY")
+    if not key:
+        return "PIXABAY_API_KEY missing"
+    d = http("https://pixabay.com/api/videos/?q=money&per_page=3&key=" + key)
+    print(f"Pixabay OK. Videos for 'money': {d.get('totalHits')}")
+    return None
+
+
+def check_pexels():
+    key = os.environ.get("PEXELS_API_KEY")
+    if not key:
+        return "PEXELS_API_KEY missing (optional source)"
+    d = http("https://api.pexels.com/videos/search?query=money&per_page=1", headers={"Authorization": key})
+    print(f"Pexels OK. Videos for 'money': {d.get('total_results')}")
+    return None
+
+
 failed = False
-for name, fn in [("ElevenLabs", check_elevenlabs), ("YouTube", check_youtube)]:
+for name, fn in [("ElevenLabs", check_elevenlabs), ("YouTube", check_youtube), ("Unsplash", check_unsplash),
+                 ("Pixabay", check_pixabay), ("Pexels", check_pexels)]:
     try:
         err = fn()
     except Exception as e:  # report and continue with the next service
