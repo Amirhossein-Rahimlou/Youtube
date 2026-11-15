@@ -13,8 +13,12 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
      - `brand-assets/` logo, banner, fonts, intro/outro
 5. **Repository scaffold** pushed: README, architecture doc, channel config, layout.
 
+6. **Channel decisions** recorded in `docs/01-channel-decisions.md`: name Priced In, voice Brian.
+7. **Google Cloud guide** written: `docs/02-google-cloud-youtube-api.md`.
+
 ## Next
 
 - Google Cloud project, enable YouTube Data API v3, OAuth client.
 - Store secrets: `ELEVENLABS_API_KEY`, `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`, Google Drive service account.
-- Channel branding: name, logo, banner, voice choice.
+- Owner: set channel name and handle, follow guide 02, store secrets.
+- Then: logo, banner, first topic shortlist.

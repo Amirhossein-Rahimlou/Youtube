@@ -1,5 +1,6 @@
 # Channel identity and production settings.
-name: TBD
+name: Priced In
+handle: "@PricedIn"  # fallback: @PricedInExplained, then @PricedInEcon
 language: en
 niche: economics and business explained with real data
 audience: curious adults, US/UK/CA/AU
@@ -10,7 +11,9 @@ schedule:
   long_per_week: 2
 voice:
   provider: elevenlabs
-  voice_id: TBD
+  voice_name: Brian  # premade, deep calm American male narrator
+  voice_id: TBD  # resolved from the API once the key is stored
+  accent: american
 style:
   visuals: data charts, maps, stock footage; no AI faces
   tone: calm, clear, slightly witty
