@@ -41,16 +41,37 @@ const starts = plan.scenes.map((sc, i) => {
   throw new Error(`Anchor not found (scene ${i}): "${sc.at}"`);
 });
 
+// Footage from pipeline/footage/fetch.py, if it ran.
+const out = path.join(path.dirname(new URL(import.meta.url).pathname), "public");
+const footagePath = path.join(out, "footage.json");
+const footage = fs.existsSync(footagePath) ? JSON.parse(fs.readFileSync(footagePath, "utf8")) : {};
+
+const END_HOLD = 18; // seconds kept for YouTube end-screen elements
+const narrationEnd = timeline.duration;
 const scenes = plan.scenes.map((sc, i) => ({
   from: starts[i],
-  to: i + 1 < starts.length ? starts[i + 1] : timeline.duration,
+  to: i + 1 < starts.length ? starts[i + 1] : narrationEnd,
   type: sc.type,
   props: sc.props || {},
+  broll: footage[String(i)] || [],
 }));
+scenes.push({ from: narrationEnd, to: narrationEnd + END_HOLD, type: "endscreen", props: {}, broll: [] });
 
-const props = { duration: timeline.duration, audio: fake ? null : "narration.mp3", scenes, words };
-const out = path.join(path.dirname(new URL(import.meta.url).pathname), "public");
-fs.mkdirSync(out, { recursive: true });
+// Chapter tags at each section start (title without the "(m:ss)" suffix), skipping the cold open.
+const chapters = (timeline.sections || [])
+  .slice(1)
+  .filter((s) => s.title && s.words && s.words.length)
+  .map((s) => ({ at: s.words[0].s, title: s.title.replace(/\s*\(\d+:\d+\)\s*$/, "") }));
+
+const props = {
+  duration: narrationEnd + END_HOLD,
+  audio: fake ? null : "narration.mp3",
+  sfx: fs.existsSync(path.join(out, "sfx/whoosh.wav")),
+  scenes,
+  words,
+  chapters,
+};
+fs.mkdirSync(out, { recursive: true }); // public dir
 fs.writeFileSync(path.join(out, "props.json"), JSON.stringify(props));
 if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(out, "narration.mp3"));
 console.log(`${scenes.length} scenes, ${timeline.duration.toFixed(1)}s`);

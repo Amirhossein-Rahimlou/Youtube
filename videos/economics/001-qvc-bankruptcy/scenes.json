@@ -1,57 +1,790 @@
 {
-  "scenes": [
-    {"type": "counter", "props": {"value": 14.2, "prefix": "$", "suffix": "B", "decimals": 1, "label": "QVC Group sales, 2020"}},
-    {"at": "The best year in its history", "type": "stat", "props": {"kicker": "2020", "text": "Best year ever", "sub": "Jewelry, blenders and pillows. Live, 24/7.", "color": "#2fd28a"}},
-    {"at": "Six years later, it walked", "type": "stat", "props": {"kicker": "Case No. 26-90447 · S.D. Texas", "text": "Chapter 11", "sub": "$6.6 billion of debt", "color": "#ff5a5f"}},
-    {"at": "And here's the strangest part", "type": "bars", "props": {"title": "US sales: an app vs. QVC's best year", "items": [{"label": "QVC Group, 2020", "value": 14.2, "display": "$14.2B", "color": "#4c8dff"}, {"label": "TikTok Shop US, 2025", "value": 15.1, "display": "$15.1B", "color": "#ff5a5f"}]}},
-    {"at": "People did not stop shopping", "type": "stat", "props": {"text": "Live shopping didn't die.", "sub": "It left cable."}},
-    {"at": "So how does a company", "type": "title", "props": {"text": "PRICED IN", "sub": "Why QVC went bankrupt"}},
-
-    {"at": "QVC was founded in June", "type": "stat", "props": {"kicker": "June 13, 1986 · West Chester, PA", "text": "Quality. Value. Convenience.", "sub": "Founded by Joseph Segel"}},
-    {"at": "One of the early investors", "type": "stat", "props": {"kicker": "Early investor", "text": "Ralph Roberts", "sub": "Founder of Comcast", "color": "#ffc53d"}},
-    {"at": "The channel went on air", "type": "counter", "props": {"value": 112, "prefix": "$", "suffix": "M", "label": "First full fiscal year sales: a record for a new public company"}},
-    {"at": "The idea was simple", "type": "cards", "props": {"title": "The formula", "items": [{"title": "1 host", "text": "Friendly, live", "color": "#4c8dff"}, {"title": "1 product", "text": "On screen, in hand", "color": "#ffc53d"}, {"title": "1 clock", "text": "Countdown. Call now.", "color": "#ff5a5f"}]}},
-    {"at": "And it worked absurdly well", "type": "counter", "props": {"value": 380000, "label": "Halo2Cloud chargers sold in one day (Dec 2013): $19 million", "color": "#2fd28a"}},
-    {"at": "Over at HSN", "type": "counter", "props": {"value": 216000, "label": "Joy Mangano pillow sets sold on HSN in one day", "color": "#2fd28a"}},
-    {"at": "And that shelf space came", "type": "stat", "props": {"kicker": "The real business model", "text": "The cable bundle was the mall.", "sub": "Cable operators got a cut of every sale."}},
-
-    {"at": "By the early nineties", "type": "stat", "props": {"kicker": "1994", "text": "QVC bids for Paramount", "sub": "Lost to Viacom"}},
-    {"at": "They won. We lost. Next.", "type": "quote", "props": {"text": "They won. We lost. Next.", "by": "Barry Diller, QVC chairman, 1994"}},
-    {"at": "It was early to the", "type": "stat", "props": {"kicker": "September 1996", "text": "iQVC goes online", "sub": "Years ahead of most retailers", "color": "#4c8dff"}},
-    {"at": "In 1995, Comcast and Liberty", "type": "timeline", "props": {"title": "Who owned QVC", "events": [{"year": "1995", "label": "Comcast + Liberty Media buy QVC"}, {"year": "2003", "label": "Liberty pays $7.9B for Comcast's 56.5%"}, {"year": "2017", "label": "Buys rest of HSN for $2.1B"}]}},
-    {"at": "Now one company owned", "type": "stat", "props": {"text": "QVC + HSN", "sub": "Qurate Retail Group, later QVC Group", "color": "#ffc53d"}},
-    {"at": "Then the pandemic hit", "type": "line", "props": {"title": "QVC Group sales ($B)", "color": "#2fd28a", "min": 12, "max": 15, "points": [{"x": "2019", "y": 13.4, "display": "$13.4B"}, {"x": "2020", "y": 14.2, "display": "$14.2B"}]}},
-    {"at": "It looked like a fortress", "type": "stat", "props": {"text": "A fortress on a melting floor.", "color": "#ff5a5f"}},
-
-    {"at": "Here's the floor", "type": "line", "props": {"title": "US homes paying for TV", "color": "#ff5a5f", "suffix": "%", "min": 40, "max": 85, "points": [{"x": "Q1 2018", "y": 80, "display": "~80%"}, {"x": "Q4 2025", "y": 50, "display": "~50%"}]}},
-    {"at": "In one year alone", "type": "counter", "props": {"value": 6, "prefix": "-", "suffix": "%", "label": "Pay TV households in one year (Q3 2025)", "color": "#ff5a5f"}},
-    {"at": "For most channels, cord cutting", "type": "stat", "props": {"text": "Every cancelled cable box", "sub": "is a store that just closed.", "color": "#ff5a5f"}},
-    {"at": "You can see it in", "type": "bars", "props": {"title": "QVC + HSN customers (millions)", "max": 8.5, "items": [{"label": "Sep 2024", "value": 7.881, "display": "7.9M", "color": "#4c8dff"}, {"label": "Sep 2025", "value": 7.0, "display": "7.0M", "color": "#ff5a5f"}]}},
-    {"at": "Sales followed", "type": "line", "props": {"title": "QVC Group sales ($B)", "color": "#ff5a5f", "min": 8, "max": 15, "points": [{"x": "2020", "y": 14.2, "display": "$14.2B"}, {"x": "2023", "y": 10.9, "display": "$10.9B"}, {"x": "2024", "y": 10, "display": "~$10B"}]}},
-
-    {"at": "Falling sales alone don't", "type": "stat", "props": {"text": "Shrinking is survivable.", "sub": "Shrinking with old-world debt is not."}},
-    {"at": "By the end of 2025", "type": "counter", "props": {"value": 6.6, "prefix": "$", "suffix": "B", "decimals": 1, "label": "Funded debt, end of 2025", "color": "#ff5a5f"}},
-    {"at": "In the first half of", "type": "counter", "props": {"value": 2.4, "prefix": "$", "suffix": "B", "decimals": 1, "label": "Written off in the first half of 2025", "color": "#ff5a5f"}},
-    {"at": "By September 2025, the company", "type": "balance", "props": {"title": "Balance sheet, Sep 30 2025", "rows": [{"label": "Owes", "value": 10.535, "display": "$10.5B", "color": "#ff5a5f"}, {"label": "Owns", "value": 7.56, "display": "$7.6B", "color": "#4c8dff"}, {"label": "Equity", "value": 2.975, "display": "-$3.0B", "color": "#ff5a5f", "flash": true}]}},
-    {"at": "And the cash was flipping", "type": "split", "props": {"title": "Free cash flow, first 9 months", "left": {"title": "2024", "value": "+$102M", "color": "#2fd28a"}, "right": {"title": "2025", "value": "-$184M", "color": "#ff5a5f"}}},
-    {"at": "Bad luck piled on too", "type": "stat", "props": {"kicker": "December 2021 · Rocky Mount, NC", "text": "Warehouse fire", "sub": "About 75% of the building damaged", "color": "#ffc53d"}},
-    {"at": "Less cash coming in", "type": "stat", "props": {"text": "Less cash in. A mountain of debt out.", "color": "#ff5a5f"}},
-
-    {"at": "On April sixteenth", "type": "stat", "props": {"kicker": "April 16, 2026", "text": "Chapter 11", "sub": "QVC Group + 72 US subsidiaries · S.D. Texas", "color": "#ff5a5f"}},
-    {"at": "The filing covered the American", "type": "stat", "props": {"text": "US only", "sub": "UK, Germany, Japan and Italy left out"}},
-    {"at": "But this was not", "type": "stat", "props": {"kicker": "Prepackaged deal", "text": "Not a liquidation", "sub": "Agreed with most lenders before filing", "color": "#2fd28a"}},
-    {"at": "The plan cut funded debt", "type": "shrink", "props": {"title": "Funded debt", "from": {"label": "Before", "value": 6.6}, "to": {"label": "After", "value": 1.3}}},
-    {"at": "So who paid for it", "type": "cards", "props": {"title": "Who paid?", "items": [{"title": "Lenders", "text": "Own 100% of new QVC", "color": "#4c8dff"}, {"title": "Vendors", "text": "Paid in full", "color": "#2fd28a"}, {"title": "Shareholders", "text": "Wiped out", "color": "#ff5a5f"}]}},
-    {"at": "The court approved the plan", "type": "stat", "props": {"kicker": "July 2026", "text": "Plan approved", "sub": "~90 days after filing. Weeks after QVC turned 40."}},
-
-    {"at": "Now back to that app", "type": "stat", "props": {"text": "1986 playbook. 2025 screen.", "color": "#ffc53d"}},
-    {"at": "In 2025, TikTok Shop sold", "type": "bars", "props": {"title": "TikTok Shop US sales", "items": [{"label": "2024", "value": 9, "display": "$9B", "color": "#4c8dff"}, {"label": "2025", "value": 15.1, "display": "$15.1B (+68%)", "color": "#2fd28a"}]}},
-    {"at": "A live host. A product", "type": "cards", "props": {"title": "Same formula", "items": [{"title": "Live host", "text": "Then: TV. Now: phone.", "color": "#4c8dff"}, {"title": "Limited stock", "text": "Countdown pressure", "color": "#ffc53d"}, {"title": "Buy now", "text": "One tap, not one call", "color": "#2fd28a"}]}},
-    {"at": "And QVC knows it", "type": "split", "props": {"title": "QVC's comeback attempt, 2025", "left": {"title": "New customers via TikTok Shop", "value": "~1M", "color": "#2fd28a"}, "right": {"title": "Streaming sales growth", "value": "+19%", "sub": "1.5M monthly users", "color": "#2fd28a"}}},
-    {"at": "The company now says", "type": "quote", "props": {"text": "The future of shopping is live, social and personal.", "by": "QVC, 2026"}},
-
-    {"at": "QVC didn't go bankrupt because", "type": "stat", "props": {"text": "The best store in a closing mall.", "sub": "Financed as if the mall would stay open forever."}},
-    {"at": "The product survived", "type": "stat", "props": {"text": "The product survived. The channel didn't.", "color": "#ffc53d"}},
-    {"at": "If you want to see", "type": "title", "props": {"text": "PRICED IN", "sub": "Watch next: who else stands on a melting floor?"}}
-  ]
+ "scenes": [
+  {
+   "type": "counter",
+   "props": {
+    "value": 14.2,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "label": "QVC Group sales, 2020"
+   },
+   "broll": [
+    "money counting cash",
+    "stock market screen"
+   ]
+  },
+  {
+   "at": "The best year in its history",
+   "type": "stat",
+   "props": {
+    "kicker": "2020",
+    "text": "Best year ever",
+    "sub": "Jewelry, blenders and pillows. Live, 24/7.",
+    "color": "#2fd28a"
+   },
+   "broll": [
+    "luxury jewelry display",
+    "kitchen blender",
+    "shopping bags"
+   ]
+  },
+  {
+   "at": "Six years later, it walked",
+   "type": "stat",
+   "props": {
+    "kicker": "Case No. 26-90447 \u00b7 S.D. Texas",
+    "text": "Chapter 11",
+    "sub": "$6.6 billion of debt",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "courthouse exterior",
+    "judge gavel",
+    "empty office"
+   ]
+  },
+  {
+   "at": "And here's the strangest part",
+   "type": "bars",
+   "props": {
+    "title": "US sales: an app vs. QVC's best year",
+    "items": [
+     {
+      "label": "QVC Group, 2020",
+      "value": 14.2,
+      "display": "$14.2B",
+      "color": "#4c8dff"
+     },
+     {
+      "label": "TikTok Shop US, 2025",
+      "value": 15.1,
+      "display": "$15.1B",
+      "color": "#ff5a5f"
+     }
+    ]
+   },
+   "broll": [
+    "woman shopping on phone",
+    "online shopping smartphone"
+   ]
+  },
+  {
+   "at": "People did not stop shopping",
+   "type": "stat",
+   "props": {
+    "text": "Live shopping didn't die.",
+    "sub": "It left cable."
+   },
+   "broll": [
+    "live stream selling phone",
+    "influencer live stream"
+   ]
+  },
+  {
+   "at": "So how does a company",
+   "type": "title",
+   "props": {
+    "text": "PRICED IN",
+    "sub": "Why QVC went bankrupt"
+   },
+   "broll": [
+    "city night timelapse",
+    "television static"
+   ]
+  },
+  {
+   "at": "QVC was founded in June",
+   "type": "stat",
+   "props": {
+    "kicker": "June 13, 1986 \u00b7 West Chester, PA",
+    "text": "Quality. Value. Convenience.",
+    "sub": "Founded by Joseph Segel"
+   },
+   "broll": [
+    "suburban houses aerial",
+    "1980s television"
+   ]
+  },
+  {
+   "at": "One of the early investors",
+   "type": "stat",
+   "props": {
+    "kicker": "Early investor",
+    "text": "Ralph Roberts",
+    "sub": "Founder of Comcast",
+    "color": "#ffc53d"
+   },
+   "broll": [
+    "business meeting handshake",
+    "cable network control room"
+   ]
+  },
+  {
+   "at": "The channel went on air",
+   "type": "counter",
+   "props": {
+    "value": 112,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "First full fiscal year sales: a record for a new public company"
+   },
+   "broll": [
+    "call center phone operators",
+    "old telephone ringing"
+   ]
+  },
+  {
+   "at": "The idea was simple",
+   "type": "cards",
+   "props": {
+    "title": "The formula",
+    "items": [
+     {
+      "title": "1 host",
+      "text": "Friendly, live",
+      "color": "#4c8dff"
+     },
+     {
+      "title": "1 product",
+      "text": "On screen, in hand",
+      "color": "#ffc53d"
+     },
+     {
+      "title": "1 clock",
+      "text": "Countdown. Call now.",
+      "color": "#ff5a5f"
+     }
+    ]
+   },
+   "broll": [
+    "tv studio camera",
+    "television presenter studio"
+   ]
+  },
+  {
+   "at": "And it worked absurdly well",
+   "type": "counter",
+   "props": {
+    "value": 380000,
+    "label": "Halo2Cloud chargers sold in one day (Dec 2013): $19 million",
+    "color": "#2fd28a"
+   },
+   "broll": [
+    "phone charger",
+    "package delivery boxes"
+   ]
+  },
+  {
+   "at": "Over at HSN",
+   "type": "counter",
+   "props": {
+    "value": 216000,
+    "label": "Joy Mangano pillow sets sold on HSN in one day",
+    "color": "#2fd28a"
+   },
+   "broll": [
+    "pillows bedroom",
+    "warehouse boxes conveyor"
+   ]
+  },
+  {
+   "at": "And that shelf space came",
+   "type": "stat",
+   "props": {
+    "kicker": "The real business model",
+    "text": "The cable bundle was the mall.",
+    "sub": "Cable operators got a cut of every sale."
+   },
+   "broll": [
+    "cable tv remote control",
+    "shopping mall interior"
+   ]
+  },
+  {
+   "at": "By the early nineties",
+   "type": "stat",
+   "props": {
+    "kicker": "1994",
+    "text": "QVC bids for Paramount",
+    "sub": "Lost to Viacom"
+   },
+   "broll": [
+    "hollywood film studio",
+    "movie theater"
+   ]
+  },
+  {
+   "at": "They won. We lost. Next.",
+   "type": "quote",
+   "props": {
+    "text": "They won. We lost. Next.",
+    "by": "Barry Diller, QVC chairman, 1994"
+   },
+   "broll": [
+    "old computer internet",
+    "typing keyboard vintage"
+   ]
+  },
+  {
+   "at": "It was early to the",
+   "type": "stat",
+   "props": {
+    "kicker": "September 1996",
+    "text": "iQVC goes online",
+    "sub": "Years ahead of most retailers",
+    "color": "#4c8dff"
+   },
+   "broll": [
+    "skyscraper office building",
+    "business contract signing"
+   ]
+  },
+  {
+   "at": "In 1995, Comcast and Liberty",
+   "type": "timeline",
+   "props": {
+    "title": "Who owned QVC",
+    "events": [
+     {
+      "year": "1995",
+      "label": "Comcast + Liberty Media buy QVC"
+     },
+     {
+      "year": "2003",
+      "label": "Liberty pays $7.9B for Comcast's 56.5%"
+     },
+     {
+      "year": "2017",
+      "label": "Buys rest of HSN for $2.1B"
+     }
+    ]
+   },
+   "broll": [
+    "tv studio lights",
+    "shopping television"
+   ]
+  },
+  {
+   "at": "Now one company owned",
+   "type": "stat",
+   "props": {
+    "text": "QVC + HSN",
+    "sub": "Qurate Retail Group, later QVC Group",
+    "color": "#ffc53d"
+   },
+   "broll": [
+    "people wearing masks home",
+    "family watching tv couch"
+   ]
+  },
+  {
+   "at": "Then the pandemic hit",
+   "type": "line",
+   "props": {
+    "title": "QVC Group sales ($B)",
+    "color": "#2fd28a",
+    "min": 12,
+    "max": 15,
+    "points": [
+     {
+      "x": "2019",
+      "y": 13.4,
+      "display": "$13.4B"
+     },
+     {
+      "x": "2020",
+      "y": 14.2,
+      "display": "$14.2B"
+     }
+    ]
+   },
+   "broll": [
+    "melting ice",
+    "cracked ground"
+   ]
+  },
+  {
+   "at": "It looked like a fortress",
+   "type": "stat",
+   "props": {
+    "text": "A fortress on a melting floor.",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "cutting cable wire",
+    "streaming tv remote"
+   ]
+  },
+  {
+   "at": "Here's the floor",
+   "type": "line",
+   "props": {
+    "title": "US homes paying for TV",
+    "color": "#ff5a5f",
+    "suffix": "%",
+    "min": 40,
+    "max": 85,
+    "points": [
+     {
+      "x": "Q1 2018",
+      "y": 80,
+      "display": "~80%"
+     },
+     {
+      "x": "Q4 2025",
+      "y": 50,
+      "display": "~50%"
+     }
+    ]
+   },
+   "broll": [
+    "unplugging cable",
+    "empty living room"
+   ]
+  },
+  {
+   "at": "In one year alone",
+   "type": "counter",
+   "props": {
+    "value": 6,
+    "prefix": "-",
+    "suffix": "%",
+    "label": "Pay TV households in one year (Q3 2025)",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "closed store shutter",
+    "empty shopping mall"
+   ]
+  },
+  {
+   "at": "For most channels, cord cutting",
+   "type": "stat",
+   "props": {
+    "text": "Every cancelled cable box",
+    "sub": "is a store that just closed.",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "empty store aisle",
+    "shopping cart empty"
+   ]
+  },
+  {
+   "at": "You can see it in",
+   "type": "bars",
+   "props": {
+    "title": "QVC + HSN customers (millions)",
+    "max": 8.5,
+    "items": [
+     {
+      "label": "Sep 2024",
+      "value": 7.881,
+      "display": "7.9M",
+      "color": "#4c8dff"
+     },
+     {
+      "label": "Sep 2025",
+      "value": 7.0,
+      "display": "7.0M",
+      "color": "#ff5a5f"
+     }
+    ]
+   },
+   "broll": [
+    "stock market falling",
+    "calculator bills"
+   ]
+  },
+  {
+   "at": "Sales followed",
+   "type": "line",
+   "props": {
+    "title": "QVC Group sales ($B)",
+    "color": "#ff5a5f",
+    "min": 8,
+    "max": 15,
+    "points": [
+     {
+      "x": "2020",
+      "y": 14.2,
+      "display": "$14.2B"
+     },
+     {
+      "x": "2023",
+      "y": 10.9,
+      "display": "$10.9B"
+     },
+     {
+      "x": "2024",
+      "y": 10,
+      "display": "~$10B"
+     }
+    ]
+   },
+   "broll": [
+    "sinking boat",
+    "heavy weight"
+   ]
+  },
+  {
+   "at": "Falling sales alone don't",
+   "type": "stat",
+   "props": {
+    "text": "Shrinking is survivable.",
+    "sub": "Shrinking with old-world debt is not."
+   },
+   "broll": [
+    "debt bills pile",
+    "bank building"
+   ]
+  },
+  {
+   "at": "By the end of 2025",
+   "type": "counter",
+   "props": {
+    "value": 6.6,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "label": "Funded debt, end of 2025",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "shredding paper",
+    "accountant documents"
+   ]
+  },
+  {
+   "at": "In the first half of",
+   "type": "counter",
+   "props": {
+    "value": 2.4,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "label": "Written off in the first half of 2025",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "financial documents",
+    "calculator accounting"
+   ]
+  },
+  {
+   "at": "By September 2025, the company",
+   "type": "balance",
+   "props": {
+    "title": "Balance sheet, Sep 30 2025",
+    "rows": [
+     {
+      "label": "Owes",
+      "value": 10.535,
+      "display": "$10.5B",
+      "color": "#ff5a5f"
+     },
+     {
+      "label": "Owns",
+      "value": 7.56,
+      "display": "$7.6B",
+      "color": "#4c8dff"
+     },
+     {
+      "label": "Equity",
+      "value": 2.975,
+      "display": "-$3.0B",
+      "color": "#ff5a5f",
+      "flash": true
+     }
+    ]
+   },
+   "broll": [
+    "burning money",
+    "empty wallet"
+   ]
+  },
+  {
+   "at": "And the cash was flipping",
+   "type": "split",
+   "props": {
+    "title": "Free cash flow, first 9 months",
+    "left": {
+     "title": "2024",
+     "value": "+$102M",
+     "color": "#2fd28a"
+    },
+    "right": {
+     "title": "2025",
+     "value": "-$184M",
+     "color": "#ff5a5f"
+    }
+   },
+   "broll": [
+    "warehouse fire",
+    "fire truck night"
+   ]
+  },
+  {
+   "at": "Bad luck piled on too",
+   "type": "stat",
+   "props": {
+    "kicker": "December 2021 \u00b7 Rocky Mount, NC",
+    "text": "Warehouse fire",
+    "sub": "About 75% of the building damaged",
+    "color": "#ffc53d"
+   },
+   "broll": [
+    "mountain landscape storm",
+    "stairs going down"
+   ]
+  },
+  {
+   "at": "Less cash coming in",
+   "type": "stat",
+   "props": {
+    "text": "Less cash in. A mountain of debt out.",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "courthouse columns",
+    "legal documents signing"
+   ]
+  },
+  {
+   "at": "On April sixteenth",
+   "type": "stat",
+   "props": {
+    "kicker": "April 16, 2026",
+    "text": "Chapter 11",
+    "sub": "QVC Group + 72 US subsidiaries \u00b7 S.D. Texas",
+    "color": "#ff5a5f"
+   },
+   "broll": [
+    "london city",
+    "tokyo street"
+   ]
+  },
+  {
+   "at": "The filing covered the American",
+   "type": "stat",
+   "props": {
+    "text": "US only",
+    "sub": "UK, Germany, Japan and Italy left out"
+   },
+   "broll": [
+    "business negotiation",
+    "handshake office"
+   ]
+  },
+  {
+   "at": "But this was not",
+   "type": "stat",
+   "props": {
+    "kicker": "Prepackaged deal",
+    "text": "Not a liquidation",
+    "sub": "Agreed with most lenders before filing",
+    "color": "#2fd28a"
+   },
+   "broll": [
+    "paper shredder",
+    "contract signing"
+   ]
+  },
+  {
+   "at": "The plan cut funded debt",
+   "type": "shrink",
+   "props": {
+    "title": "Funded debt",
+    "from": {
+     "label": "Before",
+     "value": 6.6
+    },
+    "to": {
+     "label": "After",
+     "value": 1.3
+    }
+   },
+   "broll": [
+    "bank vault",
+    "delivery truck"
+   ]
+  },
+  {
+   "at": "So who paid for it",
+   "type": "cards",
+   "props": {
+    "title": "Who paid?",
+    "items": [
+     {
+      "title": "Lenders",
+      "text": "Own 100% of new QVC",
+      "color": "#4c8dff"
+     },
+     {
+      "title": "Vendors",
+      "text": "Paid in full",
+      "color": "#2fd28a"
+     },
+     {
+      "title": "Shareholders",
+      "text": "Wiped out",
+      "color": "#ff5a5f"
+     }
+    ]
+   },
+   "broll": [
+    "birthday candles",
+    "confetti celebration"
+   ]
+  },
+  {
+   "at": "The court approved the plan",
+   "type": "stat",
+   "props": {
+    "kicker": "July 2026",
+    "text": "Plan approved",
+    "sub": "~90 days after filing. Weeks after QVC turned 40."
+   },
+   "broll": [
+    "smartphone scrolling",
+    "vintage television"
+   ]
+  },
+  {
+   "at": "Now back to that app",
+   "type": "stat",
+   "props": {
+    "text": "1986 playbook. 2025 screen.",
+    "color": "#ffc53d"
+   },
+   "broll": [
+    "makeup beauty products",
+    "lipstick"
+   ]
+  },
+  {
+   "at": "In 2025, TikTok Shop sold",
+   "type": "bars",
+   "props": {
+    "title": "TikTok Shop US sales",
+    "items": [
+     {
+      "label": "2024",
+      "value": 9,
+      "display": "$9B",
+      "color": "#4c8dff"
+     },
+     {
+      "label": "2025",
+      "value": 15.1,
+      "display": "$15.1B (+68%)",
+      "color": "#2fd28a"
+     }
+    ]
+   },
+   "broll": [
+    "woman live streaming product",
+    "ring light streaming"
+   ]
+  },
+  {
+   "at": "A live host. A product",
+   "type": "cards",
+   "props": {
+    "title": "Same formula",
+    "items": [
+     {
+      "title": "Live host",
+      "text": "Then: TV. Now: phone.",
+      "color": "#4c8dff"
+     },
+     {
+      "title": "Limited stock",
+      "text": "Countdown pressure",
+      "color": "#ffc53d"
+     },
+     {
+      "title": "Buy now",
+      "text": "One tap, not one call",
+      "color": "#2fd28a"
+     }
+    ]
+   },
+   "broll": [
+    "phone shopping app",
+    "package delivery doorstep"
+   ]
+  },
+  {
+   "at": "And QVC knows it",
+   "type": "split",
+   "props": {
+    "title": "QVC's comeback attempt, 2025",
+    "left": {
+     "title": "New customers via TikTok Shop",
+     "value": "~1M",
+     "color": "#2fd28a"
+    },
+    "right": {
+     "title": "Streaming sales growth",
+     "value": "+19%",
+     "sub": "1.5M monthly users",
+     "color": "#2fd28a"
+    }
+   },
+   "broll": [
+    "people shopping smartphone",
+    "city crowd phones"
+   ]
+  },
+  {
+   "at": "The company now says",
+   "type": "quote",
+   "props": {
+    "text": "The future of shopping is live, social and personal.",
+    "by": "QVC, 2026"
+   },
+   "broll": [
+    "empty mall",
+    "closed shop window"
+   ]
+  },
+  {
+   "at": "QVC didn't go bankrupt because",
+   "type": "stat",
+   "props": {
+    "text": "The best store in a closing mall.",
+    "sub": "Financed as if the mall would stay open forever."
+   },
+   "broll": [
+    "city timelapse night",
+    "sunset skyline"
+   ]
+  },
+  {
+   "at": "The product survived",
+   "type": "stat",
+   "props": {
+    "text": "The product survived. The channel didn't.",
+    "color": "#ffc53d"
+   },
+   "broll": [
+    "vintage tv",
+    "old television static"
+   ]
+  },
+  {
+   "at": "If you want to see",
+   "type": "title",
+   "props": {
+    "text": "PRICED IN",
+    "sub": "Watch next: who else stands on a melting floor?"
+   },
+   "broll": [
+    "city aerial dusk",
+    "stock exchange"
+   ]
+  }
+ ]
 }

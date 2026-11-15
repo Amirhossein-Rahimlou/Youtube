@@ -233,7 +233,23 @@ const ShrinkScene: React.FC<any> = ({ title, from, to }) => {
   );
 };
 
+// Last 18 seconds: room for YouTube end-screen elements (two videos and a subscribe button).
+const EndScreen: React.FC<any> = () => {
+  const e = useEnter();
+  const slot = (label: string) => (
+    <div style={{ width: 640, height: 360, borderRadius: 18, border: `3px solid ${C.muted}`, background: "rgba(24,33,63,0.6)", display: "flex", alignItems: "center", justifyContent: "center", fontSize: 34, color: C.muted }}>{label}</div>
+  );
+  return (
+    <AbsoluteFill style={{ alignItems: "center", paddingTop: 120, opacity: e }}>
+      <div style={{ fontSize: 72, fontWeight: 800 }}>Watch next</div>
+      <div style={{ display: "flex", gap: 80, marginTop: 70 }}>{slot("Up next")}{slot("Best for you")}</div>
+      <div style={{ marginTop: 60, fontSize: 40, color: C.accent, fontWeight: 800 }}>PRICED IN · Subscribe for the numbers behind the news</div>
+    </AbsoluteFill>
+  );
+};
+
 const MAP: Record<string, React.FC<any>> = {
+  endscreen: EndScreen,
   title: TitleScene,
   counter: CounterScene,
   bars: BarsScene,
@@ -249,7 +265,7 @@ const MAP: Record<string, React.FC<any>> = {
 
 export const SceneView: React.FC<{ scene: Scene; durationInFrames: number }> = ({ scene, durationInFrames }) => {
   const Comp = MAP[scene.type] || StatScene;
-  const fullBleed = ["title", "counter", "stat", "quote"].includes(scene.type);
+  const fullBleed = ["title", "counter", "stat", "quote", "endscreen"].includes(scene.type);
   return (
     <Frame durationInFrames={durationInFrames}>
       {fullBleed ? <Comp {...scene.props} /> : <div style={{ display: "flex", flexDirection: "column", height: "100%" }}><Comp {...scene.props} /></div>}

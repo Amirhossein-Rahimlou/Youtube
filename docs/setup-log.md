@@ -30,9 +30,16 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 16. **Channel SEO** added: `channels/economics/seo.yaml`, brand images in `channels/economics/brand/`, workflow **Channel setup**, guide `docs/03-channel-seo.md`.
 17. **OAuth scope** `youtube.force-ssl` added to guide 02 step 8. The refresh token must be created again with it, and the `YOUTUBE_REFRESH_TOKEN` secret updated.
 18. **Refresh token** recreated with `youtube.force-ssl`. **Channel setup** run passed (2026-11-15): banner, description, keywords, country and 5 playlists applied.
+19. **Video 001 v1 rejected** in review: graphics only, too plain. Retention standard written: `docs/04-retention-standard.md`.
+20. **Retention upgrade** to the pipeline:
+    - `pipeline/footage/fetch.py`: Pexels b-roll per scene from `broll` queries in `scenes.json`. Needs secret `PEXELS_API_KEY` (free key from https://www.pexels.com/api/).
+    - B-roll rotates every 4.5 seconds with Ken Burns motion; charts sit on blurred footage.
+    - Chapter tags, larger captions, 18-second end screen.
+    - Sound: generated whoosh/tick/hit effects (`make_sfx.sh`); music bed by Kevin MacLeod (CC BY 4.0) ducked under the voice; loudness normalized to -14 LUFS (`mix.sh`).
+    - Credits for music and footage are written to `build/credits.md`; paste into the video description.
 
 ## Next
 
-- Run **Produce video** for 001 and review the preview render.
+- Add `PEXELS_API_KEY` secret, run **Produce video** for 001, review v2.
 - Upgrade ElevenLabs to a paid plan (commercial license) before public upload.
-- Upload stage: YouTube upload as private with metadata, captions and thumbnail.
+- Upload stage, only after the owner approves the whole video.

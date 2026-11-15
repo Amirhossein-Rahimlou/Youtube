@@ -51,12 +51,51 @@ jobs:
           cache: npm
           cache-dependency-path: pipeline/render/package-lock.json
 
+      - name: B-roll from Pexels
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 pipeline/footage/fetch.py "${{ inputs.video }}" pipeline/render/public
+
+      - name: Sound effects and music
+        working-directory: pipeline/render
+        run: |
+          ./make_sfx.sh public/sfx
+          # Royalty-free music by Kevin MacLeod (incompetech.com), CC BY 4.0. First track that downloads wins.
+          for t in "Investigations" "Spy Glass" "Inspired"; do
+            url="https://incompetech.com/music/royalty-free/mp3-royaltyfree/$(echo "$t" | sed 's/ /%20/g').mp3"
+            if curl -fsSL -o public/music.mp3 "$url" && [ -s public/music.mp3 ]; then echo "music: $t"; echo "$t" > public/music.txt; break; fi
+          done
+
       - name: Render
         working-directory: pipeline/render
         run: |
           npm ci --no-audit --no-fund
           node prepare.mjs "../../${{ inputs.video }}"
-          npx remotion render src/index.ts Video out/video.mp4 --props=public/props.json --codec=h264 --crf=20 --log=info
+          npx remotion render src/index.ts Video out/raw.mp4 --props=public/props.json --codec=h264 --crf=20 --log=info
+          music=public/music.mp3; [ -s "$music" ] || music=-
+          ./mix.sh out/raw.mp4 "$music" out/video.mp4
+
+      - name: Save credits
+        run: |
+          v="${{ inputs.video }}"
+          python3 - "$v" <<'PY'
+          import json, sys, pathlib
+          v = pathlib.Path(sys.argv[1]); pub = pathlib.Path("pipeline/render/public")
+          lines = ["# Credits", ""]
+          m = pub / "music.txt"
+          if m.exists():
+              lines += [f'Music: "{m.read_text().strip()}" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/', ""]
+          f = pub / "footage.json"
+          if f.exists():
+              cr = json.loads(f.read_text()).get("credits", [])
+              lines += ["Stock footage from Pexels:"] + [f"- {c['author']}: {c['url']}" for c in cr]
+          (v / "build").mkdir(exist_ok=True)
+          (v / "build" / "credits.md").write_text("\n".join(lines) + "\n")
+          PY
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "a.rahimlou81@gmail.com"
+          git add -f "$v/build/credits.md"
+          git diff --cached --quiet || { git commit -m "build: credits for $(basename $v)"; git pull --rebase -q; git push; }
 
       - name: Publish release
         env:
