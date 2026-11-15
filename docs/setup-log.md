@@ -32,7 +32,7 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 18. **Refresh token** recreated with `youtube.force-ssl`. **Channel setup** run passed (2026-11-15): banner, description, keywords, country and 5 playlists applied.
 19. **Video 001 v1 rejected** in review: graphics only, too plain. Retention standard written: `docs/04-retention-standard.md`.
 20. **Retention upgrade** to the pipeline:
-    - `pipeline/footage/fetch.py`: b-roll from several sources, mixed per scene: Pixabay videos (secret `PIXABAY_API_KEY`, free key on https://pixabay.com/api/docs/ after login), Pexels videos (secret `PEXELS_API_KEY`; new keys paused as of 2026-11-15), and Wikimedia Commons photos of real people, companies and places (no key, `wiki` queries in `scenes.json`).
+    - `pipeline/footage/fetch.py`: b-roll from several sources, mixed per scene: 7 sources, listed in `docs/05-footage-sources.md`.
     - B-roll rotates every 4.5 seconds with Ken Burns motion; charts sit on blurred footage.
     - Chapter tags, larger captions, 18-second end screen.
     - Sound: generated whoosh/tick/hit effects (`make_sfx.sh`); music bed by Kevin MacLeod (CC BY 4.0) ducked under the voice; loudness normalized to -14 LUFS (`mix.sh`).

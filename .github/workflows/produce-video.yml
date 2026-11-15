@@ -51,8 +51,9 @@ jobs:
           cache: npm
           cache-dependency-path: pipeline/render/package-lock.json
 
-      - name: B-roll (Pixabay, Pexels, Wikimedia Commons)
+      - name: B-roll (all sources in docs/05-footage-sources.md)
         env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: python3 pipeline/footage/fetch.py "${{ inputs.video }}" pipeline/render/public
