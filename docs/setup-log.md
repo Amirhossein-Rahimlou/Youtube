@@ -25,6 +25,7 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 
 14. **Channel SEO** added: `channels/economics/seo.yaml`, brand images in `channels/economics/brand/`, workflow **Channel setup**, guide `docs/03-channel-seo.md`.
 15. **OAuth scope** `youtube.force-ssl` added to guide 02 step 8. The refresh token must be created again with it, and the `YOUTUBE_REFRESH_TOKEN` secret updated.
+16. **Refresh token** recreated with `youtube.force-ssl`. **Channel setup** run passed (2026-11-15): banner, description, keywords, country and 5 playlists applied.
 
 ## Next
 
