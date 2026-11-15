@@ -6,7 +6,7 @@ Decisions are made for maximum ad revenue.
 
 - "Priced in" is a common markets phrase: short, memorable, fits economics.
 - Works for every topic format: "Why eggs cost double", "The real price of...".
-- Handle: `@PricedIn`. Fallbacks in order: `@PricedInExplained`, `@PricedInEcon`.
+- Handle: `@pricedinecono` (channel id `UCL2V-K255AW46j8d44D4J3Q`).
 
 ## Voice: American male, calm narrator
 

@@ -8,7 +8,7 @@ Goal: a refresh token that lets the pipeline upload to the channel without a log
 4. Go to **Google Auth Platform > Branding** (OAuth consent screen). Choose **External**. Fill in:
    - App name: `youtube-automation`
    - User support email and developer contact: your email
-   - Application home page: the channel URL, `https://www.youtube.com/@PricedIn`
+   - Application home page: the channel URL, `https://www.youtube.com/@pricedinecono`
    - Application privacy policy link: a public privacy policy. Ours is a Google Doc in Drive `YouTube Automation/brand-assets/Priced In - Privacy Policy`, shared as "anyone with the link can view":
      `https://docs.google.com/document/d/1Nnfc6Y28u8W0JAX-hs45MjYR5t7S64MNusMRT7mk56s/view`
    - Authorized domains: add `youtube.com` and `google.com` (the console flags them as missing because the home page and privacy links use them). Save.

@@ -20,6 +20,7 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 10. **OAuth client** created (Web application, redirect URI `https://developers.google.com/oauthplayground`). Client JSON stored in Drive `YouTube Automation/credentials (private - do not share)/youtube-oauth-client.json`. That folder does not inherit sharing.
 11. **ElevenLabs API key** created, restricted: Text to Speech Access, Voices Read, User Access.
 12. **Secret check workflow** added: GitHub **Actions > Check secrets > Run workflow**. It prints the channel name and the Brian voice id, never secret values.
+13. **Secret check passed** (2026-11-15): ElevenLabs free tier OK, voice Brian `nPczCjzI2devNBz1zQrb`, OAuth scopes OK, channel Priced In `@pricedinecono` found.
 
 ## Next
 
