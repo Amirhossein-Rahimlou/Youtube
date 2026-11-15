@@ -27,14 +27,12 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
     - `pipeline/render/`: Remotion project. Reusable scene types (counter, bars, line, stat, quote, split, timeline, balance, cards, shrink, title). Each video describes its visuals in `scenes.json`; each scene starts on an anchor phrase from the narration.
     - `.github/workflows/produce-video.yml`: **Actions > Produce video > Run workflow**, input the video folder. Output: a pre-release under **Releases** with the MP4 and SRT.
     - Local test without audio: `cd pipeline/render && npm ci && node prepare.mjs ../../videos/<channel>/<id> --fake && npx remotion render src/index.ts Video out/test.mp4 --props=public/props.json --frames=0-299`.
-
-14. **Channel SEO** added: `channels/economics/seo.yaml`, brand images in `channels/economics/brand/`, workflow **Channel setup**, guide `docs/03-channel-seo.md`.
-15. **OAuth scope** `youtube.force-ssl` added to guide 02 step 8. The refresh token must be created again with it, and the `YOUTUBE_REFRESH_TOKEN` secret updated.
-16. **Refresh token** recreated with `youtube.force-ssl`. **Channel setup** run passed (2026-11-15): banner, description, keywords, country and 5 playlists applied.
+16. **Channel SEO** added: `channels/economics/seo.yaml`, brand images in `channels/economics/brand/`, workflow **Channel setup**, guide `docs/03-channel-seo.md`.
+17. **OAuth scope** `youtube.force-ssl` added to guide 02 step 8. The refresh token must be created again with it, and the `YOUTUBE_REFRESH_TOKEN` secret updated.
+18. **Refresh token** recreated with `youtube.force-ssl`. **Channel setup** run passed (2026-11-15): banner, description, keywords, country and 5 playlists applied.
 
 ## Next
 
-- Google Cloud project, enable YouTube Data API v3, OAuth client.
-- Store secrets: `ELEVENLABS_API_KEY`, `YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`, Google Drive service account.
-- Owner: set channel name and handle, follow guide 02, store secrets.
-- Then: logo, banner, first topic shortlist.
+- Run **Produce video** for 001 and review the preview render.
+- Upgrade ElevenLabs to a paid plan (commercial license) before public upload.
+- Upload stage: YouTube upload as private with metadata, captions and thumbnail.
