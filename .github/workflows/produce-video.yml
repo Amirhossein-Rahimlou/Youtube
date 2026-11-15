@@ -18,7 +18,7 @@ permissions:
 jobs:
   produce:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v5
 
@@ -73,7 +73,7 @@ jobs:
         run: |
           npm ci --no-audit --no-fund
           node prepare.mjs "../../${{ inputs.video }}"
-          npx remotion render src/index.ts Video out/raw.mp4 --props=public/props.json --codec=h264 --crf=20 --log=info
+          npx remotion render src/index.ts Video out/raw.mp4 --props=public/props.json --codec=h264 --crf=20 --concurrency=100% --log=info
           music=public/music.mp3; [ -s "$music" ] || music=-
           ./mix.sh out/raw.mp4 "$music" out/video.mp4
 

@@ -48,14 +48,14 @@ const Clip: React.FC<{ src: string; dur: number; dir: number }> = ({ src, dur, d
   );
 };
 
-// Rotates the scene's clips every CLIP_SECONDS. Data scenes get a blurred, dark background
-// so the chart stays readable; text scenes show the footage more clearly.
+// Rotates the scene's clips every CLIP_SECONDS. Blur and darkening are baked into the clips
+// by pipeline/footage/fetch.py (CSS filters are too slow to render).
 const BRoll: React.FC<{ clips: string[]; durationInFrames: number; data: boolean }> = ({ clips, durationInFrames, data }) => {
   const { fps } = useVideoConfig();
   const seg = Math.round(CLIP_SECONDS * fps);
   const n = Math.ceil(durationInFrames / seg);
   return (
-    <AbsoluteFill style={{ filter: data ? "blur(14px) brightness(0.32) saturate(0.8)" : "brightness(0.5) saturate(0.9)" }}>
+    <AbsoluteFill>
       {Array.from({ length: n }).map((_, k) => (
         <Sequence key={k} from={k * seg} durationInFrames={Math.min(seg, durationInFrames - k * seg)}>
           <Clip src={clips[k % clips.length]} dur={seg} dir={k % 2 ? -1 : 1} />

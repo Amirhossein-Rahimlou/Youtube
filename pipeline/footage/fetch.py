@@ -23,7 +23,23 @@ from pathlib import Path
 CLIP_SECONDS = 8
 CLIPS_PER_SCENE = 4
 UA = "PricedInPipeline/1.0 (YouTube education channel)"
-VF = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,format=yuv420p"
+VF = "scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30"
+# The look is baked in here instead of CSS filters at render time, which are slow in the browser.
+# Chart scenes: blurred and dark so numbers stay readable. Text scenes: darkened.
+DATA_TYPES = {"bars", "line", "balance", "split", "timeline", "cards", "shrink", "counter"}
+LOOK_DATA = ",boxblur=luma_radius=20:luma_power=2:chroma_radius=10,colorchannelmixer=rr=0.32:gg=0.32:bb=0.34"
+LOOK_TEXT = ",colorchannelmixer=rr=0.5:gg=0.5:bb=0.52"
+
+
+def valid_clip(path):
+    """True when the file has a video stream of at least 4 seconds."""
+    try:
+        out = subprocess.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                                       "format=duration:stream=codec_type", "-of", "json", str(path)], timeout=60)
+        d = json.loads(out)
+        return bool(d.get("streams")) and float(d["format"].get("duration", 0)) >= 4
+    except Exception:
+        return False
 
 
 def get_json(url, headers=None):
@@ -183,20 +199,24 @@ def nasa(query):
 
 # ---------------- clip building ----------------
 
-def make_clip(c, tmp, dest):
+def make_clip(c, tmp, dest, look):
     if c["kind"] == "image":
         req = urllib.request.Request(c["url"], headers={"User-Agent": UA})
         with urllib.request.urlopen(req, timeout=60) as r, open(tmp, "wb") as f:
             f.write(r.read())
-        cmd = ["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", str(tmp), "-t", str(CLIP_SECONDS), "-vf", VF,
+        cmd = ["ffmpeg", "-loglevel", "error", "-y", "-loop", "1", "-i", str(tmp), "-t", str(CLIP_SECONDS), "-vf", VF + look + ",format=yuv420p",
                "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", str(dest)]
     else:
         # Read straight from the URL; ffmpeg seeks with HTTP ranges, so long archive films are not downloaded whole.
         dur = c["duration"]
         start = dur * 0.15 if dur > 60 else max(0.0, min(2.0, dur - CLIP_SECONDS - 0.5))
-        cmd = ["ffmpeg", "-loglevel", "error", "-y", "-user_agent", UA, "-ss", f"{start:.1f}", "-i", c["url"],
-               "-t", str(CLIP_SECONDS), "-an", "-vf", VF, "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", str(dest)]
+        ua = ["-user_agent", UA] if c["url"].startswith("http") else []
+        cmd = ["ffmpeg", "-loglevel", "error", "-y", *ua, "-ss", f"{start:.1f}", "-i", c["url"],
+               "-t", str(CLIP_SECONDS), "-an", "-vf", VF + look + ",format=yuv420p", "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", str(dest)]
     subprocess.run(cmd, check=True, timeout=300)
+    if not valid_clip(dest):
+        dest.unlink(missing_ok=True)
+        raise RuntimeError("output has no usable video stream")
     if c.get("ping"):
         try:
             get_json(c["ping"])
@@ -213,6 +233,7 @@ def main():
 
     for i, scene in enumerate(plan["scenes"]):
         b, w, a = scene.get("broll", []), scene.get("wiki", []), scene.get("archive", [])
+        look = LOOK_DATA if scene.get("type") in DATA_TYPES else LOOK_TEXT
         # Queues in priority order; one clip is taken from each queue in turn.
         plan_q = []
         for x in a:
@@ -247,7 +268,7 @@ def main():
                         continue
                     name = f"broll/s{i:02d}_{len(clips)}.mp4"
                     try:
-                        make_clip(c, tmp, out / name)
+                        make_clip(c, tmp, out / name, look)
                     except Exception as e:
                         print(f"  skip {c['id']}: {e}")
                         continue
