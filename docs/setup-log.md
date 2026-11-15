@@ -17,6 +17,7 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 7. **Google Cloud guide** written: `docs/02-google-cloud-youtube-api.md`.
 8. **Privacy policy** Google Doc created in `brand-assets/` and shared by link. Needed to publish the OAuth app to production.
 9. **OAuth branding** saved with home page, privacy link, authorized domains `youtube.com` and `google.com`.
+10. **OAuth client** created (Web application, redirect URI `https://developers.google.com/oauthplayground`). Client JSON stored in Drive `YouTube Automation/credentials (private - do not share)/youtube-oauth-client.json`. That folder does not inherit sharing.
 
 ## Next
 
