@@ -89,7 +89,9 @@ for name, fn in [("ElevenLabs", check_elevenlabs), ("YouTube", check_youtube), (
         err = fn()
     except Exception as e:  # report and continue with the next service
         err = f"{type(e).__name__}: {e}"
-    if err:
+    if err and "(optional source)" in err:
+        print(f"{name} skipped: {err}")
+    elif err:
         failed = True
         print(f"{name} FAILED: {err}")
 sys.exit(1 if failed else 0)
