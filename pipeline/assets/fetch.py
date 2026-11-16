@@ -30,6 +30,36 @@ def download(url, timeout=120):
         return r.read()
 
 
+def probe_video(f):
+    """Seconds of decodable video in f, or 0 if it has no video stream."""
+    r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-count_packets", "-show_entries",
+                        "stream=nb_read_packets", "-of", "csv=p=0", str(f)], capture_output=True, text=True)
+    try:
+        return int(r.stdout.strip().split(",")[0]) / 30
+    except ValueError:
+        return 0
+
+
+def fetch_clip(url, start, secs, f, src_dur=0):
+    """Cut, scale and grade a clip. Streams the URL first; if the result has no usable video (broken stream,
+    bad seek), downloads the whole file and cuts locally. A clip that still fails raises, so a bad asset stops
+    the build here instead of 30 minutes into the render."""
+    vf = f"scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,{GRADE},format=yuv420p"
+    enc = ["-t", str(secs), "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(f)]
+    need = 0.9 * (min(secs, src_dur - start) if src_dur > start else secs)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-user_agent", UA, "-ss", str(start), "-i", url] + enc, timeout=600)
+    if f.exists() and probe_video(f) >= need:
+        return
+    tmp = f.with_suffix(".src")
+    tmp.write_bytes(get_bytes(url, timeout=300))
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-i", str(tmp)] + enc, check=True, timeout=600)
+    tmp.unlink()
+    got = probe_video(f)
+    if got < need:
+        raise RuntimeError(f"clip has {got:.1f} s of video after re-download")
+    print(f"  {f.name}: re-downloaded and cut locally ({got:.1f} s)")
+
+
 def short_credit(c):
     _, fam, attr, _ = licenses.classify(c["license"])
     who = (c.get("author") or "").split(",")[0][:40]
@@ -78,9 +108,7 @@ def main():
             else:
                 f = out / f"{aid}.mp4"
                 start, secs = float(pin.get("start", 0)), float(pin.get("seconds", 10))
-                subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-user_agent", UA, "-ss", str(start), "-i", c["url"], "-t", str(secs), "-an",
-                                "-vf", f"scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,{GRADE},format=yuv420p",
-                                "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(f)], check=True, timeout=600)
+                fetch_clip(c["url"], start, secs, f, float(c.get("duration") or 0))
                 entry.update(file=f"assets/{aid}.mp4")
         except Exception as e:
             problems.append(f"{aid}: download/convert failed: {e}")
