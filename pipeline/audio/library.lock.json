@@ -1,0 +1,244 @@
+{
+ "sfx": {
+  "whoosh": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1491/1491-preview.mp3",
+   "title": "Cinematic whoosh fast transition",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/whoosh/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "whoosh2": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+   "title": "Air woosh",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/whoosh/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "whip": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1486/1486-preview.mp3",
+   "title": "Fast small sweep transition",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/swoosh/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "impact": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2908/2908-preview.mp3",
+   "title": "Big cinematic impact",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/impact/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "hit": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2182/2182-preview.mp3",
+   "title": "Strong punches to the body",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/hit/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "riser": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2350/2350-preview.mp3",
+   "title": "Cinematic trailer riser",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/cinematic/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "stamp": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2198/2198-preview.mp3",
+   "title": "Cinematic glass hit suspense",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/office/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "paper": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1104/1104-preview.mp3",
+   "title": "Paper slide",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/paper/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "page": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2379/2379-preview.mp3",
+   "title": "Page turn single",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/paper/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "typewriter": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1119/1119-preview.mp3",
+   "title": "Typewriter soft click",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/typewriter/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "click": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/275/275-preview.mp3",
+   "title": "Camera shutter click",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/click/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "pop": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
+   "title": "Long pop",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/pop/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "shutter": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1430/1430-preview.mp3",
+   "title": "Camera shutter click",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/camera/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "cash": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1999/1999-preview.mp3",
+   "title": "Clinking coins",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/cash-register/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "coins": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/866/866-preview.mp3",
+   "title": "Clinking coins",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/coins/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "tick": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/988/988-preview.mp3",
+   "title": "Wall clock tick tock",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/clock/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "glitch": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2566/2566-preview.mp3",
+   "title": "Small electric glitch",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/glitch/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "static": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1095/1095-preview.mp3",
+   "title": "Radio static fx",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/tv/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "gavel": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2167/2167-preview.mp3",
+   "title": "Knocking sub bass",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/gavel/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "fire": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1345/1345-preview.mp3",
+   "title": "Campfire crackles",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/fire/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "phone": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/1393/1393-preview.mp3",
+   "title": "Vintage telephone ringtone",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/phone/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "notify": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2357/2357-preview.mp3",
+   "title": "Bell notification",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/notification/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  },
+  "boom": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3",
+   "title": "Cinematic transition swoosh heartbeat trailer",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/cinematic/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree"
+  }
+ },
+ "music": {
+  "tension": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
+   "title": "Investigations",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "pulse": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3",
+   "title": "Hitman",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "rise": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
+   "title": "Impact Prelude",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dark": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
+   "title": "Ossuary 6 - Air",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "warm": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wholesome.mp3",
+   "title": "Wholesome",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "resolve": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Lento.mp3",
+   "title": "Impact Lento",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  }
+ }
+}
