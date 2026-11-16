@@ -1,0 +1,71 @@
+{
+ "stage": "render",
+ "pass": true,
+ "gates": [
+  {
+   "id": "R1",
+   "name": "Format",
+   "ok": true,
+   "value": "1920x1080 30/1",
+   "target": "1920x1080 30fps",
+   "blocker": true
+  },
+  {
+   "id": "R2",
+   "name": "Length (mid-roll ads)",
+   "ok": true,
+   "value": "8.5 min",
+   "target": ">= 8:00",
+   "blocker": true
+  },
+  {
+   "id": "R3",
+   "name": "No frozen picture",
+   "ok": true,
+   "value": "0 freezes",
+   "target": "none >= 1.6 s",
+   "blocker": true
+  },
+  {
+   "id": "R4",
+   "name": "No black gaps",
+   "ok": true,
+   "value": "0",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "R5a",
+   "name": "Loudness",
+   "ok": true,
+   "value": "-14.8 LUFS",
+   "target": "-14 +/- 1 LUFS",
+   "blocker": true
+  },
+  {
+   "id": "R5b",
+   "name": "True peak",
+   "ok": true,
+   "value": "-1.0 dBTP",
+   "target": "<= -1 dBTP",
+   "blocker": true
+  },
+  {
+   "id": "R6",
+   "name": "No dead air",
+   "ok": true,
+   "value": "0 gaps",
+   "target": "none >= 1.2 s (except planned drops)",
+   "blocker": true
+  },
+  {
+   "id": "R7",
+   "name": "Measured visual change rate",
+   "ok": true,
+   "value": "16.2/min",
+   "target": ">= 12 per minute",
+   "blocker": true
+  }
+ ],
+ "fixes": []
+}
