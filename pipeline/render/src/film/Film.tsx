@@ -1,0 +1,110 @@
+import React from "react";
+import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { COLOR } from "./tokens";
+import { clamp } from "./lib";
+import { Photo } from "./shots/Photo";
+import { Clip } from "./shots/Clip";
+import { Number } from "./shots/Number";
+import { Kinetic } from "./shots/Kinetic";
+import { Headline } from "./shots/Headline";
+import { Docket } from "./shots/Docket";
+import { Ledger } from "./shots/Ledger";
+import { Chapter } from "./shots/Chapter";
+import { Line } from "./shots/Line";
+import { Bars } from "./shots/Bars";
+import { UsMap } from "./shots/Map";
+import { Logo } from "./shots/Logo";
+import { Timeline } from "./shots/Timeline";
+import { Quote } from "./shots/Quote";
+import { EndCard } from "./shots/EndCard";
+
+export const KINDS: Record<string, React.FC<any>> = {
+  photo: Photo, clip: Clip, number: Number, kinetic: Kinetic, headline: Headline, docket: Docket, ledger: Ledger,
+  chapter: Chapter, line: Line, bars: Bars, map: UsMap, logo: Logo, timeline: Timeline, quote: Quote, endcard: EndCard,
+};
+
+export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };
+export type Sfx = { id: string; at: number; vol: number };
+export type Cue = { track: string; from: number; to: number; gain: number };
+export type FilmProps = { duration: number; voice: string | null; shots: Shot[]; sfx: Sfx[]; music: Cue[]; duck: number[]; drops: number[] };
+
+// Incoming-shot transition. Every shot change is either a hard cut on the beat or one of these.
+const Enter: React.FC<{ type?: string; children: React.ReactNode }> = ({ type = "cut", children }) => {
+  const f = useCurrentFrame();
+  if (type === "whip" || type === "whipL") {
+    const dir = type === "whipL" ? -1 : 1;
+    const x = interpolate(f, [0, 8], [1920 * dir, 0], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 3) });
+    const blur = interpolate(f, [0, 8], [28, 0], clamp);
+    return <AbsoluteFill style={{ transform: `translateX(${x}px)`, filter: blur > 0.5 ? `blur(${blur}px)` : undefined }}>{children}</AbsoluteFill>;
+  }
+  if (type === "zoom") {
+    const s = interpolate(f, [0, 9], [1.9, 1], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 3) });
+    const blur = interpolate(f, [0, 9], [22, 0], clamp);
+    return <AbsoluteFill style={{ transform: `scale(${s})`, filter: blur > 0.5 ? `blur(${blur}px)` : undefined }}>{children}</AbsoluteFill>;
+  }
+  if (type === "push") {
+    const y = interpolate(f, [0, 10], [1080, 0], { ...clamp, easing: (t) => 1 - Math.pow(1 - t, 4) });
+    return <AbsoluteFill style={{ transform: `translateY(${y}px)` }}>{children}</AbsoluteFill>;
+  }
+  if (type === "flash") {
+    const o = interpolate(f, [0, 2, 7], [1, 0.9, 0], clamp);
+    return <AbsoluteFill>{children}<AbsoluteFill style={{ background: COLOR.flash, opacity: o }} /></AbsoluteFill>;
+  }
+  if (type === "dip") {
+    const o = interpolate(f, [0, 12], [1, 0], clamp);
+    return <AbsoluteFill>{children}<AbsoluteFill style={{ background: COLOR.ink, opacity: o }} /></AbsoluteFill>;
+  }
+  return <AbsoluteFill>{children}</AbsoluteFill>;
+};
+
+// Film grain (pre-rendered noise frames, 12 fps) + vignette over everything: unifies photos, footage and graphics.
+const Texture: React.FC = () => {
+  const f = useCurrentFrame();
+  const k = Math.floor(f / 2.5) % 6;
+  return (
+    <>
+      <AbsoluteFill style={{ mixBlendMode: "overlay", opacity: 0.22 }}>
+        <Img src={staticFile(`tex/grain${k}.png`)} style={{ width: "100%", height: "100%" }} />
+      </AbsoluteFill>
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.42) 100%)" }} />
+    </>
+  );
+};
+
+export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck }) => {
+  const { fps } = useVideoConfig();
+  return (
+    <AbsoluteFill style={{ background: COLOR.ink }}>
+      {shots.map((s) => {
+        const from = Math.round(s.from * fps);
+        const dur = Math.max(1, Math.round(s.to * fps) - from);
+        const K = KINDS[s.kind];
+        return (
+          <Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} ${s.kind}`}>
+            <Enter type={s.in}>{K ? <K {...s.props} dur={dur} /> : null}</Enter>
+          </Sequence>
+        );
+      })}
+      <Texture />
+      {voice ? <Audio src={staticFile(voice)} /> : null}
+      {music.map((c, i) => {
+        const from = Math.round(c.from * fps);
+        const len = Math.max(1, Math.round(c.to * fps) - from);
+        return (
+          <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`music ${c.track}`}>
+            <Audio src={staticFile(`music/${c.track}.mp3`)} loop volume={(f) => {
+              const g = from + f < duck.length ? duck[from + f] : 1;
+              const fade = Math.min(1, f / (fps * 1.2), (len - f) / (fps * 1.2));
+              return Math.max(0, c.gain * g * fade);
+            }} />
+          </Sequence>
+        );
+      })}
+      {sfx.map((s, i) => (
+        <Sequence key={`x${i}`} from={Math.max(0, Math.round(s.at * fps))} durationInFrames={fps * 8} name={`sfx ${s.id}`}>
+          <Audio src={staticFile(`sfx/${s.id}.mp3`)} volume={s.vol} />
+        </Sequence>
+      ))}
+    </AbsoluteFill>
+  );
+};

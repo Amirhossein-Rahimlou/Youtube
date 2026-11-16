@@ -1,0 +1,244 @@
+"""Quality gates. A video cannot be released until every blocker passes; a failed gate prints a revision list.
+
+Usage:
+  python3 pipeline/review/gates.py plan   <videoDir> <publicDir>              # before render (seconds)
+  python3 pipeline/review/gates.py render <videoDir> <publicDir> <video.mp4>  # after render (+ review sheets)
+  python3 pipeline/review/gates.py final  <videoDir>                          # before showing the owner
+
+Standards and the reason for every threshold: docs/10-production-system.md.
+Writes <videoDir>/build/review/<stage>.md and .json. Exit code 1 = REJECTED, fix and re-run.
+"""
+import json
+import re
+import statistics as st
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "pipeline/assets"))
+import licenses  # noqa: E402
+
+OWN = {"number", "kinetic", "headline", "docket", "ledger", "chapter", "line", "bars", "map", "timeline", "quote", "endcard"}
+DATA_KINDS = {"line", "bars", "timeline", "docket", "ledger", "map", "quote", "headline"}
+FACT_KINDS = {"number", "line", "bars", "ledger", "docket", "headline", "quote", "timeline"}
+
+
+class Report:
+    def __init__(self, stage):
+        self.stage, self.rows, self.fixes = stage, [], []
+
+    def gate(self, gid, name, ok, value, target, fixes=(), blocker=True):
+        self.rows.append({"id": gid, "name": name, "ok": bool(ok), "value": value, "target": target, "blocker": blocker})
+        if not ok:
+            self.fixes += [f"[{gid}] {x}" for x in (fixes or [f"{name}: {value} (target {target})"])]
+
+    @property
+    def passed(self):
+        return all(r["ok"] for r in self.rows if r["blocker"])
+
+    def write(self, vdir):
+        out = vdir / "build/review"
+        out.mkdir(parents=True, exist_ok=True)
+        verdict = "PASS" if self.passed else "REJECTED"
+        L = [f"# Review gates: {self.stage} - {verdict}", "", "| Gate | Check | Value | Target | Result |", "|---|---|---|---|---|"]
+        for r in self.rows:
+            res = "pass" if r["ok"] else ("FAIL" if r["blocker"] else "warn")
+            L.append(f"| {r['id']} | {r['name']} | {r['value']} | {r['target']} | {res} |")
+        if self.fixes:
+            L += ["", "## Forced revisions (all must be fixed, then re-run)", ""] + [f"- {x}" for x in self.fixes]
+        (out / f"{self.stage}.md").write_text("\n".join(L) + "\n")
+        (out / f"{self.stage}.json").write_text(json.dumps({"stage": self.stage, "pass": self.passed, "gates": self.rows, "fixes": self.fixes}, indent=1))
+        print("\n".join(L))
+
+
+def plan_gates(vdir, pub):
+    R = Report("plan")
+    plan = json.loads((pub / "plan.json").read_text())
+    edit = json.loads((vdir / "shots.json").read_text())
+    src_by_id = {(s.get("id") or f"s{i + 1:03d}"): s for i, s in enumerate(edit["shots"])}
+    shots = [s for s in plan["shots"] if s["kind"] != "endcard"]
+    lens = [s["to"] - s["from"] for s in shots]
+    runtime = sum(lens)
+
+    # G1 cadence: visuals change every 2-5 s, like the benchmark channels; data shots may hold longer.
+    med = st.median(lens)
+    R.gate("G1a", "Median shot length", med <= 4.0, f"{med:.2f} s", "<= 4.0 s")
+    long_ = [s for s in shots if (s["to"] - s["from"]) > (9.0 if s["kind"] in DATA_KINDS else 6.5)]
+    R.gate("G1b", "No over-long shot", not long_, f"{len(long_)} too long", "photo/clip <= 6.5 s, data <= 9 s",
+           [f"{s['id']} ({s['kind']}) holds {s['to'] - s['from']:.1f} s: split it or add a second visual" for s in long_])
+    short = [s for s in shots if (s["to"] - s["from"]) < 0.9]
+    R.gate("G1c", "No flash-frame shots", not short, f"{len(short)} under 0.9 s", ">= 0.9 s", [f"{s['id']} is {s['to'] - s['from']:.2f} s" for s in short])
+    first30 = [s for s in shots if s["from"] < 30]
+    R.gate("G1d", "Hook density (first 30 s)", len(first30) >= 9, f"{len(first30)} shots", ">= 9 shots in 0:00-0:30")
+    R.gate("G1e", "First visual change", len(shots) > 1 and shots[1]["from"] <= 3.0, f"{shots[1]['from']:.1f} s" if len(shots) > 1 else "none", "<= 3.0 s")
+
+    # G2 variety: no template look.
+    kinds = [s["kind"] for s in shots]
+    R.gate("G2a", "Distinct shot types", len(set(kinds)) >= 9, f"{len(set(kinds))}", ">= 9")
+    runs = [(i, kinds[i]) for i in range(2, len(kinds)) if kinds[i] == kinds[i - 1] == kinds[i - 2] and kinds[i] not in ("photo", "clip")]
+    R.gate("G2b", "No graphic type 3x in a row", not runs, f"{len(runs)} runs", "0", [f"{shots[i]['id']}: third '{k}' in a row" for i, k in runs])
+    share = {k: sum(l for s, l in zip(shots, lens) if s["kind"] == k) / runtime for k in set(kinds)}
+    top = max(share.items(), key=lambda kv: kv[1])
+    R.gate("G2c", "No type dominates", top[1] <= 0.35, f"{top[0]} {top[1] * 100:.0f}%", "<= 35% of runtime")
+    ins = [s["in"] for s in shots]
+    cut_share = ins.count("cut") / len(ins)
+    R.gate("G2d", "Transition mix", 0.5 <= cut_share <= 0.88, f"{cut_share * 100:.0f}% hard cuts", "50-88% cuts, rest motivated transitions")
+
+    # G3 relevance: every visual shows what the narration says.
+    nos = [s["id"] for s in shots if not s.get("shows")]
+    R.gate("G3a", "Every shot states what it shows", not nos, f"{len(nos)} missing", "0", [f"{i}: add 'shows'" for i in nos])
+    media = [s for s in shots if s["kind"] in ("photo", "clip", "logo")]
+    nomatch = [s["id"] for s in media if s.get("match") not in ("exact", "related", "generic")]
+    R.gate("G3b", "Every photo/clip/logo has a match level", not nomatch, f"{len(nomatch)} missing", "exact|related|generic", [f"{i}: set match" for i in nomatch])
+    generic = sum(s["to"] - s["from"] for s in media if s.get("match") == "generic")
+    R.gate("G3c", "Generic stock share", generic / runtime <= 0.15, f"{generic / runtime * 100:.0f}%", "<= 15% of runtime")
+    specific = sum(s["to"] - s["from"] for s in shots if s["kind"] in OWN or s.get("match") == "exact")
+    R.gate("G3d", "Subject-specific visuals", specific / runtime >= 0.65, f"{specific / runtime * 100:.0f}%", ">= 65% (real subject or our sourced data)")
+    gen_named = [s["id"] for s in media if s.get("match") == "generic" and s["kind"] != "clip"]
+    R.gate("G3e", "Generic only for footage", not gen_named, f"{len(gen_named)}", "0", [f"{i}: a photo/logo must be the exact subject" for i in gen_named])
+
+    # G4 legal.
+    lock = json.loads((pub / "assets.lock.json").read_text()) if (pub / "assets.lock.json").exists() else {}
+    bad = []
+    for aid in plan.get("assetsUsed", []):
+        a = lock.get(aid)
+        if not a:
+            bad.append(f"{aid}: not in assets lock")
+            continue
+        bad += [f"{aid}: {p}" for p in licenses.check(a)]
+    R.gate("G4a", "Every asset licensed for commercial use", not bad, f"{len(bad)} problems", "0", bad)
+    alock = json.loads((pub / "audio.lock.json").read_text()) if (pub / "audio.lock.json").exists() else {"sfx": {}, "music": {}}
+    abad = [f"{k}: {v.get('license')}" for grp in ("sfx", "music") for k, v in alock.get(grp, {}).items() if not licenses.classify(v.get("license", ""))[0]]
+    R.gate("G4b", "Sound licenses", not abad and alock.get("music"), f"{len(abad)} problems", "0", abad or ["audio.lock.json missing"])
+    cred = vdir / "build/credits.md"
+    R.gate("G4c", "Credits file for the description", cred.exists() and "Music" in cred.read_text(), "present" if cred.exists() else "missing", "build/credits.md")
+    ch = (ROOT / "channels/economics/channel.yaml").read_text() if (ROOT / "channels/economics/channel.yaml").exists() else ""
+    voice_ok = re.search(r"voice_license:\s*commercial", ch) is not None
+    R.gate("G4d", "Voice licensed for monetization", voice_ok, "commercial" if voice_ok else "ElevenLabs free tier (non-commercial)",
+           "paid ElevenLabs plan", ["Upgrade ElevenLabs to a paid plan, then set voice_license: commercial in channels/economics/channel.yaml"], blocker=False)
+
+    # G5 facts: every number on screen has a source.
+    nofact = [sid for sid, s in src_by_id.items() if s.get("kind") in FACT_KINDS and not s.get("src")]
+    R.gate("G5", "Every on-screen fact is sourced", not nofact, f"{len(nofact)} unsourced", "0", [f"{i}: add 'src' (row in sources.md)" for i in nofact])
+
+    # G6 sound design.
+    mins = plan["duration"] / 60
+    spm = len(plan["sfx"]) / mins
+    R.gate("G6a", "SFX density", 8 <= spm <= 32, f"{spm:.1f}/min", "8-32 per minute")
+    R.gate("G6b", "Music changes with the story", len(plan["music"]) >= (4 if mins > 6 else 2), f"{len(plan['music'])} cues", ">= 4 cues (> 6 min)")
+    R.gate("G6c", "Music drops before reveals", len(plan["drops"]) >= 3, f"{len(plan['drops'])}", ">= 3")
+    chapters = kinds.count("chapter")
+    R.gate("G6d", "Chapter breaks", chapters >= 3, f"{chapters}", ">= 3")
+
+    # G7 design system: no default UI styling, no stray colors or fonts.
+    issues = []
+    for f in (ROOT / "pipeline/render/src/film").rglob("*.tsx"):
+        t = f.read_text()
+        if re.search(r"#[0-9a-fA-F]{3,6}\b", t):
+            issues.append(f"{f.name}: raw hex color (use COLOR tokens)")
+        for m in re.finditer(r"borderRadius:\s*([^,}]+)", t):
+            if "50%" not in m.group(1):
+                issues.append(f"{f.name}: rounded corners '{m.group(1).strip()}' (house style is hard edges)")
+        if re.search(r"fontFamily:\s*[\"']", t):
+            issues.append(f"{f.name}: literal font (use FONT tokens)")
+    R.gate("G7", "Design system lint", not issues, f"{len(issues)} issues", "0", issues)
+    return R
+
+
+def ff(args):
+    return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *args, "-f", "null", "-"], capture_output=True, text=True).stderr
+
+
+def render_gates(vdir, pub, mp4):
+    R = Report("render")
+    plan = json.loads((pub / "plan.json").read_text())
+    probe = json.loads(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "stream=width,height,r_frame_rate,codec_type:format=duration", "-of", "json", str(mp4)]))
+    v = next(s for s in probe["streams"] if s["codec_type"] == "video")
+    dur = float(probe["format"]["duration"])
+    R.gate("R1", "Format", v["width"] == 1920 and v["height"] == 1080 and v["r_frame_rate"] == "30/1", f"{v['width']}x{v['height']} {v['r_frame_rate']}", "1920x1080 30fps")
+    R.gate("R2", "Length (mid-roll ads)", dur >= 480, f"{dur / 60:.1f} min", ">= 8:00")
+    end = plan["narrationEnd"]
+    frz = ff(["-i", str(mp4), "-vf", "freezedetect=n=0.002:d=1.6", "-an"])
+    frozen = [(float(a), float(b)) for a, b in re.findall(r"freeze_start: ([\d.]+)[\s\S]*?freeze_end: ([\d.]+)", frz)]
+    frozen = [x for x in frozen if x[0] < end - 0.5]
+    R.gate("R3", "No frozen picture", not frozen, f"{len(frozen)} freezes", "none >= 1.6 s", [f"static frame {a:.1f}-{b:.1f} s: add motion" for a, b in frozen])
+    blk = ff(["-i", str(mp4), "-vf", "blackdetect=d=0.4:pix_th=0.08", "-an"])
+    blacks = [(float(a), float(b)) for a, b in re.findall(r"black_start:([\d.]+) black_end:([\d.]+)", blk) if float(a) > 0.2]
+    R.gate("R4", "No black gaps", not blacks, f"{len(blacks)}", "0", [f"black {a:.1f}-{b:.1f} s" for a, b in blacks])
+    loud = ff(["-i", str(mp4), "-vn", "-af", "ebur128=peak=true"])
+    I = float(re.findall(r"I:\s+(-?[\d.]+) LUFS", loud)[-1])
+    tp = re.findall(r"Peak:\s+(-?[\d.]+) dBFS", loud)
+    tp = float(tp[-1]) if tp else 0.0
+    R.gate("R5a", "Loudness", -15.0 <= I <= -13.0, f"{I} LUFS", "-14 +/- 1 LUFS")
+    R.gate("R5b", "True peak", tp <= -0.9, f"{tp} dBTP", "<= -1 dBTP")
+    sil = ff(["-i", str(mp4), "-vn", "-af", "silencedetect=n=-45dB:d=1.2"])
+    gaps = [(float(a), float(b)) for a, b in re.findall(r"silence_start: ([\d.]+)[\s\S]*?silence_end: ([\d.]+)", sil)]
+    gaps = [g for g in gaps if g[0] < end and not any(d - 1.5 < g[0] < d + 0.5 for d in plan["drops"])]
+    R.gate("R6", "No dead air", not gaps, f"{len(gaps)} gaps", "none >= 1.2 s (except planned drops)", [f"silence {a:.1f}-{b:.1f} s" for a, b in gaps])
+    sc = ff(["-i", str(mp4), "-vf", "scdet=threshold=8", "-an"])
+    cuts = len(re.findall(r"lavfi\.scd\.time", sc))
+    R.gate("R7", "Measured visual change rate", cuts / (end / 60) >= 12, f"{cuts / (end / 60):.1f}/min", ">= 12 per minute")
+    sheets(vdir, plan, mp4)
+    return R
+
+
+def sheets(vdir, plan, mp4):
+    """One frame per shot (at 60%), labelled, 4x4 per sheet: the input of the visual review."""
+    from PIL import Image, ImageDraw, ImageFont
+    out = vdir / "build/review"
+    out.mkdir(parents=True, exist_ok=True)
+    for old in out.glob("sheet-*.jpg"):
+        old.unlink()
+    try:
+        font = ImageFont.truetype("DejaVuSans-Bold.ttf", 18)
+    except Exception:
+        font = ImageFont.load_default()
+    shots = plan["shots"]
+    tw, th = 480, 270
+    for n in range(0, len(shots), 16):
+        grp = shots[n:n + 16]
+        img = Image.new("RGB", (4 * tw, 4 * (th + 28)), (15, 15, 15))
+        d = ImageDraw.Draw(img)
+        for i, s in enumerate(grp):
+            t = s["from"] + (s["to"] - s["from"]) * 0.6
+            fr = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{t:.2f}", "-i", str(mp4), "-frames:v", "1", "-vf", f"scale={tw}:{th}", "-f", "image2pipe", "-vcodec", "mjpeg", "-"], capture_output=True).stdout
+            x, y = (i % 4) * tw, (i // 4) * (th + 28)
+            try:
+                import io
+                img.paste(Image.open(io.BytesIO(fr)), (x, y))
+            except Exception:
+                pass
+            d.text((x + 4, y + th + 4), f"{s['id']} {s['kind']} {s['from']:.1f}s | {s.get('shows', '')}"[:52], fill=(255, 212, 59), font=font)
+        img.save(out / f"sheet-{n // 16 + 1:02d}.jpg", quality=78)
+
+
+def final_gates(vdir):
+    """The visual review: a reviewer scores every sheet; any shot marked fail or any axis < 8 blocks release."""
+    R = Report("final")
+    for st_ in ("plan", "render"):
+        p = vdir / f"build/review/{st_}.json"
+        ok = p.exists() and json.loads(p.read_text())["pass"]
+        R.gate(f"F-{st_}", f"{st_} gates passed", ok, "pass" if ok else "missing/failed", "pass")
+    vp = vdir / "review/visual.json"
+    if not vp.exists():
+        R.gate("F-visual", "Visual review done", False, "missing", "review/visual.json", ["Run the visual review (docs/10 section 6) on build/review/sheet-*.jpg"])
+        return R
+    v = json.loads(vp.read_text())
+    fails = [s for s in v.get("shots", []) if s.get("verdict") != "pass"]
+    R.gate("F-shots", "Every shot passes visual review", not fails, f"{len(fails)} failed", "0", [f"{s['id']}: {s.get('note', '')}" for s in fails])
+    low = {k: x for k, x in v.get("scores", {}).items() if x < 8}
+    R.gate("F-scores", "Craft scores", not low and v.get("scores"), json.dumps(v.get("scores")), "every axis >= 8/10", [f"{k} scored {x}: {v.get('notes', {}).get(k, '')}" for k, x in low.items()])
+    return R
+
+
+if __name__ == "__main__":
+    stage, vdir = sys.argv[1], Path(sys.argv[2])
+    if stage == "plan":
+        rep = plan_gates(vdir, Path(sys.argv[3]))
+    elif stage == "render":
+        rep = render_gates(vdir, Path(sys.argv[3]), Path(sys.argv[4]))
+    else:
+        rep = final_gates(vdir)
+    rep.write(vdir)
+    sys.exit(0 if rep.passed else 1)

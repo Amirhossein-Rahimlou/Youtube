@@ -14,7 +14,6 @@ so anything on a sheet is legal to use. Rule: if a real, exact-match asset exist
 import io
 import json
 import sys
-import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -29,9 +28,9 @@ TW, TH = 400, 225
 
 def fetch_thumb(url):
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": sources.UA})
-        with urllib.request.urlopen(req, timeout=25) as r:
-            im = Image.open(io.BytesIO(r.read())).convert("RGB")
+        im = Image.open(io.BytesIO(sources.get_bytes(url, timeout=25))).convert("RGBA")
+        bg = Image.new("RGBA", im.size, (200, 200, 200, 255))
+        im = Image.alpha_composite(bg, im).convert("RGB")
         im.thumbnail((TW, TH))
         return im
     except Exception:
@@ -84,7 +83,7 @@ def sheet(need, cands, path):
     except Exception:
         font = big = ImageFont.load_default()
     d.text((10, 12), f"{need['id']}: {need.get('note', '')}"[:150], fill=(255, 210, 0), font=big)
-    thumbs = list(ThreadPoolExecutor(8).map(lambda c: fetch_thumb(c["thumb"]), cands))
+    thumbs = list(ThreadPoolExecutor(3).map(lambda c: fetch_thumb(c["thumb"]), cands))
     for i, (c, t) in enumerate(zip(cands, thumbs)):
         x, y = (i % cols) * TW, 50 + (i // cols) * (TH + 44)
         if t:

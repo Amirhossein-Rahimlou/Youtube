@@ -1,0 +1,139 @@
+// Build Remotion props for the Film composition from a video's edit decision list.
+// Usage: node prepare_film.mjs <videoDir> [--fake]
+//   <videoDir>/build/timeline.json  voice timings (words with start/end seconds)
+//   <videoDir>/shots.json           the edit: shots anchored to narration words, music cues
+//   public/assets.lock.json         fetched assets (pipeline/assets/fetch.py), "@id" references resolve here
+//   public/audio.lock.json          sound library (pipeline/audio/library.py)
+// Writes public/props.json and public/plan.json (resolved timings, used by pipeline/review/gates.py).
+import fs from "node:fs";
+import path from "node:path";
+
+const here = path.dirname(new URL(import.meta.url).pathname);
+const pub = path.join(here, "public");
+const videoDir = path.resolve(process.argv[2]);
+const fake = process.argv.includes("--fake");
+const FPS = 30;
+const END_HOLD = 18;
+
+const norm = (w) => w.toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9$%.']/g, "").replace(/\.$/, "");
+const timeline = JSON.parse(fs.readFileSync(path.join(videoDir, "build/timeline.json"), "utf8"));
+const words = timeline.sections.flatMap((s) => s.words);
+const nw = words.map((w) => norm(w.w));
+const edit = JSON.parse(fs.readFileSync(path.join(videoDir, "shots.json"), "utf8"));
+const assets = fs.existsSync(path.join(pub, "assets.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "assets.lock.json"), "utf8")) : {};
+
+// Anchor "words here" -> start time of the first word. "words here+1.5" adds seconds. Searches forward only,
+// so a phrase that repeats resolves to the next occurrence after the previous shot.
+let cursor = 0;
+function anchor(at, label) {
+  if (typeof at === "number") return at;
+  const m = String(at).match(/^(.*?)(?:([+-]\d+(?:\.\d+)?))?$/);
+  const phrase = m[1].trim();
+  const off = m[2] ? parseFloat(m[2]) : 0;
+  if (phrase === "") return off;
+  const needle = phrase.split(/\s+/).map(norm);
+  for (let k = cursor; k <= nw.length - needle.length; k++) {
+    if (needle.every((n, j) => nw[k + j] === n)) {
+      cursor = k;
+      return Math.max(0, words[k].s - 0.08 + off);
+    }
+  }
+  throw new Error(`Anchor not found for ${label}: "${phrase}" (after word ${cursor}: "${words[cursor]?.w}")`);
+}
+
+// Replace "@assetId" strings in props with the local file; add a credit line when the shot shows a third-party asset.
+const used = new Set();
+function resolve(v, credits) {
+  if (typeof v === "string" && v.startsWith("@")) {
+    const id = v.slice(1);
+    const a = assets[id];
+    if (!a) {
+      if (fake) return "test.jpg";
+      throw new Error(`Asset not fetched: ${id}`);
+    }
+    used.add(id);
+    if (a.credit_short) credits.push(a.credit_short);
+    return a.file;
+  }
+  if (Array.isArray(v)) return v.map((x) => resolve(x, credits));
+  if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, resolve(x, credits)]));
+  return v;
+}
+
+const narrationEnd = timeline.duration;
+const raw = edit.shots.map((s, i) => ({ ...s, start: i === 0 && !s.at ? 0 : anchor(s.at, s.id || `shot ${i}`) }));
+for (let i = 1; i < raw.length; i++) {
+  if (raw[i].start <= raw[i - 1].start) throw new Error(`Shot ${raw[i].id} starts before or with ${raw[i - 1].id}`);
+}
+const shots = raw.map((s, i) => {
+  const credits = [];
+  const props = resolve(s.props || {}, credits);
+  if (s.kind === "photo" && (props.style === "print" || props.style === "pair") && !props.bg) {
+    const id = String((s.props || {}).img || "").slice(1);
+    if (assets[id]?.bg) props.bg = assets[id].bg;
+  }
+  if (credits.length && props.credit === undefined) props.credit = [...new Set(credits)].join(" · ");
+  return {
+    id: s.id || `s${String(i + 1).padStart(3, "0")}`,
+    from: +s.start.toFixed(3),
+    to: +(i + 1 < raw.length ? raw[i + 1].start : narrationEnd).toFixed(3),
+    kind: s.kind, in: s.in || "cut", props,
+    reveal: !!s.reveal, match: s.match || null, shows: s.shows || "", assets: [...new Set(JSON.stringify(s.props || {}).match(/"@[a-z0-9-]+"/g) || [])].map((x) => x.slice(2, -1)),
+  };
+});
+shots.push({ id: "end", from: narrationEnd, to: narrationEnd + END_HOLD, kind: "endcard", in: "dip", props: edit.endcard || {}, reveal: false, match: "own", shows: "end screen", assets: [] });
+const duration = narrationEnd + END_HOLD;
+
+// ---------- sound design ----------
+const sfx = [];
+const add = (id, at, vol = 0.5) => { if (at >= 0) sfx.push({ id, at: +at.toFixed(3), vol }); };
+const IN_SFX = { whip: ["whip", 0.5], whipL: ["whip", 0.5], zoom: ["whoosh", 0.45], push: ["whoosh2", 0.4], flash: ["shutter", 0.45] };
+const drops = [];
+for (const s of shots) {
+  const t = s.from;
+  const fr = (n) => t + n / FPS;
+  if (IN_SFX[s.in]) add(IN_SFX[s.in][0], t - 0.12, IN_SFX[s.in][1]);
+  const p = s.props;
+  switch (s.kind) {
+    case "number": add("impact", fr((p.land ?? 26) - 1), 0.55); add("tick", fr(4), 0.18); break;
+    case "docket": add("typewriter", fr(2), 0.35); if (p.stamp) add("hit", fr((p.stampAt ?? 46) - 1), 0.6); break;
+    case "ledger": (p.rows || []).forEach((r, i) => add("hit", fr((r.at ?? 20 + i * 30) - 1), 0.45)); break;
+    case "headline": add("paper", fr(0), 0.55); break;
+    case "chapter": add("boom", fr(0), 0.5); break;
+    case "map": add("whoosh2", fr(6), 0.35); (p.pins || []).forEach((_, i) => add("pop", fr(42 + i * 8), 0.4)); break;
+    case "logo": if (p.right) add("hit", fr(9), 0.5); break;
+    case "timeline": (p.events || []).forEach((_, i) => add("tick", fr(5 + i * (p.every || Math.max(18, Math.floor(((s.to - s.from) * FPS - 20) / p.events.length)))), 0.35)); break;
+    case "photo": if (p.style === "print" || p.style === "pair") add("paper", fr(0), 0.3); break;
+    case "bars": add("whoosh2", fr(16), 0.25); break;
+    case "line": add("whoosh2", fr(8), 0.2); break;
+  }
+  if (s.reveal) { add("riser", t - 1.6, 0.4); drops.push(t); }
+}
+for (const [i, s] of edit.shots.entries()) for (const x of s.sfx || []) add(x[0], shots[i].from + (x[1] || 0), x[2] ?? 0.5);
+
+// ---------- music: cues, ducking under the voice, drops before reveals ----------
+cursor = 0;
+const cues = (edit.music || []).map((c) => ({ track: c.track, from: anchor(c.at, `music ${c.track}`), gain: c.gain ?? 0.5 }));
+cues.sort((a, b) => a.from - b.from);
+const music = cues.map((c, i) => ({ ...c, to: i + 1 < cues.length ? cues[i + 1].from + 1.2 : duration }));
+const N = Math.ceil(duration * FPS);
+const speech = new Float32Array(N);
+for (const w of words) for (let f = Math.floor((w.s - 0.12) * FPS); f <= Math.ceil((w.e + 0.2) * FPS); f++) if (f >= 0 && f < N) speech[f] = 1;
+const duck = new Array(N);
+let level = 1;
+for (let f = 0; f < N; f++) {
+  const target = speech[f] ? 0.3 : 1;
+  level += (target - level) * (target < level ? 0.35 : 0.08); // fast attack, slow release
+  let g = level;
+  for (const d of drops) { const t = f / FPS; if (t > d - 0.75 && t < d + 0.05) g = 0; else if (t >= d + 0.05 && t < d + 0.6) g *= (t - d) / 0.6; }
+  if (f / FPS >= narrationEnd) g = 1;
+  duck[f] = Math.round(g * 100) / 100;
+}
+
+const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops };
+fs.mkdirSync(pub, { recursive: true });
+fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));
+fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, shots, sfx, music, drops, assetsUsed: [...used] }, null, 1));
+if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(pub, "narration.mp3"));
+const lens = shots.slice(0, -1).map((s) => s.to - s.from).sort((a, b) => a - b);
+console.log(`${shots.length} shots, ${duration.toFixed(1)} s, median shot ${lens[Math.floor(lens.length / 2)].toFixed(2)} s, max ${lens[lens.length - 1].toFixed(2)} s, ${sfx.length} sfx, ${music.length} music cues, ${drops.length} drops`);

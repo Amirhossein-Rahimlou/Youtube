@@ -9,16 +9,44 @@ Order of preference ("find before generate") is set by the caller, not here.
 import json
 import os
 import re
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = "PricedInPipeline/2.0 (education channel asset search)"
+UA = "PricedInPipeline/2.0 (https://github.com/Amirhossein-Rahimlou/Youtube; education channel asset search) python-urllib"
+
+
+_last = {}
+
+
+def get_bytes(url, headers=None, timeout=30, tries=5):
+    """GET with per-host throttling and backoff on 429/5xx (Wikimedia rate-limits bursts)."""
+    host = urllib.parse.urlparse(url).netloc
+    gap = 1.2 if "wikimedia" in host else 0.25
+    for k in range(tries):
+        wait = _last.get(host, 0) + gap - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last[host] = time.time()
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 500, 502, 503, 504) and k < tries - 1:
+                time.sleep(int(e.headers.get("Retry-After") or 0) or 5 * 2 ** k)
+                continue
+            raise
+        except (TimeoutError, urllib.error.URLError):
+            if k < tries - 1:
+                time.sleep(3 * (k + 1))
+                continue
+            raise
 
 
 def get_json(url, headers=None, timeout=30):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, **(headers or {})})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.loads(r.read())
+    return json.loads(get_bytes(url, headers, timeout))
 
 
 def q(params):
@@ -77,7 +105,7 @@ def openverse(query, media="image", limit=20):
 
 def loc(query, media="image", limit=20):
     """Library of Congress photos. Kept only when rights say no known restrictions / public domain."""
-    data = get_json("https://www.loc.gov/photos/?" + q({"q": query, "fo": "json", "c": limit}))
+    data = get_json("https://www.loc.gov/photos/?" + q({"q": query, "fo": "json", "c": limit}), timeout=90)
     out = []
     for r in data.get("results", []):
         rights = " ".join(r.get("rights_advisory", []) if isinstance(r.get("rights_advisory"), list) else [str(r.get("rights_advisory") or "")])
