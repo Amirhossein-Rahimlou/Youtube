@@ -17,3 +17,8 @@ Visual review of all 146 shots on the contact sheets: 8 fails, typography axis 7
 
 Also: s065 description corrected (archive clip shows a TV remote).
 Fixes checked on local stills before the re-render.
+
+## Round 2 (render run 9): PASSED
+
+All 8 round-1 fails re-checked on the new sheets: fixed. Gates R1-R7 pass. Every shot pass, every axis >= 8.
+Candidate goes to the owner. Upload stays blocked for monetization until the voice licence (G4d).

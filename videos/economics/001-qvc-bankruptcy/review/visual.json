@@ -1,10 +1,10 @@
 {
- "render": "run 8 (Actions 43915540177)",
- "round": 1,
+ "render": "run 9 (Actions 43940499202)",
+ "round": 2,
  "scores": {
   "relevance": 8,
   "variety": 9,
-  "typography": 7,
+  "typography": 9,
   "motion": 8,
   "sound": 8,
   "brand": 9,
@@ -12,9 +12,8 @@
   "hook": 8
  },
  "notes": {
-  "typography": "two clipped labels, wrong minus sign",
   "sound": "scored from R5/R6/G6 measurements; the reviewer cannot listen",
-  "legal": "quote attribution incomplete"
+  "relevance": "stock still used for context beats (phones, malls, TV); real photos/logos for every named subject that has a licensed image"
  },
  "shots": [
   {
@@ -27,8 +26,7 @@
   },
   {
    "id": "s003",
-   "verdict": "fail",
-   "note": "full-bleed crop of a portrait photo cuts the host's head off"
+   "verdict": "pass"
   },
   {
    "id": "s004",
@@ -204,8 +202,7 @@
   },
   {
    "id": "s047",
-   "verdict": "fail",
-   "note": "Viacom logo (navy) invisible on the ink side"
+   "verdict": "pass"
   },
   {
    "id": "s048",
@@ -237,8 +234,7 @@
   },
   {
    "id": "s055",
-   "verdict": "fail",
-   "note": "timeline camera scrolls the first label off the left edge"
+   "verdict": "pass"
   },
   {
    "id": "s056",
@@ -306,8 +302,7 @@
   },
   {
    "id": "s072",
-   "verdict": "fail",
-   "note": "full-bleed crop shows only a dish surface, unreadable"
+   "verdict": "pass"
   },
   {
    "id": "s073",
@@ -403,8 +398,7 @@
   },
   {
    "id": "s096",
-   "verdict": "fail",
-   "note": "negative number printed as $-3.0B"
+   "verdict": "pass"
   },
   {
    "id": "s097",
@@ -420,8 +414,7 @@
   },
   {
    "id": "s100",
-   "verdict": "fail",
-   "note": "negative number printed as $-184M"
+   "verdict": "pass"
   },
   {
    "id": "s101",
@@ -513,8 +506,7 @@
   },
   {
    "id": "s123",
-   "verdict": "fail",
-   "note": "value label '$15.1B (+68%)' clipped at the right edge"
+   "verdict": "pass"
   },
   {
    "id": "s124",
@@ -566,8 +558,7 @@
   },
   {
    "id": "s136",
-   "verdict": "fail",
-   "note": "quote attributed to 'QVC Group'; sources name the speaker"
+   "verdict": "pass"
   },
   {
    "id": "s137",
