@@ -1,0 +1,609 @@
+{
+ "render": "run 8 (Actions 43915540177)",
+ "round": 1,
+ "scores": {
+  "relevance": 8,
+  "variety": 9,
+  "typography": 7,
+  "motion": 8,
+  "sound": 8,
+  "brand": 9,
+  "legal": 9,
+  "hook": 8
+ },
+ "notes": {
+  "typography": "two clipped labels, wrong minus sign",
+  "sound": "scored from R5/R6/G6 measurements; the reviewer cannot listen",
+  "legal": "quote attribution incomplete"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "verdict": "pass"
+  },
+  {
+   "id": "s002",
+   "verdict": "pass"
+  },
+  {
+   "id": "s003",
+   "verdict": "fail",
+   "note": "full-bleed crop of a portrait photo cuts the host's head off"
+  },
+  {
+   "id": "s004",
+   "verdict": "pass"
+  },
+  {
+   "id": "s005",
+   "verdict": "pass"
+  },
+  {
+   "id": "s006",
+   "verdict": "pass"
+  },
+  {
+   "id": "s007",
+   "verdict": "pass"
+  },
+  {
+   "id": "s008",
+   "verdict": "pass"
+  },
+  {
+   "id": "s009",
+   "verdict": "pass"
+  },
+  {
+   "id": "s010",
+   "verdict": "pass"
+  },
+  {
+   "id": "s011",
+   "verdict": "pass"
+  },
+  {
+   "id": "s012",
+   "verdict": "pass"
+  },
+  {
+   "id": "s013",
+   "verdict": "pass"
+  },
+  {
+   "id": "s014",
+   "verdict": "pass"
+  },
+  {
+   "id": "s015",
+   "verdict": "pass"
+  },
+  {
+   "id": "s016",
+   "verdict": "pass"
+  },
+  {
+   "id": "s017",
+   "verdict": "pass"
+  },
+  {
+   "id": "s018",
+   "verdict": "pass"
+  },
+  {
+   "id": "s019",
+   "verdict": "pass"
+  },
+  {
+   "id": "s020",
+   "verdict": "pass"
+  },
+  {
+   "id": "s021",
+   "verdict": "pass"
+  },
+  {
+   "id": "s022",
+   "verdict": "pass"
+  },
+  {
+   "id": "s023",
+   "verdict": "pass"
+  },
+  {
+   "id": "s024",
+   "verdict": "pass"
+  },
+  {
+   "id": "s025",
+   "verdict": "pass"
+  },
+  {
+   "id": "s026",
+   "verdict": "pass"
+  },
+  {
+   "id": "s027",
+   "verdict": "pass"
+  },
+  {
+   "id": "s028",
+   "verdict": "pass"
+  },
+  {
+   "id": "s029",
+   "verdict": "pass"
+  },
+  {
+   "id": "s030",
+   "verdict": "pass"
+  },
+  {
+   "id": "s031",
+   "verdict": "pass"
+  },
+  {
+   "id": "s032",
+   "verdict": "pass"
+  },
+  {
+   "id": "s033",
+   "verdict": "pass"
+  },
+  {
+   "id": "s034",
+   "verdict": "pass"
+  },
+  {
+   "id": "s035",
+   "verdict": "pass"
+  },
+  {
+   "id": "s036",
+   "verdict": "pass"
+  },
+  {
+   "id": "s037",
+   "verdict": "pass"
+  },
+  {
+   "id": "s038",
+   "verdict": "pass"
+  },
+  {
+   "id": "s039",
+   "verdict": "pass"
+  },
+  {
+   "id": "s040",
+   "verdict": "pass"
+  },
+  {
+   "id": "s041",
+   "verdict": "pass"
+  },
+  {
+   "id": "s042",
+   "verdict": "pass"
+  },
+  {
+   "id": "s043",
+   "verdict": "pass"
+  },
+  {
+   "id": "s044",
+   "verdict": "pass"
+  },
+  {
+   "id": "s045",
+   "verdict": "pass"
+  },
+  {
+   "id": "s046",
+   "verdict": "pass"
+  },
+  {
+   "id": "s047",
+   "verdict": "fail",
+   "note": "Viacom logo (navy) invisible on the ink side"
+  },
+  {
+   "id": "s048",
+   "verdict": "pass"
+  },
+  {
+   "id": "s049",
+   "verdict": "pass"
+  },
+  {
+   "id": "s050",
+   "verdict": "pass"
+  },
+  {
+   "id": "s051",
+   "verdict": "pass"
+  },
+  {
+   "id": "s052",
+   "verdict": "pass"
+  },
+  {
+   "id": "s053",
+   "verdict": "pass"
+  },
+  {
+   "id": "s054",
+   "verdict": "pass"
+  },
+  {
+   "id": "s055",
+   "verdict": "fail",
+   "note": "timeline camera scrolls the first label off the left edge"
+  },
+  {
+   "id": "s056",
+   "verdict": "pass"
+  },
+  {
+   "id": "s057",
+   "verdict": "pass"
+  },
+  {
+   "id": "s058",
+   "verdict": "pass"
+  },
+  {
+   "id": "s059",
+   "verdict": "pass"
+  },
+  {
+   "id": "s060",
+   "verdict": "pass"
+  },
+  {
+   "id": "s061",
+   "verdict": "pass"
+  },
+  {
+   "id": "s062",
+   "verdict": "pass"
+  },
+  {
+   "id": "s063",
+   "verdict": "pass"
+  },
+  {
+   "id": "s064",
+   "verdict": "pass"
+  },
+  {
+   "id": "s065",
+   "verdict": "pass"
+  },
+  {
+   "id": "s066",
+   "verdict": "pass"
+  },
+  {
+   "id": "s067",
+   "verdict": "pass"
+  },
+  {
+   "id": "s068",
+   "verdict": "pass"
+  },
+  {
+   "id": "s069",
+   "verdict": "pass"
+  },
+  {
+   "id": "s070",
+   "verdict": "pass"
+  },
+  {
+   "id": "s071",
+   "verdict": "pass"
+  },
+  {
+   "id": "s072",
+   "verdict": "fail",
+   "note": "full-bleed crop shows only a dish surface, unreadable"
+  },
+  {
+   "id": "s073",
+   "verdict": "pass"
+  },
+  {
+   "id": "s074",
+   "verdict": "pass"
+  },
+  {
+   "id": "s075",
+   "verdict": "pass"
+  },
+  {
+   "id": "s076",
+   "verdict": "pass"
+  },
+  {
+   "id": "s077",
+   "verdict": "pass"
+  },
+  {
+   "id": "s078",
+   "verdict": "pass"
+  },
+  {
+   "id": "s079",
+   "verdict": "pass"
+  },
+  {
+   "id": "s080",
+   "verdict": "pass"
+  },
+  {
+   "id": "s081",
+   "verdict": "pass"
+  },
+  {
+   "id": "s082",
+   "verdict": "pass"
+  },
+  {
+   "id": "s083",
+   "verdict": "pass"
+  },
+  {
+   "id": "s084",
+   "verdict": "pass"
+  },
+  {
+   "id": "s085",
+   "verdict": "pass"
+  },
+  {
+   "id": "s086",
+   "verdict": "pass"
+  },
+  {
+   "id": "s087",
+   "verdict": "pass"
+  },
+  {
+   "id": "s088",
+   "verdict": "pass"
+  },
+  {
+   "id": "s089",
+   "verdict": "pass"
+  },
+  {
+   "id": "s090",
+   "verdict": "pass"
+  },
+  {
+   "id": "s091",
+   "verdict": "pass"
+  },
+  {
+   "id": "s092",
+   "verdict": "pass"
+  },
+  {
+   "id": "s093",
+   "verdict": "pass"
+  },
+  {
+   "id": "s094",
+   "verdict": "pass"
+  },
+  {
+   "id": "s095",
+   "verdict": "pass"
+  },
+  {
+   "id": "s096",
+   "verdict": "fail",
+   "note": "negative number printed as $-3.0B"
+  },
+  {
+   "id": "s097",
+   "verdict": "pass"
+  },
+  {
+   "id": "s098",
+   "verdict": "pass"
+  },
+  {
+   "id": "s099",
+   "verdict": "pass"
+  },
+  {
+   "id": "s100",
+   "verdict": "fail",
+   "note": "negative number printed as $-184M"
+  },
+  {
+   "id": "s101",
+   "verdict": "pass"
+  },
+  {
+   "id": "s102",
+   "verdict": "pass"
+  },
+  {
+   "id": "s103",
+   "verdict": "pass"
+  },
+  {
+   "id": "s104",
+   "verdict": "pass"
+  },
+  {
+   "id": "s105",
+   "verdict": "pass"
+  },
+  {
+   "id": "s106",
+   "verdict": "pass"
+  },
+  {
+   "id": "s107",
+   "verdict": "pass"
+  },
+  {
+   "id": "s108",
+   "verdict": "pass"
+  },
+  {
+   "id": "s109",
+   "verdict": "pass"
+  },
+  {
+   "id": "s110",
+   "verdict": "pass"
+  },
+  {
+   "id": "s111",
+   "verdict": "pass"
+  },
+  {
+   "id": "s112",
+   "verdict": "pass"
+  },
+  {
+   "id": "s113",
+   "verdict": "pass"
+  },
+  {
+   "id": "s114",
+   "verdict": "pass"
+  },
+  {
+   "id": "s115",
+   "verdict": "pass"
+  },
+  {
+   "id": "s116",
+   "verdict": "pass"
+  },
+  {
+   "id": "s117",
+   "verdict": "pass"
+  },
+  {
+   "id": "s118",
+   "verdict": "pass"
+  },
+  {
+   "id": "s119",
+   "verdict": "pass"
+  },
+  {
+   "id": "s120",
+   "verdict": "pass"
+  },
+  {
+   "id": "s121",
+   "verdict": "pass"
+  },
+  {
+   "id": "s122",
+   "verdict": "pass"
+  },
+  {
+   "id": "s123",
+   "verdict": "fail",
+   "note": "value label '$15.1B (+68%)' clipped at the right edge"
+  },
+  {
+   "id": "s124",
+   "verdict": "pass"
+  },
+  {
+   "id": "s125",
+   "verdict": "pass"
+  },
+  {
+   "id": "s126",
+   "verdict": "pass"
+  },
+  {
+   "id": "s127",
+   "verdict": "pass"
+  },
+  {
+   "id": "s128",
+   "verdict": "pass"
+  },
+  {
+   "id": "s129",
+   "verdict": "pass"
+  },
+  {
+   "id": "s130",
+   "verdict": "pass"
+  },
+  {
+   "id": "s131",
+   "verdict": "pass"
+  },
+  {
+   "id": "s132",
+   "verdict": "pass"
+  },
+  {
+   "id": "s133",
+   "verdict": "pass"
+  },
+  {
+   "id": "s134",
+   "verdict": "pass"
+  },
+  {
+   "id": "s135",
+   "verdict": "pass"
+  },
+  {
+   "id": "s136",
+   "verdict": "fail",
+   "note": "quote attributed to 'QVC Group'; sources name the speaker"
+  },
+  {
+   "id": "s137",
+   "verdict": "pass"
+  },
+  {
+   "id": "s138",
+   "verdict": "pass"
+  },
+  {
+   "id": "s139",
+   "verdict": "pass"
+  },
+  {
+   "id": "s140",
+   "verdict": "pass"
+  },
+  {
+   "id": "s141",
+   "verdict": "pass"
+  },
+  {
+   "id": "s142",
+   "verdict": "pass"
+  },
+  {
+   "id": "s143",
+   "verdict": "pass"
+  },
+  {
+   "id": "s144",
+   "verdict": "pass"
+  },
+  {
+   "id": "s145",
+   "verdict": "pass"
+  }
+ ]
+}

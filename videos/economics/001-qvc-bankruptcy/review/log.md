@@ -1,0 +1,19 @@
+# Review log: 001-qvc-bankruptcy
+
+## Round 1 (render run 8): REJECTED
+
+Gates: plan G1-G7 pass (G4d warn: voice licence), render R1-R7 pass.
+Visual review of all 146 shots on the contact sheets: 8 fails, typography axis 7.
+
+| Shot | Problem | Fix |
+|---|---|---|
+| s003 | portrait photo cropped full-bleed, head cut off | print style, framed on the face |
+| s047 | navy Viacom logo invisible on ink | system fix: dark-side logos sit on a paper card (Logo.tsx) |
+| s055 | timeline first label off-screen | system fix: short timelines stay centred, only long ones scroll (Timeline.tsx) |
+| s072 | dish crop unreadable | print style |
+| s096, s100 | "$-3.0B" | system fix: sign before prefix (Number.tsx) |
+| s123 | value label clipped | system fix: bar length leaves room for the longest label (Bars.tsx) |
+| s136 | quote speaker not named | attributed to Krystyna Taheri, QVC Group (sources.md) |
+
+Also: s065 description corrected (archive clip shows a TV remote).
+Fixes checked on local stills before the re-render.

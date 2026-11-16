@@ -23,7 +23,7 @@ export const Number: React.FC<any> = ({ dur = 120, value, prefix = "", suffix = 
       <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", transform: `translate(${sh.x}px, ${sh.y + rise}px) scale(${push})` }}>
         {kicker ? <Kicker text={kicker} p={pk} color={bg === "paper" ? COLOR.red : COLOR.marker} /> : null}
         <div style={{ position: "relative", fontFamily: FONT.display, fontWeight: 900, fontSize: 300, lineHeight: 1, letterSpacing: "-0.02em", color, transform: `scale(${pop})`, fontVariantNumeric: "tabular-nums lining-nums", margin: "18px 0 10px" }}>
-          {prefix}{fmt(v, decimals)}{suffix}
+          {v < 0 ? "-" : ""}{prefix}{fmt(Math.abs(v), decimals)}{suffix}
           {strike ? <div style={{ position: "absolute", left: -20, right: -20, top: "52%", height: 22, background: COLOR.red, transform: `scaleX(${pStrike}) rotate(-4deg)`, transformOrigin: "left" }} /> : null}
         </div>
         {label ? <div style={{ fontFamily: FONT.label, fontWeight: 700, fontSize: 44, color: bg === "paper" ? COLOR.mutedInk : COLOR.muted, opacity: pl, transform: `translateY(${(1 - pl) * 16}px)`, maxWidth: 1400, textAlign: "center" }}>{label}</div> : null}

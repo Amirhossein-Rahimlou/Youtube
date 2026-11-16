@@ -8,6 +8,9 @@ import { clamp, fmt, Ink, Paper, src, useP, useShake } from "../lib";
 export const Bars: React.FC<any> = ({ dur, title, items, bg = "paper", prefix = "", suffix = "", decimals = 1, source, max }) => {
   const f = useCurrentFrame();
   const top = max || Math.max(...items.map((i: any) => Math.max(i.value, i.from || 0)));
+  // Leave room right of the longest bar for its value label (mono 64 px is about 39 px per character).
+  const longest = Math.max(...items.map((i: any) => String(i.display ?? `${prefix}${fmt(Math.max(i.value, i.from || 0), decimals)}${suffix}`).length));
+  const BAR = Math.min(1000, 1560 - 330 - 22 - longest * 39);
   const ink = bg === "paper" ? COLOR.textInk : COLOR.text;
   const mut = bg === "paper" ? COLOR.mutedInk : COLOR.muted;
   const Bg = bg === "paper" ? Paper : Ink;
@@ -27,8 +30,8 @@ export const Bars: React.FC<any> = ({ dur, title, items, bg = "paper", prefix = 
             const g = interpolate(f, [s, s + 24], [0, 1], { ...clamp, easing: EASE.out });
             const shrink = it.from != null ? interpolate(f, [s + 30, s + 70], [0, 1], { ...clamp, easing: EASE.inOut }) : 0;
             const val = it.from != null ? it.from + (it.value - it.from) * shrink : it.value * g;
-            const wFull = ((it.from ?? it.value) / top) * 1000;
-            const w = (val / top) * 1000 * (it.from != null ? g : 1);
+            const wFull = ((it.from ?? it.value) / top) * BAR;
+            const w = (val / top) * BAR * (it.from != null ? g : 1);
             const c = it.tone === "red" ? COLOR.red : it.tone === "marker" ? COLOR.marker : it.tone === "green" ? COLOR.green : ink;
             return (
               <div key={i} style={{ display: "flex", alignItems: "center", height: rowH, gap: 30 }}>

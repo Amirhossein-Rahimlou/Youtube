@@ -9,7 +9,9 @@ export const Timeline: React.FC<any> = ({ dur, title, events, every }) => {
   const gap = 760;
   const step = every || Math.max(18, Math.floor((dur - 20) / events.length));
   const pos = interpolate(f, events.map((_: any, i: number) => 10 + i * step), events.map((_: any, i: number) => i), { ...clamp, easing: EASE.inOut });
-  const camX = 960 - 300 - pos * gap;
+  // Few events: hold the whole line centred. Many: the camera walks from event to event.
+  const span = (events.length - 1) * gap;
+  const camX = span + 520 <= 1700 ? 960 - 300 - span / 2 : 960 - 300 - pos * gap;
   return (
     <Paper>
       <div style={{ position: "absolute", left: 150, top: 90, fontFamily: FONT.display, fontWeight: 900, fontSize: 64, color: COLOR.textInk }}>{title}</div>

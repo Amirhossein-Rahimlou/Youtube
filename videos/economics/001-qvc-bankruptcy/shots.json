@@ -72,12 +72,9 @@
    "shows": "QVC studio set",
    "props": {
     "img": "@qvc-studio",
-    "style": "full",
-    "focus": [
-     0.45,
-     0.4
-    ],
-    "kicker": "QVC \u00b7 live, 24/7"
+    "style": "print",
+    "tag": "QVC \u00b7 live, 24/7",
+    "pos": "50% 20%"
    },
    "match": "exact"
   },
@@ -915,7 +912,7 @@
    "id": "s065",
    "at": "Everyone was home",
    "kind": "clip",
-   "shows": "a woman at home (archive film)",
+   "shows": "a 1960s TV remote control (archive film)",
    "props": {
     "video": "@vintage-home"
    },
@@ -1012,11 +1009,8 @@
    "shows": "a satellite TV dish on a house",
    "props": {
     "img": "@satellite-dish",
-    "style": "full",
-    "focus": [
-     0.5,
-     0.4
-    ]
+    "style": "print",
+    "pos": "50% 30%"
    },
    "match": "related"
   },
@@ -1968,8 +1962,8 @@
    "shows": "QVC Group quote",
    "props": {
     "text": "The future of shopping is live, social and personal.",
-    "by": "QVC Group",
-    "role": "2026",
+    "by": "Krystyna Taheri",
+    "role": "QVC Group, 2026",
     "every": 4
    },
    "src": "QVC quote"
