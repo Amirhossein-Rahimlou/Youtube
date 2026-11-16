@@ -1,0 +1,27 @@
+name: Sound library
+
+# Find SFX (Mixkit free license) and music (incompetech, CC BY 4.0) and pin them in pipeline/audio/library.lock.json.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python3 pipeline/audio/library.py scout
+      - name: Check every pick downloads
+        run: |
+          python3 pipeline/audio/library.py fetch /tmp/lib
+          for f in /tmp/lib/sfx/*.mp3 /tmp/lib/music/*.mp3; do printf "%s " "$(basename $f)"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
+      - name: Commit lock
+        run: |
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          git add pipeline/audio/library.lock.json
+          git diff --cached --quiet || { git commit -q -m "build: sound library lock"; git pull -q --rebase; git push -q; }
