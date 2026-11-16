@@ -1,0 +1,36 @@
+name: Scout assets
+
+# Stage 4 (find before generate): search all allowed sources for every asset need in scout.json,
+# drop anything with a blocked license, and commit numbered contact sheets for review.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder, e.g. videos/economics/001-qvc-bankruptcy"
+        required: true
+      needs:
+        description: "Optional: space-separated need ids to re-scout (default: all)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q pillow
+      - name: Scout
+        env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: python3 pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }}
+      - name: Commit sheets
+        run: |
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "a.rahimlou81@gmail.com"
+          git add -f "${{ inputs.video }}/build/scout"
+          git diff --cached --quiet || { git commit -q -m "build: asset scout for $(basename ${{ inputs.video }})"; git pull -q --rebase; git push -q; }

@@ -1,0 +1,530 @@
+{
+ "needs": [
+  {
+   "id": "qvc-logo",
+   "media": "logo",
+   "q": [
+    "QVC logo",
+    "QVC"
+   ],
+   "note": "QVC logo (wordmark)"
+  },
+  {
+   "id": "hsn-logo",
+   "media": "logo",
+   "q": [
+    "HSN logo",
+    "Home Shopping Network logo"
+   ],
+   "note": "HSN logo"
+  },
+  {
+   "id": "tiktok-logo",
+   "media": "logo",
+   "q": [
+    "TikTok logo",
+    "TikTok wordmark"
+   ],
+   "note": "TikTok / TikTok Shop logo"
+  },
+  {
+   "id": "qurate-logo",
+   "media": "logo",
+   "q": [
+    "Qurate Retail logo",
+    "Qurate",
+    "QVC Group logo"
+   ],
+   "note": "Qurate / QVC Group logo"
+  },
+  {
+   "id": "comcast-logo",
+   "media": "logo",
+   "q": [
+    "Comcast logo"
+   ],
+   "note": "Comcast logo"
+  },
+  {
+   "id": "liberty-logo",
+   "media": "logo",
+   "q": [
+    "Liberty Media logo"
+   ],
+   "note": "Liberty Media logo"
+  },
+  {
+   "id": "viacom-paramount-logo",
+   "media": "logo",
+   "q": [
+    "Paramount Pictures logo",
+    "Viacom logo"
+   ],
+   "note": "Paramount / Viacom logos"
+  },
+  {
+   "id": "qvc-studio",
+   "media": "image",
+   "q": [
+    "QVC studio",
+    "QVC Studio Park",
+    "QVC broadcast"
+   ],
+   "note": "inside QVC studio / host on set",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "qvc-building",
+   "media": "image",
+   "q": [
+    "QVC West Chester",
+    "QVC headquarters",
+    "QVC Studio Park West Chester"
+   ],
+   "note": "QVC HQ building West Chester",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "qvc-outlet",
+   "media": "image",
+   "q": [
+    "QVC outlet",
+    "QVC store"
+   ],
+   "note": "QVC branded store/outlet",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "hsn-building",
+   "media": "image",
+   "q": [
+    "HSN St. Petersburg Florida",
+    "Home Shopping Network headquarters"
+   ],
+   "note": "HSN building",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "barry-diller",
+   "media": "image",
+   "q": [
+    "Barry Diller"
+   ],
+   "note": "portrait of Barry Diller",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "ralph-roberts",
+   "media": "image",
+   "q": [
+    "Ralph J. Roberts Comcast",
+    "Ralph Roberts"
+   ],
+   "note": "portrait of Ralph Roberts (Comcast founder)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "joseph-segel",
+   "media": "image",
+   "q": [
+    "Joseph Segel",
+    "Joseph M. Segel"
+   ],
+   "note": "portrait of Joseph Segel (QVC founder)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "joy-mangano",
+   "media": "image",
+   "q": [
+    "Joy Mangano"
+   ],
+   "note": "portrait of Joy Mangano",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "comcast-center",
+   "media": "image",
+   "q": [
+    "Comcast Center Philadelphia"
+   ],
+   "note": "Comcast HQ",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "id": "west-chester",
+   "media": "image",
+   "q": [
+    "West Chester Pennsylvania downtown",
+    "West Chester PA"
+   ],
+   "note": "West Chester PA town",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "paramount-gate",
+   "media": "image",
+   "q": [
+    "Paramount Pictures gate Bronson",
+    "Paramount Studios gate"
+   ],
+   "note": "Paramount studio gate",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "houston-courthouse",
+   "media": "image",
+   "q": [
+    "Bob Casey United States Courthouse",
+    "federal courthouse Houston"
+   ],
+   "note": "Houston federal courthouse",
+   "sources": [
+    "commons",
+    "loc",
+    "openverse"
+   ]
+  },
+  {
+   "id": "rocky-mount",
+   "media": "image",
+   "q": [
+    "QVC Rocky Mount",
+    "Rocky Mount North Carolina",
+    "QVC distribution center fire"
+   ],
+   "note": "Rocky Mount NC / QVC distribution center",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "tiktok-app",
+   "media": "image",
+   "q": [
+    "TikTok app phone",
+    "TikTok Shop",
+    "TikTok on smartphone"
+   ],
+   "note": "TikTok app on phone",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "cable-box",
+   "media": "image",
+   "q": [
+    "cable box set-top box",
+    "cable television set top box",
+    "1980s cable converter box"
+   ],
+   "note": "cable TV box",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "crt-tv-80s",
+   "media": "image",
+   "q": [
+    "1980s television set living room",
+    "vintage television 1980s"
+   ],
+   "note": "80s TV in living room",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "halo2cloud",
+   "media": "image",
+   "q": [
+    "Halo2Cloud charger",
+    "portable phone charger power bank"
+   ],
+   "note": "portable charger product"
+  },
+  {
+   "id": "iqvc-web",
+   "media": "image",
+   "q": [
+    "QVC website 1996",
+    "1990s web browser Netscape",
+    "Netscape Navigator"
+   ],
+   "note": "1990s internet / web browser",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "satellite-dish",
+   "media": "image",
+   "q": [
+    "satellite TV dish house",
+    "satellite dish roof"
+   ],
+   "note": "satellite dish on house"
+  },
+  {
+   "id": "v-live-seller",
+   "media": "video",
+   "q": [
+    "woman live streaming selling product phone",
+    "live stream shopping",
+    "influencer showing product to phone camera"
+   ],
+   "note": "live seller on phone"
+  },
+  {
+   "id": "v-phone-shop",
+   "media": "video",
+   "q": [
+    "online shopping smartphone add to cart",
+    "scrolling shopping app phone",
+    "tapping buy button phone"
+   ],
+   "note": "buying on phone"
+  },
+  {
+   "id": "v-call-center",
+   "media": "video",
+   "q": [
+    "call center operators headsets",
+    "telephone operator office",
+    "customer service phone headset"
+   ],
+   "note": "phone operators taking orders"
+  },
+  {
+   "id": "v-tv-remote",
+   "media": "video",
+   "q": [
+    "changing tv channels remote",
+    "remote control television flipping channels",
+    "family watching tv living room"
+   ],
+   "note": "watching/flipping TV"
+  },
+  {
+   "id": "v-cut-cable",
+   "media": "video",
+   "q": [
+    "cutting cable wire scissors",
+    "unplugging cable tv",
+    "coaxial cable"
+   ],
+   "note": "cord cutting"
+  },
+  {
+   "id": "v-warehouse",
+   "media": "video",
+   "q": [
+    "warehouse shelves boxes forklift",
+    "distribution center conveyor packages",
+    "fulfillment center"
+   ],
+   "note": "warehouse / distribution"
+  },
+  {
+   "id": "v-fire",
+   "media": "video",
+   "q": [
+    "warehouse fire flames night",
+    "building fire smoke firefighters",
+    "industrial fire"
+   ],
+   "note": "warehouse fire"
+  },
+  {
+   "id": "v-courtroom",
+   "media": "video",
+   "q": [
+    "courtroom gavel judge",
+    "court hearing gavel",
+    "law court building"
+   ],
+   "note": "court / gavel"
+  },
+  {
+   "id": "v-stock-ticker",
+   "media": "video",
+   "q": [
+    "stock market ticker board falling",
+    "stock chart red falling screen",
+    "trading screen numbers"
+   ],
+   "note": "markets / stock falling"
+  },
+  {
+   "id": "v-money",
+   "media": "video",
+   "q": [
+    "counting cash money bills",
+    "stack of hundred dollar bills",
+    "money counter machine"
+   ],
+   "note": "money"
+  },
+  {
+   "id": "v-shopping-packages",
+   "media": "video",
+   "q": [
+    "delivery boxes doorstep",
+    "packages delivery",
+    "opening package box"
+   ],
+   "note": "packages / delivery"
+  },
+  {
+   "id": "v-jewelry",
+   "media": "video",
+   "q": [
+    "jewelry display rings necklace",
+    "diamond ring close up rotating"
+   ],
+   "note": "jewelry on display"
+  },
+  {
+   "id": "v-kitchen-blender",
+   "media": "video",
+   "q": [
+    "blender making smoothie kitchen",
+    "kitchen appliance blender"
+   ],
+   "note": "blender / kitchen gadget"
+  },
+  {
+   "id": "v-tv-studio",
+   "media": "video",
+   "q": [
+    "tv studio cameras broadcast",
+    "television studio control room",
+    "broadcast studio lights"
+   ],
+   "note": "TV studio production"
+  },
+  {
+   "id": "v-tv-static",
+   "media": "video",
+   "q": [
+    "tv static noise",
+    "old tv turning off",
+    "television static vintage"
+   ],
+   "note": "TV static / turning off"
+  },
+  {
+   "id": "v-empty-mall",
+   "media": "video",
+   "q": [
+    "empty shopping mall",
+    "abandoned mall",
+    "closed store shutters"
+   ],
+   "note": "empty / closing mall"
+  },
+  {
+   "id": "v-city-night",
+   "media": "video",
+   "q": [
+    "american suburb night aerial",
+    "suburban houses aerial"
+   ],
+   "note": "suburban America homes"
+  },
+  {
+   "id": "v-office-meeting",
+   "media": "video",
+   "q": [
+    "boardroom meeting business executives",
+    "signing contract documents pen"
+   ],
+   "note": "deal signing / boardroom"
+  },
+  {
+   "id": "v-lipstick-beauty",
+   "media": "video",
+   "q": [
+    "makeup beauty products swatch",
+    "lipstick beauty product close up"
+   ],
+   "note": "beauty products"
+  },
+  {
+   "id": "v-countdown",
+   "media": "video",
+   "q": [
+    "countdown timer clock",
+    "digital clock ticking"
+   ],
+   "note": "countdown clock"
+  },
+  {
+   "id": "v-80s-archive",
+   "media": "video",
+   "q": [
+    "1980s television commercial",
+    "home shopping 1980s",
+    "1980s shopping mall"
+   ],
+   "note": "1980s archival",
+   "sources": [
+    "archive_video"
+   ]
+  },
+  {
+   "id": "v-1950s-tv-archive",
+   "media": "video",
+   "q": [
+    "television set 1950s family",
+    "department store 1950s"
+   ],
+   "note": "vintage TV/shopping archival",
+   "sources": [
+    "archive_video"
+   ]
+  }
+ ]
+}
