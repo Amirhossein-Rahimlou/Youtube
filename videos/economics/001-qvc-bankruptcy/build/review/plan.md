@@ -21,7 +21,7 @@
 | G4c | Credits file for the description | present | build/credits.md | pass |
 | G4d | Voice licensed for monetization | ElevenLabs free tier (non-commercial) | paid ElevenLabs plan | warn |
 | G5 | Every on-screen fact is sourced | 0 unsourced | 0 | pass |
-| G6a | SFX density | 15.5/min | 8-32 per minute | pass |
+| G6a | SFX density | 15.8/min | 8-32 per minute | pass |
 | G6b | Music changes with the story | 8 cues | >= 4 cues (> 6 min) | pass |
 | G6c | Music drops before reveals | 8 | >= 3 | pass |
 | G6d | Chapter breaks | 6 | >= 3 | pass |
