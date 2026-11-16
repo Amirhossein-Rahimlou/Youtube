@@ -1,0 +1,2080 @@
+{
+ "music": [
+  {
+   "at": "",
+   "track": "tension",
+   "gain": 0.5
+  },
+  {
+   "at": "QVC was founded in June",
+   "track": "rise",
+   "gain": 0.45
+  },
+  {
+   "at": "By the early nineties",
+   "track": "pulse",
+   "gain": 0.42
+  },
+  {
+   "at": "Here's the floor",
+   "track": "dark",
+   "gain": 0.6
+  },
+  {
+   "at": "Falling sales alone",
+   "track": "tension",
+   "gain": 0.5
+  },
+  {
+   "at": "On April sixteenth",
+   "track": "pulse",
+   "gain": 0.42
+  },
+  {
+   "at": "Now back to that app",
+   "track": "rise",
+   "gain": 0.45
+  },
+  {
+   "at": "QVC didn't go bankrupt",
+   "track": "resolve",
+   "gain": 0.5
+  }
+ ],
+ "endcard": {
+  "line": "Which giant is next on the melting floor?"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "at": "",
+   "kind": "clip",
+   "shows": "a glowing retro TV set in a dark room",
+   "props": {
+    "video": "@tv-glow"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s002",
+   "at": "sells jewelry",
+   "kind": "clip",
+   "shows": "a ring turning on display: the kind of product QVC sells",
+   "props": {
+    "video": "@ring-sapphire"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s003",
+   "at": "at three in the morning",
+   "kind": "photo",
+   "shows": "QVC studio set",
+   "props": {
+    "img": "@qvc-studio",
+    "style": "full",
+    "focus": [
+     0.45,
+     0.4
+    ],
+    "kicker": "QVC \u00b7 live, 24/7"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s004",
+   "at": "made fourteen point two",
+   "kind": "number",
+   "shows": "$14.2B sales in 2020",
+   "props": {
+    "value": 14.2,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "QVC Group sales \u00b7 2020",
+    "land": 30
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "2020 revenue"
+  },
+  {
+   "id": "s005",
+   "at": "The best year in its history",
+   "kind": "kinetic",
+   "shows": "key line: best year ever",
+   "props": {
+    "lines": [
+     "The best year",
+     "in its *history.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s006",
+   "at": "Six years later",
+   "kind": "photo",
+   "shows": "federal courthouse in Houston, Texas",
+   "props": {
+    "img": "@houston-courthouse",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "kicker": "2026 \u00b7 Houston, Texas",
+    "title": "Bankruptcy court"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s007",
+   "at": "carrying six point six",
+   "kind": "number",
+   "shows": "$6.6B of debt",
+   "props": {
+    "value": 6.6,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Debt carried into court",
+    "tone": "red",
+    "land": 24
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "Debt cut"
+  },
+  {
+   "id": "s008",
+   "at": "And here's the strangest part",
+   "kind": "kinetic",
+   "shows": "key line: the strangest part",
+   "props": {
+    "lines": [
+     "Here's the",
+     "*strangest* part."
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s009",
+   "at": "In 2025, an app",
+   "kind": "clip",
+   "shows": "hands holding a phone, scrolling a shopping app",
+   "props": {
+    "video": "@phone-red",
+    "start": 1
+   },
+   "match": "related"
+  },
+  {
+   "id": "s010",
+   "at": "sold more stuff in America",
+   "kind": "bars",
+   "shows": "TikTok Shop US 2025 vs QVC Group 2020 sales",
+   "props": {
+    "title": "One app vs. QVC's best year",
+    "items": [
+     {
+      "label": "QVC Group \u00b7 2020",
+      "value": 14.2,
+      "tone": "ink",
+      "logo": "@qvc-logo"
+     },
+     {
+      "label": "TikTok Shop US \u00b7 2025",
+      "value": 15.1,
+      "tone": "red",
+      "logo": "@tiktok-icon"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "source": "company filings; Momentum Works"
+   },
+   "in": "push",
+   "src": "TikTok Shop US"
+  },
+  {
+   "id": "s011",
+   "at": "People did not stop shopping",
+   "kind": "clip",
+   "shows": "a woman shopping on her phone",
+   "props": {
+    "video": "@seller-yellow"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s012",
+   "at": "They just stopped doing it on cable",
+   "kind": "clip",
+   "shows": "TV picture breaking up into static",
+   "props": {
+    "video": "@tv-glitch"
+   },
+   "match": "related",
+   "in": "flash"
+  },
+  {
+   "id": "s013",
+   "at": "So how does a company",
+   "kind": "photo",
+   "shows": "a QVC branded store",
+   "props": {
+    "img": "@qvc-outlet",
+    "style": "print",
+    "tag": "QVC \u00b7 since 1986"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s014",
+   "at": "right as that future arrived",
+   "kind": "clip",
+   "shows": "close-up of thumbs on a phone screen at night",
+   "props": {
+    "video": "@phone-dark"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s015",
+   "at": "QVC was founded in June",
+   "kind": "chapter",
+   "shows": "chapter 1 title",
+   "props": {
+    "n": 1,
+    "title": "Quality, Value, Convenience",
+    "sub": "1986 \u2013 2013"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s016",
+   "at": "by Joseph Segel",
+   "kind": "photo",
+   "shows": "portrait of QVC founder Joseph Segel",
+   "props": {
+    "img": "@joseph-segel",
+    "style": "print",
+    "tag": "Joseph Segel \u00b7 founder"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s017",
+   "at": "in West Chester, Pennsylvania",
+   "kind": "map",
+   "shows": "map: West Chester, Pennsylvania",
+   "props": {
+    "focus": [
+     "PA"
+    ],
+    "label": "West Chester, Pennsylvania",
+    "pins": [
+     {
+      "x": 847,
+      "y": 239,
+      "label": "West Chester"
+     }
+    ],
+    "zoom": 3.4
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s018",
+   "at": "The name stands for",
+   "kind": "logo",
+   "shows": "the original QVC logo",
+   "props": {
+    "logo": "@qvc-logo-classic",
+    "label": "Quality \u00b7 Value \u00b7 Convenience",
+    "sub": "QVC, 1986"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s019",
+   "at": "One of the early investors",
+   "kind": "photo",
+   "shows": "portrait of Ralph Roberts, founder of Comcast",
+   "props": {
+    "img": "@ralph-roberts",
+    "style": "print",
+    "tag": "Ralph Roberts \u00b7 Comcast founder"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s020",
+   "at": "the founder of Comcast",
+   "kind": "logo",
+   "shows": "Comcast logo",
+   "props": {
+    "logo": "@comcast-logo",
+    "label": "Comcast",
+    "sub": "cable operator"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s021",
+   "at": "Remember that name",
+   "kind": "kinetic",
+   "shows": "key line: remember that name",
+   "props": {
+    "lines": [
+     "_Remember_",
+     "that name."
+    ]
+   }
+  },
+  {
+   "id": "s022",
+   "at": "The channel went on air",
+   "kind": "clip",
+   "shows": "an ON AIR light over a broadcast desk",
+   "props": {
+    "video": "@on-air",
+    "title": "On air.",
+    "kicker": "November 24, 1986"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s023",
+   "at": "In its first full fiscal",
+   "kind": "number",
+   "shows": "$112M first full year of sales",
+   "props": {
+    "value": 112,
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "First full fiscal year",
+    "label": "of goods sold",
+    "land": 28
+   },
+   "in": "zoom",
+   "src": "First full fiscal year sales"
+  },
+  {
+   "id": "s024",
+   "at": "That was a record",
+   "kind": "kinetic",
+   "shows": "key line: a record for a new public company",
+   "props": {
+    "lines": [
+     "A *record* for a new",
+     "public company."
+    ],
+    "size": 124
+   },
+   "src": "First full fiscal year sales"
+  },
+  {
+   "id": "s025",
+   "at": "The idea was simple",
+   "kind": "kinetic",
+   "shows": "key line: the idea was simple",
+   "props": {
+    "lines": [
+     "The idea",
+     "was *simple.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s026",
+   "at": "Put a friendly host",
+   "kind": "clip",
+   "shows": "a TV camera operator filming",
+   "props": {
+    "video": "@camcorder"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s027",
+   "at": "Show one product",
+   "kind": "clip",
+   "shows": "a ring presented on a hand, close-up",
+   "props": {
+    "video": "@ring-hand"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s028",
+   "at": "Put a countdown clock",
+   "kind": "clip",
+   "shows": "a countdown timer ticking",
+   "props": {
+    "video": "@countdown"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s029",
+   "at": "Let viewers call",
+   "kind": "clip",
+   "shows": "a finger dialing a rotary phone (archive film)",
+   "props": {
+    "video": "@rotary"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s030",
+   "at": "Every minute of airtime",
+   "kind": "clip",
+   "shows": "a TV set glowing in a living room",
+   "props": {
+    "video": "@tv-glow2",
+    "start": 4
+   },
+   "match": "related"
+  },
+  {
+   "id": "s031",
+   "at": "reached millions of living rooms",
+   "kind": "photo",
+   "shows": "1980s television in a living room",
+   "props": {
+    "img": "@crt-tv",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "move": "out"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s032",
+   "at": "And it worked absurdly well",
+   "kind": "kinetic",
+   "shows": "key line: it worked absurdly well",
+   "props": {
+    "lines": [
+     "It worked",
+     "*absurdly* well."
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s033",
+   "at": "In a single day in December",
+   "kind": "photo",
+   "shows": "a portable phone charger (the product category)",
+   "props": {
+    "img": "@halo2cloud",
+    "style": "print",
+    "tag": "December 2013"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s034",
+   "at": "three hundred and eighty thousand",
+   "kind": "number",
+   "shows": "380,000 chargers in one day",
+   "props": {
+    "value": 380000,
+    "kicker": "Halo2Cloud chargers \u00b7 one day",
+    "label": "sold on QVC, December 2013",
+    "land": 30
+   },
+   "src": "Halo2Cloud record"
+  },
+  {
+   "id": "s035",
+   "at": "Nineteen million dollars",
+   "kind": "number",
+   "shows": "$19M in 24 hours",
+   "props": {
+    "value": 19,
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "In 24 hours",
+    "tone": "green",
+    "land": 20
+   },
+   "in": "push",
+   "src": "Halo2Cloud record"
+  },
+  {
+   "id": "s036",
+   "at": "Over at HSN",
+   "kind": "logo",
+   "shows": "HSN logo",
+   "props": {
+    "logo": "@hsn-logo",
+    "label": "HSN",
+    "sub": "Home Shopping Network"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s037",
+   "at": "inventor Joy Mangano",
+   "kind": "photo",
+   "shows": "portrait of inventor Joy Mangano",
+   "props": {
+    "img": "@joy-mangano",
+    "style": "print",
+    "tag": "Joy Mangano \u00b7 inventor"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s038",
+   "at": "two hundred and sixteen thousand",
+   "kind": "number",
+   "shows": "216,000 pillow sets in one day",
+   "props": {
+    "value": 216000,
+    "kicker": "Pillow sets \u00b7 one day",
+    "label": "sold on HSN",
+    "land": 30
+   },
+   "src": "Joy Mangano HSN record"
+  },
+  {
+   "id": "s039",
+   "at": "And that shelf space came from",
+   "kind": "photo",
+   "shows": "a cable TV set-top box",
+   "props": {
+    "img": "@cable-box",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "match": "related"
+  },
+  {
+   "id": "s040",
+   "at": "Cable operators carried QVC",
+   "kind": "clip",
+   "shows": "cable wiring with blinking lights",
+   "props": {
+    "video": "@cables"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s041",
+   "at": "paid them a share of sales",
+   "kind": "clip",
+   "shows": "hands counting dollar bills",
+   "props": {
+    "video": "@cash-count"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s042",
+   "at": "The cable bundle was the mall",
+   "kind": "clip",
+   "shows": "a busy shopping mall with escalators",
+   "props": {
+    "video": "@mall-busy"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s043",
+   "at": "and QVC had the best spot",
+   "kind": "logo",
+   "shows": "QVC logo",
+   "props": {
+    "logo": "@qvc-logo",
+    "bg": "ink",
+    "label": "The best spot in the mall"
+   },
+   "match": "exact",
+   "in": "zoom"
+  },
+  {
+   "id": "s044",
+   "at": "By the early nineties",
+   "kind": "chapter",
+   "shows": "chapter 2 title",
+   "props": {
+    "n": 2,
+    "title": "An empire on the bundle",
+    "sub": "1994 \u2013 2020"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s045",
+   "at": "it tried to buy a Hollywood",
+   "kind": "photo",
+   "shows": "the Paramount studio gate in Hollywood",
+   "props": {
+    "img": "@paramount-gate",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "kicker": "1994"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s046",
+   "at": "In 1994 it made a hostile",
+   "kind": "kinetic",
+   "shows": "key line: a hostile bid for Paramount",
+   "props": {
+    "lines": [
+     "A hostile bid",
+     "for _Paramount._"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s047",
+   "at": "It lost to Viacom",
+   "kind": "logo",
+   "shows": "Paramount vs Viacom",
+   "props": {
+    "logo": "@paramount-logo",
+    "label": "Paramount",
+    "sub": "the prize",
+    "right": {
+     "logo": "@viacom-logo",
+     "label": "Viacom",
+     "sub": "the winner",
+     "invert": false
+    }
+   },
+   "match": "exact",
+   "src": "Paramount bid"
+  },
+  {
+   "id": "s048",
+   "at": "QVC's chairman, Barry Diller",
+   "kind": "photo",
+   "shows": "portrait of Barry Diller",
+   "props": {
+    "img": "@barry-diller",
+    "style": "print",
+    "tag": "Barry Diller \u00b7 QVC chairman"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s049",
+   "at": "They won",
+   "kind": "quote",
+   "shows": "Barry Diller quote",
+   "props": {
+    "text": "They won. We lost. Next.",
+    "by": "Barry Diller",
+    "role": "QVC chairman, February 1994",
+    "img": "@barry-diller",
+    "every": 10
+   },
+   "src": "Paramount bid"
+  },
+  {
+   "id": "s050",
+   "at": "It was early to the internet",
+   "kind": "photo",
+   "shows": "a 1990s web browser",
+   "props": {
+    "img": "@netscape",
+    "style": "print",
+    "tag": "The web, 1996"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s051",
+   "at": "QVC launched its shopping website",
+   "kind": "kinetic",
+   "shows": "iQVC launch, September 1996",
+   "props": {
+    "lines": [
+     "_iQVC_",
+     "September 1996"
+    ],
+    "bg": "paper"
+   },
+   "in": "push"
+  },
+  {
+   "id": "s052",
+   "at": "years before most retailers",
+   "kind": "clip",
+   "shows": "someone shopping online",
+   "props": {
+    "video": "@phone-shop2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s053",
+   "at": "Hold on to that detail",
+   "kind": "kinetic",
+   "shows": "key line: hold on to that detail",
+   "props": {
+    "lines": [
+     "_Hold on_ to",
+     "that detail."
+    ]
+   }
+  },
+  {
+   "id": "s054",
+   "at": "Being early online did not save it",
+   "kind": "clip",
+   "shows": "a red stock chart falling",
+   "props": {
+    "video": "@chart-red"
+   },
+   "match": "related",
+   "in": "whip"
+  },
+  {
+   "id": "s055",
+   "at": "In 1995, Comcast and Liberty",
+   "kind": "timeline",
+   "shows": "ownership timeline 1995-2003",
+   "props": {
+    "title": "Who owned QVC",
+    "events": [
+     {
+      "year": "1995",
+      "label": "Comcast + Liberty Media buy QVC",
+      "img": "@comcast-logo",
+      "fit": "contain"
+     },
+     {
+      "year": "2003",
+      "label": "Liberty buys Comcast's 56.5%",
+      "img": "@qvc-logo",
+      "fit": "contain"
+     }
+    ]
+   },
+   "src": "Comcast + Liberty buy QVC"
+  },
+  {
+   "id": "s056",
+   "at": "paying seven point nine",
+   "kind": "number",
+   "shows": "$7.9B paid for Comcast's stake",
+   "props": {
+    "value": 7.9,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Liberty pays Comcast \u00b7 2003",
+    "label": "for the remaining 56.5%",
+    "land": 26
+   },
+   "in": "zoom",
+   "src": "Liberty buys Comcast stake"
+  },
+  {
+   "id": "s057",
+   "at": "In 2017, it bought the rest",
+   "kind": "logo",
+   "shows": "QVC buys rival HSN",
+   "props": {
+    "logo": "@qvc-logo",
+    "label": "QVC",
+    "right": {
+     "logo": "@hsn-logo",
+     "label": "HSN"
+    }
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s058",
+   "at": "in a two point one billion",
+   "kind": "number",
+   "shows": "$2.1B all-stock deal",
+   "props": {
+    "value": 2.1,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "HSN deal \u00b7 2017",
+    "label": "all stock",
+    "land": 24
+   },
+   "src": "HSN acquisition"
+  },
+  {
+   "id": "s059",
+   "at": "HSN was the original",
+   "kind": "photo",
+   "shows": "HSN headquarters building",
+   "props": {
+    "img": "@hsn-building",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "kicker": "St. Petersburg, Florida"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s060",
+   "at": "It had become the first national",
+   "kind": "kinetic",
+   "shows": "first national shopping network, 1985",
+   "props": {
+    "lines": [
+     "The *first* national",
+     "shopping network.",
+     "1985"
+    ],
+    "bg": "paper"
+   },
+   "src": "HSN first national shopping network"
+  },
+  {
+   "id": "s061",
+   "at": "Now one company owned both",
+   "kind": "photo",
+   "shows": "QVC and HSN, the two giants",
+   "props": {
+    "img": "@qvc-studio",
+    "style": "pair",
+    "img2": "@hsn-building"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s062",
+   "at": "It renamed itself Qurate",
+   "kind": "logo",
+   "shows": "Qurate Retail Group logo",
+   "props": {
+    "logo": "@qurate-logo",
+    "sub": "2018"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s063",
+   "at": "and later, QVC Group",
+   "kind": "logo",
+   "shows": "QVC Group logo",
+   "props": {
+    "logo": "@qvc-group-logo",
+    "sub": "2025"
+   },
+   "match": "exact",
+   "in": "push"
+  },
+  {
+   "id": "s064",
+   "at": "Then the pandemic hit",
+   "kind": "clip",
+   "shows": "an empty, dark shopping corridor",
+   "props": {
+    "video": "@mall-empty"
+   },
+   "match": "related",
+   "in": "flash"
+  },
+  {
+   "id": "s065",
+   "at": "Everyone was home",
+   "kind": "clip",
+   "shows": "a woman at home (archive film)",
+   "props": {
+    "video": "@vintage-home"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s066",
+   "at": "Everyone was watching TV",
+   "kind": "clip",
+   "shows": "a TV glowing in a dark room",
+   "props": {
+    "video": "@tv-glow3",
+    "start": 8
+   },
+   "match": "related"
+  },
+  {
+   "id": "s067",
+   "at": "In 2020, sales hit fourteen",
+   "kind": "number",
+   "shows": "$14.2B sales in 2020",
+   "props": {
+    "value": 14.2,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "2020 sales",
+    "land": 26,
+    "from": 10
+   },
+   "in": "zoom",
+   "src": "2020 revenue"
+  },
+  {
+   "id": "s068",
+   "at": "up five percent",
+   "kind": "number",
+   "shows": "+5% in one year",
+   "props": {
+    "value": 5,
+    "prefix": "+",
+    "suffix": "%",
+    "kicker": "In one year",
+    "tone": "green",
+    "land": 18
+   },
+   "src": "2020 revenue"
+  },
+  {
+   "id": "s069",
+   "at": "It looked like a fortress",
+   "kind": "photo",
+   "shows": "QVC headquarters",
+   "props": {
+    "img": "@qvc-building",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s070",
+   "at": "It was actually a building",
+   "kind": "kinetic",
+   "shows": "key line: a building on a melting floor",
+   "props": {
+    "lines": [
+     "A building",
+     "on a *melting floor.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s071",
+   "at": "Here's the floor",
+   "kind": "chapter",
+   "shows": "chapter 3 title",
+   "props": {
+    "n": 3,
+    "title": "The melting floor",
+    "sub": "2018 \u2013 2025"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s072",
+   "at": "In early 2018",
+   "kind": "photo",
+   "shows": "a satellite TV dish on a house",
+   "props": {
+    "img": "@satellite-dish",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "match": "related"
+  },
+  {
+   "id": "s073",
+   "at": "close to eighty percent",
+   "kind": "line",
+   "shows": "pay-TV share of US homes 2018 to 2025",
+   "props": {
+    "title": "US homes paying for TV",
+    "unit": "%",
+    "points": [
+     {
+      "x": "2018",
+      "y": 80
+     },
+     {
+      "x": "2025",
+      "y": 50
+     }
+    ],
+    "min": 0,
+    "max": 100,
+    "source": "MoffettNathanson via The Desk",
+    "annotate": [
+     {
+      "i": 1,
+      "text": "about half"
+     }
+    ]
+   },
+   "in": "push",
+   "src": "Pay TV penetration"
+  },
+  {
+   "id": "s074",
+   "at": "around sixty six point seven",
+   "kind": "number",
+   "shows": "66.7M households still paying",
+   "props": {
+    "value": 66.7,
+    "suffix": "M",
+    "decimals": 1,
+    "kicker": "Households still paying, end of 2025",
+    "land": 24
+   },
+   "src": "Pay TV penetration"
+  },
+  {
+   "id": "s075",
+   "at": "In one year alone",
+   "kind": "number",
+   "shows": "pay-TV homes down 6% in a year",
+   "props": {
+    "value": -6,
+    "suffix": "%",
+    "kicker": "Pay-TV homes \u00b7 one year",
+    "tone": "red",
+    "land": 30,
+    "label": "Q3 2025"
+   },
+   "src": "Pay TV penetration"
+  },
+  {
+   "id": "s076",
+   "at": "For most channels",
+   "kind": "clip",
+   "shows": "a TV picture glitching",
+   "props": {
+    "video": "@tv-glitch2"
+   },
+   "match": "related",
+   "in": "flash"
+  },
+  {
+   "id": "s077",
+   "at": "For QVC, it means something worse",
+   "kind": "kinetic",
+   "shows": "key line: something worse",
+   "props": {
+    "lines": [
+     "For QVC,",
+     "something *worse.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s078",
+   "at": "Every home that cancels cable",
+   "kind": "clip",
+   "shows": "an empty mall walkway",
+   "props": {
+    "video": "@mall-empty2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s079",
+   "at": "closed its doors",
+   "kind": "clip",
+   "shows": "a dark, empty corridor",
+   "props": {
+    "video": "@mall-dark"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s080",
+   "at": "You can't impulse-buy",
+   "kind": "clip",
+   "shows": "a kitchen blender running",
+   "props": {
+    "video": "@blender"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s081",
+   "at": "You can see it in the customer",
+   "kind": "photo",
+   "shows": "QVC store",
+   "props": {
+    "img": "@qvc-outlet",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "move": "out"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s082",
+   "at": "had about seven point nine",
+   "kind": "bars",
+   "shows": "QVC+HSN customers 7.881M to 7.0M",
+   "props": {
+    "title": "QVC + HSN customers",
+    "items": [
+     {
+      "label": "Sep 2024",
+      "value": 7.881,
+      "display": "7.9M",
+      "tone": "ink"
+     },
+     {
+      "label": "Sep 2025",
+      "value": 7.0,
+      "display": "7.0M",
+      "tone": "red"
+     }
+    ],
+    "suffix": "M",
+    "decimals": 1,
+    "source": "QVC Group filings via PPC Land",
+    "max": 8.5
+   },
+   "src": "QxH customers"
+  },
+  {
+   "id": "s083",
+   "at": "Almost nine hundred thousand",
+   "kind": "number",
+   "shows": "881,000 shoppers lost in a year",
+   "props": {
+    "value": 881000,
+    "prefix": "-",
+    "kicker": "Shoppers gone in 12 months",
+    "tone": "red",
+    "land": 28
+   },
+   "in": "zoom",
+   "src": "QxH customers"
+  },
+  {
+   "id": "s084",
+   "at": "Sales followed",
+   "kind": "clip",
+   "shows": "a falling red chart",
+   "props": {
+    "video": "@chart-red2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s085",
+   "at": "billion in 2020, to ten",
+   "kind": "line",
+   "shows": "QVC Group revenue 2020-2024",
+   "props": {
+    "title": "QVC Group revenue",
+    "unit": "B",
+    "points": [
+     {
+      "x": "2020",
+      "y": 14.2,
+      "prefix": "$"
+     },
+     {
+      "x": "2023",
+      "y": 10.9,
+      "prefix": "$"
+     },
+     {
+      "x": "2024",
+      "y": 10.0,
+      "prefix": "$"
+     }
+    ],
+    "min": 0,
+    "max": 16,
+    "source": "company filings"
+   },
+   "in": "push",
+   "src": "2020 revenue; 2023 revenue; 2024 revenue"
+  },
+  {
+   "id": "s086",
+   "at": "In the third quarter of 2025",
+   "kind": "number",
+   "shows": "revenue down 6% in Q3 2025",
+   "props": {
+    "value": -6,
+    "suffix": "%",
+    "kicker": "Revenue \u00b7 Q3 2025",
+    "tone": "red",
+    "land": 26
+   },
+   "src": "Q3 2025 revenue"
+  },
+  {
+   "id": "s087",
+   "at": "Falling sales alone",
+   "kind": "chapter",
+   "shows": "chapter 4 title",
+   "props": {
+    "n": 4,
+    "title": "The debt",
+    "sub": "2025"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s088",
+   "at": "Plenty of businesses shrink",
+   "kind": "clip",
+   "shows": "a forklift moving through a warehouse",
+   "props": {
+    "video": "@forklift"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s089",
+   "at": "What kills a company",
+   "kind": "kinetic",
+   "shows": "key line: debt sized for the old world",
+   "props": {
+    "lines": [
+     "Shrinking, with *debt*",
+     "sized for the _old world._"
+    ],
+    "size": 120
+   }
+  },
+  {
+   "id": "s090",
+   "at": "By the end of 2025, QVC Group had",
+   "kind": "number",
+   "shows": "$6.6B funded debt",
+   "props": {
+    "value": 6.6,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Funded debt \u00b7 end of 2025",
+    "tone": "red",
+    "land": 30
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "Debt cut"
+  },
+  {
+   "id": "s091",
+   "at": "That debt was taken on",
+   "kind": "photo",
+   "shows": "a QVC store front",
+   "props": {
+    "img": "@qvc-outlet2",
+    "style": "print",
+    "tag": "When the mall looked permanent"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s092",
+   "at": "In the first half of 2025",
+   "kind": "clip",
+   "shows": "market numbers on a screen",
+   "props": {
+    "video": "@ticker-blue"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s093",
+   "at": "wrote down two point four",
+   "kind": "number",
+   "shows": "$2.4B written down",
+   "props": {
+    "value": 2.4,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Written down \u00b7 first half 2025",
+    "tone": "red",
+    "land": 24,
+    "strike": true
+   },
+   "src": "Impairments H1 2025"
+  },
+  {
+   "id": "s094",
+   "at": "That's accountant language",
+   "kind": "kinetic",
+   "shows": "key line: worth far less",
+   "props": {
+    "lines": [
+     "Worth *far less*",
+     "than we thought."
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s095",
+   "at": "By September 2025",
+   "kind": "bars",
+   "shows": "owed $10.5B vs owned $7.6B",
+   "props": {
+    "title": "Balance sheet \u00b7 Sep 30, 2025",
+    "items": [
+     {
+      "label": "Owed",
+      "value": 10.535,
+      "display": "$10.5B",
+      "tone": "red"
+     },
+     {
+      "label": "Owned",
+      "value": 7.56,
+      "display": "$7.6B",
+      "tone": "ink"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "source": "QVC Group 10-Q via PPC Land"
+   },
+   "in": "push",
+   "src": "Balance sheet Sep 30 2025"
+  },
+  {
+   "id": "s096",
+   "at": "Shareholder equity",
+   "kind": "number",
+   "shows": "equity -$3.0B",
+   "props": {
+    "value": -3.0,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Shareholder equity",
+    "tone": "red",
+    "land": 24,
+    "from": 0
+   },
+   "src": "Balance sheet Sep 30 2025"
+  },
+  {
+   "id": "s097",
+   "at": "On paper, the owners",
+   "kind": "kinetic",
+   "shows": "key line: less than nothing",
+   "props": {
+    "lines": [
+     "Less than",
+     "*nothing.*"
+    ]
+   }
+  },
+  {
+   "id": "s098",
+   "at": "And the cash was flipping",
+   "kind": "clip",
+   "shows": "hands counting money",
+   "props": {
+    "video": "@cash-hands"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s099",
+   "at": "one hundred and two million",
+   "kind": "number",
+   "shows": "+$102M free cash 2024",
+   "props": {
+    "value": 102,
+    "prefix": "+$",
+    "suffix": "M",
+    "kicker": "Free cash \u00b7 first 9 months 2024",
+    "tone": "green",
+    "land": 24
+   },
+   "src": "Free cash flow 9M"
+  },
+  {
+   "id": "s100",
+   "at": "In the same period of 2025",
+   "kind": "number",
+   "shows": "-$184M free cash 2025",
+   "props": {
+    "value": -184,
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "Same period \u00b7 2025",
+    "tone": "red",
+    "land": 24
+   },
+   "in": "whip",
+   "src": "Free cash flow 9M"
+  },
+  {
+   "id": "s101",
+   "at": "Bad luck piled on",
+   "kind": "clip",
+   "shows": "burning embers in the dark",
+   "props": {
+    "video": "@embers"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s102",
+   "at": "In December 2021, a fire",
+   "kind": "clip",
+   "shows": "flames on black",
+   "props": {
+    "video": "@flames"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s103",
+   "at": "distribution center in Rocky Mount",
+   "kind": "map",
+   "shows": "map: Rocky Mount, North Carolina",
+   "props": {
+    "focus": [
+     "NC"
+    ],
+    "label": "Rocky Mount, North Carolina \u00b7 Dec 18, 2021",
+    "pins": [
+     {
+      "x": 827,
+      "y": 337,
+      "label": "Rocky Mount"
+     }
+    ],
+    "zoom": 3.0
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s104",
+   "at": "seventy five percent",
+   "kind": "number",
+   "shows": "75% of the building damaged",
+   "props": {
+    "value": 75,
+    "suffix": "%",
+    "kicker": "Of the distribution center",
+    "label": "damaged by the fire",
+    "tone": "red",
+    "land": 24
+   },
+   "src": "Rocky Mount fire"
+  },
+  {
+   "id": "s105",
+   "at": "The company lost that facility's",
+   "kind": "clip",
+   "shows": "an empty warehouse aisle",
+   "props": {
+    "video": "@warehouse-dark"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s106",
+   "at": "Less cash coming in",
+   "kind": "kinetic",
+   "shows": "key line: less cash in",
+   "props": {
+    "lines": [
+     "Less cash *in.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s107",
+   "at": "A mountain of debt going out",
+   "kind": "kinetic",
+   "shows": "key line: a mountain of debt out",
+   "props": {
+    "lines": [
+     "A mountain",
+     "of _debt_ out."
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s108",
+   "at": "There's only one place",
+   "kind": "photo",
+   "shows": "federal courthouse, Houston",
+   "props": {
+    "img": "@houston-courthouse2",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.4
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s109",
+   "at": "On April sixteenth",
+   "kind": "chapter",
+   "shows": "chapter 5 title",
+   "props": {
+    "n": 5,
+    "title": "The courtroom",
+    "sub": "April \u2013 July 2026"
+   },
+   "in": "dip",
+   "reveal": true
+  },
+  {
+   "id": "s110",
+   "at": "QVC Group and seventy two",
+   "kind": "docket",
+   "shows": "Chapter 11 petition, S.D. Texas",
+   "props": {
+    "lines": [
+     "UNITED STATES BANKRUPTCY COURT",
+     "SOUTHERN DISTRICT OF TEXAS",
+     "",
+     "In re: QVC GROUP, INC., et al.",
+     "72 U.S. subsidiaries",
+     "Case No. 26-90447",
+     "Chapter 11",
+     "Filed: April 16, 2026"
+    ],
+    "stamp": "Chapter 11",
+    "stampAt": 150,
+    "focusLine": 5,
+    "cps": 2.4
+   },
+   "src": "Chapter 11"
+  },
+  {
+   "id": "s111",
+   "at": "The filing covered the American",
+   "kind": "map",
+   "shows": "the United States",
+   "props": {
+    "focus": [],
+    "label": "US business only",
+    "zoom": 1.0
+   }
+  },
+  {
+   "id": "s112",
+   "at": "QVC's channels in the UK",
+   "kind": "kinetic",
+   "shows": "UK, Germany, Japan, Italy excluded",
+   "props": {
+    "lines": [
+     "UK \u00b7 Germany",
+     "Japan \u00b7 Italy",
+     "_left out._"
+    ],
+    "bg": "paper",
+    "size": 130
+   }
+  },
+  {
+   "id": "s113",
+   "at": "But this was not a liquidation",
+   "kind": "clip",
+   "shows": "a TV still on in a dark room",
+   "props": {
+    "video": "@tv-glow4",
+    "start": 12
+   },
+   "match": "related"
+  },
+  {
+   "id": "s114",
+   "at": "It was a prepackaged deal",
+   "kind": "clip",
+   "shows": "lawyer signing papers, gavel on desk",
+   "props": {
+    "video": "@signing"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s115",
+   "at": "The plan cut funded debt",
+   "kind": "bars",
+   "shows": "debt cut $6.6B to $1.3B",
+   "props": {
+    "title": "Funded debt",
+    "items": [
+     {
+      "label": "Before \u2192 after the plan",
+      "from": 6.6,
+      "value": 1.3,
+      "display": "$1.3B",
+      "tone": "red"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "source": "court filings via Retail Dive",
+    "max": 6.6
+   },
+   "in": "push",
+   "src": "Debt cut"
+  },
+  {
+   "id": "s116",
+   "at": "So who paid for it",
+   "kind": "kinetic",
+   "shows": "key line: who paid for it",
+   "props": {
+    "lines": [
+     "So who",
+     "*paid* for it?"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s117",
+   "at": "swapped their debt",
+   "kind": "ledger",
+   "shows": "who paid: lenders, vendors, shareholders",
+   "props": {
+    "title": "Who paid for it",
+    "rows": [
+     {
+      "label": "Lenders",
+      "detail": "Swapped their debt",
+      "stamp": "Own 100%",
+      "tone": "ink",
+      "at": 40
+     },
+     {
+      "label": "Vendors",
+      "detail": "Regular suppliers",
+      "stamp": "Paid in full",
+      "tone": "green",
+      "at": 185
+     },
+     {
+      "label": "Shareholders",
+      "detail": "QVC Group stock",
+      "stamp": "?",
+      "tone": "red",
+      "at": 262
+     }
+    ]
+   },
+   "src": "Outcomes"
+  },
+  {
+   "id": "s118",
+   "at": "And the shareholders got nothing",
+   "kind": "number",
+   "shows": "shareholders got $0",
+   "props": {
+    "value": 0,
+    "prefix": "$",
+    "kicker": "For shareholders",
+    "label": "Stock cancelled",
+    "tone": "red",
+    "land": 20,
+    "from": 0,
+    "strike": true
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "Outcomes"
+  },
+  {
+   "id": "s119",
+   "at": "The court approved the plan",
+   "kind": "timeline",
+   "shows": "Chapter 11 timeline",
+   "props": {
+    "title": "Ninety days",
+    "events": [
+     {
+      "year": "Apr 16",
+      "label": "Chapter 11 filed"
+     },
+     {
+      "year": "Jul 2026",
+      "label": "Plan approved"
+     }
+    ],
+    "every": 45
+   },
+   "src": "Plan approved"
+  },
+  {
+   "id": "s120",
+   "at": "Just a few weeks earlier",
+   "kind": "number",
+   "shows": "QVC turned 40",
+   "props": {
+    "value": 40,
+    "kicker": "June 2026",
+    "label": "QVC's 40th birthday",
+    "land": 30
+   },
+   "src": "40th anniversary"
+  },
+  {
+   "id": "s121",
+   "at": "Now back to that app",
+   "kind": "chapter",
+   "shows": "chapter 6 title",
+   "props": {
+    "n": 6,
+    "title": "The irony",
+    "sub": "2025 \u2013 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s122",
+   "at": "In 2025, TikTok Shop sold",
+   "kind": "logo",
+   "shows": "TikTok logo",
+   "props": {
+    "logo": "@tiktok-wordmark",
+    "sub": "TikTok Shop \u00b7 United States"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s123",
+   "at": "fifteen point one billion",
+   "kind": "bars",
+   "shows": "TikTok Shop US sales 2024 vs 2025",
+   "props": {
+    "title": "TikTok Shop US sales",
+    "items": [
+     {
+      "label": "2024",
+      "value": 9,
+      "display": "$9B",
+      "tone": "ink"
+     },
+     {
+      "label": "2025",
+      "value": 15.1,
+      "display": "$15.1B (+68%)",
+      "tone": "red"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "source": "Momentum Works"
+   },
+   "src": "TikTok Shop US"
+  },
+  {
+   "id": "s124",
+   "at": "Its biggest category is beauty",
+   "kind": "clip",
+   "shows": "lipstick, close-up",
+   "props": {
+    "video": "@lipstick"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s125",
+   "at": "That's QVC's home turf",
+   "kind": "photo",
+   "shows": "QVC studio",
+   "props": {
+    "img": "@qvc-studio",
+    "style": "print",
+    "tag": "QVC's home turf"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s126",
+   "at": "A live host",
+   "kind": "clip",
+   "shows": "a phone streaming live video",
+   "props": {
+    "video": "@seller-phone2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s127",
+   "at": "A product in their hands",
+   "kind": "clip",
+   "shows": "a ring shown on a hand",
+   "props": {
+    "video": "@ring-hand2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s128",
+   "at": "Limited stock",
+   "kind": "clip",
+   "shows": "a man buying on his phone",
+   "props": {
+    "video": "@phone-man"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s129",
+   "at": "That's not a new idea",
+   "kind": "logo",
+   "shows": "QVC 1986 vs TikTok Shop",
+   "props": {
+    "logo": "@qvc-logo-classic",
+    "label": "Cable, 1986",
+    "right": {
+     "logo": "@tiktok-icon",
+     "label": "Phone, 2025"
+    }
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s130",
+   "at": "moved from a cable channel",
+   "kind": "clip",
+   "shows": "thumbs on a phone screen",
+   "props": {
+    "video": "@phone-dark2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s131",
+   "at": "And QVC knows it",
+   "kind": "photo",
+   "shows": "QVC store",
+   "props": {
+    "img": "@qvc-outlet",
+    "style": "print",
+    "tag": "QVC \u00b7 2025"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s132",
+   "at": "In 2025, it picked up almost",
+   "kind": "number",
+   "shows": "~1M new customers via TikTok Shop",
+   "props": {
+    "value": 1,
+    "prefix": "~",
+    "suffix": "M",
+    "kicker": "New US customers via TikTok Shop",
+    "label": "2025",
+    "land": 24
+   },
+   "src": "QVC on TikTok Shop"
+  },
+  {
+   "id": "s133",
+   "at": "Its own streaming apps",
+   "kind": "logo",
+   "shows": "QVC+ logo",
+   "props": {
+    "logo": "@qvc-plus-logo",
+    "sub": "QVC+ and HSN+"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s134",
+   "at": "have one and a half million",
+   "kind": "number",
+   "shows": "1.5M monthly users",
+   "props": {
+    "value": 1.5,
+    "suffix": "M",
+    "decimals": 1,
+    "kicker": "Monthly users",
+    "land": 22
+   },
+   "src": "Streaming"
+  },
+  {
+   "id": "s135",
+   "at": "and streaming sales grew",
+   "kind": "number",
+   "shows": "+19% streaming sales",
+   "props": {
+    "value": 19,
+    "prefix": "+",
+    "suffix": "%",
+    "kicker": "Streaming sales \u00b7 2025",
+    "tone": "green",
+    "land": 22
+   },
+   "src": "Streaming"
+  },
+  {
+   "id": "s136",
+   "at": "The company now says",
+   "kind": "quote",
+   "shows": "QVC Group quote",
+   "props": {
+    "text": "The future of shopping is live, social and personal.",
+    "by": "QVC Group",
+    "role": "2026",
+    "every": 4
+   },
+   "src": "QVC quote"
+  },
+  {
+   "id": "s137",
+   "at": "It's right",
+   "kind": "kinetic",
+   "shows": "key line: right forty years ago",
+   "props": {
+    "lines": [
+     "It was right",
+     "*forty years ago* too."
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s138",
+   "at": "QVC didn't go bankrupt",
+   "kind": "clip",
+   "shows": "a phone glowing in the dark, live video",
+   "props": {
+    "video": "@seller-glow"
+   },
+   "match": "related",
+   "in": "dip"
+  },
+  {
+   "id": "s139",
+   "at": "It went bankrupt because",
+   "kind": "clip",
+   "shows": "an empty dark corridor",
+   "props": {
+    "video": "@mall-dark2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s140",
+   "at": "and it borrowed billions",
+   "kind": "kinetic",
+   "shows": "key line: as if the mall would stay open",
+   "props": {
+    "lines": [
+     "As if the mall",
+     "would stay open *forever.*"
+    ],
+    "size": 124
+   }
+  },
+  {
+   "id": "s141",
+   "at": "The product survived",
+   "kind": "clip",
+   "shows": "a man smiling at his phone",
+   "props": {
+    "video": "@phone-smile"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s142",
+   "at": "The channel didn't",
+   "kind": "clip",
+   "shows": "a TV cutting to static",
+   "props": {
+    "video": "@tv-glitch3"
+   },
+   "match": "related",
+   "in": "flash"
+  },
+  {
+   "id": "s143",
+   "at": "And the debt was priced",
+   "kind": "kinetic",
+   "shows": "key line: priced for a world that no longer exists",
+   "props": {
+    "lines": [
+     "Priced for a world",
+     "that _no longer exists._"
+    ],
+    "bg": "paper",
+    "size": 124
+   }
+  },
+  {
+   "id": "s144",
+   "at": "If you want to see which",
+   "kind": "photo",
+   "shows": "an empty mall",
+   "props": {
+    "img": "@mall-photo",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "move": "in"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s145",
+   "at": "I'm Priced In",
+   "kind": "kinetic",
+   "shows": "channel name",
+   "props": {
+    "lines": [
+     "PRICED *in*"
+    ],
+    "align": "center",
+    "size": 180
+   }
+  }
+ ]
+}
