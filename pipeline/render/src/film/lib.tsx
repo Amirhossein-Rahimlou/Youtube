@@ -49,7 +49,7 @@ export const Marker: React.FC<{ p: number; color?: string; children: React.React
 );
 
 /** Price-tag label: the brand's lower-third and source tag. */
-export const Tag: React.FC<{ text: string; p?: number; dark?: boolean; size?: number; style?: React.CSSProperties }> = ({ text, p = 1, dark, size = 26, style }) => (
+export const Tag: React.FC<{ text: string; p?: number; dark?: boolean; size?: number; style?: React.CSSProperties }> = ({ text, p = 1, dark, size = 30, style }) => (
   <div style={{ display: "inline-flex", alignItems: "center", transform: `translateX(${(1 - p) * -40}px)`, opacity: p, ...style }}>
     <div style={{ width: 0, height: 0, borderTop: `${size * 0.95}px solid transparent`, borderBottom: `${size * 0.95}px solid transparent`, borderRight: `${size * 0.8}px solid ${dark ? COLOR.ink : COLOR.marker}` }} />
     <div style={{

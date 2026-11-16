@@ -72,6 +72,7 @@ const shots = raw.map((s, i) => {
     const id = String((s.props || {}).img || "").slice(1);
     if (assets[id]?.bg) props.bg = assets[id].bg;
   }
+  if (fake && s.kind === "clip" && !assets[String((s.props || {}).video || "").slice(1)]) props.video = "test.mp4";
   if (credits.length && props.credit === undefined) props.credit = [...new Set(credits)].join(" · ");
   return {
     id: s.id || `s${String(i + 1).padStart(3, "0")}`,

@@ -213,6 +213,6 @@ def pexels(query, media="video", limit=20):
 ADAPTERS = {
     "image": [commons, openverse, loc, nasa, pixabay, pexels],
     "logo": [commons],
-    "video": [archive_video, commons, pixabay, pexels],
+    "video": [pixabay, pexels],  # archive_video only when a need asks for it (sources: ["archive_video"])
 }
 BY_NAME = {f.__name__: f for f in [commons, openverse, loc, archive_video, nasa, pixabay, pexels]}

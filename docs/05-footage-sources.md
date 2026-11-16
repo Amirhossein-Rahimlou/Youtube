@@ -1,6 +1,6 @@
 # 05. Footage sources
 
-Every source the b-roll fetcher (`pipeline/footage/fetch.py`) uses. Keep this list current when a source is added, removed or changes its terms.
+Every source the asset scout (`pipeline/assets/sources.py`, `scout.py`) searches. Picks are pinned in each video's `assets.json` after review on the scout sheets (docs/10 section 4); `pipeline/assets/fetch.py` downloads them and re-checks the license. Keep this list current when a source is added, removed or changes its terms.
 Only sources with free commercial use are allowed, because the channel is monetized.
 
 | # | Source | Media | Key (GitHub secret) | License for us | Attribution | Status |
@@ -13,10 +13,14 @@ Only sources with free commercial use are allowed, because the channel is moneti
 | 6 | Unsplash | photo | `UNSPLASH_ACCESS_KEY` (free, https://unsplash.com/developers) | Unsplash License, commercial use OK | Credited; download ping sent as required | Optional, add key to enable |
 | 7 | NASA Image Library | photo | none | Public domain (NASA media guidelines; no endorsement implied) | Credited | Active (`nasa` queries) |
 
-## How a scene picks clips
+## How a shot gets its asset
 
-`scenes.json` fields per scene: `broll` (generic stock), `wiki` (real people, companies, places), `archive` (historical footage), `nasa` (space and Earth).
-The fetcher takes one clip from each source in turn (archive, real photos, stock video, then stock photos) until the scene has 4 clips. The same file is never used twice in a video.
+1. The writer lists needs in `scout.json` (real subjects first: people, companies, places, logos).
+2. **Scout assets** searches the sources in "real subject first" order and drops blocked licenses.
+3. The reviewer opens the numbered sheet and pins the candidate that shows exactly what the line says.
+4. Stock video (Pixabay, Pexels) is searched only for context needs; Internet Archive only when a need asks for it.
+
+Sound sources (SFX, music) are listed in `pipeline/audio/library.py` and pinned in `pipeline/audio/library.lock.json`.
 
 ## Rules
 
