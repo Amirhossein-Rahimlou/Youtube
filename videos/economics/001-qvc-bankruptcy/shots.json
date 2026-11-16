@@ -256,14 +256,17 @@
   {
    "id": "s016",
    "at": "by Joseph Segel",
-   "kind": "photo",
-   "shows": "portrait of QVC founder Joseph Segel",
+   "kind": "kinetic",
+   "shows": "founder Joseph Segel, June 1986",
    "props": {
-    "img": "@joseph-segel",
-    "style": "print",
-    "tag": "Joseph Segel \u00b7 founder"
+    "lines": [
+     "Founded by",
+     "*Joseph Segel.*",
+     "June 1986"
+    ],
+    "bg": "paper"
    },
-   "match": "exact"
+   "src": "QVC founding"
   },
   {
    "id": "s017",
@@ -306,7 +309,8 @@
    "props": {
     "img": "@ralph-roberts",
     "style": "print",
-    "tag": "Ralph Roberts \u00b7 Comcast founder"
+    "tag": "Ralph Roberts (left) \u00b7 Comcast founder",
+    "pos": "28% 30%"
    },
    "match": "exact"
   },
@@ -527,14 +531,15 @@
   {
    "id": "s037",
    "at": "inventor Joy Mangano",
-   "kind": "photo",
-   "shows": "portrait of inventor Joy Mangano",
+   "kind": "kinetic",
+   "shows": "inventor Joy Mangano",
    "props": {
-    "img": "@joy-mangano",
-    "style": "print",
-    "tag": "Joy Mangano \u00b7 inventor"
+    "lines": [
+     "Inventor",
+     "_Joy Mangano_"
+    ]
    },
-   "match": "exact"
+   "src": "Joy Mangano HSN record"
   },
   {
    "id": "s038",
@@ -827,18 +832,22 @@
   {
    "id": "s059",
    "at": "HSN was the original",
-   "kind": "photo",
-   "shows": "HSN headquarters building",
+   "kind": "map",
+   "shows": "map: St. Petersburg, Florida (HSN home)",
    "props": {
-    "img": "@hsn-building",
-    "style": "full",
     "focus": [
-     0.5,
-     0.5
+     "FL"
     ],
-    "kicker": "St. Petersburg, Florida"
-   },
-   "match": "exact"
+    "label": "St. Petersburg, Florida",
+    "pins": [
+     {
+      "x": 766,
+      "y": 535,
+      "label": "HSN"
+     }
+    ],
+    "zoom": 3.4
+   }
   },
   {
    "id": "s060",
@@ -859,13 +868,13 @@
    "id": "s061",
    "at": "Now one company owned both",
    "kind": "photo",
-   "shows": "QVC and HSN, the two giants",
+   "shows": "QVC studio and a QVC headquarters: one company",
    "props": {
     "img": "@qvc-studio",
     "style": "pair",
-    "img2": "@hsn-building"
+    "img2": "@qvc-building"
    },
-   "match": "exact"
+   "match": "related"
   },
   {
    "id": "s062",
@@ -959,7 +968,7 @@
    "id": "s069",
    "at": "It looked like a fortress",
    "kind": "photo",
-   "shows": "QVC headquarters",
+   "shows": "a QVC headquarters building (QVC Japan)",
    "props": {
     "img": "@qvc-building",
     "style": "full",
@@ -969,7 +978,7 @@
     ],
     "move": "in"
    },
-   "match": "exact"
+   "match": "related"
   },
   {
    "id": "s070",
@@ -2050,16 +2059,10 @@
   {
    "id": "s144",
    "at": "If you want to see which",
-   "kind": "photo",
-   "shows": "an empty mall",
+   "kind": "clip",
+   "shows": "an empty mall corridor",
    "props": {
-    "img": "@mall-photo",
-    "style": "full",
-    "focus": [
-     0.5,
-     0.5
-    ],
-    "move": "in"
+    "video": "@mall-end"
    },
    "match": "related"
   },

@@ -1,0 +1,362 @@
+{
+ "assets": {
+  "tv-glow": {
+   "need": "v-tv-studio",
+   "pick": "pixabay:29483",
+   "start": 0,
+   "seconds": 10
+  },
+  "tv-glow2": {
+   "need": "v-tv-studio",
+   "pick": "pixabay:29483",
+   "start": 8,
+   "seconds": 10
+  },
+  "tv-glow3": {
+   "need": "v-tv-studio",
+   "pick": "pixabay:29483",
+   "start": 14,
+   "seconds": 10
+  },
+  "tv-glow4": {
+   "need": "v-tv-studio",
+   "pick": "pixabay:29483",
+   "start": 20,
+   "seconds": 10
+  },
+  "ring-sapphire": {
+   "need": "v-jewelry",
+   "pick": "pixabay:24571",
+   "start": 5,
+   "seconds": 8
+  },
+  "phone-red": {
+   "need": "v-phone-shop",
+   "pick": "pixabay:204527",
+   "start": 0,
+   "seconds": 8
+  },
+  "seller-yellow": {
+   "need": "v-live-seller",
+   "pick": "pixabay:174003",
+   "start": 1,
+   "seconds": 8
+  },
+  "tv-glitch": {
+   "need": "v-tv-remote",
+   "pick": "pixabay:27228",
+   "start": 0,
+   "seconds": 8
+  },
+  "tv-glitch2": {
+   "need": "v-tv-remote",
+   "pick": "pixabay:27228",
+   "start": 15,
+   "seconds": 8
+  },
+  "tv-glitch3": {
+   "need": "v-tv-remote",
+   "pick": "pixabay:27228",
+   "start": 30,
+   "seconds": 8
+  },
+  "phone-dark": {
+   "need": "v-phone-shop",
+   "pick": "pixabay:202987",
+   "start": 0,
+   "seconds": 8
+  },
+  "phone-dark2": {
+   "need": "v-phone-shop",
+   "pick": "pixabay:202987",
+   "start": 6,
+   "seconds": 8
+  },
+  "on-air": {
+   "need": "v-tv-studio",
+   "pick": "pixabay:201676",
+   "start": 0,
+   "seconds": 8
+  },
+  "camcorder": {
+   "need": "v-tv-studio",
+   "pick": "pixabay:24497",
+   "start": 2,
+   "seconds": 8
+  },
+  "ring-hand": {
+   "need": "v-jewelry",
+   "pick": "pixabay:11289",
+   "start": 0,
+   "seconds": 8
+  },
+  "ring-hand2": {
+   "need": "v-jewelry",
+   "pick": "pixabay:11289",
+   "start": 0,
+   "seconds": 8
+  },
+  "rotary": {
+   "need": "v-call-center",
+   "pick": "archive:Telephon1946",
+   "start": 30,
+   "seconds": 6
+  },
+  "cables": {
+   "need": "v-cut-cable",
+   "pick": "pixabay:14900",
+   "start": 0,
+   "seconds": 8
+  },
+  "cash-count": {
+   "need": "v-money",
+   "pick": "pixabay:50622",
+   "start": 0,
+   "seconds": 8
+  },
+  "cash-hands": {
+   "need": "v-money",
+   "pick": "pixabay:9908",
+   "start": 0,
+   "seconds": 8
+  },
+  "mall-busy": {
+   "need": "v-empty-mall",
+   "pick": "pixabay:12876",
+   "start": 0,
+   "seconds": 8
+  },
+  "phone-shop2": {
+   "need": "v-phone-shop",
+   "pick": "pixabay:142641",
+   "start": 0,
+   "seconds": 8
+  },
+  "chart-red": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:33805",
+   "start": 0,
+   "seconds": 8
+  },
+  "chart-red2": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:33805",
+   "start": 8,
+   "seconds": 8
+  },
+  "mall-empty": {
+   "need": "v-empty-mall",
+   "pick": "pixabay:138499",
+   "start": 0,
+   "seconds": 8
+  },
+  "mall-empty2": {
+   "need": "v-empty-mall",
+   "pick": "pixabay:138496",
+   "start": 0,
+   "seconds": 8
+  },
+  "mall-dark": {
+   "need": "v-empty-mall",
+   "pick": "pixabay:138498",
+   "start": 0,
+   "seconds": 8
+  },
+  "mall-dark2": {
+   "need": "v-empty-mall",
+   "pick": "pixabay:138495",
+   "start": 0,
+   "seconds": 8
+  },
+  "vintage-home": {
+   "need": "v-tv-remote",
+   "pick": "archive:Televisi1961",
+   "start": 60,
+   "seconds": 6
+  },
+  "forklift": {
+   "need": "v-warehouse",
+   "pick": "pixabay:209883",
+   "start": 0,
+   "seconds": 8
+  },
+  "ticker-blue": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:204306",
+   "start": 0,
+   "seconds": 8
+  },
+  "embers": {
+   "need": "v-fire",
+   "pick": "pixabay:219971",
+   "start": 0,
+   "seconds": 8
+  },
+  "flames": {
+   "need": "v-fire",
+   "pick": "pixabay:2336",
+   "start": 10,
+   "seconds": 8
+  },
+  "warehouse-dark": {
+   "need": "v-warehouse",
+   "pick": "pixabay:208160",
+   "start": 0,
+   "seconds": 8
+  },
+  "signing": {
+   "need": "v-courtroom",
+   "pick": "pixabay:198901",
+   "start": 0,
+   "seconds": 8
+  },
+  "lipstick": {
+   "need": "v-jewelry",
+   "pick": "pixabay:189018",
+   "start": 0,
+   "seconds": 8
+  },
+  "seller-phone2": {
+   "need": "v-live-seller",
+   "pick": "pixabay:26536",
+   "start": 0,
+   "seconds": 8
+  },
+  "phone-man": {
+   "need": "v-phone-shop",
+   "pick": "pixabay:142641",
+   "start": 0,
+   "seconds": 8
+  },
+  "seller-glow": {
+   "need": "v-live-seller",
+   "pick": "pixabay:26536",
+   "start": 6,
+   "seconds": 8
+  },
+  "phone-smile": {
+   "need": "v-phone-shop",
+   "pick": "pixabay:183448",
+   "start": 0,
+   "seconds": 8
+  },
+  "countdown": {
+   "need": "v-countdown",
+   "pick": "pixabay:10350",
+   "start": 0,
+   "seconds": 8
+  },
+  "blender": {
+   "need": "v-kitchen-blender",
+   "pick": "pixabay:45103",
+   "start": 4,
+   "seconds": 8
+  },
+  "mall-end": {
+   "need": "v-empty-mall",
+   "pick": "pixabay:138499",
+   "start": 6,
+   "seconds": 10
+  },
+  "qvc-logo": {
+   "need": "qvc-logo",
+   "pick": "commons:42930221"
+  },
+  "qvc-logo-classic": {
+   "need": "qvc-logo",
+   "pick": "commons:32831501"
+  },
+  "qvc-group-logo": {
+   "need": "qurate-logo",
+   "pick": "commons:163906431"
+  },
+  "qvc-plus-logo": {
+   "need": "qurate-logo",
+   "pick": "commons:42930236"
+  },
+  "qurate-logo": {
+   "need": "qurate-logo",
+   "pick": "commons:72955694"
+  },
+  "hsn-logo": {
+   "need": "hsn-logo",
+   "pick": "commons:6709807"
+  },
+  "tiktok-icon": {
+   "need": "tiktok-logo",
+   "pick": "commons:151869471"
+  },
+  "tiktok-wordmark": {
+   "need": "tiktok-logo",
+   "pick": "commons:188485452"
+  },
+  "comcast-logo": {
+   "need": "comcast-logo",
+   "pick": "commons:150090872"
+  },
+  "paramount-logo": {
+   "need": "paramount-logo",
+   "pick": "commons:110870510"
+  },
+  "viacom-logo": {
+   "need": "viacom-logo",
+   "pick": "commons:115860869"
+  },
+  "qvc-studio": {
+   "need": "qvc-studio",
+   "pick": "commons:88671852"
+  },
+  "qvc-building": {
+   "need": "qvc-building",
+   "pick": "commons:22241774"
+  },
+  "qvc-outlet": {
+   "need": "qvc-outlet",
+   "pick": "commons:34205300"
+  },
+  "qvc-outlet2": {
+   "need": "qvc-outlet",
+   "pick": "openverse:e1374b48-1e85-446e-ae82-22422a0d038c"
+  },
+  "barry-diller": {
+   "need": "barry-diller",
+   "pick": "commons:68481586"
+  },
+  "ralph-roberts": {
+   "need": "ralph-roberts",
+   "pick": "commons:145372678"
+  },
+  "houston-courthouse": {
+   "need": "houston-courthouse",
+   "pick": "commons:7605312"
+  },
+  "houston-courthouse2": {
+   "need": "houston-courthouse",
+   "pick": "commons:7613435"
+  },
+  "paramount-gate": {
+   "need": "paramount-gate",
+   "pick": "commons:52075879"
+  },
+  "crt-tv": {
+   "need": "crt-tv-80s",
+   "pick": "openverse:54a90d6b-71ad-4d34-885e-6005dbc3a9c5"
+  },
+  "netscape": {
+   "need": "iqvc-web",
+   "pick": "commons:42758689"
+  },
+  "halo2cloud": {
+   "need": "halo2cloud",
+   "pick": "pixabay:img925569"
+  },
+  "cable-box": {
+   "need": "cable-box",
+   "pick": "commons:11048495"
+  },
+  "satellite-dish": {
+   "need": "satellite-dish",
+   "pick": "pixabay:img870328"
+  }
+ }
+}
