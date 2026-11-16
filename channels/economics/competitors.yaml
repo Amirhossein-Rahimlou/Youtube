@@ -1,0 +1,19 @@
+# Benchmark channels for Priced In (business / economics documentaries, mostly faceless).
+# Used by pipeline/research/research.py for outlier mining, title patterns and editing benchmarks.
+# Keep 10-20 channels. Add any channel that beats us on a topic we cover.
+competitors:
+  - "@ColdFusion"
+  - "@MagnatesMedia"
+  - "@ModernMBA"
+  - "@BusinessCasual"
+  - "@WallStreetMillennial"
+  - "@companyman"
+  - "@LogicallyAnswered"
+  - "@HowMoneyWorks"
+  - "@EconomicsExplained"
+  - "@PolyMatter"
+  - "@Wendoverproductions"
+  - "@ThePlainBagel"
+  - "@PBoyle"
+  - "@CNBC"
+  - "@BloombergOriginals"
