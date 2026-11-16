@@ -1,189 +1,83 @@
-# Credits
+# Credits (paste into the video description)
 
-Music: "Investigations" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/
+Music:
+- "Hitman" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- "Impact Lento" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- "Impact Prelude" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- "Investigations" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- "Ossuary 6 - Air" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
+- "Wholesome" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/
 
-Footage and photos:
-- Erasmus 89 (CC BY-SA 4.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Studi_QVC.jpg
-- Hassas_Arts (Pixabay): https://pixabay.com/videos/id-50622/
-- Natures_Embrace (Pixabay): https://pixabay.com/videos/id-202987/
-- Frantisek_Krejci (Pixabay): https://pixabay.com/photos/poverty-black-and-white-emotion-4561704/
-- TastyPoutine (CC BY-SA 3.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:QVC_Outlet.jpg
-- redlegsfan21 from Vandalia, OH, United States (CC BY-SA 2.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=49285045
-- Vimeo-Free-Videos (Pixabay): https://pixabay.com/videos/id-419/
-- Phill_Dillow (Pixabay): https://pixabay.com/videos/id-45103/
-- Carol M. Highsmith (Public domain, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Federal_Courthouse_built_in_1962,_Houston,_Texas_LCCN2011630269.tif
-- padrinan (Pixabay): https://pixabay.com/videos/id-64759/
-- Roque_dg (Pixabay): https://pixabay.com/videos/id-198887/
-- Life-Of-Vids (Pixabay): https://pixabay.com/videos/id-2340/
-- App Store (Public domain, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:TikTok_and_other_ByteDance_apps.jpg
-- Solen Feyissa (CC BY-SA 2.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=94439843
-- SYG_Anime (Pixabay): https://pixabay.com/videos/id-83865/
-- Yasir1120 (Pixabay): https://pixabay.com/videos/id-233382/
-- Tuan86 (Pixabay): https://pixabay.com/videos/id-11066/
-- kerrikmcc (Pixabay): https://pixabay.com/videos/id-112722/
-- Pexels (Pixabay): https://pixabay.com/photos/iphone-concert-lights-stage-lights-1836071/
-- JustYøu (Pixabay): https://pixabay.com/videos/id-73847/
-- engrahmad2653 (Pixabay): https://pixabay.com/videos/id-303794/
-- padrinan (Pixabay): https://pixabay.com/videos/id-58013/
-- Pexels (Pixabay): https://pixabay.com/photos/star-trails-night-stars-rotation-1846734/
-- blackmarketmusic (Pixabay): https://pixabay.com/videos/id-130331/
-- Internet Archive (public domain): https://archive.org/details/1987AftaAfterShave
-- Physeters (CC BY-SA 4.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Chester_County_Hospital_New_Wing.jpg
-- Dwkaminski (CC BY-SA 4.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=79401691
-- Drone_Aventura (Pixabay): https://pixabay.com/videos/id-216058/
-- Szeremeta (CC BY-SA 4.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Comcast_Technology_Center_and_Comcast_Center,_Philadelphia,_August_2025_(Aerial).png
-- AbhiramJuvvadi (CC BY-SA 4.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=145511042
-- MaxMedyk (Pixabay): https://pixabay.com/videos/id-211204/
-- cipnt (Pixabay): https://pixabay.com/videos/id-14900/
-- atiqurrahman0047 (Pixabay): https://pixabay.com/videos/id-86866/
-- jaumeps99 (Pixabay): https://pixabay.com/videos/id-34767/
-- Peggy_Marco (Pixabay): https://pixabay.com/photos/white-male-3d-model-isolated-3d-1834136/
-- mephala1980 (Pixabay): https://pixabay.com/videos/id-38084/
-- Internet Archive (public domain): https://archive.org/details/universal-studios-california-studio-tram-tour-and-theme-park-may-1980-kodak-35mm-film-reel-4-k.
-- ninosouza (Pixabay): https://pixabay.com/videos/id-26531/
-- u_xfdbbova (Pixabay): https://pixabay.com/videos/id-15711/
-- This_is_Engineering (Pixabay): https://pixabay.com/photos/engineer-engineering-broadcast-4922434/
-- Amorn_mimi (Pixabay): https://pixabay.com/videos/id-174003/
-- matlevesque (Pixabay): https://pixabay.com/videos/id-8686/
-- stokpic (Pixabay): https://pixabay.com/photos/phone-smartphone-iphone-charging-603048/
-- Mk2010 (CC BY-SA 3.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=15983756
-- RE8750 on The Encyclopedia of Aviation Transport in Hong Kong (CC BY-SA 3.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:HK_Express_B-HSN_May_2024.jpg
-- Vimeo-Free-Videos (Pixabay): https://pixabay.com/videos/id-729/
-- PrakashChavda (Pixabay): https://pixabay.com/videos/id-74507/
-- Claudio_Scott (Pixabay): https://pixabay.com/photos/woman-asleep-girl-sleep-bed-cozy-2197947/
-- Internet Archive (public domain): https://archive.org/details/cstr_000069
-- anncapictures (Pixabay): https://pixabay.com/videos/id-11237/
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-6387/
-- StockSnap (Pixabay): https://pixabay.com/photos/room-office-modern-lectronic-2559790/
-- Internet Archive (public domain): https://archive.org/details/american-cinema-06-the-hollywood-style
-- Carol M. Highsmith (Public domain, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Paramount_Pictures_entrance_gate,_Hollywood,_Los_Angeles,_California_LCCN2011630074.tif
-- ilbellodelweb (Pixabay): https://pixabay.com/videos/id-33517/
-- HeLLuX (Pixabay): https://pixabay.com/videos/id-1823/
-- JD Lasica from Pleasanton, CA, US (CC BY 2.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Barry_Diller_(292168537).jpg
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-3188/
-- AntoMes (Pixabay): https://pixabay.com/videos/id-50826/
-- 377053 (Pixabay): https://pixabay.com/photos/macbook-laptop-google-display-459196/
-- Tbabai (Pixabay): https://pixabay.com/videos/id-214888/
-- Roque_dg (Pixabay): https://pixabay.com/videos/id-198901/
-- cegoh (Pixabay): https://pixabay.com/photos/skyscrapers-singapore-city-sky-3184798/
-- Unknown (CC CC0 1.0, via Openverse): https://www.rawpixel.com/image/6041739/photo-image-public-domain-glass-window
-- Don Ramey Logan (CC BY 4.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Liberty_Island_photo_Don_Ramey_Logan.jpg
-- RAHADstudio (Pixabay): https://pixabay.com/videos/id-27228/
-- Skylent (Pixabay): https://pixabay.com/videos/id-3735/
-- Sunriseforever (Pixabay): https://pixabay.com/photos/kitchen-living-room-4043091/
-- Internet Archive (public domain): https://archive.org/details/InOurHan1950_3
-- G B_NZ (CC BY-SA 2.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:DragonAir_A320_B-HSN_at_HKG_(28468328825).jpg
-- FreeCreativeStuff (Pixabay): https://pixabay.com/videos/id-22908/
-- NickyPe (Pixabay): https://pixabay.com/videos/id-187970/
-- Gylfi (Pixabay): https://pixabay.com/videos/id-154726/
-- ghasoub (Pixabay): https://pixabay.com/videos/id-152801/
-- Bru-nO (Pixabay): https://pixabay.com/photos/ice-cubes-ice-frozen-cold-3506781/
-- Ulflund (CC CC0 1.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=78884207
-- YakupIpek (Pixabay): https://pixabay.com/videos/id-85824/
-- Hoangbuifilms (Pixabay): https://pixabay.com/videos/id-364184/
-- Bru-nO (Pixabay): https://pixabay.com/photos/pliers-tool-electronics-technician-1031982/
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-122/
-- Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 15:21, 12 January 2020 (UTC) (CC BY-SA 4.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:KPN_digital_television_box_cable_ports,_Veendam_(2020).jpg
-- Math_De (Pixabay): https://pixabay.com/videos/id-186124/
-- Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-20269/
-- Alexandra_Koch (Pixabay): https://pixabay.com/photos/plug-power-failure-electricity-7785880/
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-1006/
-- Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-138495/
-- Morgengry (Pixabay): https://pixabay.com/photos/closed-road-business-load-building-5058843/
-- jadeallencook (Pixabay): https://pixabay.com/videos/id-140595/
-- Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-63973/
-- Buvrix27 (Pixabay): https://pixabay.com/videos/id-1735/
-- Lionheart84 (Pixabay): https://pixabay.com/photos/shopping-cart-cart-supermarket-4058741/
-- Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-63974/
-- JoshuaWoroniecki (Pixabay): https://pixabay.com/videos/id-216134/
-- Lirofilm (Pixabay): https://pixabay.com/videos/id-18244/
-- Shutter_Speed (Pixabay): https://pixabay.com/photos/ethereum-cryptocurrency-digital-6851392/
-- RafterJr72 (Pixabay): https://pixabay.com/videos/id-23258/
-- NickyPe (Pixabay): https://pixabay.com/videos/id-181376/
-- Kanenori (Pixabay): https://pixabay.com/videos/id-327388/
-- Myriams-Fotos (Pixabay): https://pixabay.com/photos/wave-boat-sea-water-ship-wreck-2649217/
-- u_zwlh4zbli2 (Pixabay): https://pixabay.com/videos/id-132932/
-- 34168960 (Pixabay): https://pixabay.com/videos/id-153458/
-- quangthoi1190 (Pixabay): https://pixabay.com/videos/id-192526/
-- jarmoluk (Pixabay): https://pixabay.com/photos/money-bills-calculator-to-save-256312/
-- Unknown (CC CC0 1.0, via Openverse): https://www.rawpixel.com/image/5937394/free-public-domain-cc0-photo
-- MaxMedyk (Pixabay): https://pixabay.com/videos/id-212508/
-- RainMeditateHub (Pixabay): https://pixabay.com/videos/id-293084/
-- fill (Pixabay): https://pixabay.com/photos/paper-shredder-flakes-recycling-1392749/
-- stefaniejockschat (Pixabay): https://pixabay.com/videos/id-277042/
-- Nature-Stock-Footage (Pixabay): https://pixabay.com/videos/id-18386/
-- conte_public (Pixabay): https://pixabay.com/videos/id-209854/
-- stevepb (Pixabay): https://pixabay.com/photos/coins-currency-investment-insurance-948603/
-- YounStudios (Pixabay): https://pixabay.com/videos/id-336755/
-- juphotography (Pixabay): https://pixabay.com/videos/id-15178/
-- Hassas_Arts (Pixabay): https://pixabay.com/videos/id-50628/
-- Intellectual (Pixabay): https://pixabay.com/photos/burning-money-dollars-cash-flame-2113914/
-- Unknown (CC CC0 1.0, via Openverse): https://www.rawpixel.com/image/6017360/burning-money-free-public-domain-cc0-image
-- silviutgs (Pixabay): https://pixabay.com/videos/id-157131/
-- JoshuaWoroniecki (Pixabay): https://pixabay.com/videos/id-257593/
-- Kollinger (Pixabay): https://pixabay.com/photos/fire-flames-fire-fighters-5211362/
-- NoondayNews (CC BY 2.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=41703773
-- kkkkoly7 (CC BY-SA 4.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:The_Imperial_Centre_for_the_Arts_%26_Sciences_ROCKY_MOUNT_NC.JPG
-- Leonard J. DeFrancisci (CC BY-SA 3.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=6676116
-- 46851258 (Pixabay): https://pixabay.com/videos/id-278750/
-- gustavo_belemmi (Pixabay): https://pixabay.com/videos/id-3742/
-- RoyBuri (Pixabay): https://pixabay.com/videos/id-26820/
-- Roque_dg (Pixabay): https://pixabay.com/videos/id-198890/
-- LVER (Pixabay): https://pixabay.com/photos/palace-justice-brussels-court-4781577/
-- Michael Rivera (CC BY-SA 4.0, via Openverse): https://commons.wikimedia.org/w/index.php?curid=37592517
-- WhisperToMe (Public domain, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:CaseyFederalCourthouse.JPG
-- Whitechappel79 (Pixabay): https://pixabay.com/videos/id-202368/
-- LisaOlivia (Pixabay): https://pixabay.com/videos/id-246384/
-- Ichigo121212 (Pixabay): https://pixabay.com/photos/buildings-architecture-city-205986/
-- Stacey Harris (CC BY-SA 2.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:QVC_-_The_shopping_channel_-_geograph.org.uk_-_2680235.jpg
-- SYG_Anime (Pixabay): https://pixabay.com/videos/id-129422/
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-1046/
-- 089photoshootings (Pixabay): https://pixabay.com/photos/people-business-meeting-1979261/
-- Amir_iMani (Pixabay): https://pixabay.com/videos/id-49395/
-- Eaktas06 (Pixabay): https://pixabay.com/videos/id-117794/
-- Hans (Pixabay): https://pixabay.com/photos/shredder-crushed-paper-flakes-779861/
-- TungArt7 (Pixabay): https://pixabay.com/videos/id-207982/
-- RoyBuri (Pixabay): https://pixabay.com/videos/id-20857/
-- ZhivkoM (Pixabay): https://pixabay.com/videos/id-127697/
-- rc.xyz NFT gallery (Unsplash): https://unsplash.com/photos/a-room-that-has-a-bunch-of-drawers-in-it--MMeeP7pjbE
-- Felix-Mittermeier (Pixabay): https://pixabay.com/photos/safe-money-security-2049948/
-- Vimeo-Free-Videos (Pixabay): https://pixabay.com/videos/id-1437/
-- u_3ockw2rhyb (Pixabay): https://pixabay.com/videos/id-212698/
-- Adi Goldstein (Unsplash): https://unsplash.com/photos/selective-focus-photography-of-assorted-color-balloons-Hli3R6LKibo
-- Pexels (Pixabay): https://pixabay.com/photos/birthday-cake-candles-birthday-cake-1835443/
-- elchao (Pixabay): https://pixabay.com/videos/id-736/
-- E_S_Mayorga (Pixabay): https://pixabay.com/videos/id-88738/
-- Jonas Leupe (Unsplash): https://unsplash.com/photos/person-holding-black-android-smartphone-wK-elt11pF0
-- natureaddict (Pixabay): https://pixabay.com/photos/pokemon-games-digital-electronics-1543556/
-- Cory Doctorow (CC BY-SA 2.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:Booktok_section,_Barnes_%26_Noble,_The_Grove,_Hollywood,_Los_Angeles,_California,_USA.jpg
-- Art-Production (Pixabay): https://pixabay.com/videos/id-21147/
-- choxyltd (Pixabay): https://pixabay.com/videos/id-189018/
-- Element5 Digital (Unsplash): https://unsplash.com/photos/photo-of-assorted-makeup-products-on-gray-surface-ceWgSMd8rvQ
-- dlabiebrzy (Pixabay): https://pixabay.com/videos/id-53127/
-- AttilaPergel (Pixabay): https://pixabay.com/videos/id-111279/
-- Laura Chouette (Unsplash): https://unsplash.com/photos/woman-in-white-crew-neck-t-shirt-holding-microphone-5Im0qWei-lU
-- OmarMedinaFilms (Pixabay): https://pixabay.com/photos/adult-couple-woman-man-fun-3086304/
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-90/
-- Life-Of-Vids (Pixabay): https://pixabay.com/videos/id-297/
-- Brett Jordan (Unsplash): https://unsplash.com/photos/blue-and-white-logo-guessing-game-ZVhbwDfLtYU
-- AS_Photography (Pixabay): https://pixabay.com/photos/holiday-shopping-smartphone-1921658/
-- 掬茶 (CC BY-SA 3.0, Wikimedia Commons): https://commons.wikimedia.org/wiki/File:QVC_Japan,_headoffice_%27QVC-Square%27.jpg
-- u_etjkkdz15b (Pixabay): https://pixabay.com/videos/id-142641/
-- Coverr-Free-Footage (Pixabay): https://pixabay.com/videos/id-3627/
-- Clay Banks (Unsplash): https://unsplash.com/photos/person-holding-black-android-smartphone-close-up-photography-XvS-uKUoUao
-- Matthias_Groeneveld (Pixabay): https://pixabay.com/videos/id-138504/
-- Iconikmg (Pixabay): https://pixabay.com/videos/id-11722/
-- Igor Karimov (Unsplash): https://unsplash.com/photos/brown-wooden-table-on-brown-wooden-parquet-floor-vbpn6xykoC8
-- HarryJBurgess (Pixabay): https://pixabay.com/photos/hallway-corridor-building-lobby-3341001/
-- mdherren (Pixabay): https://pixabay.com/videos/id-90332/
-- MagicTV (Pixabay): https://pixabay.com/videos/id-80724/
-- Zac Ong (Unsplash): https://unsplash.com/photos/new-york-city-skyline-at-night-t8XP7MBLxsw
-- ANTHR_Photoblog (Pixabay): https://pixabay.com/photos/woman-japan-street-shopping-center-4335235/
-- Internet Archive (public domain): https://archive.org/details/Classic1965CommercialForArridDeodorant
-- padrinan (Pixabay): https://pixabay.com/videos/id-58011/
-- padrinan (Pixabay): https://pixabay.com/videos/id-58010/
-- PJ Gal-Szabo (Unsplash): https://unsplash.com/photos/turned-off-gray-crt-tv-on-table-U8kNV-0dCS0
-- monirulislam_bd (Pixabay): https://pixabay.com/videos/id-343478/
-- RoyBuri (Pixabay): https://pixabay.com/videos/id-27453/
-- Martin Fu (Unsplash): https://unsplash.com/photos/aerial-view-of-city-during-night-time-jmJ62_Zq1bo
-- jonathansautter (Pixabay): https://pixabay.com/photos/coast-sea-sunset-mountains-city-7813119/
+Sound effects: Mixkit (Mixkit Sound Effects Free License).
+
+Photos, logos and footage:
+- "television, broadcasting, satellite, antenna, corrupted, screen, retro, contact, telecommunications, transmission, radio, transmitter, technology, signal, radar, network, forwarding, frequency, buyer, tv, tower, information, media, art, symbol" by Engin_Akyurt, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-29483/
+- "television, broadcasting, satellite, antenna, corrupted, screen, retro, contact, telecommunications, transmission, radio, transmitter, technology, signal, radar, network, forwarding, frequency, buyer, tv, tower, information, media, art, symbol" by Engin_Akyurt, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-29483/
+- "television, broadcasting, satellite, antenna, corrupted, screen, retro, contact, telecommunications, transmission, radio, transmitter, technology, signal, radar, network, forwarding, frequency, buyer, tv, tower, information, media, art, symbol" by Engin_Akyurt, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-29483/
+- "television, broadcasting, satellite, antenna, corrupted, screen, retro, contact, telecommunications, transmission, radio, transmitter, technology, signal, radar, network, forwarding, frequency, buyer, tv, tower, information, media, art, symbol" by Engin_Akyurt, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-29483/
+- "wedding, ring, jewelry, engagement, marriage" by sapphireringsco, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-24571/
+- "smartphone, cellphone, text, message, woman, discuss, technology" by conte_public, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-204527/
+- "woman, social networking, post, website management, communication, network, online, internet, asian, phone" by Amorn_mimi, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-174003/
+- "tv effect, glitch effect, technology, glitch, distortion, tv, chaos, digital, signal, effect, noise, monitor" by RAHADstudio, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-27228/
+- "tv effect, glitch effect, technology, glitch, distortion, tv, chaos, digital, signal, effect, noise, monitor" by RAHADstudio, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-27228/
+- "tv effect, glitch effect, technology, glitch, distortion, tv, chaos, digital, signal, effect, noise, monitor" by RAHADstudio, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-27228/
+- "phone, smartphone, mobile, portable, screen, digital, communication, texting, business, work" by Natures_Embrace, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-202987/
+- "phone, smartphone, mobile, portable, screen, digital, communication, texting, business, work" by Natures_Embrace, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-202987/
+- "on air, broadcast, podcast, desk, microphone, mic, studio, chair, stream, streaming, streamer" by Natsu_444, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-201676/
+- "cam, camera, analog camera, camera equipment, camera man, digital camera, action camera, vintage camera, video recording, videographer, videotape, video production, filmmakers" by ninosouza, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-24497/
+- "jewelry, ring, trying, finger, put on, gold, gem, blue, sapphire, engagement, wedding, present, luxury, expensive, gift, gemstone, precious, shiny, stone, crystal, romance, rich, marriage" by GreenCardShow, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-11289/
+- "jewelry, ring, trying, finger, put on, gold, gem, blue, sapphire, engagement, wedding, present, luxury, expensive, gift, gemstone, precious, shiny, stone, crystal, romance, rich, marriage" by GreenCardShow, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-11289/
+- "Telephone and Telegraph" by Internet Archive, Public Domain (http://creativecommons.org/licenses/publicdomain/) - https://archive.org/details/Telephon1946
+- "network, internet, data, switch, router, cabinet, ethernet, equipment, connection, server, cable, rack, networking, lan, technology" by cipnt, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-14900/
+- "money, income, salary, dollars, counting cash, payment, counting, finance, pay, currency, loan, amount, prices, wallet, investments" by Hassas_Arts, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-50622/
+- "count, money, taxes, to save, currency, savings, polish zlotys, pay, business, sum, polish banknotes, means of payment, dollars, usa, dime, payment, banknotes, golden, shopping, bills, finances, wallet, polish, one hundred zlotys, coins, cash register, gold, finance, fifty zlotys, earnings, pln, one, antique, two, english pounds, bake" by frycyk01, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-9908/
+- "shopping center, escalators, modern, shopping, consumption, department store, shopping mall, stairs, escalator, passenger transport, rise, purchasing, to buy" by Werni, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-12876/
+- "man, phone, smartphone, mobile" by u_etjkkdz15b, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-142641/
+- "analysis, banking, broker, business, the crisis, cryptography, currency, diagram, economy, fall, finance, financial, investment, market, markets, money, price, the recession, red, report, risk, sale, statistics, stock" by Gam-Ol, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-33805/
+- "analysis, banking, broker, business, the crisis, cryptography, currency, diagram, economy, fall, finance, financial, investment, market, markets, money, price, the recession, red, report, risk, sale, statistics, stock" by Gam-Ol, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-33805/
+- "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror" by Matthias_Groeneveld, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-138499/
+- "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror" by Matthias_Groeneveld, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-138496/
+- "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror" by Matthias_Groeneveld, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-138498/
+- "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror" by Matthias_Groeneveld, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-138495/
+- "Television Remote Control (Tuner)" by Internet Archive, Public Domain (http://creativecommons.org/licenses/publicdomain/) - https://archive.org/details/Televisi1961
+- "forklift, machinery, loading, construction, shop, warehouse, storage, moving, delivery, plywood, wood, sale, heavy, work" by GreenCardShow, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-209883/
+- "market, values, stock, exchange, financial, graphics, silver, currency, company, economy, banking, bank, euro, payment, bitcoin" by Natures_Embrace, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-204306/
+- "fire, flame, burn, hot, koster, sparks" by olenchic, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-219971/
+- "flames, heat, warm, warmth, burn, oven, bonfire, blaze, hot, fire, fireplace, fireside, camp fire, flaming" by Life-Of-Vids, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-2336/
+- "stock room, warehouse, storage, logistics" by fokus_media, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-208160/
+- "attorney, law, judge, legal, entrepreneur, sign, warning, contract, agreement, firm, business" by Roque_dg, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-198901/
+- "lipstick, make up, bride, woman, fashion, wedding, close up, texture" by choxyltd, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-189018/
+- "instagram, social network, internet, communication, social, smartphone, digital, community, multimedia, connection, live, streaming, transmission, mobile, hands" by ninosouza, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-26536/
+- "man, phone, smartphone, mobile" by u_etjkkdz15b, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-142641/
+- "instagram, social network, internet, communication, social, smartphone, digital, community, multimedia, connection, live, streaming, transmission, mobile, hands" by ninosouza, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-26536/
+- "man, smartphone, screen, texting, youth, fun, social media" by Amorn_mimi, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-183448/
+- "counter, countdown, clock, timer, minute, hour, display, count" by motionions, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-10350/
+- "blender, food, cooking, kitchen, mixer, nutrition, fresh, vitamins, healthy, delicious, vegetarian, health, organic, summer, sweet, breakfast, red, eat, nature" by Phill_Dillow, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-45103/
+- "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror" by Matthias_Groeneveld, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/videos/id-138499/
+- "QVC Logo.svg" by Unknown authorUnknown author, Public domain - https://commons.wikimedia.org/wiki/File:QVC_Logo.svg
+- "Qvc logo.svg" by Uploaded to English Wikipedia by RingtailedFox@enwiki, Public domain - https://commons.wikimedia.org/wiki/File:Qvc_logo.svg
+- "QVC Group logo.svg" by QVC Group, Public domain - https://commons.wikimedia.org/wiki/File:QVC_Group_logo.svg
+- "QVC Plus Logo.svg" by Unknown authorUnknown author, Public domain - https://commons.wikimedia.org/wiki/File:QVC_Plus_Logo.svg
+- "Qurate Retail logo.svg" by Qurate Retail, Inc., Public domain - https://commons.wikimedia.org/wiki/File:Qurate_Retail_logo.svg
+- "HSN logo.svg" by HSN, Inc.. Original uploader was Blubberboy92 at en.wikipedia, Public domain - https://commons.wikimedia.org/wiki/File:HSN_logo.svg
+- "Tiktok icon.svg" by Editantpv Ionic Team (https://github.com/ionic-team / http://ionic.io/) Archive link: https://web.archive.org/web/20230423134841/https://github.com/ionic-team Archive link: https://web.archive.org/web/20230423134854/https://ionic.io/, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:Tiktok_icon.svg
+- "Tiktok-plain-1.svg" by Can4123123, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:Tiktok-plain-1.svg
+- "Comcast logo 2000.svg" by Comcast, Public domain - https://commons.wikimedia.org/wiki/File:Comcast_logo_2000.svg
+- "Paramount Pictures Corporation logo.svg" by ™/®Skydance Corporation, Public domain - https://commons.wikimedia.org/wiki/File:Paramount_Pictures_Corporation_logo.svg
+- "Viacom (1990) Logo.svg" by Viacom International Inc., Public domain - https://commons.wikimedia.org/wiki/File:Viacom_(1990)_Logo.svg
+- "Daniel Küttner im QVC Studio.jpg" by Kuechenmeister33, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Daniel_K%C3%BCttner_im_QVC_Studio.jpg
+- "QVC Japan headquarters.JPG" by ITA-ATU, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:QVC_Japan_headquarters.JPG
+- "QVC Outlet.jpg" by TastyPoutine, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0) - https://commons.wikimedia.org/wiki/File:QVC_Outlet.jpg
+- "QVC Outlet Sign" by MikeKalasnik, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0/) - https://www.flickr.com/photos/10542402@N06/13772575353
+- "Barry Diller (292168575).jpg" by JD Lasica from Pleasanton, CA, US, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0) - https://commons.wikimedia.org/wiki/File:Barry_Diller_(292168575).jpg
+- "Ralph roberts brian roberts comcast.jpg" by BillCramer, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0) - https://commons.wikimedia.org/wiki/File:Ralph_roberts_brian_roberts_comcast.jpg
+- "CaseyFederalCourthouse.JPG" by WhisperToMe, Public domain - https://commons.wikimedia.org/wiki/File:CaseyFederalCourthouse.JPG
+- "CaseyFederalCourthouseHoustonTX.JPG" by WhisperToMe, Public domain - https://commons.wikimedia.org/wiki/File:CaseyFederalCourthouseHoustonTX.JPG
+- "Paramount Pictures entrance gate, Hollywood, Los Angeles, California LCCN2011630074.tif" by Carol M. Highsmith, Public domain - https://commons.wikimedia.org/wiki/File:Paramount_Pictures_entrance_gate,_Hollywood,_Los_Angeles,_California_LCCN2011630074.tif
+- "Vintage Ad #1,357: Pretty in Pink with Emerson" by jbcurio, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/) - https://www.flickr.com/photos/69131582@N00/5354657266
+- "Netscape Navigator 2 Screenshot.png" by Indolering, CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en) - https://commons.wikimedia.org/wiki/File:Netscape_Navigator_2_Screenshot.png
+- "power bank, battery, technology, brown technology, brown bank, brown power, power bank, power bank, power bank, power bank, power bank" by StockSnap, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/photos/power-bank-battery-technology-925569/
+- "Pace DC757X cable box mod.jpg" by Pace_DC757X_cable_box.jpg: en:User:Grock2 derivative work: Ubcule (talk), Public domain - https://commons.wikimedia.org/wiki/File:Pace_DC757X_cable_box_mod.jpg
+- "satellite dish, tv, watch tv, reception, channel, roof, assembly, antenna, satellite dish, satellite dish, satellite dish, satellite dish, satellite dish" by EME, Pixabay Content License (https://pixabay.com/service/license-summary/) - https://pixabay.com/photos/satellite-dish-tv-watch-tv-870328/
+
+Logos and trademarks belong to their owners and are shown only to identify the companies discussed.
