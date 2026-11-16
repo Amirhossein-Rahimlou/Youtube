@@ -1,6 +1,7 @@
 name: Produce video
 
-# Voice-over (ElevenLabs) + render (Remotion). Output: a GitHub release with the MP4 and captions.
+# Stages 5-9 of docs/10-production-system.md: voice (if missing), fetch pinned assets and sounds,
+# plan gates, render, mix, render gates, review sheets. A failed gate rejects the render.
 on:
   workflow_dispatch:
     inputs:
@@ -19,31 +20,19 @@ jobs:
   produce:
     runs-on: ubuntu-latest
     timeout-minutes: 300
+    env:
+      V: ${{ inputs.video }}
     steps:
       - uses: actions/checkout@v5
 
-      - name: Install ffmpeg
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - name: Tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q pillow numpy
 
       - name: Voice-over
         if: ${{ inputs.regenerate_voice || hashFiles(format('{0}/build/timeline.json', inputs.video)) == '' }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: |
-          python3 pipeline/voice/generate.py "${{ inputs.video }}"
-          git config user.name "Amirhossein Rahimlou"
-          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add -f "${{ inputs.video }}/build/"
-          git commit -m "build: voice-over for $(basename ${{ inputs.video }})"
-          git push
-
-      - name: Pacing (keep long videos over 8:00 for mid-roll ads)
-        run: |
-          python3 pipeline/voice/generate.py "${{ inputs.video }}" --pace-only
-          git config user.name "Amirhossein Rahimlou"
-          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add -f "${{ inputs.video }}/build/"
-          git diff --cached --quiet || { git commit -m "build: pacing for $(basename ${{ inputs.video }})"; git push; }
+        run: python3 pipeline/voice/generate.py "$V"
 
       - uses: actions/setup-node@v5
         with:
@@ -51,61 +40,46 @@ jobs:
           cache: npm
           cache-dependency-path: pipeline/render/package-lock.json
 
-      - name: B-roll (all sources in docs/05-footage-sources.md)
+      - name: Sounds, textures, assets (find before generate; license check)
         env:
-          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-        run: python3 pipeline/footage/fetch.py "${{ inputs.video }}" pipeline/render/public
-
-      - name: Sound effects and music
-        working-directory: pipeline/render
         run: |
-          ./make_sfx.sh public/sfx
-          # Royalty-free music by Kevin MacLeod (incompetech.com), CC BY 4.0. First track that downloads wins.
-          for t in "Investigations" "Spy Glass" "Inspired"; do
-            url="https://incompetech.com/music/royalty-free/mp3-royaltyfree/$(echo "$t" | sed 's/ /%20/g').mp3"
-            if curl -fsSL -o public/music.mp3 "$url" && [ -s public/music.mp3 ]; then echo "music: $t"; echo "$t" > public/music.txt; break; fi
-          done
+          python3 pipeline/audio/library.py fetch pipeline/render/public
+          python3 pipeline/render/make_textures.py pipeline/render/public/tex
+          python3 pipeline/assets/fetch.py "$V" pipeline/render/public
 
-      - name: Render
+      - name: Plan gates
         working-directory: pipeline/render
         run: |
           npm ci --no-audit --no-fund
-          node prepare.mjs "../../${{ inputs.video }}"
-          npx remotion render src/index.ts Video out/raw.mp4 --props=public/props.json --codec=h264 --crf=20 --concurrency=100% --log=info
-          music=public/music.mp3; [ -s "$music" ] || music=-
-          ./mix.sh out/raw.mp4 "$music" out/video.mp4
+          node prepare_film.mjs "../../$V"
+          python3 ../review/gates.py plan "../../$V" public
 
-      - name: Save credits
+      - name: Render and mix
+        working-directory: pipeline/render
         run: |
-          v="${{ inputs.video }}"
-          python3 - "$v" <<'PY'
-          import json, sys, pathlib
-          v = pathlib.Path(sys.argv[1]); pub = pathlib.Path("pipeline/render/public")
-          lines = ["# Credits", ""]
-          m = pub / "music.txt"
-          if m.exists():
-              lines += [f'Music: "{m.read_text().strip()}" Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License. http://creativecommons.org/licenses/by/4.0/', ""]
-          f = pub / "footage.json"
-          if f.exists():
-              cr = json.loads(f.read_text()).get("credits", [])
-              lines += ["Footage and photos:"] + [f"- {c['credit']}" for c in cr]
-          (v / "build").mkdir(exist_ok=True)
-          (v / "build" / "credits.md").write_text("\n".join(lines) + "\n")
-          PY
+          npx remotion render src/index.ts Film out/raw.mp4 --props=public/props.json --codec=h264 --crf=18 --audio-bitrate=320k --concurrency=100% --log=info
+          ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k out/video.mp4
+
+      - name: Render gates and review sheets
+        run: python3 pipeline/review/gates.py render "$V" pipeline/render/public pipeline/render/out/video.mp4
+
+      - name: Save reports
+        if: always()
+        run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add -f "$v/build/credits.md"
-          git diff --cached --quiet || { git commit -m "build: credits for $(basename $v)"; git pull --rebase -q; git push; }
+          git add -f "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/narration.mp3" "$V/build/captions.srt" 2>/dev/null || true
+          git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase; git push -q; }
 
-      - name: Publish release
+      - name: Publish candidate (awaiting visual review)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          name=$(basename "${{ inputs.video }}")
+          name=$(basename "$V")
           tag="render-${name}-${{ github.run_number }}"
           cp pipeline/render/out/video.mp4 "${name}.mp4"
-          gh release create "$tag" "${name}.mp4" "${{ inputs.video }}/build/captions.srt" \
-            --title "Render: ${name} (#${{ github.run_number }})" \
-            --notes "Preview render. Download the MP4 to review." --prerelease
+          gh release create "$tag" "${name}.mp4" "$V/build/captions.srt" "$V/build/credits.md" \
+            --title "Candidate: ${name} (#${{ github.run_number }})" \
+            --notes "Passed plan and render gates. Waiting for the visual review (docs/10 section 6). Not approved for upload." --prerelease

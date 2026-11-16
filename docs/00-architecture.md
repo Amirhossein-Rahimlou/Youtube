@@ -1,19 +1,24 @@
 # 00. Architecture
 
-## Pipeline per video
+The production system (stages, standards, gates, review loop) is specified in
+[10-production-system.md](10-production-system.md). Benchmark of the top channels: [11](11-competitor-benchmark.md).
+
+## Pipeline per video (summary)
 
 | # | Stage | Who | Tool |
 |---|-------|-----|------|
-| 1 | Topic research: trends, news, economic data | automatic | Google Trends, YouTube search, news, FRED |
-| 2 | Pick one topic from a shortlist of 5 | **human** | project chat |
-| 3 | Script with sources and real numbers | automatic | AI assistant |
-| 4 | Approve or edit the script | **human** | project chat / `script.md` |
-| 5 | Voice-over | automatic | ElevenLabs API |
-| 6 | Visuals: data charts, stock footage, captions, final render | automatic | Remotion, Pexels API |
-| 7 | Review the preview; request changes or edit manually | **human** | Google Drive / CapCut |
-| 8 | Publish pack: thumbnail, title, description, tags, chapters, SRT | automatic | AI assistant, image generation |
-| 9 | Upload and schedule | automatic | YouTube Data API v3 |
-| 10 | Weekly analytics and comment summary | automatic | YouTube Analytics API |
+| 1 | Competitor benchmark + topic validation | automatic | Actions **Research** (YouTube Data API) |
+| 2 | Pick the topic | **human** | project chat |
+| 3 | Script with sources | writer session | `script.md`, `sources.md` |
+| 4 | Approve the script | **human** | project chat |
+| 5 | Voice-over | automatic | ElevenLabs |
+| 6 | Find assets first (scout, license filter, review sheets) | automatic + writer | Actions **Scout assets**, **Sound library** |
+| 7 | Edit decision list | writer session | `shots.json` |
+| 8 | Render + gates + review sheets | automatic | Actions **Produce video** (Remotion Film engine) |
+| 9 | Visual review, forced revisions until pass | reviewer session | `review/visual.json` |
+| 10 | Watch the candidate | **human** | GitHub release |
+| 11 | Upload and schedule | automatic | YouTube Data API v3 |
+| 12 | Weekly analytics | automatic | YouTube Analytics API |
 
 ## Where each stage runs
 

@@ -1,0 +1,160 @@
+# 10. Production system v2 (replaces the v1 render and docs/04)
+
+Why v2 exists: video 001 v2 was rated under 1/10 by the owner. Diagnosis from its contact sheet:
+one template on every frame (dimmed stock + left text), stock footage unrelated to the words (owls, swans,
+water while the narration talks about cable debt), default "app card" boxes, TikTok-style burned captions.
+That reads as AI-made. v2 fixes the system, not one video.
+
+Bar: a viewer should not be able to tell this channel from the ones in docs/11 (MagnatesMedia,
+Business Casual, Modern MBA, How Money Works, ColdFusion). Every rule below is measurable, and the
+gates in `pipeline/review/gates.py` enforce it. A video that fails a gate is rejected and revised; it is
+never shown to the owner and never uploaded.
+
+## 1. Pipeline
+
+| # | Stage | Runs where | Output | Gate |
+|---|-------|-----------|--------|------|
+| 1 | Competitor benchmark (monthly) | Actions: **Research** (`mode=competitors`) | `research/competitors/report.md` | - |
+| 2 | Topic validation | Actions: **Research** (`mode=topic`) | `research/topics/<slug>/report.md` | score >= 65/100 |
+| 3 | Script | writer session | `script.md`, `sources.md` | section 3 checklist |
+| 4 | **Owner gate:** topic + script approval | project chat | - | human |
+| 5 | Voice | Actions: **Produce video** | `build/timeline.json` | - |
+| 6 | Asset needs + scout ("find before generate") | writer session + Actions: **Scout assets** | `scout.json`, `build/scout/*.jpg` | licenses filtered |
+| 7 | Asset picks (reviewed on sheets) | writer session | `assets.json` | every pick seen on a sheet |
+| 8 | Edit decision list | writer session | `shots.json` | plan gates G1-G7 |
+| 9 | Render + mix | Actions: **Produce video** | MP4 + `build/review/sheet-*.jpg` | render gates R1-R7 |
+| 10 | Visual review (forced revision loop) | reviewer session | `review/visual.json` | every shot pass, every axis >= 8 |
+| 11 | **Owner gate:** watch the candidate | project chat | - | human |
+| 12 | Upload (private first) | Actions | - | final gates + G4d voice license |
+
+The writer and reviewer sessions follow this document; mechanical work runs in GitHub Actions.
+
+## 2. Topic validation (stage 2)
+
+`research.py topic` searches YouTube (2 years, medium + long videos) and scores the topic:
+
+| Part | Points | How |
+|------|--------|-----|
+| Demand | 0-30 | median views of the top 10 existing videos (1M = 30, 300k = 22, 100k = 15) |
+| Small-channel proof | 0-20 | videos on the topic from channels under 500k subs with views >= subs (5 each) |
+| Gap / freshness | 0-20 | few big videos in the last 60 days = not saturated |
+| RPM fit | 0-10 | business / finance = 10 |
+| Asset availability | 0-20 | after scout: real licensed photo or logo for every named subject |
+
+Pass: 65. The report's table must also answer: which question the top videos leave open (our angle),
+and what their titles/thumbnails look like (ours must differ).
+
+## 3. Script standards
+
+From the benchmark (docs/11): outliers are story-driven ("How X lost everything", "Why X can't survive"),
+40% start with Why/How, median 7 words in the title, median length 16-33 minutes on the leaders.
+
+- Length: 10-16 minutes for new videos (1,500-2,400 words). 8 minutes is the floor for mid-roll ads.
+- Six beats: cold open (outcome first, 0:00-0:45), setup, the decision, the unravel (each step caused by
+  the last), aftermath, lesson. One "decision" beat carries the story.
+- Hook: the result or the biggest number in the first 5 seconds; title promise answered within 30 s.
+- Open loops: at least 2 "hold on to that / remember this" lines paid off later; a re-hook every 2-3 minutes.
+- Sentences under 15 words on average. Every number has a row in `sources.md`.
+- Write for pictures: every sentence names something that can be shown (a person, a place, a document,
+  a number). If a line cannot be shown, rewrite the line, do not fill it with stock.
+- Voice: write `[pause]` before reveals; the voice step adds 0.6 s of silence there (music drop point).
+
+## 4. Find before generate (stages 6-7)
+
+For every visual, look for the real thing first, then make it:
+
+1. **The real subject**: Wikimedia Commons, Openverse, Library of Congress, Internet Archive (PD),
+   NASA, company logos on Commons (nominative use only). `match: exact`.
+2. **Real data and documents set in our design**: charts from sourced numbers, court docket text,
+   newspaper headline text with the outlet named. These are our own graphics of real facts.
+3. **Stock footage** (Pixabay, Pexels) only for context beats, and only clips that show what the
+   sentence says. `match: related` or `generic`. Generic is capped at 15% of runtime.
+4. **Generated** imagery: never for real people or real events. Allowed only for textures and abstract
+   backgrounds.
+
+Scout sheets drop anything with a blocked license before a human/AI sees it. Every pick in
+`assets.json` must be chosen by looking at the numbered sheet, never by keyword alone (that is what
+put owls in video 001 v2). Fonts come from npm (`@fontsource`, OFL). SFX from Mixkit (free license),
+music from incompetech (CC BY 4.0) until a paid library (Epidemic Sound or Artlist) is added.
+
+### Legal rules (gate G4)
+
+- Allowed licenses: public domain, CC0, CC BY, CC BY-SA, Pixabay, Pexels, Unsplash, LOC "no known
+  restrictions", Mixkit, incompetech CC BY, OFL fonts, our own graphics.
+- Blocked: any NC or ND, unknown license, news broadcast clips, film clips, other creators' videos,
+  screenshots of paywalled articles, AI images of real people or events.
+- Logos only to name the company being discussed; never in a way that implies endorsement.
+- Credits for every CC BY/BY-SA asset and all music go into the description (`build/credits.md`).
+- Voice: ElevenLabs free tier is non-commercial. Upload of a monetized video is blocked (G4d) until
+  `voice_license: commercial` is set in `channels/economics/channel.yaml` after upgrading.
+
+## 5. Edit standards (stage 8, gates G1-G7)
+
+Visual system "The Ledger" (`pipeline/render/src/film/tokens.ts`): newsprint paper vs. ink-black stage,
+Fraunces display serif, Inter Tight labels, JetBrains Mono numbers, one signature highlighter yellow,
+red for losses. Hard edges, tape, stamps, price-tag labels. No rounded "app cards", no raw colors,
+no system fonts (lint G7). Film grain and vignette over every frame to unify sources.
+
+Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number`, `kinetic`,
+`headline`, `docket`, `ledger`, `chapter`, `line`, `bars`, `map`, `logo` (single / versus),
+`timeline`, `quote`, `endcard`.
+
+| Gate | Rule | Why |
+|------|------|-----|
+| G1a | median shot <= 4.0 s | benchmark channels change the picture every 2-5 s |
+| G1b | photo/clip <= 6.5 s, data shots <= 9 s | static frames lose viewers |
+| G1d | >= 9 shots in the first 30 s | intro retention decides distribution |
+| G1e | first change within 3 s | |
+| G2a | >= 9 distinct shot types | no template look |
+| G2b | no graphic type 3x in a row | |
+| G2c | no type over 35% of runtime | |
+| G2d | 50-88% hard cuts, rest motivated transitions (whip, zoom, push, flash, dip) | cuts on beats, effects only on scene changes and reveals |
+| G3a-e | every shot says what it `shows`; photo/clip/logo carry `match`; generic <= 15%; >= 65% subject-specific | footage matches the words |
+| G4a-d | licenses, credits, voice | section 4 |
+| G5 | every fact shot has `src` | trust, demonetization risk |
+| G6a | 8-32 SFX per minute | sound design as punctuation, not noise |
+| G6b | >= 4 music cues over 6 minutes | music changes with the story |
+| G6c | >= 3 music drops before reveals | contrast: silence before the hit |
+| G6d | >= 3 chapter breaks | |
+| G7 | design lint | |
+
+No burned-in subtitles (they read as Shorts/TikTok); the SRT is uploaded as closed captions instead.
+On-screen text is reserved for numbers, names, dates and the one key line per beat (`kinetic`).
+
+### Sound (automatic from the edit)
+
+- Voice at full level; music ducked to about -16 dB under speech with fast attack, slow release; music
+  rises in gaps and transitions.
+- Music cue per chapter mood (`tension`, `pulse`, `rise`, `dark`, `warm`, `resolve`), 1.2 s crossfades.
+- `reveal: true` on a shot: riser 1.6 s before, music cut to silence 0.75 s before, impact on the cut.
+- Per shot type: impact on numbers landing, typewriter + stamp hit on dockets, paper on headlines,
+  whoosh/whip on motion transitions, ticks on timelines, pops on map pins.
+- Final loudness -14 LUFS integrated, true peak <= -1 dBTP (R5).
+
+## 6. Review loop (stage 10)
+
+After a render passes R1-R7, the reviewer opens every `build/review/sheet-*.jpg` (one frame per shot,
+labelled with the shot id and what it should show) and writes `review/visual.json`:
+
+```json
+{"render": "render-001-qvc-bankruptcy-12",
+ "scores": {"relevance": 9, "variety": 8, "typography": 9, "motion": 8, "sound": 8, "brand": 9, "legal": 10, "hook": 8},
+ "notes": {"motion": "..."},
+ "shots": [{"id": "s001", "verdict": "pass"}, {"id": "s014", "verdict": "fail", "note": "clip shows a forest, line is about cable"}]}
+```
+
+Axes are scored against the benchmark channels, not against our older videos. Any `fail` shot or any
+axis under 8 is a forced revision: fix `shots.json` / `assets.json`, re-render, re-review. Only a full
+pass goes to the owner. Each round is logged in `review/log.md` (what failed, what changed).
+
+## 7. Files per video
+
+```
+videos/<channel>/<id>/
+  script.md, sources.md          stage 3
+  scout.json                     stage 6 (asset needs)
+  assets.json                    stage 7 (picks)
+  shots.json                     stage 8 (the edit)
+  review/visual.json, log.md     stage 10
+  build/                         generated: timeline, scout sheets, review sheets and gate reports, credits
+```
