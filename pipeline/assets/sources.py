@@ -35,7 +35,7 @@ def get_bytes(url, headers=None, timeout=30, tries=5):
                 return r.read()
         except urllib.error.HTTPError as e:
             if e.code in (429, 500, 502, 503, 504) and k < tries - 1:
-                time.sleep(int(e.headers.get("Retry-After") or 0) or 5 * 2 ** k)
+                time.sleep(min(30, int(e.headers.get("Retry-After") or 0) or 5 * 2 ** k))
                 continue
             raise
         except (TimeoutError, urllib.error.URLError):

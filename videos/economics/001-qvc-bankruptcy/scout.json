@@ -49,18 +49,31 @@
    "id": "liberty-logo",
    "media": "logo",
    "q": [
-    "Liberty Media logo"
+    "Liberty Media logo",
+    "Liberty Media",
+    "Liberty Media Corporation"
    ],
    "note": "Liberty Media logo"
   },
   {
-   "id": "viacom-paramount-logo",
+   "id": "paramount-logo",
    "media": "logo",
    "q": [
     "Paramount Pictures logo",
-    "Viacom logo"
+    "Paramount logo",
+    "Paramount Pictures 1986"
    ],
-   "note": "Paramount / Viacom logos"
+   "note": "Paramount Pictures logo"
+  },
+  {
+   "id": "viacom-logo",
+   "media": "logo",
+   "q": [
+    "Viacom logo",
+    "Viacom 1990 logo",
+    "Viacom wordmark"
+   ],
+   "note": "Viacom logo"
   },
   {
    "id": "qvc-studio",
@@ -146,7 +159,8 @@
    "media": "image",
    "q": [
     "Joseph Segel",
-    "Joseph M. Segel"
+    "Joseph M. Segel",
+    "Franklin Mint founder"
    ],
    "note": "portrait of Joseph Segel (QVC founder)",
    "sources": [
@@ -170,11 +184,14 @@
    "id": "comcast-center",
    "media": "image",
    "q": [
-    "Comcast Center Philadelphia"
+    "Comcast Center Philadelphia",
+    "Comcast Center",
+    "Comcast Technology Center"
    ],
    "note": "Comcast HQ",
    "sources": [
-    "commons"
+    "commons",
+    "openverse"
    ]
   },
   {

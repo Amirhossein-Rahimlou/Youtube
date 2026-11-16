@@ -13,7 +13,11 @@ so anything on a sheet is legal to use. Rule: if a real, exact-match asset exist
 """
 import io
 import json
+import os
+import re
 import sys
+import time
+import urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -24,17 +28,33 @@ from PIL import Image, ImageDraw, ImageFont  # noqa: E402
 
 PER_NEED = 24
 TW, TH = 400, 225
+# Stop starting new needs after this many seconds, so the job always reaches its commit step.
+DEADLINE = float(os.environ.get("SCOUT_DEADLINE", 2400))
 
 
-def fetch_thumb(url):
-    try:
-        im = Image.open(io.BytesIO(sources.get_bytes(url, timeout=25))).convert("RGBA")
-        bg = Image.new("RGBA", im.size, (200, 200, 200, 255))
-        im = Image.alpha_composite(bg, im).convert("RGB")
-        im.thumbnail((TW, TH))
-        return im
-    except Exception:
+def wikimedia_thumb(url):
+    """upload.wikimedia.org/.../commons/e/e2/Name.jpg -> the 400 px thumbnail of the same file."""
+    m = re.match(r"https://upload\.wikimedia\.org/wikipedia/commons/(\w)/(\w\w)/([^/?#]+)$", url or "")
+    if not m:
         return None
+    name = m.group(3)
+    ext = ".png" if name.lower().endswith((".svg", ".tif", ".tiff")) else ""
+    return f"https://upload.wikimedia.org/wikipedia/commons/thumb/{m.group(1)}/{m.group(2)}/{name}/400px-{name}{ext}"
+
+
+def fetch_thumb(c):
+    # Try the source's thumbnail first; for Wikimedia files (also when found via Openverse) fall back to
+    # Wikimedia's own small thumbnail, because proxies often fail on large originals.
+    for url in dict.fromkeys(u for u in (c["thumb"], wikimedia_thumb(c["url"]), c["url"]) if u):
+        try:
+            im = Image.open(io.BytesIO(sources.get_bytes(url, timeout=25, tries=2))).convert("RGBA")
+            bg = Image.new("RGBA", im.size, (200, 200, 200, 255))
+            im = Image.alpha_composite(bg, im).convert("RGB")
+            im.thumbnail((TW, TH))
+            return im
+        except Exception:
+            continue
+    return None
 
 
 def search(need):
@@ -83,7 +103,7 @@ def sheet(need, cands, path):
     except Exception:
         font = big = ImageFont.load_default()
     d.text((10, 12), f"{need['id']}: {need.get('note', '')}"[:150], fill=(255, 210, 0), font=big)
-    thumbs = list(ThreadPoolExecutor(3).map(lambda c: fetch_thumb(c["thumb"]), cands))
+    thumbs = list(ThreadPoolExecutor(3).map(lambda c: fetch_thumb(c), cands))
     for i, (c, t) in enumerate(zip(cands, thumbs)):
         x, y = (i % cols) * TW, 50 + (i // cols) * (TH + 44)
         if t:
@@ -104,14 +124,20 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     cpath = out / "candidates.json"
     allc = json.loads(cpath.read_text()) if cpath.exists() else {}
+    t0, skipped = time.time(), []
     for need in needs:
         if only and need["id"] not in only:
+            continue
+        if time.time() - t0 > DEADLINE:
+            skipped.append(need["id"])
             continue
         cands = search(need)
         allc[need["id"]] = cands
         sheet(need, cands, out / f"{need['id']}.jpg")
-        print(f"{need['id']}: {len(cands)} candidates ({', '.join(sorted({c['source'] for c in cands}))})")
-    cpath.write_text(json.dumps(allc, indent=1))
+        print(f"{need['id']}: {len(cands)} candidates ({', '.join(sorted({c['source'] for c in cands}))})", flush=True)
+        cpath.write_text(json.dumps(allc, indent=1))  # save after every need: a timeout keeps finished work
+    if skipped:
+        print("DEADLINE reached; re-run with these needs: " + " ".join(skipped))
 
 
 if __name__ == "__main__":
