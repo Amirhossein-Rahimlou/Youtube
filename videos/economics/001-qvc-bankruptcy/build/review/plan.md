@@ -1,8 +1,8 @@
-# Review gates: plan - REJECTED
+# Review gates: plan - PASS
 
 | Gate | Check | Value | Target | Result |
 |---|---|---|---|---|
-| G0 | Lessons from published videos applied | no research/channel/learn.json | run the Channel review workflow (mode learn) first | FAIL |
+| G0 | Lessons from published videos applied | report 0 d old, 0 lessons, 0 unanswered | learn.json <= 14 days old; every lesson id answered in lessons.md | pass |
 | G1a | Median shot length | 3.00 s | <= 4.0 s | pass |
 | G1b | No over-long shot | 0 too long | photo/clip <= 6.5 s, data <= 9 s | pass |
 | G1c | No flash-frame shots | 0 under 0.9 s | >= 0.9 s | pass |
@@ -31,5 +31,4 @@
 
 ## Forced revisions (all must be fixed, then re-run)
 
-- [G0] Lessons from published videos applied: no research/channel/learn.json (target run the Channel review workflow (mode learn) first)
 - [G4d] Upgrade ElevenLabs to a paid plan, then set voice_license: commercial in channels/economics/channel.yaml

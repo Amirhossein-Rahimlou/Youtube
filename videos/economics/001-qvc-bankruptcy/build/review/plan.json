@@ -1,13 +1,13 @@
 {
  "stage": "plan",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "G0",
    "name": "Lessons from published videos applied",
-   "ok": false,
-   "value": "no research/channel/learn.json",
-   "target": "run the Channel review workflow (mode learn) first",
+   "ok": true,
+   "value": "report 0 d old, 0 lessons, 0 unanswered",
+   "target": "learn.json <= 14 days old; every lesson id answered in lessons.md",
    "blocker": true
   },
   {
@@ -212,7 +212,6 @@
   }
  ],
  "fixes": [
-  "[G0] Lessons from published videos applied: no research/channel/learn.json (target run the Channel review workflow (mode learn) first)",
   "[G4d] Upgrade ElevenLabs to a paid plan, then set voice_license: commercial in channels/economics/channel.yaml"
  ]
 }
