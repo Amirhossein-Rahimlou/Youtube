@@ -50,7 +50,8 @@ The video passes when the picked variant passes and at least 3 variants pass. Th
 
 Tick each one before the owner sees the sheet:
 - [ ] At 168 px, the subject and every word can be identified within 1 second.
-- [ ] The text does not collide with the logo or the arrow.
+- [ ] The text does not collide with the logo or the arrow, and the arrow does not cover the logo's wordmark.
+- [ ] The background colour is not the brand's own colour (a teal logo never sits on teal).
 - [ ] The three variants differ in one main idea each, for example the number, the rival or the debt.
 - [ ] Each variant's promise is paid off within the first 60 s of the video.
 
