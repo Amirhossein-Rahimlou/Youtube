@@ -1,0 +1,25 @@
+name: Runner check
+
+# Lists the tools on the self-hosted runner, so the pipeline workflows know what to install.
+on:
+  workflow_dispatch:
+
+jobs:
+  check:
+    runs-on: [self-hosted, Windows]
+    steps:
+      - name: Tools
+        shell: pwsh
+        run: |
+          $PSVersionTable.PSVersion
+          foreach ($t in "git","bash","python","python3","py","pip","node","npm","ffmpeg","ffprobe","gh","choco","winget") {
+            $c = Get-Command $t -ErrorAction SilentlyContinue
+            if ($c) { "$t : $($c.Source)" } else { "$t : MISSING" }
+          }
+          try { git --version } catch {}
+          try { python --version } catch {}
+          try { node --version } catch {}
+          try { ffmpeg -version | Select-Object -First 1 } catch {}
+          "CPU: $env:NUMBER_OF_PROCESSORS cores"
+          Get-CimInstance Win32_ComputerSystem | Select-Object -ExpandProperty TotalPhysicalMemory
+          Get-PSDrive C | Select-Object Used,Free
