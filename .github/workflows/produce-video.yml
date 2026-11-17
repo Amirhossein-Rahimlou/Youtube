@@ -18,36 +18,40 @@ permissions:
 
 jobs:
   produce:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 300
     env:
+      PYTHONUTF8: "1"
       V: ${{ inputs.video }}
     steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: powershell
+        run: |
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
+      - uses: FedericoCarboni/setup-ffmpeg@v3
       - uses: actions/checkout@v5
 
       - name: Tools
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core && pip install -q pillow numpy
+        run: python -m pip install -q --user pillow numpy pyyaml
 
       - name: Voice-over
         if: ${{ inputs.regenerate_voice || hashFiles(format('{0}/build/timeline.json', inputs.video)) == '' }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python3 pipeline/voice/generate.py "$V"
-
-      - uses: actions/setup-node@v5
-        with:
-          node-version: 22
-          cache: npm
-          cache-dependency-path: pipeline/render/package-lock.json
+        run: python pipeline/voice/generate.py "$V"
 
       - name: Sounds, textures, assets (find before generate; license check)
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          python3 pipeline/audio/library.py fetch pipeline/render/public
-          python3 pipeline/render/make_textures.py pipeline/render/public/tex
-          python3 pipeline/assets/fetch.py "$V" pipeline/render/public
+          python pipeline/audio/library.py fetch pipeline/render/public
+          python pipeline/render/make_textures.py pipeline/render/public/tex
+          python pipeline/assets/fetch.py "$V" pipeline/render/public
 
       - name: Learn from published videos (stage 0)
         continue-on-error: true
@@ -56,15 +60,15 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
-          pip install -q pyyaml
-          python3 pipeline/learn/learn.py "$(basename $(dirname $V))"
+          python -m pip install -q --user pyyaml
+          python pipeline/learn/learn.py "$(basename $(dirname $V))"
 
       - name: Plan gates
         working-directory: pipeline/render
         run: |
-          npm ci --no-audit --no-fund
+          npm install --no-audit --no-fund
           node prepare_film.mjs "../../$V"
-          python3 ../review/gates.py plan "../../$V" public
+          python ../review/gates.py plan "../../$V" public
 
       - name: Render and mix
         working-directory: pipeline/render
@@ -73,10 +77,10 @@ jobs:
           ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k out/video.mp4
           node thumb_props.mjs "../../$V"
           npx remotion still src/index.ts Thumb out/thumbnail.png --props=public/thumb.json --log=error
-          python3 ../publish/describe.py "../../$V" public/plan.json
+          python ../publish/describe.py "../../$V" public/plan.json
 
       - name: Render gates and review sheets
-        run: python3 pipeline/review/gates.py render "$V" pipeline/render/public pipeline/render/out/video.mp4
+        run: python pipeline/review/gates.py render "$V" pipeline/render/public pipeline/render/out/video.mp4
 
       - name: Save reports
         if: always()
@@ -84,18 +88,30 @@ jobs:
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
           for f in research/channel "$V/build/description.txt" "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/narration.mp3" "$V/build/captions.srt"; do
-            [ -e "$f" ] && git add -f "$f"
+            if [ -e "$f" ]; then git add -f "$f"; fi
           done
           git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase; git push -q; }
 
-      - name: Publish candidate (awaiting visual review)
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Stage candidate files
+        id: cand
         run: |
           name=$(basename "$V")
-          tag="render-${name}-${{ github.run_number }}"
-          cp pipeline/render/out/video.mp4 "${name}.mp4"
-          cp pipeline/render/out/thumbnail.png thumbnail.png
-          gh release create "$tag" "${name}.mp4" thumbnail.png "$V/build/captions.srt" "$V/build/description.txt" \
-            --title "Candidate: ${name} (#${{ github.run_number }})" \
-            --notes "Passed plan and render gates. Waiting for the visual review (docs/10 section 6). Not approved for upload." --prerelease
+          mkdir -p release
+          cp pipeline/render/out/video.mp4 "release/${name}.mp4"
+          cp pipeline/render/out/thumbnail.png release/thumbnail.png
+          cp "$V/build/captions.srt" "$V/build/description.txt" release/
+          echo "tag=render-${name}-${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          echo "name=${name}" >> "$GITHUB_OUTPUT"
+
+      - name: Publish candidate (awaiting visual review)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.cand.outputs.tag }}
+          name: "Candidate: ${{ steps.cand.outputs.name }} (#${{ github.run_number }})"
+          body: "Passed plan and render gates. Waiting for the visual review (docs/10 section 6). Not approved for upload."
+          prerelease: true
+          files: release/*
+
+      - name: Free disk space on the runner
+        if: always()
+        run: rm -rf release pipeline/render/out/*.mp4 pipeline/render/public/assets

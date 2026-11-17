@@ -18,17 +18,27 @@ permissions:
 
 jobs:
   scout:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 60
+    env:
+      PYTHONUTF8: "1"
     steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: powershell
+        run: |
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
       - uses: actions/checkout@v5
-      - run: pip install -q pillow
+      - run: python -m pip install -q --user pillow
       - name: Scout
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           SCOUT_DEADLINE: "2700"
-        run: python3 pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }}
+        run: python pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }}
       - name: Commit sheets
         if: always()
         run: |

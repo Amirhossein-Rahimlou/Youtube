@@ -19,20 +19,29 @@ permissions:
 
 jobs:
   review:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 20
     env:
+      PYTHONUTF8: "1"
       YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
       YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
       YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
       CH: ${{ inputs.channel || 'economics' }}
     steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: powershell
+        run: |
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
       - uses: actions/checkout@v5
-      - run: pip install -q pyyaml
+      - run: python -m pip install -q --user pyyaml
       - name: Audit (docs/12 standards)
-        run: python3 pipeline/learn/audit.py "$CH"
+        run: python pipeline/learn/audit.py "$CH"
       - name: Learn from the last videos
-        run: python3 pipeline/learn/learn.py "$CH" --last "${{ inputs.last || '5' }}"
+        run: python pipeline/learn/learn.py "$CH" --last "${{ inputs.last || '5' }}"
       - name: Commit reports
         if: always()
         run: |

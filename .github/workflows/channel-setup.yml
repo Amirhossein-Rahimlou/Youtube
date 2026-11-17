@@ -13,13 +13,23 @@ on:
 
 jobs:
   apply:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
+    env:
+      PYTHONUTF8: "1"
     steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: powershell
+        run: |
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
       - uses: actions/checkout@v5
-      - run: pip install pyyaml
+      - run: python -m pip install -q --user pyyaml
       - name: Apply channel SEO settings
         run: >-
-          python3 pipeline/channel/apply_channel_seo.py
+          python pipeline/channel/apply_channel_seo.py
           channels/${{ inputs.channel }}/seo.yaml
           ${{ inputs.dry_run && '--dry-run' || '' }}
         env:

@@ -7,8 +7,9 @@
 // Writes public/props.json and public/plan.json (resolved timings, used by pipeline/review/gates.py).
 import fs from "node:fs";
 import path from "node:path";
+import { fileURLToPath } from "node:url";
 
-const here = path.dirname(new URL(import.meta.url).pathname);
+const here = path.dirname(fileURLToPath(import.meta.url));
 const pub = path.join(here, "public");
 const videoDir = path.resolve(process.argv[2]);
 const fake = process.argv.includes("--fake");

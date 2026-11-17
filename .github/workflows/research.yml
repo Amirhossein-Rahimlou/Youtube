@@ -22,11 +22,22 @@ permissions:
 
 jobs:
   research:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 60
+    env:
+      PYTHONUTF8: "1"
     steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: powershell
+        run: |
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
+      - uses: FedericoCarboni/setup-ffmpeg@v3
       - uses: actions/checkout@v5
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg && pip install -q yt-dlp
+      - run: python -m pip install -q --user yt-dlp
       - name: Research
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -36,8 +47,8 @@ jobs:
           SLUG: ${{ inputs.slug }}
           QUERIES: ${{ inputs.queries }}
         run: |
-          if [ "$MODE" = "competitors" ]; then python3 pipeline/research/research.py competitors
-          else IFS='|' read -ra Q <<< "$QUERIES"; python3 pipeline/research/research.py topic "$SLUG" "${Q[@]}"; fi
+          if [ "$MODE" = "competitors" ]; then python pipeline/research/research.py competitors
+          else IFS='|' read -ra Q <<< "$QUERIES"; python pipeline/research/research.py topic "$SLUG" "${Q[@]}"; fi
       - name: Commit
         run: |
           git config user.name "Amirhossein Rahimlou"

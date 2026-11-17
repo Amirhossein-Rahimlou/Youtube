@@ -9,16 +9,26 @@ permissions:
 
 jobs:
   scout:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 20
+    env:
+      PYTHONUTF8: "1"
     steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: powershell
+        run: |
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
+          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
+      - uses: FedericoCarboni/setup-ffmpeg@v3
       - uses: actions/checkout@v5
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-      - run: python3 pipeline/audio/library.py scout
+      - run: python pipeline/audio/library.py scout
       - name: Check every pick downloads
         run: |
-          python3 pipeline/audio/library.py fetch /tmp/lib
-          for f in /tmp/lib/sfx/*.mp3 /tmp/lib/music/*.mp3; do printf "%s " "$(basename $f)"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
+          python pipeline/audio/library.py fetch "$RUNNER_TEMP/lib"
+          for f in "$RUNNER_TEMP/lib"/sfx/*.mp3 "$RUNNER_TEMP/lib"/music/*.mp3; do printf "%s " "$(basename $f)"; ffprobe -v error -show_entries format=duration -of csv=p=0 "$f"; done
       - name: Commit lock
         run: |
           git config user.name "Amirhossein Rahimlou"
