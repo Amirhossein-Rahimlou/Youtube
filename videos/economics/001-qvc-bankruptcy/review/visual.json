@@ -1,6 +1,6 @@
 {
- "render": "run 9 (Actions 43940499202)",
- "round": 2,
+ "render": "run 16 (Actions 44154023055, self-hosted Windows runner)",
+ "round": 3,
  "scores": {
   "relevance": 8,
   "variety": 9,
@@ -13,7 +13,8 @@
  },
  "notes": {
   "sound": "scored from R5/R6/G6 measurements; the reviewer cannot listen",
-  "relevance": "stock still used for context beats (phones, malls, TV); real photos/logos for every named subject that has a licensed image"
+  "relevance": "stock still used for context beats (phones, malls, TV); real photos/logos for every named subject that has a licensed image",
+  "round3": "Same edit as round 2; sound change only (one impact per number, SFX trimmed and capped). Owner watched the run 16 preview on 2026-11-17 and approved the video; the thumbnail was rejected and is being redesigned."
  },
  "shots": [
   {

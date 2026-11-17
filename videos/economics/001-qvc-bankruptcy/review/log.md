@@ -22,3 +22,10 @@ Fixes checked on local stills before the re-render.
 
 All 8 round-1 fails re-checked on the new sheets: fixed. Gates R1-R7 pass. Every shot pass, every axis >= 8.
 Candidate goes to the owner. Upload stays blocked for monetization until the voice licence (G4d).
+
+## Round 3 (render run 16, self-hosted Windows runner): video approved by the owner
+
+Owner feedback on round 2: the repeated "tick" under every number was long and annoying.
+System fix: number shots play one impact when the number lands; every SFX is trimmed, peak-normalised and capped (library.py); gate G6e blocks long or stacked SFX.
+Gates R1-R7 pass on run 16. Owner watched the preview and approved the video (2026-11-17).
+Thumbnail rejected by the owner: redesign against a written thumbnail standard before it is set.
