@@ -1,0 +1,39 @@
+name: Clean up failed uploads
+
+# Removes the empty video entries that interrupted uploads leave in Studio (same title, never processed,
+# not the video in published.json). delete=false only lists them.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder, e.g. videos/economics/001-qvc-bankruptcy"
+        required: true
+      delete:
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 10
+    env:
+      PYTHONUTF8: "1"
+    steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: cmd
+        run: |
+          echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
+          echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - uses: actions/checkout@v5
+      - name: Clean up
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: python pipeline/publish/cleanup_failed.py "${{ inputs.video }}" ${{ inputs.delete && '--delete' || '' }}
