@@ -106,7 +106,7 @@ jobs:
           for f in research/channel "$V/build/description.txt" "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/narration.mp3" "$V/build/captions.srt"; do
             if [ -e "$f" ]; then git add -f "$f"; fi
           done
-          git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase; git push -q; }
+          git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase --autostash; git push -q; }
 
       - name: Stage candidate files
         id: cand

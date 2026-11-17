@@ -65,4 +65,4 @@ jobs:
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
           git add research
-          git diff --cached --quiet || { git commit -q -m "research: ${{ inputs.mode }} ${{ inputs.slug }}"; git pull -q --rebase; git push -q; }
+          git diff --cached --quiet || { git commit -q -m "research: ${{ inputs.mode }} ${{ inputs.slug }}"; git pull -q --rebase --autostash; git push -q; }

@@ -68,7 +68,7 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
-          git pull -q --rebase || true
+          git pull -q --rebase --autostash || true
           python pipeline/publish/set_thumb.py "$V" pipeline/render/out/thumbs ${{ inputs.variant && format('--id {0}', inputs.variant) || '' }}
       - name: Save the gate report
         if: always()
@@ -78,7 +78,7 @@ jobs:
           for f in "$V/build/review/thumbs.json" "$V/build/review/thumbs.md" "$V/build/review/thumbs-sheet.jpg" "$V/published.json"; do
             if [ -e "$f" ]; then git add -f "$f"; fi
           done
-          git diff --cached --quiet || { git commit -q -m "thumbnails: $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase; git push -q; }
+          git diff --cached --quiet || { git commit -q -m "thumbnails: $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase --autostash; git push -q; }
       - name: Stage files
         id: st
         run: |

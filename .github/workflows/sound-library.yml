@@ -45,4 +45,4 @@ jobs:
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
           git add pipeline/audio/library.lock.json
-          git diff --cached --quiet || { git commit -q -m "build: sound library lock"; git pull -q --rebase; git push -q; }
+          git diff --cached --quiet || { git commit -q -m "build: sound library lock"; git pull -q --rebase --autostash; git push -q; }
