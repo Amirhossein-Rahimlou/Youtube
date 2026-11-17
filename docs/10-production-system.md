@@ -29,6 +29,7 @@ This is the standard for every channel in this repo, not only Priced In. A new c
 | 9 | Render + mix | Actions: **Produce video** | MP4 + `build/review/sheet-*.jpg` | render gates R1-R7 |
 | 10 | Visual review (forced revision loop) | reviewer session | `review/visual.json` | every shot pass, every axis >= 8 |
 | 11 | **Owner gate:** watch the candidate | project chat | - | human |
+| 11b | Thumbnails: 3 variants per docs/13 | Produce video (or **Thumbnail** workflow) | `build/review/thumbs.md`, `thumbs-sheet.jpg` | thumbnail gate T1-T11 + sheet review |
 | 12 | Upload (private first) + thumbnail + captions | Actions: **Publish video** | `published.json` | final gates + G4d voice license |
 | 13 | Post-publish review (48 h, 7 d, 28 d) | Actions: **Channel review** | lessons for the next video | docs/12 targets |
 
@@ -161,7 +162,7 @@ pass goes to the owner. Each round is logged in `review/log.md` (what failed, wh
 videos/<channel>/<id>/
   script.md, sources.md          stage 3
   lessons.md                     stage 0 (answers to research/channel/learn.md lessons)
-  publish.json                   title, tags, thumbnail spec
+  publish.json                   title, tags, thumbnails[] (3 variants, docs/13), thumbnail_pick
   scout.json                     stage 6 (asset needs)
   assets.json                    stage 7 (picks)
   shots.json                     stage 8 (the edit)

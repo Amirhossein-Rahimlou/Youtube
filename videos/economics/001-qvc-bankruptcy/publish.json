@@ -1,10 +1,93 @@
 {
  "title": "Why QVC Went Bankrupt (It Wasn't the Shoppers)",
- "title_tests": ["QVC Made $14 Billion. Then It Went Bankrupt.", "How TikTok Copied QVC and QVC Went Broke"],
+ "title_tests": [
+  "QVC Made $14 Billion. Then It Went Bankrupt.",
+  "How TikTok Copied QVC and QVC Went Broke"
+ ],
  "intro": "In 2020, QVC Group sold $14.2 billion of goods, its best year ever. Six years later it filed for bankruptcy with $6.6 billion of debt. Meanwhile, TikTok Shop sold $15.1 billion in the US in 2025 using the live-selling playbook QVC invented in 1986.\n\nSo what went wrong? Cord cutting, a debt load built for the cable era, and a balance sheet that ended up worth less than nothing.",
  "cold_open": "$14 billion to bankrupt",
- "tags": ["QVC", "QVC bankruptcy", "HSN", "home shopping", "TikTok Shop", "cord cutting", "Chapter 11", "retail bankruptcy", "business explained", "economics explained", "live shopping", "Qurate"],
+ "tags": [
+  "QVC",
+  "QVC bankruptcy",
+  "HSN",
+  "home shopping",
+  "TikTok Shop",
+  "cord cutting",
+  "Chapter 11",
+  "retail bankruptcy",
+  "business explained",
+  "economics explained",
+  "live shopping",
+  "Qurate"
+ ],
  "category_id": "27",
- "thumbnail": {"img": "@qvc-outlet", "pos": "50% 35%", "top": "$14B", "accent": "to", "big": "BANKRUPT", "stamp": "CHAPTER 11"},
- "disclaimer": "This video is for education and entertainment. It is not financial advice."
+ "disclaimer": "This video is for education and entertainment. It is not financial advice.",
+ "thumbnails": [
+  {
+   "id": "empire-gone",
+   "layout": "hero",
+   "bg": "teal",
+   "hero": {
+    "img": "@qvc-logo",
+    "crack": true,
+    "glow": "bad"
+   },
+   "arrow": "down",
+   "lines": [
+    {
+     "t": "$14B",
+     "c": "marker"
+    },
+    {
+     "t": "EMPIRE",
+     "c": "text"
+    },
+    {
+     "t": "GONE",
+     "c": "red"
+    }
+   ]
+  },
+  {
+   "id": "copycat",
+   "layout": "versus",
+   "bg": "purple",
+   "hero": {
+    "img": "@qvc-logo",
+    "crack": true,
+    "dim": true
+   },
+   "rival": {
+    "img": "@tiktok-icon",
+    "glow": "good"
+   },
+   "lines": [
+    {
+     "t": "COPYCAT WON",
+     "c": "marker"
+    }
+   ]
+  },
+  {
+   "id": "debt",
+   "layout": "hero",
+   "bg": "navy",
+   "hero": {
+    "img": "@qvc-logo",
+    "glow": "bad"
+   },
+   "arrow": "down",
+   "lines": [
+    {
+     "t": "$6.6B",
+     "c": "marker"
+    },
+    {
+     "t": "DEBT",
+     "c": "red"
+    }
+   ]
+  }
+ ],
+ "thumbnail_pick": "empire-gone"
 }

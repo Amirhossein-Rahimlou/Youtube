@@ -7,6 +7,8 @@ import "@fontsource/fraunces/900-italic.css";
 import "@fontsource/inter-tight/500.css";
 import "@fontsource/inter-tight/700.css";
 import "@fontsource/inter-tight/800.css";
+import "@fontsource/inter-tight/900.css";
+import "@fontsource/inter-tight/900-italic.css";
 import "@fontsource/jetbrains-mono/500.css";
 import "@fontsource/jetbrains-mono/800.css";
 import { Easing } from "remotion";
@@ -29,10 +31,27 @@ export const COLOR = {
   flash: "#fff8e6",       // flash transition
 };
 
+// Thumbnail palette (docs/13): saturated backgrounds that are not YouTube's own red/white/black,
+// so the card separates from the feed. Text stays marker yellow / paper white with a thick ink stroke.
+export const THUMB = {
+  teal: ["#0f6e6a", "#06302f"],    // [center, edge] radial background
+  navy: ["#1d3d7a", "#08142c"],
+  orange: ["#d8641c", "#3a1406"],
+  purple: ["#5b2a86", "#160a26"],
+  stroke: "#0d0d0b",
+  glowGood: "rgba(80,255,190,0.55)",
+  glowBad: "rgba(255,120,60,0.55)",
+  crack: "#0d0d0b",
+  crackEdge: "rgba(255,255,255,0.55)",
+  arrow: "#ff5a36",
+  up: "#3ddc84",
+};
+
 export const FONT = {
   display: "Fraunces, serif",          // headlines, big statements
   label: "'Inter Tight', sans-serif",  // labels, kickers, tags
   mono: "'JetBrains Mono', monospace", // numbers, tickers, documents
+  thumb: "'Inter Tight', sans-serif",  // thumbnails: weight 900, caps
 };
 
 export const EASE = {

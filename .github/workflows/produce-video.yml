@@ -92,8 +92,7 @@ jobs:
             echo "render attempt $n failed; retrying"
           done
           ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k out/video.mp4
-          node thumb_props.mjs "../../$V"
-          npx remotion still src/index.ts Thumb out/thumbnail.png --props=public/thumb.json --log=error
+          bash thumbs.sh "$V"
           python ../publish/describe.py "../../$V" public/plan.json
 
       - name: Render gates and review sheets
@@ -123,7 +122,8 @@ jobs:
           ls -dt /c/yt-out/render-* | tail -n +4 | xargs -r rm -rf
           ffmpeg -loglevel error -y -i "$keep/${name}.mp4" -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 30 \
             -c:a aac -b:a 128k "release/${name}-preview-720p.mp4"
-          cp "$keep/thumbnail.png" "$keep/captions.srt" "$keep/description.txt" release/
+          cp pipeline/render/out/thumbs/*.png "$keep/"
+          cp "$keep/thumbnail.png" "$keep/captions.srt" "$keep/description.txt" pipeline/render/out/thumbs/*.png "$V/build/review/thumbs-sheet.jpg" release/
           ls -la release
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
           echo "name=${name}" >> "$GITHUB_OUTPUT"

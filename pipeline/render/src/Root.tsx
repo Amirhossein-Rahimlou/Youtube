@@ -18,6 +18,6 @@ export const Root: React.FC = () => (
     calculateMetadata={({ props }) => ({ durationInFrames: Math.max(1, Math.ceil(props.duration * FPS)) })}
   />
   <Composition id="Thumb" component={Thumb} fps={FPS} width={1280} height={720} durationInFrames={1}
-    defaultProps={{ img: "test.jpg", top: "$14B", big: "BANKRUPT", accent: "to" } as ThumbProps} />
+    defaultProps={{ hero: { img: "test.jpg", kind: "photo" }, lines: [{ t: "$14B", c: "marker" }, { t: "GONE", c: "text" }] } as ThumbProps} />
   </>
 );
