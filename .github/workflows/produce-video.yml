@@ -106,13 +106,21 @@ jobs:
 
       - name: Stage candidate files
         id: cand
+        # The full-quality video stays on the runner (C:\yt-out\<tag>) because the home upload link is slow;
+        # the release gets a small 720p preview for the visual review. publish-video.yml uploads the local file.
         run: |
           name=$(basename "$V")
-          mkdir -p release
-          cp pipeline/render/out/video.mp4 "release/${name}.mp4"
-          cp pipeline/render/out/thumbnail.png release/thumbnail.png
-          cp "$V/build/captions.srt" "$V/build/description.txt" release/
-          echo "tag=render-${name}-${{ github.run_number }}" >> "$GITHUB_OUTPUT"
+          tag="render-${name}-${{ github.run_number }}"
+          keep="/c/yt-out/$tag"
+          mkdir -p release "$keep"
+          cp pipeline/render/out/video.mp4 "$keep/${name}.mp4"
+          cp pipeline/render/out/thumbnail.png "$V/build/captions.srt" "$V/build/description.txt" "$keep/"
+          ls -dt /c/yt-out/render-* | tail -n +4 | xargs -r rm -rf
+          ffmpeg -loglevel error -y -i "$keep/${name}.mp4" -vf scale=1280:720 -c:v libx264 -preset veryfast -crf 30 \
+            -c:a aac -b:a 128k "release/${name}-preview-720p.mp4"
+          cp "$keep/thumbnail.png" "$keep/captions.srt" "$keep/description.txt" release/
+          ls -la release
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
           echo "name=${name}" >> "$GITHUB_OUTPUT"
 
       - name: Publish candidate (awaiting visual review)
