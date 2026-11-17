@@ -85,7 +85,12 @@ jobs:
       - name: Render and mix
         working-directory: pipeline/render
         run: |
-          npx remotion render src/index.ts Film out/raw.mp4 --props=public/props.json --codec=h264 --crf=18 --audio-bitrate=320k --concurrency=100% --log=info
+          # Chrome aborts localhost loads with net::ERR_NETWORK_CHANGED when the home VPN reconnects; try again.
+          for n in 1 2 3; do
+            npx remotion render src/index.ts Film out/raw.mp4 --props=public/props.json --codec=h264 --crf=18 --audio-bitrate=320k --concurrency=100% --log=warn && break
+            [ $n = 3 ] && exit 1
+            echo "render attempt $n failed; retrying"
+          done
           ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k out/video.mp4
           node thumb_props.mjs "../../$V"
           npx remotion still src/index.ts Thumb out/thumbnail.png --props=public/thumb.json --log=error
