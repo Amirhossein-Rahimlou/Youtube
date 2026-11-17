@@ -32,10 +32,10 @@ jobs:
       CH: ${{ inputs.channel || 'economics' }}
     steps:
       - name: Use Git Bash and real Python (self-hosted Windows runner)
-        shell: powershell
+        shell: cmd
         run: |
-          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\usr\bin"
-          Add-Content $env:GITHUB_PATH "C:\Program Files\Git\bin"
+          echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
+          echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
       - uses: actions/checkout@v5
       - run: python -m pip install -q --user pyyaml
       - name: Audit (docs/12 standards)
