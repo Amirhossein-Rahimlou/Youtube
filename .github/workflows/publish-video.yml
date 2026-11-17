@@ -24,7 +24,7 @@ jobs:
     defaults:
       run:
         shell: bash
-    timeout-minutes: 60
+    timeout-minutes: 360
     env:
       PYTHONUTF8: "1"
       V: ${{ inputs.video }}
@@ -52,7 +52,7 @@ jobs:
         id: local
         run: |
           if [ -f "/c/yt-out/${{ inputs.tag }}/description.txt" ]; then
-            mkdir -p dl && cp /c/yt-out/${{ inputs.tag }}/* dl/ && echo "found=1" >> "$GITHUB_OUTPUT"
+            mkdir -p dl && find "/c/yt-out/${{ inputs.tag }}" -maxdepth 1 -type f ! -name "upload*" -exec cp {} dl/ \; && echo "found=1" >> "$GITHUB_OUTPUT"
           fi
       - name: Download candidate
         if: steps.local.outputs.found != '1'
@@ -72,7 +72,16 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
           YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
         run: |
-          mp4=$(ls dl/*.mp4 | head -1)
+          src=$(ls dl/*.mp4 | head -1)
+          # Upload copy: x264 CRF 20 capped at 8 Mbit/s (YouTube's 1080p30 recommendation). The render is about
+          # 13 Mbit/s; YouTube re-encodes anyway, and the home upload link is slow. Kept on the runner so a
+          # timed-out upload resumes with the same file.
+          mp4="/c/yt-out/${{ inputs.tag }}/upload.mp4"
+          if [ ! -f "$mp4" ]; then
+            ffmpeg -loglevel error -y -i "$src" -c:v libx264 -preset medium -crf 20 -maxrate 8M -bufsize 16M -pix_fmt yuv420p \
+              -c:a copy -movflags +faststart "$mp4.tmp.mp4" && mv "$mp4.tmp.mp4" "$mp4"
+          fi
+          ls -la "$mp4"
           python pipeline/publish/upload.py "$V" "$mp4" --thumb dl/thumbnail.png --srt dl/captions.srt \
             --privacy "${{ inputs.privacy }}" --render "${{ inputs.tag }}"
       - name: Record

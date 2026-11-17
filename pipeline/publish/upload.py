@@ -6,10 +6,13 @@ Refuses to run unless the final gate passed (review/visual.json all pass, every 
 Public needs voice_license: commercial in the channel config (gate G4d). Writes <videoDir>/published.json.
 """
 import argparse
+import http.client
 import json
 import os
 import subprocess
 import sys
+import time
+import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -19,6 +22,68 @@ sys.path.insert(0, str(Path(__file__).parent))
 import yt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
+
+
+CHUNK = 32 * 256 * 1024  # 8 MB; YouTube wants multiples of 256 KB
+
+
+def put_chunk(url, data, rng):
+    """PUT one chunk with http.client (urllib treats YouTube's 308 'Resume Incomplete' as a redirect)."""
+    u = urllib.parse.urlparse(url)
+    c = http.client.HTTPSConnection(u.netloc, timeout=300)
+    c.request("PUT", u.path + "?" + u.query, body=data,
+              headers={"Authorization": f"Bearer {yt.token()}", "Content-Range": rng, "Content-Length": str(len(data))})
+    r = c.getresponse()
+    body = r.read()
+    return r.status, dict(r.getheaders()), body
+
+
+def resumable_upload(mp4, meta):
+    """Chunked resumable upload. The session URL is saved next to the file, so a run that times out on a slow
+    home connection continues from the last byte YouTube confirmed instead of starting again."""
+    size = os.path.getsize(mp4)
+    sess_file = Path(mp4 + ".session.json")
+    url, start = None, 0
+    if sess_file.exists():
+        sess = json.loads(sess_file.read_text())
+        if sess.get("size") == size and time.time() - sess.get("created", 0) < 5 * 86400:
+            st, h, body = put_chunk(sess["url"], b"", f"bytes */{size}")
+            if st in (200, 201):
+                sess_file.unlink()
+                return json.loads(body)
+            if st == 308:
+                url = sess["url"]
+                start = int(h.get("Range", h.get("range", "bytes=0--1")).split("-")[-1]) + 1
+                print(f"resuming upload at {start / 1e6:.0f} of {size / 1e6:.0f} MB")
+    if not url:
+        _, h = yt.call("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+                       body=meta, headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
+        url = h["Location"]
+        sess_file.write_text(json.dumps({"url": url, "size": size, "created": time.time()}))
+    t0, sent0 = time.time(), start
+    with open(mp4, "rb") as f:
+        while True:
+            f.seek(start)
+            data = f.read(CHUNK)
+            end = start + len(data) - 1
+            for k in range(6):
+                try:
+                    st, h, body = put_chunk(url, data, f"bytes {start}-{end}/{size}")
+                    break
+                except (OSError, http.client.HTTPException) as e:
+                    print(f"  chunk at {start / 1e6:.0f} MB failed ({e}); retry {k + 1}")
+                    time.sleep(5 * (k + 1))
+            else:
+                sys.exit("upload interrupted; run the workflow again to resume")
+            if st in (200, 201):
+                sess_file.unlink(missing_ok=True)
+                return json.loads(body)
+            if st != 308:
+                sys.exit(f"upload failed: {st} {body[:300]}")
+            start = int(h.get("Range", h.get("range")).split("-")[-1]) + 1
+            mbps = (start - sent0) * 8 / 1e6 / max(1, time.time() - t0)
+            left = (size - start) * 8 / 1e6 / max(mbps, 0.01) / 60
+            print(f"  {start / 1e6:.0f}/{size / 1e6:.0f} MB, {mbps:.1f} Mbit/s, about {left:.0f} min left", flush=True)
 
 
 def main():
@@ -39,11 +104,7 @@ def main():
     meta = {"snippet": {"title": pub["title"][:100], "description": desc[:5000], "tags": pub.get("tags", []),
                         "categoryId": pub.get("category_id", "27"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
             "status": {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "embeddable": True}}
-    size = os.path.getsize(a.mp4)
-    _, h = yt.call("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
-                   body=meta, headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
-    with open(a.mp4, "rb") as f:
-        res, _ = yt.call("PUT", h["Location"], raw=f, headers={"Content-Type": "video/mp4", "Content-Length": str(size)})
+    res = resumable_upload(a.mp4, meta)
     vid = res["id"]
     print(f"Uploaded https://youtu.be/{vid} ({a.privacy})")
     notes = []

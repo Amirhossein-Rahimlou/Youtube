@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -12,13 +13,15 @@ _token = {}
 
 
 def token():
-    if "t" not in _token:
+    # Access tokens live 1 hour; refresh 5 minutes early so long uploads keep working.
+    if "t" not in _token or time.time() > _token.get("exp", 0):
         body = urllib.parse.urlencode({
             "client_id": os.environ["YOUTUBE_CLIENT_ID"], "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
             "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
         with urllib.request.urlopen("https://oauth2.googleapis.com/token", body, timeout=30) as r:
             tok = json.load(r)
         _token["t"], _token["scopes"] = tok["access_token"], set(tok.get("scope", "").split())
+        _token["exp"] = time.time() + int(tok.get("expires_in", 3600)) - 300
     return _token["t"]
 
 
