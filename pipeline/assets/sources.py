@@ -6,6 +6,7 @@ Each adapter returns candidates:
 The license policy lives in licenses.py; this module only reports what the source says.
 Order of preference ("find before generate") is set by the caller, not here.
 """
+import http.client
 import json
 import os
 import re
@@ -38,7 +39,7 @@ def get_bytes(url, headers=None, timeout=30, tries=5):
                 time.sleep(min(30, int(e.headers.get("Retry-After") or 0) or 5 * 2 ** k))
                 continue
             raise
-        except (TimeoutError, urllib.error.URLError):
+        except (TimeoutError, ConnectionError, http.client.HTTPException, urllib.error.URLError):
             if k < tries - 1:
                 time.sleep(3 * (k + 1))
                 continue

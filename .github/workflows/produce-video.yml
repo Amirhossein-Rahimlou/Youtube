@@ -58,6 +58,7 @@ jobs:
       - name: Sounds, textures, assets (find before generate; license check)
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          ASSET_CACHE: C:\yt-cache
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
           python pipeline/audio/library.py fetch pipeline/render/public

@@ -9,8 +9,11 @@ from the source API, not from memory. Images: max 2400 px wide JPG + a blurred b
 Logos: PNG with transparency kept. Video: 1920x1080, 30 fps, no audio, house grade baked in.
 Writes <publicDir>/assets.lock.json and <videoDir>/build/credits.md. Exits 1 on any license problem.
 """
+import hashlib
 import io
 import json
+import os
+import shutil
 import subprocess
 import sys
 import urllib.request
@@ -18,7 +21,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 import licenses  # noqa: E402
-from sources import UA, get_bytes  # noqa: E402
+from sources import UA, get_bytes, get_json, q  # noqa: E402
 from PIL import Image, ImageFilter  # noqa: E402
 
 GRADE = "eq=contrast=1.08:saturation=0.82:gamma=0.97,colorbalance=rs=0.03:bs=-0.03:rh=0.02:bh=-0.04"
@@ -60,6 +63,26 @@ def fetch_clip(url, start, secs, f, src_dur=0):
     print(f"  {f.name}: re-downloaded and cut locally ({got:.1f} s)")
 
 
+def fresh_url(c):
+    """Pixabay image URLs (pixabay.com/get/...) expire about a day after the search, so ask the API again by id."""
+    key = os.environ.get("PIXABAY_API_KEY")
+    if c["source"] == "pixabay" and c["key"].startswith("pixabay:img") and key:
+        hits = get_json("https://pixabay.com/api/?" + q({"key": key, "id": c["key"].split(":img")[1]})).get("hits", [])
+        if hits:
+            return hits[0]["largeImageURL"]
+    return c["url"]
+
+
+def cache_dir(pin, c):
+    """Prepared files are kept in ASSET_CACHE (a folder that survives between runs on a self-hosted runner),
+    keyed by the pick and cut, so a re-run does not download everything again."""
+    root = os.environ.get("ASSET_CACHE")
+    if not root:
+        return None
+    sig = json.dumps([pin.get("pick"), pin.get("start", 0), pin.get("seconds", 10), c["media"]])
+    return Path(root) / hashlib.sha1(sig.encode()).hexdigest()[:16]
+
+
 def short_credit(c):
     _, fam, attr, _ = licenses.classify(c["license"])
     who = (c.get("author") or "").split(",")[0][:40]
@@ -68,6 +91,28 @@ def short_credit(c):
     if fam == "public-domain":
         return f"{who or c['source']} / public domain"
     return f"{who} / {c['license']}"
+
+
+def prepare(aid, pin, c, entry, out):
+    """Download one asset and write its render-ready file(s) into out; records file/bg in entry."""
+    if c["media"] in ("image", "logo"):
+        im = Image.open(io.BytesIO(get_bytes(fresh_url(c), timeout=120)))
+        if c["media"] == "logo":
+            im = im.convert("RGBA")
+            im.thumbnail((1600, 1600))
+            im.save(out / f"{aid}.png")
+            entry.update(file=f"assets/{aid}.png")
+        else:
+            im = im.convert("RGB")
+            im.thumbnail((2400, 2400))
+            im.save(out / f"{aid}.jpg", quality=90)
+            bg = im.resize((960, int(960 * im.height / im.width))).filter(ImageFilter.GaussianBlur(18))
+            bg.save(out / f"{aid}.bg.jpg", quality=80)
+            entry.update(file=f"assets/{aid}.jpg", bg=f"assets/{aid}.bg.jpg")
+    else:
+        start, secs = float(pin.get("start", 0)), float(pin.get("seconds", 10))
+        fetch_clip(c["url"], start, secs, out / f"{aid}.mp4", float(c.get("duration") or 0))
+        entry.update(file=f"assets/{aid}.mp4")
 
 
 def main():
@@ -88,31 +133,26 @@ def main():
         if issues:
             problems.append(f"{aid}: " + "; ".join(issues))
             continue
-        try:
-            if c["media"] in ("image", "logo"):
-                im = Image.open(io.BytesIO(get_bytes(c["url"], timeout=120)))
-                if c["media"] == "logo":
-                    im = im.convert("RGBA")
-                    im.thumbnail((1600, 1600))
-                    f = out / f"{aid}.png"
-                    im.save(f)
-                    entry.update(file=f"assets/{aid}.png")
-                else:
-                    im = im.convert("RGB")
-                    im.thumbnail((2400, 2400))
-                    f = out / f"{aid}.jpg"
-                    im.save(f, quality=90)
-                    bg = im.resize((960, int(960 * im.height / im.width))).filter(ImageFilter.GaussianBlur(18))
-                    bg.save(out / f"{aid}.bg.jpg", quality=80)
-                    entry.update(file=f"assets/{aid}.jpg", bg=f"assets/{aid}.bg.jpg")
-            else:
-                f = out / f"{aid}.mp4"
-                start, secs = float(pin.get("start", 0)), float(pin.get("seconds", 10))
-                fetch_clip(c["url"], start, secs, f, float(c.get("duration") or 0))
-                entry.update(file=f"assets/{aid}.mp4")
-        except Exception as e:
-            problems.append(f"{aid}: download/convert failed: {e}")
-            continue
+        cdir = cache_dir(pin, c)
+        if cdir and (cdir / "entry.json").exists():
+            for f in cdir.iterdir():
+                if f.name != "entry.json":
+                    shutil.copy(f, out / f.name.replace("ASSET", aid))
+            cached = json.loads((cdir / "entry.json").read_text())
+            entry.update({k: v.replace("ASSET", aid) for k, v in cached.items()})
+        else:
+            try:
+                prepare(aid, pin, c, entry, out)
+            except Exception as e:
+                problems.append(f"{aid}: download/convert failed: {e}")
+                continue
+            if cdir:
+                cdir.mkdir(parents=True, exist_ok=True)
+                for k in ("file", "bg"):
+                    if entry.get(k):
+                        src = pub / entry[k]
+                        shutil.copy(src, cdir / src.name.replace(aid, "ASSET", 1))
+                (cdir / "entry.json").write_text(json.dumps({k: entry[k].replace(f"assets/{aid}", "assets/ASSET", 1) for k in ("file", "bg") if entry.get(k)}))
         entry["credit_short"] = short_credit(c)
         lock[aid] = entry
         line = licenses.credit_line(c)
