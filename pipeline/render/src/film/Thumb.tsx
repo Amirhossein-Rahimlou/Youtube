@@ -88,8 +88,9 @@ const Line: React.FC<{ w: Word; width: number; max: number; align: "left" | "cen
 );
 
 const Arrow: React.FC<{ dir: "down" | "up" }> = ({ dir }) => {
-  // A fat zig-zag trend line across the hero, ending in an arrowhead; stays left of the text column (x < 650).
-  const pts = dir === "down" ? [[70, 200], [230, 340], [320, 270], [520, 520]] : [[70, 560], [230, 420], [320, 490], [520, 240]];
+  // A fat zig-zag trend line across the lower half of the hero (the logo wordmark stays readable), ending in an
+  // arrowhead; stays left of the text column (x < 650).
+  const pts = dir === "down" ? [[40, 420], [210, 520], [290, 455], [520, 640]] : [[40, 640], [210, 540], [290, 605], [520, 420]];
   const [ax, ay] = pts[3], [bx, by] = pts[2];
   const a = Math.atan2(ay - by, ax - bx), L = 110, Wd = 70;
   const head = [[ax + Math.cos(a) * 40, ay + Math.sin(a) * 40], [ax - Math.cos(a) * L + Math.sin(a) * Wd, ay - Math.sin(a) * L - Math.cos(a) * Wd],

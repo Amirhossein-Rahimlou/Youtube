@@ -26,7 +26,7 @@
   {
    "id": "empire-gone",
    "layout": "hero",
-   "bg": "teal",
+   "bg": "purple",
    "hero": {
     "img": "@qvc-logo",
     "crack": true,
@@ -51,7 +51,7 @@
   {
    "id": "copycat",
    "layout": "versus",
-   "bg": "purple",
+   "bg": "orange",
    "hero": {
     "img": "@qvc-logo",
     "crack": true,
@@ -64,7 +64,7 @@
    "lines": [
     {
      "t": "COPYCAT WON",
-     "c": "marker"
+     "c": "text"
     }
    ]
   },
