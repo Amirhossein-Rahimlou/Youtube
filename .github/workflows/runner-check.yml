@@ -7,19 +7,13 @@ on:
 jobs:
   check:
     runs-on: [self-hosted, Windows]
+    timeout-minutes: 4
     steps:
       - name: Tools
-        shell: powershell
+        shell: cmd
         run: |
-          $PSVersionTable.PSVersion
-          foreach ($t in "git","bash","python","python3","py","pip","node","npm","ffmpeg","ffprobe","gh","choco","winget") {
-            $c = Get-Command $t -ErrorAction SilentlyContinue
-            if ($c) { "$t : $($c.Source)" } else { "$t : MISSING" }
-          }
-          try { git --version } catch {}
-          try { python --version } catch {}
-          try { node --version } catch {}
-          try { ffmpeg -version | Select-Object -First 1 } catch {}
-          "CPU: $env:NUMBER_OF_PROCESSORS cores"
-          Get-CimInstance Win32_ComputerSystem | Select-Object -ExpandProperty TotalPhysicalMemory
-          Get-PSDrive C | Select-Object Used,Free
+          echo user=%USERNAME% cores=%NUMBER_OF_PROCESSORS%
+          for %%t in (git bash python python3 py pip node npm ffmpeg ffprobe gh choco winget) do (where %%t >nul 2>&1 && (for /f "delims=" %%p in ('where %%t') do echo %%t : %%p) || echo %%t : MISSING)
+          wmic logicaldisk where "DeviceID='C:'" get FreeSpace,Size
+          wmic computersystem get TotalPhysicalMemory
+          exit 0
