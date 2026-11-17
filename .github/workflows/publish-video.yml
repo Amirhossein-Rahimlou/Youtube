@@ -1,0 +1,53 @@
+name: Publish video
+
+# Stage 12 of docs/10: upload a reviewed candidate. Private by default; the owner makes it public in Studio
+# (or runs this with privacy=public once voice_license is commercial).
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder, e.g. videos/economics/001-qvc-bankruptcy"
+        required: true
+      tag:
+        description: "Candidate release tag, e.g. render-001-qvc-bankruptcy-10"
+        required: true
+      privacy:
+        description: "private, unlisted or public"
+        default: private
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      V: ${{ inputs.video }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q pyyaml pillow numpy
+      - name: Download candidate
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dl
+          gh release download "${{ inputs.tag }}" -D dl
+          ls -la dl
+          cp dl/description.txt "$V/build/description.txt"
+      - name: Upload to YouTube
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          mp4=$(ls dl/*.mp4 | head -1)
+          python3 pipeline/publish/upload.py "$V" "$mp4" --thumb dl/thumbnail.png --srt dl/captions.srt \
+            --privacy "${{ inputs.privacy }}" --render "${{ inputs.tag }}"
+      - name: Record
+        run: |
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          git add "$V/published.json"
+          git commit -q -m "publish: $(basename $V) uploaded (${{ inputs.privacy }})"
+          git pull -q --rebase; git push -q

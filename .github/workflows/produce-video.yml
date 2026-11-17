@@ -49,6 +49,16 @@ jobs:
           python3 pipeline/render/make_textures.py pipeline/render/public/tex
           python3 pipeline/assets/fetch.py "$V" pipeline/render/public
 
+      - name: Learn from published videos (stage 0)
+        continue-on-error: true
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: |
+          pip install -q pyyaml
+          python3 pipeline/learn/learn.py "$(basename $(dirname $V))"
+
       - name: Plan gates
         working-directory: pipeline/render
         run: |
@@ -61,6 +71,9 @@ jobs:
         run: |
           npx remotion render src/index.ts Film out/raw.mp4 --props=public/props.json --codec=h264 --crf=18 --audio-bitrate=320k --concurrency=100% --log=info
           ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k out/video.mp4
+          node thumb_props.mjs "../../$V"
+          npx remotion still src/index.ts Thumb out/thumbnail.png --props=public/thumb.json --log=error
+          python3 ../publish/describe.py "../../$V" public/plan.json
 
       - name: Render gates and review sheets
         run: python3 pipeline/review/gates.py render "$V" pipeline/render/public pipeline/render/out/video.mp4
@@ -70,7 +83,9 @@ jobs:
         run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add -f "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/narration.mp3" "$V/build/captions.srt" 2>/dev/null || true
+          for f in research/channel "$V/build/description.txt" "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/narration.mp3" "$V/build/captions.srt"; do
+            [ -e "$f" ] && git add -f "$f"
+          done
           git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase; git push -q; }
 
       - name: Publish candidate (awaiting visual review)
@@ -80,6 +95,7 @@ jobs:
           name=$(basename "$V")
           tag="render-${name}-${{ github.run_number }}"
           cp pipeline/render/out/video.mp4 "${name}.mp4"
-          gh release create "$tag" "${name}.mp4" "$V/build/captions.srt" "$V/build/credits.md" \
+          cp pipeline/render/out/thumbnail.png thumbnail.png
+          gh release create "$tag" "${name}.mp4" thumbnail.png "$V/build/captions.srt" "$V/build/description.txt" \
             --title "Candidate: ${name} (#${{ github.run_number }})" \
             --notes "Passed plan and render gates. Waiting for the visual review (docs/10 section 6). Not approved for upload." --prerelease

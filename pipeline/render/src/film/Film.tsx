@@ -24,7 +24,7 @@ export const KINDS: Record<string, React.FC<any>> = {
 };
 
 export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };
-export type Sfx = { id: string; at: number; vol: number };
+export type Sfx = { id: string; at: number; vol: number; len?: number };
 export type Cue = { track: string; from: number; to: number; gain: number };
 export type FilmProps = { duration: number; voice: string | null; shots: Shot[]; sfx: Sfx[]; music: Cue[]; duck: number[]; drops: number[] };
 
@@ -101,7 +101,7 @@ export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck }) =>
         );
       })}
       {sfx.map((s, i) => (
-        <Sequence key={`x${i}`} from={Math.max(0, Math.round(s.at * fps))} durationInFrames={fps * 8} name={`sfx ${s.id}`}>
+        <Sequence key={`x${i}`} from={Math.max(0, Math.round(s.at * fps))} durationInFrames={Math.max(1, Math.ceil((s.len ?? 1) * fps))} name={`sfx ${s.id}`}>
           <Audio src={staticFile(`sfx/${s.id}.mp3`)} volume={s.vol} />
         </Sequence>
       ))}

@@ -57,6 +57,11 @@ def credit_line(asset: dict) -> str:
     _, fam, attr, _ = classify(asset.get("license", ""))
     if fam in ("own", "ofl"):
         return ""
+    if fam in ("pixabay", "pexels", "unsplash") or not attr:
+        # No attribution required; one summary line is added to the credits instead of a line per clip.
+        return ""
     title = asset.get("title") or asset.get("key")
+    if len(title) > 80 or title.count(",") > 3:  # stock keyword lists are not titles
+        title = asset.get("key")
     lic = asset.get("license")
     return f'"{title}" by {asset.get("author") or "Unknown"}, {lic}' + (f' ({asset["license_url"]})' if asset.get("license_url") else "") + f' - {asset.get("page")}'

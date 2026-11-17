@@ -1,0 +1,42 @@
+name: Channel review
+
+# Stage 0 and 13 of docs/10: audit the channel against docs/12 and learn from the last videos' analytics.
+# Runs every Monday and before every new video (the Produce workflow runs the learn step too).
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "Channel folder under channels/"
+        default: economics
+      last:
+        description: "How many recent videos to analyse"
+        default: "5"
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: write
+
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+      YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+      YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+      CH: ${{ inputs.channel || 'economics' }}
+    steps:
+      - uses: actions/checkout@v5
+      - run: pip install -q pyyaml
+      - name: Audit (docs/12 standards)
+        run: python3 pipeline/learn/audit.py "$CH"
+      - name: Learn from the last videos
+        run: python3 pipeline/learn/learn.py "$CH" --last "${{ inputs.last || '5' }}"
+      - name: Commit reports
+        if: always()
+        run: |
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          git add -f research/channel || true
+          git diff --cached --quiet || { git commit -q -m "research: channel audit and learning report"; git pull -q --rebase; git push -q; }

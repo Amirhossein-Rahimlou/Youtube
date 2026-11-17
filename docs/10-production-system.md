@@ -10,10 +10,14 @@ Business Casual, Modern MBA, How Money Works, ColdFusion). Every rule below is m
 gates in `pipeline/review/gates.py` enforce it. A video that fails a gate is rejected and revised; it is
 never shown to the owner and never uploaded.
 
+This is the standard for every channel in this repo, not only Priced In. A new channel gets its own
+`channels/<name>/` (channel.yaml, seo.yaml, competitors.yaml, manual-checks.yaml) and runs the same stages and gates.
+
 ## 1. Pipeline
 
 | # | Stage | Runs where | Output | Gate |
 |---|-------|-----------|--------|------|
+| 0 | Learn from our own published videos | Actions: **Channel review** (weekly + before each video) | `research/channel/learn.md`, `audit.md` | G0: lessons answered in `lessons.md` (docs/12) |
 | 1 | Competitor benchmark (monthly) | Actions: **Research** (`mode=competitors`) | `research/competitors/report.md` | - |
 | 2 | Topic validation | Actions: **Research** (`mode=topic`) | `research/topics/<slug>/report.md` | score >= 65/100 |
 | 3 | Script | writer session | `script.md`, `sources.md` | section 3 checklist |
@@ -25,7 +29,8 @@ never shown to the owner and never uploaded.
 | 9 | Render + mix | Actions: **Produce video** | MP4 + `build/review/sheet-*.jpg` | render gates R1-R7 |
 | 10 | Visual review (forced revision loop) | reviewer session | `review/visual.json` | every shot pass, every axis >= 8 |
 | 11 | **Owner gate:** watch the candidate | project chat | - | human |
-| 12 | Upload (private first) | Actions | - | final gates + G4d voice license |
+| 12 | Upload (private first) + thumbnail + captions | Actions: **Publish video** | `published.json` | final gates + G4d voice license |
+| 13 | Post-publish review (48 h, 7 d, 28 d) | Actions: **Channel review** | lessons for the next video | docs/12 targets |
 
 The writer and reviewer sessions follow this document; mechanical work runs in GitHub Actions.
 
@@ -115,6 +120,7 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G6a | 8-32 SFX per minute | sound design as punctuation, not noise |
 | G6b | >= 4 music cues over 6 minutes | music changes with the story |
 | G6c | >= 3 music drops before reveals | contrast: silence before the hit |
+| G6e | every SFX <= 1.5 s (risers 2.5 s), no effect repeated within 0.3 s | effects are punctuation, never loops (owner, 001) |
 | G6d | >= 3 chapter breaks | |
 | G7 | design lint | |
 
@@ -127,6 +133,8 @@ On-screen text is reserved for numbers, names, dates and the one key line per be
   rises in gaps and transitions.
 - Music cue per chapter mood (`tension`, `pulse`, `rise`, `dark`, `warm`, `resolve`), 1.2 s crossfades.
 - `reveal: true` on a shot: riser 1.6 s before, music cut to silence 0.75 s before, impact on the cut.
+- Effects are trimmed at fetch (`library.py` PLAY caps), peak-normalized to -3 dBFS, and play only for their
+  trimmed length. One hit per number: no ticking, counting or beeping under numbers (owner feedback on 001).
 - Per shot type: impact on numbers landing, typewriter + stamp hit on dockets, paper on headlines,
   whoosh/whip on motion transitions, ticks on timelines, pops on map pins.
 - Final loudness -14 LUFS integrated, true peak <= -1 dBTP (R5).
@@ -152,9 +160,12 @@ pass goes to the owner. Each round is logged in `review/log.md` (what failed, wh
 ```
 videos/<channel>/<id>/
   script.md, sources.md          stage 3
+  lessons.md                     stage 0 (answers to research/channel/learn.md lessons)
+  publish.json                   title, tags, thumbnail spec
   scout.json                     stage 6 (asset needs)
   assets.json                    stage 7 (picks)
   shots.json                     stage 8 (the edit)
   review/visual.json, log.md     stage 10
+  published.json                 stage 12 (YouTube id, privacy, render tag)
   build/                         generated: timeline, scout sheets, review sheets and gate reports, credits
 ```

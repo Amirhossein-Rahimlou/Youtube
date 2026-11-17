@@ -1,7 +1,15 @@
 {
  "stage": "plan",
- "pass": true,
+ "pass": false,
  "gates": [
+  {
+   "id": "G0",
+   "name": "Lessons from published videos applied",
+   "ok": false,
+   "value": "no research/channel/learn.json",
+   "target": "run the Channel review workflow (mode learn) first",
+   "blocker": true
+  },
   {
    "id": "G1a",
    "name": "Median shot length",
@@ -158,8 +166,16 @@
    "id": "G6a",
    "name": "SFX density",
    "ok": true,
-   "value": "15.8/min",
+   "value": "12.8/min",
    "target": "8-32 per minute",
+   "blocker": true
+  },
+  {
+   "id": "G6e",
+   "name": "SFX are short, never looped or stacked",
+   "ok": true,
+   "value": "0 too long, 0 stacked",
+   "target": "<= 1.5 s each (risers 2.5 s), no repeats within 0.3 s",
    "blocker": true
   },
   {
@@ -196,6 +212,7 @@
   }
  ],
  "fixes": [
+  "[G0] Lessons from published videos applied: no research/channel/learn.json (target run the Channel review workflow (mode learn) first)",
   "[G4d] Upgrade ElevenLabs to a paid plan, then set voice_license: commercial in channels/economics/channel.yaml"
  ]
 }

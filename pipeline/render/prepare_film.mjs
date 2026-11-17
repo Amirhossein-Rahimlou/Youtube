@@ -96,7 +96,7 @@ for (const s of shots) {
   if (IN_SFX[s.in]) add(IN_SFX[s.in][0], t - 0.12, IN_SFX[s.in][1]);
   const p = s.props;
   switch (s.kind) {
-    case "number": add("impact", fr((p.land ?? 26) - 1), 0.55); add("tick", fr(4), 0.18); break;
+    case "number": add("impact", fr((p.land ?? 26) - 1), 0.5); break; // one hit when the number lands, nothing else
     case "docket": add("typewriter", fr(2), 0.35); if (p.stamp) add("hit", fr((p.stampAt ?? 46) - 1), 0.6); break;
     case "ledger": (p.rows || []).forEach((r, i) => add("hit", fr((r.at ?? 20 + i * 30) - 1), 0.45)); break;
     case "headline": add("paper", fr(0), 0.55); break;
@@ -131,6 +131,9 @@ for (let f = 0; f < N; f++) {
   duck[f] = Math.round(g * 100) / 100;
 }
 
+// Play length of each effect = its trimmed file length (pipeline/audio/library.py PLAY caps).
+const alock = fs.existsSync(path.join(pub, "audio.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "audio.lock.json"), "utf8")) : { sfx: {} };
+for (const x of sfx) x.len = alock.sfx?.[x.id]?.seconds ?? 1.0;
 const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops };
 fs.mkdirSync(pub, { recursive: true });
 fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));

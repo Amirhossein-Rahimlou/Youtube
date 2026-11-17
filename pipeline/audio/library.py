@@ -142,6 +142,32 @@ def synth(sid, dest):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "lavfi", "-i", expr, str(dest)], check=True)
 
 
+# Longest any effect may play in the mix (seconds). Effects are punctuation: one short hit, never a loop.
+# Owner feedback 2026-11-17: a multi-second "tick tock" under every number was the most annoying thing in 001.
+PLAY = {"tick": 0.18, "click": 0.2, "pop": 0.35, "shutter": 0.5, "whip": 0.6, "stamp": 0.6, "hit": 0.8,
+        "notify": 0.8, "glitch": 0.8, "paper": 0.9, "page": 0.9, "whoosh": 1.0, "whoosh2": 1.0, "static": 1.0,
+        "gavel": 1.0, "typewriter": 1.2, "cash": 1.2, "coins": 1.2, "impact": 1.5, "phone": 1.5, "riser": 1.8,
+        "fire": 2.0, "boom": 2.5}
+SFX_PEAK_DB = -3.0  # every effect normalized to the same peak, so no single file jumps out of the mix
+
+
+def trim(path, sid):
+    """Cut leading silence, keep at most PLAY[sid] seconds, fade the tail, and normalize the peak."""
+    cap = PLAY.get(sid, 1.0)
+    tmp = path.with_suffix(".tmp.mp3")
+    af = (f"silenceremove=start_periods=1:start_threshold=-45dB,atrim=0:{cap},"
+          f"afade=t=out:st={max(0.0, cap - 0.08):.2f}:d=0.08")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(path), "-af", af, "-ar", "44100", str(tmp)], check=True)
+    peak = re.search(r"max_volume: (-?[\d.]+) dB", subprocess.run(
+        ["ffmpeg", "-i", str(tmp), "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr)
+    gain = SFX_PEAK_DB - float(peak.group(1)) if peak else 0.0
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp), "-af", f"volume={gain:.2f}dB", str(path)], check=True)
+    tmp.unlink()
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
+                         capture_output=True, text=True).stdout.strip()
+    return round(float(out or cap), 3)
+
+
 def fetch(out):
     lock = json.loads(LOCK.read_text())
     (out / "sfx").mkdir(parents=True, exist_ok=True)
@@ -156,6 +182,8 @@ def fetch(out):
         except Exception as e:
             print(f"sfx {sid} failed ({e}); synthesizing")
             synth(sid, dest)
+        it["seconds"] = trim(dest, sid)
+        print(f"sfx {sid}: {it['seconds']} s")
     for mood, it in lock["music"].items():
         try:
             (out / "music" / f"{mood}.mp3").write_bytes(get(it["url"], timeout=120))

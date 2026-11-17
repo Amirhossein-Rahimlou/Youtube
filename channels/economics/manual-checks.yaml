@@ -1,0 +1,6 @@
+# Owner ticks these (true) after checking them in YouTube Studio. Read by pipeline/learn/audit.py.
+C10: false  # profile picture is the Priced In brand mark
+C11: false  # channel links (website / socials)
+C12: false  # subscribe watermark set (channel-setup workflow sets it; confirm in Studio)
+C13: false  # phone verified: custom thumbnails and > 15 min uploads
+C14: false  # AdSense linked; apply to YPP at 1,000 subs + 4,000 watch hours

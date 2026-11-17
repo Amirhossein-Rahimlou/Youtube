@@ -1,7 +1,8 @@
-# Review gates: plan - PASS
+# Review gates: plan - REJECTED
 
 | Gate | Check | Value | Target | Result |
 |---|---|---|---|---|
+| G0 | Lessons from published videos applied | no research/channel/learn.json | run the Channel review workflow (mode learn) first | FAIL |
 | G1a | Median shot length | 3.00 s | <= 4.0 s | pass |
 | G1b | No over-long shot | 0 too long | photo/clip <= 6.5 s, data <= 9 s | pass |
 | G1c | No flash-frame shots | 0 under 0.9 s | >= 0.9 s | pass |
@@ -21,7 +22,8 @@
 | G4c | Credits file for the description | present | build/credits.md | pass |
 | G4d | Voice licensed for monetization | ElevenLabs free tier (non-commercial) | paid ElevenLabs plan | warn |
 | G5 | Every on-screen fact is sourced | 0 unsourced | 0 | pass |
-| G6a | SFX density | 15.8/min | 8-32 per minute | pass |
+| G6a | SFX density | 12.8/min | 8-32 per minute | pass |
+| G6e | SFX are short, never looped or stacked | 0 too long, 0 stacked | <= 1.5 s each (risers 2.5 s), no repeats within 0.3 s | pass |
 | G6b | Music changes with the story | 8 cues | >= 4 cues (> 6 min) | pass |
 | G6c | Music drops before reveals | 8 | >= 3 | pass |
 | G6d | Chapter breaks | 6 | >= 3 | pass |
@@ -29,4 +31,5 @@
 
 ## Forced revisions (all must be fixed, then re-run)
 
+- [G0] Lessons from published videos applied: no research/channel/learn.json (target run the Channel review workflow (mode learn) first)
 - [G4d] Upgrade ElevenLabs to a paid plan, then set voice_license: commercial in channels/economics/channel.yaml

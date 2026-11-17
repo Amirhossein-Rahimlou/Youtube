@@ -76,7 +76,7 @@ def main():
     cands = json.loads((vdir / "build/scout/candidates.json").read_text())
     out = pub / "assets"
     out.mkdir(parents=True, exist_ok=True)
-    lock, problems, credits = {}, [], []
+    lock, problems, credits, stock = {}, [], [], []
     for aid, pin in pins.items():
         need = pin.get("need", aid)
         c = next((x for x in cands.get(need, []) if x["key"] == pin["pick"]), None)
@@ -116,19 +116,23 @@ def main():
         entry["credit_short"] = short_credit(c)
         lock[aid] = entry
         line = licenses.credit_line(c)
-        if line:
+        if line and line not in credits:
             credits.append(line)
+        if c["source"] in ("pixabay", "pexels") and c["source"].title() not in stock:
+            stock.append(c["source"].title())
         print(f"{aid}: {c['key']} {c['license']}")
     # Sound credits from the audio lock (music needs attribution).
     alock = pub / "audio.lock.json"
-    music_credits = []
+    music = []
     if alock.exists():
-        for mood, m in json.loads(alock.read_text()).get("music", {}).items():
-            music_credits.append(f'"{m["title"]}" Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/')
+        music = sorted({m["title"] for m in json.loads(alock.read_text()).get("music", {}).values()})
+    music_line = ("Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, "
+                  "http://creativecommons.org/licenses/by/4.0/ : " + ", ".join(f'"{t}"' for t in music)) if music else ""
     (pub / "assets.lock.json").write_text(json.dumps(lock, indent=1))
     (vdir / "build").mkdir(exist_ok=True)
-    md = ["# Credits (paste into the video description)", "", "Music:"] + [f"- {m}" for m in sorted(set(music_credits))] + \
+    md = ["# Credits (paste into the video description)", "", music_line] + \
          ["", "Sound effects: Mixkit (Mixkit Sound Effects Free License).", "", "Photos, logos and footage:"] + [f"- {c}" for c in credits] + \
+         ([f"- Stock footage: {', '.join(stock)}"] if stock else []) + \
          ["", "Logos and trademarks belong to their owners and are shown only to identify the companies discussed."]
     (vdir / "build/credits.md").write_text("\n".join(md) + "\n")
     if problems:

@@ -61,6 +61,22 @@ def plan_gates(vdir, pub):
     lens = [s["to"] - s["from"] for s in shots]
     runtime = sum(lens)
 
+    # G0 learning loop: the edit is planned with a fresh read of the channel's own analytics (docs/10 stage 0).
+    lf = ROOT / "research/channel/learn.json"
+    if lf.exists():
+        learn = json.loads(lf.read_text())
+        from datetime import date
+        age = (date.today() - date.fromisoformat(learn["date"])).days
+        ids = [l["id"] for l in learn.get("lessons", [])]
+        answered = (vdir / "lessons.md").read_text() if (vdir / "lessons.md").exists() else ""
+        missing = [i for i in ids if not re.search(rf"\b{i}\b", answered)]
+        R.gate("G0", "Lessons from published videos applied", age <= 14 and not missing,
+               f"report {age} d old, {len(ids)} lessons, {len(missing)} unanswered" + (f" ({', '.join(missing)})" if missing else ""),
+               "learn.json <= 14 days old; every lesson id answered in lessons.md")
+    else:
+        R.gate("G0", "Lessons from published videos applied", False, "no research/channel/learn.json",
+               "run the Channel review workflow (mode learn) first")
+
     # G1 cadence: visuals change every 2-5 s, like the benchmark channels; data shots may hold longer.
     med = st.median(lens)
     R.gate("G1a", "Median shot length", med <= 4.0, f"{med:.2f} s", "<= 4.0 s")
@@ -126,6 +142,18 @@ def plan_gates(vdir, pub):
     mins = plan["duration"] / 60
     spm = len(plan["sfx"]) / mins
     R.gate("G6a", "SFX density", 8 <= spm <= 32, f"{spm:.1f}/min", "8-32 per minute")
+    # G6e: effects are short punctuation. No effect over 2.5 s, none under the voice longer than 1.5 s
+    # except risers/booms, and the same effect never stacks within 0.3 s (owner feedback 2026-11-17).
+    long_fx = [f"{x['id']}@{x['at']:.1f}s ({x.get('len', 8):.1f}s)" for x in plan["sfx"]
+               if x.get("len", 8) > (2.5 if x["id"] in ("riser", "boom", "fire") else 1.5)]
+    last, stacked = {}, 0
+    for x in sorted(plan["sfx"], key=lambda x: x["at"]):
+        if x["at"] - last.get(x["id"], -9) < 0.3:
+            stacked += 1
+        last[x["id"]] = x["at"]
+    R.gate("G6e", "SFX are short, never looped or stacked", not long_fx and not stacked,
+           f"{len(long_fx)} too long, {stacked} stacked" + (f": {', '.join(long_fx[:4])}" if long_fx else ""),
+           "<= 1.5 s each (risers 2.5 s), no repeats within 0.3 s")
     R.gate("G6b", "Music changes with the story", len(plan["music"]) >= (4 if mins > 6 else 2), f"{len(plan['music'])} cues", ">= 4 cues (> 6 min)")
     R.gate("G6c", "Music drops before reveals", len(plan["drops"]) >= 3, f"{len(plan['drops'])}", ">= 3")
     chapters = kinds.count("chapter")
