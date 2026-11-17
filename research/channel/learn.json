@@ -1,0 +1,12 @@
+{
+ "date": "2026-11-17",
+ "videos": [],
+ "skipped": [],
+ "targets": {
+  "ctr": 4.0,
+  "avg_pct": 40.0,
+  "hold30": 70.0,
+  "subs_per_1k": 3.0
+ },
+ "lessons": []
+}

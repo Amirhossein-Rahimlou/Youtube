@@ -1,0 +1,89 @@
+{
+ "date": "2026-11-17",
+ "checks": [
+  {
+   "id": "C1",
+   "check": "Name and handle set",
+   "ok": true,
+   "value": "Priced In @pricedinecono"
+  },
+  {
+   "id": "C2",
+   "check": "Channel description 300-1000 chars, niche keywords in the first 150",
+   "ok": false,
+   "value": "820 chars"
+  },
+  {
+   "id": "C3",
+   "check": "Channel keywords set (>= 5)",
+   "ok": true,
+   "value": "\"Priced In\" economics \"economics explained\" \"business explai"
+  },
+  {
+   "id": "C4",
+   "check": "Country and default language set",
+   "ok": true,
+   "value": "US en"
+  },
+  {
+   "id": "C5",
+   "check": "Banner uploaded",
+   "ok": true,
+   "value": "set"
+  },
+  {
+   "id": "C6",
+   "check": "Channel not made for kids",
+   "ok": true,
+   "value": "False"
+  },
+  {
+   "id": "C7",
+   "check": "Trailer for new visitors",
+   "ok": null,
+   "value": "none"
+  },
+  {
+   "id": "C8",
+   "check": ">= 3 themed playlists",
+   "ok": null,
+   "value": "5"
+  },
+  {
+   "id": "C9",
+   "check": "Upload cadence: >= 8 long videos in 28 days",
+   "ok": null,
+   "value": "0"
+  },
+  {
+   "id": "C10",
+   "check": "Profile picture is the brand mark (manual)",
+   "ok": false,
+   "value": "owner to confirm"
+  },
+  {
+   "id": "C11",
+   "check": "Links: website / socials on the channel (manual)",
+   "ok": false,
+   "value": "owner to confirm"
+  },
+  {
+   "id": "C12",
+   "check": "Watermark (subscribe) set (manual)",
+   "ok": false,
+   "value": "owner to confirm"
+  },
+  {
+   "id": "C13",
+   "check": "Phone verified (custom thumbnails, > 15 min) (manual)",
+   "ok": false,
+   "value": "owner to confirm"
+  },
+  {
+   "id": "C14",
+   "check": "AdSense linked / YPP application (at 1,000 subs + 4,000 h or 10M Shorts views) (manual)",
+   "ok": false,
+   "value": "owner to confirm"
+  }
+ ]
+}
