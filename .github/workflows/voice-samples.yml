@@ -54,6 +54,8 @@ jobs:
           for e in ${{ inputs.engines }}; do
             setup "$e" || { echo "::warning::$e install failed"; continue; }
             /c/yt-venv/$e/Scripts/python.exe pipeline/voice/samples.py "$e" "$out" "${{ inputs.video }}" || echo "::warning::$e failed"
+            # Commit after each engine, so a slow or cancelled later engine never loses the earlier samples.
+            git add "$out"; git diff --cached --quiet || { git -c user.name="Amirhossein Rahimlou" -c user.email="104312639+Amirhossein-Rahimlou@users.noreply.github.com" commit -q -m "research: voice samples ($e)"; git pull -q --rebase --autostash; git push -q; }
           done
           ls -la "$out"
       - name: Commit
