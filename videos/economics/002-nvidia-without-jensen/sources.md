@@ -6,7 +6,6 @@ Allegations are reported, not proven. The script names no private person.
 | Claim | Value | Source |
 |-------|-------|--------|
 | Resignation | Nov 12, 2026, before the opening bell; President, CEO and board member, effective immediately | https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition |
-| Release time 5:59 AM PT | check the exact timestamp of the release | nvidianews (above) |
 | Interim CEO | Colette Kress, CFO since Sept 2013, about 25 years at Cisco and Microsoft before | nvidianews (above) |
 | Board chair | Harvey C. Jones, first-ever chair, on the board since 1993 | nvidianews; https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress |
 | Nov 12 trading | low about -14% ($148.80), close -4.3% at $166.19 | https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-november-13-2026/ |
@@ -22,8 +21,8 @@ Allegations are reported, not proven. The script names no private person.
 | Motto | "Our company is thirty days from going out of business." | https://en.wikipedia.org/wiki/Nvidia |
 | IPO | January 22, 1999 | https://en.wikipedia.org/wiki/Nvidia |
 | GeForce 256, Xbox | first GPU, 1999; Xbox $200M advance | https://en.wikipedia.org/wiki/Nvidia |
-| CUDA | over $1B to develop, mid-2000s | https://en.wikipedia.org/wiki/Nvidia ; check launch year on https://en.wikipedia.org/wiki/CUDA |
-| AlexNet | 2012, University of Toronto, two GTX 580 cards | check https://en.wikipedia.org/wiki/AlexNet |
+| CUDA | over $1B to develop; first public SDK February 2007 | https://en.wikipedia.org/wiki/Nvidia ; https://en.wikipedia.org/wiki/CUDA |
+| AlexNet | 2012, University of Toronto, two GTX 580 cards, won ImageNet by 10.8 points | https://en.wikipedia.org/wiki/AlexNet |
 | Market value milestones | $1T May 2023, $2T Mar 1 2024, $3.3T Jun 18 2024 (most valuable), $4T Jul 10 2025, $5T Oct 29 2025 | https://en.wikipedia.org/wiki/Nvidia |
 | Revenue FY2014 to FY2026 | $4.13B to $215.9B | Al Jazeera (above) |
 | AI chip share | about 90% of advanced AI chips | Al Jazeera (above) |
@@ -33,10 +32,10 @@ Allegations are reported, not proven. The script names no private person.
 | About 60 direct reports, no fixed office | as of Nov 2024 | https://en.wikipedia.org/wiki/Jensen_Huang |
 | Stake and wealth | 3.6% of stock; net worth over $200B (Forbes, 2026) | https://en.wikipedia.org/wiki/Jensen_Huang |
 | Dan Ives | $300 a share with Huang, $225 without | letsdatascience (above) |
-| About 24 billion shares | $75 x 24B = about $1.8T | check shares outstanding in the Q3 FY27 10-Q |
+| About 24 billion shares | 24.1B as of Aug 21, 2026; $75 x 24.1B = about $1.8T | https://www.opencapital.sh/filings/0001045810-26-000075.md (Q2 FY27 10-Q cover) |
 | China H200 | allowed Dec 2025; more than 2M chips ordered, up to $54B; orders, not sales | Al Jazeera (above) |
 | Congress probe of chip sales to China | Senate and House Democrats | https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo |
 | MediaTek | about $110B, Sept 2026, pending approval | https://en.wikipedia.org/wiki/Nvidia |
-| Cloud companies' own chips | Google TPU, Amazon Trainium, Microsoft Maia | check a current source before the voice step |
-| Apple, Aug 2011 | Jobs steps down; Apple worth about $350B | check https://en.wikipedia.org/wiki/Apple_Inc. |
-| Apple $3T | January 2022, first company | check https://en.wikipedia.org/wiki/Apple_Inc. |
+| Cloud companies' own chips | Google TPU, Amazon Trainium, Microsoft Maia | https://en.wikipedia.org/wiki/Tensor_Processing_Unit ; https://en.wikipedia.org/wiki/AWS_Trainium |
+| Apple, Aug 24 2011 | Jobs steps down; Apple closes at $349B | https://www.mprnews.org/story/2011/08/24/apple-steve-jobs-resign |
+| Apple $3T | January 3, 2022, first company | https://www.aljazeera.com/amp/economy/2022/1/3/apple-becomes-first-company-to-reach-3-trillion-market-value |

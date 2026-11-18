@@ -1,6 +1,6 @@
 # 002 - Nvidia Lost Jensen Huang. Then It Made $65 Billion.
 
-Status: draft, waiting for owner approval
+Status: approved by the owner 2026-11-18 (topic and script)
 Target: 11 to 12 minutes at about 150 words per minute. Narration only is read by the voice.
 Lines in [brackets] are visual cues for the render stage, not narration. No investment advice.
 Allegations are reported, not proven: say "reported" every time, never name private people.
@@ -9,9 +9,9 @@ Allegations are reported, not proven: say "reported" every time, never name priv
 
 ## Cold open (0:00)
 
-[Black. A clock: 5:59 AM Pacific, Thursday, November 12, 2026. A press release header types in: NVIDIA Announces CEO Transition.]
+[Black. A clock before dawn, Pacific time. Date: Thursday, November 12, 2026. A press release header types in: NVIDIA Announces CEO Transition.]
 
-At six in the morning on November twelfth, before the stock market opened, Nvidia put out a press release with one line that mattered.
+Early on the morning of November twelfth, before the stock market opened, Nvidia put out a press release with one line that mattered.
 
 [The line highlights in yellow: "Jensen Huang resigned as President, Chief Executive Officer and Board member, effective immediately."]
 
@@ -135,7 +135,7 @@ That design is fast. One person sees everything and decides fast. But it has a p
 
 Wall Street knew it. Analysts even put a number on it. Dan Ives at Wedbush said the stock was worth three hundred dollars a share with Huang, and two hundred twenty five without him.
 
-That is a seventy five dollar per share price on one human being. Across about twenty four billion shares, that is close to two trillion dollars.
+That is a seventy five dollar per share price on one human being. Across about twenty four billion shares, that is about one point eight trillion dollars.
 
 ## Part 5: Fourteen days (7:00)
 
@@ -165,7 +165,7 @@ On November eleventh, new reports say he also had a relationship with a senior e
 
 [pause]
 
-[Back to the press release from the cold open. 5:59 AM.]
+[Back to the press release from the cold open.]
 
 The next morning, before the opening bell, he is out.
 
@@ -197,9 +197,9 @@ The stock rose about four percent after hours. A good day. Not a recovery.
 
 [Logo versus: Apple. Photo: Steve Jobs. Date: August 2011.]
 
-Wall Street has seen this movie before. In August 2011, Steve Jobs stepped down as CEO of Apple. Apple was worth about three hundred fifty billion dollars. Many people said Apple without Jobs was finished.
+Wall Street has seen this movie before. In August 2011, Steve Jobs stepped down as CEO of Apple. Apple was worth about three hundred forty nine billion dollars. Many people said Apple without Jobs was finished.
 
-[Bars: Apple market value, 2011: about $350B. January 2022: $3 trillion.]
+[Bars: Apple market value, 2011: $349B. January 2022: $3 trillion.]
 
 Tim Cook, the operations chief who took over, never invented a product like the iPhone. But in January 2022, Apple became the first company worth three trillion dollars.
 

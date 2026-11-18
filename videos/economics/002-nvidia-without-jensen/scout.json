@@ -1,0 +1,530 @@
+{
+ "needs": [
+  {
+   "id": "nvidia-logo",
+   "media": "logo",
+   "q": [
+    "Nvidia logo",
+    "NVIDIA wordmark"
+   ],
+   "note": "Nvidia logo (current)"
+  },
+  {
+   "id": "nvidia-logo-old",
+   "media": "logo",
+   "q": [
+    "Nvidia logo 1993",
+    "Nvidia old logo"
+   ],
+   "note": "original 1990s Nvidia logo"
+  },
+  {
+   "id": "cuda-logo",
+   "media": "logo",
+   "q": [
+    "CUDA logo",
+    "Nvidia CUDA"
+   ],
+   "note": "CUDA logo"
+  },
+  {
+   "id": "apple-logo",
+   "media": "logo",
+   "q": [
+    "Apple logo",
+    "Apple Inc. logo"
+   ],
+   "note": "Apple logo"
+  },
+  {
+   "id": "mediatek-logo",
+   "media": "logo",
+   "q": [
+    "MediaTek logo"
+   ],
+   "note": "MediaTek logo"
+  },
+  {
+   "id": "microsoft-logo",
+   "media": "logo",
+   "q": [
+    "Microsoft logo"
+   ],
+   "note": "Microsoft logo (Direct3D, Xbox)"
+  },
+  {
+   "id": "sega-logo",
+   "media": "logo",
+   "q": [
+    "Sega logo"
+   ],
+   "note": "Sega logo"
+  },
+  {
+   "id": "google-logo",
+   "media": "logo",
+   "q": [
+    "Google logo"
+   ],
+   "note": "Google logo (own chips)"
+  },
+  {
+   "id": "amazon-logo",
+   "media": "logo",
+   "q": [
+    "Amazon logo",
+    "Amazon Web Services logo"
+   ],
+   "note": "Amazon / AWS logo (own chips)"
+  },
+  {
+   "id": "jensen-huang",
+   "media": "image",
+   "q": [
+    "Jensen Huang",
+    "Jensen Huang Nvidia",
+    "Jensen Huang keynote"
+   ],
+   "note": "portrait of Jensen Huang (several, different years)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "jensen-young",
+   "media": "image",
+   "q": [
+    "Jensen Huang 1990s",
+    "Jensen Huang 2000s",
+    "Jensen Huang Computex"
+   ],
+   "note": "older photo of Jensen Huang",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "colette-kress",
+   "media": "image",
+   "q": [
+    "Colette Kress",
+    "Colette Kress Nvidia"
+   ],
+   "note": "portrait of Colette Kress",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "steve-jobs",
+   "media": "image",
+   "q": [
+    "Steve Jobs",
+    "Steve Jobs keynote"
+   ],
+   "note": "portrait of Steve Jobs",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "tim-cook",
+   "media": "image",
+   "q": [
+    "Tim Cook",
+    "Tim Cook Apple"
+   ],
+   "note": "portrait of Tim Cook",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dennys",
+   "media": "image",
+   "q": [
+    "Denny's restaurant",
+    "Denny's San Jose",
+    "Denny's booth"
+   ],
+   "note": "a Denny's diner, exterior or booth",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "nvidia-hq",
+   "media": "image",
+   "q": [
+    "Nvidia headquarters",
+    "Nvidia Endeavor building",
+    "Nvidia Voyager building Santa Clara"
+   ],
+   "note": "Nvidia HQ Santa Clara",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "nv1-chip",
+   "media": "image",
+   "q": [
+    "Nvidia NV1",
+    "Diamond Edge 3D NV1",
+    "STG2000"
+   ],
+   "note": "NV1 card or chip",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "riva128",
+   "media": "image",
+   "q": [
+    "RIVA 128",
+    "Nvidia RIVA 128",
+    "STB Velocity 128"
+   ],
+   "note": "RIVA 128 card or chip",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "geforce256",
+   "media": "image",
+   "q": [
+    "GeForce 256",
+    "Nvidia GeForce 256"
+   ],
+   "note": "GeForce 256 card",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "xbox-original",
+   "media": "image",
+   "q": [
+    "Xbox original console",
+    "Xbox 2001"
+   ],
+   "note": "original Xbox console",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "gtx580",
+   "media": "image",
+   "q": [
+    "GeForce GTX 580",
+    "GTX 580"
+   ],
+   "note": "GTX 580 card (AlexNet)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "gpu-die",
+   "media": "image",
+   "q": [
+    "GPU die",
+    "Nvidia GPU die shot",
+    "GPU chip close up"
+   ],
+   "note": "close-up of a GPU die",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "h100",
+   "media": "image",
+   "q": [
+    "Nvidia H100",
+    "H100 SXM",
+    "Hopper GPU"
+   ],
+   "note": "H100 data center GPU",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dgx",
+   "media": "image",
+   "q": [
+    "Nvidia DGX",
+    "DGX server",
+    "Nvidia DGX H100"
+   ],
+   "note": "DGX server / rack",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "datacenter",
+   "media": "image",
+   "q": [
+    "data center server room",
+    "data center racks"
+   ],
+   "note": "rows of data center racks",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "u-toronto",
+   "media": "image",
+   "q": [
+    "University of Toronto",
+    "University of Toronto campus"
+   ],
+   "note": "University of Toronto campus",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "gtc-keynote",
+   "media": "image",
+   "q": [
+    "Nvidia GTC keynote",
+    "GTC keynote Jensen",
+    "Computex keynote Nvidia"
+   ],
+   "note": "keynote stage",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "nyse-nasdaq",
+   "media": "image",
+   "q": [
+    "Nasdaq MarketSite",
+    "Nasdaq Times Square"
+   ],
+   "note": "Nasdaq board (Nvidia trades on Nasdaq)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "us-capitol",
+   "media": "image",
+   "q": [
+    "United States Capitol",
+    "Capitol building Washington"
+   ],
+   "note": "US Capitol (Congress probe)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "taipei",
+   "media": "image",
+   "q": [
+    "Taipei 101",
+    "Taipei skyline"
+   ],
+   "note": "Taipei (Huang's birthplace)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "singapore",
+   "media": "image",
+   "q": [
+    "Singapore skyline",
+    "Singapore Marina Bay"
+   ],
+   "note": "Singapore skyline (reseller location)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "v-stock-ticker",
+   "media": "video",
+   "q": [
+    "stock market ticker",
+    "stock chart falling",
+    "trading screen"
+   ],
+   "note": "stock screens, falling numbers"
+  },
+  {
+   "id": "v-datacenter",
+   "media": "video",
+   "q": [
+    "data center",
+    "server room",
+    "servers lights"
+   ],
+   "note": "data center footage"
+  },
+  {
+   "id": "v-chip-macro",
+   "media": "video",
+   "q": [
+    "computer chip macro",
+    "processor close up",
+    "circuit board macro"
+   ],
+   "note": "chip / circuit macro"
+  },
+  {
+   "id": "v-gaming",
+   "media": "video",
+   "q": [
+    "video game play",
+    "gaming pc",
+    "gamer playing"
+   ],
+   "note": "1990s-2000s gaming context, PC gaming"
+  },
+  {
+   "id": "v-coding",
+   "media": "video",
+   "q": [
+    "programmer coding",
+    "code on screen",
+    "software developer"
+   ],
+   "note": "programmers writing code (CUDA beat)"
+  },
+  {
+   "id": "v-ai-neural",
+   "media": "video",
+   "q": [
+    "neural network animation",
+    "artificial intelligence abstract"
+   ],
+   "note": "abstract AI visuals"
+  },
+  {
+   "id": "v-boardroom",
+   "media": "video",
+   "q": [
+    "board meeting",
+    "boardroom",
+    "business meeting night"
+   ],
+   "note": "board meeting at night"
+  },
+  {
+   "id": "v-newspaper",
+   "media": "video",
+   "q": [
+    "newspaper printing",
+    "reading newspaper"
+   ],
+   "note": "news / press context"
+  },
+  {
+   "id": "v-wall-street",
+   "media": "video",
+   "q": [
+    "wall street",
+    "new york stock exchange",
+    "financial district"
+   ],
+   "note": "Wall Street context"
+  },
+  {
+   "id": "v-diner",
+   "media": "video",
+   "q": [
+    "diner coffee",
+    "diner booth",
+    "coffee cup diner"
+   ],
+   "note": "diner booth with coffee (founding scene)"
+  },
+  {
+   "id": "v-chip-factory",
+   "media": "video",
+   "q": [
+    "semiconductor factory",
+    "wafer fab",
+    "clean room"
+   ],
+   "note": "chip manufacturing"
+  },
+  {
+   "id": "v-silicon-valley",
+   "media": "video",
+   "q": [
+    "Silicon Valley",
+    "San Jose aerial",
+    "Santa Clara"
+   ],
+   "note": "Silicon Valley aerial"
+  },
+  {
+   "id": "v-90s-computer-archive",
+   "media": "video",
+   "q": [
+    "1990s computer",
+    "computer 1995"
+   ],
+   "note": "1990s PC footage",
+   "sources": [
+    "archive_video"
+   ]
+  },
+  {
+   "id": "v-money",
+   "media": "video",
+   "q": [
+    "money counting",
+    "cash"
+   ],
+   "note": "money context"
+  },
+  {
+   "id": "v-countdown",
+   "media": "video",
+   "q": [
+    "calendar pages",
+    "clock ticking"
+   ],
+   "note": "time passing (fourteen days beat)"
+  }
+ ]
+}
