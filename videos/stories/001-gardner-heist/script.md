@@ -50,7 +50,7 @@ When she died in nineteen twenty four, her will had one strict rule. The collect
 
 Hold on to that rule. It is why, today, you can stand in front of an empty frame.
 
-[Kinetic: two guards. One button. Zero cameras that mattered.]
+[Kinetic: two guards. One alarm button.]
 
 By nineteen ninety, the museum was guarded at night by young part time staff. On the night of March seventeenth, the overnight shift had two guards. One of them was Rick Abath, twenty three years old, a musician working nights.
 

@@ -53,6 +53,9 @@ def parse_script(text):
         elif line.startswith("[") and line.endswith("]"):
             sections[-1]["items"].append({"type": "cue", "text": line[1:-1]})
         else:
+            # Inline [pause] before a reveal (docs/10 section 3) is never read aloud: an ellipsis makes the voice
+            # stop, and the music drop comes from `reveal: true` in shots.json.
+            line = re.sub(r"\s*\[pause\]\s*", "... ", line).strip()
             sections[-1]["items"].append({"type": "say", "text": line})
     return sections
 
