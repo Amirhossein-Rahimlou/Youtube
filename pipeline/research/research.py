@@ -1,11 +1,12 @@
 """Stage 1: competitor and topic research with the YouTube Data API (and optional editing metrics).
 
 Usage:
-  python3 pipeline/research/research.py competitors              # refresh competitor benchmark
+  CHANNEL=<channel> python3 pipeline/research/research.py competitors   # refresh channels/<channel>/competitors.yaml benchmark
   python3 pipeline/research/research.py topic "<slug>" "<query>" ["<query>" ...]   # validate one topic
   python3 pipeline/research/research.py niche <name> [<name> ...]   # channel launch gate, channels/candidates/<name>.yaml
 
-Writes research/competitors/{data.json,report.md} or research/topics/<slug>/{data.json,report.md}.
+CHANNEL (default economics) picks channels/<channel>/ for the RPM points and the competitor list.
+Writes research/competitors/[<channel>/]{data.json,report.md} or research/topics/<slug>/{data.json,report.md}.
 Needs YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN. Quota: competitors ~60 units,
 topic ~100 units per query (search.list). The free quota is 10,000 units a day.
 
@@ -129,7 +130,8 @@ def title_features(t):
 
 
 def competitors():
-    handles = re.findall(r'"(@[^"]+)"', (ROOT / "channels/economics/competitors.yaml").read_text())
+    ch = os.environ.get("CHANNEL", "economics")
+    handles = re.findall(r'"(@[^"]+)"', (ROOT / "channels" / ch / "competitors.yaml").read_text())
     chans, missing = [], []
     for h in handles:
         try:
@@ -143,7 +145,8 @@ def competitors():
     measure = os.environ.get("MEASURE_EDITING", "1") == "1"
     for v in outliers[:8] if measure else []:
         v["editing"] = editing_metrics(v["id"])
-    out = ROOT / "research/competitors"
+    # Priced In keeps research/competitors/; every other channel gets research/competitors/<channel>/.
+    out = ROOT / "research/competitors" / ("" if ch == "economics" else ch)
     out.mkdir(parents=True, exist_ok=True)
     (out / "data.json").write_text(json.dumps({"date": NOW.date().isoformat(), "channels": chans, "outliers": outliers, "missing": missing}, indent=1))
     L = [f"# Competitor benchmark ({NOW.date()})", "", "| Channel | Subs | Median views | Median length | Uploads/month |", "|---|---|---|---|---|"]

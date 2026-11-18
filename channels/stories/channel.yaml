@@ -1,0 +1,33 @@
+# Channel 2 (docs/15): true stories told minute by minute. Promoted from channels/candidates/stories.yaml
+# after the niche gate passed (research/niches/stories/report.md, N1-N3, median of seed medians 3.78M).
+name: Minute Zero
+handle: "@MinuteZeroFiles"  # fallbacks: @MinuteZeroStories, @MinuteZeroTV (pick the first free one at creation)
+channel_id: ""              # filled after the owner creates the channel (docs/15 2b, separate Google account)
+language: en
+niche: heists, unsolved cases, disasters and frauds reconstructed minute by minute
+rpm_points: 7               # research.py topic RPM fit: disasters/engineering 7, true crime 6
+audience: adults 25-54 who watch "what really happened" documentaries, US/UK/CA/AU
+format:
+  long_form_minutes: [12, 18]
+  shorts_per_long: 2
+schedule:
+  long_per_week: 1
+theme: casefile             # render visual system (pipeline/render/src/film/tokens.ts THEMES), never "ledger"
+voice:
+  provider: gemini          # docs/15 2a; shares the free-tier key with Priced In (about 15 requests a day)
+  model: gemini-2.5-flash-preview-tts
+  voice_name: Charon
+  style: Say in a low, steady investigative documentary narrator voice, calm and tense, never theatrical, with natural pauses before reveals
+  accent: american
+voice_license: commercial   # Gemini TTS output may be used commercially (docs/15 2a)
+style:
+  visuals: real archive photos and documents (FBI, NTSB, NASA, court records, public domain press photos), maps, routes and 3D reconstructions of places and machines; no AI images of real people
+  tone: calm, precise, tense; facts first, no gore, no speculation presented as fact
+  signature: on-screen clock (T-minus / time of day) that runs through the whole story
+rules:
+  - every claim in the description sources (official reports, court records, major outlets)
+  - victims named only as reported in official records; no graphic images of bodies or injuries
+  - unsolved cases: theories labelled as theories
+  - reconstructions labelled "reconstruction"; altered-content disclosure when it could look real
+  - no shock or misleading thumbnails (advertiser-friendly guidelines)
+drive_folder_id: ""

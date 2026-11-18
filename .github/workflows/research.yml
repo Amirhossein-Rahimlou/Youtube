@@ -13,7 +13,7 @@ on:
         required: false
         default: ""
       channel:
-        description: "topic only: channel folder, sets the RPM points"
+        description: "topic and competitors: channel folder (RPM points, competitor list)"
         required: false
         default: economics
       queries:

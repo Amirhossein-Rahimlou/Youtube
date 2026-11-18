@@ -1,0 +1,19 @@
+# Benchmark channels for Minute Zero (true stories: heists, cases, disasters, frauds; mostly faceless).
+# Used by research.py competitors (CHANNEL=stories) for outliers, title patterns and editing benchmarks.
+competitors:
+  - "@fern-tv"
+  - "@LEMMiNO"
+  - "@Nexpo"
+  - "@BarelySociable"
+  - "@MustardChannel"
+  - "@PlainlyDifficult"
+  - "@JoeBartolozzi"
+  - "@Cipher"
+  - "@Reconstructed"
+  - "@Zoufry"
+  - "@TheMystorian"
+  - "@neoexplains"
+  - "@disasterbreakdown"
+  - "@MentourPilot"
+  - "@MagnatesMedia"
+  - "@Wendigoon"

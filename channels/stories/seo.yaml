@@ -1,0 +1,61 @@
+# Channel SEO settings. Applied by .github/workflows/channel-setup.yml.
+# Limits: description 1000 chars, keywords 500 chars total.
+
+country: US
+default_language: en
+
+# First 150 characters show in search results, so keywords go first.
+description: |-
+  True stories reconstructed minute by minute: the biggest heists, unsolved cases, disasters and frauds, from the first decision to the last second. Minute Zero rebuilds what really happened with official reports, court records, maps and 3D reconstructions.
+
+  Every video follows the clock. You see where everyone was, what they knew, and the exact moment it could have gone differently.
+
+  What you will find here:
+  • Heists: how the biggest robberies were planned and how they unravelled
+  • Unsolved cases: the timeline, the evidence and what is still missing
+  • Disasters: plane crashes and engineering failures, second by second
+  • Frauds: how the biggest cons worked and how they were caught
+
+  Sources are linked in every description. Reconstructions are labelled.
+
+  Subscribe for one true story a week, told minute by minute.
+
+keywords:
+  - Minute Zero
+  - true story
+  - minute by minute
+  - heist documentary
+  - biggest heist in history
+  - unsolved mystery
+  - unsolved cases
+  - disaster documentary
+  - plane crash explained
+  - engineering disaster
+  - fraud documentary
+  - what really happened
+  - true crime documentary
+  - reconstruction
+  - timeline
+
+banner: channels/stories/brand/banner.png
+watermark: channels/stories/brand/watermark.png
+
+made_for_kids: false
+
+playlists:
+  - title: "Heists, Minute by Minute"
+    description: >-
+      The biggest robberies in history reconstructed from the plan to the getaway,
+      with maps, timelines and official records.
+  - title: "Unsolved Cases: The Full Timeline"
+    description: >-
+      Unsolved and cold cases told in order: what happened, what was found,
+      and what is still missing. Theories are labelled as theories.
+  - title: "Disasters, Second by Second"
+    description: >-
+      Plane crashes and engineering disasters reconstructed from the official
+      investigation reports.
+  - title: "The Biggest Frauds Ever"
+    description: >-
+      How famous cons and Ponzi schemes worked, who fell for them and how they
+      were finally caught.

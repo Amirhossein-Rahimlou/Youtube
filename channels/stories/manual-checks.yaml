@@ -1,0 +1,8 @@
+# Owner ticks these (true) after checking them in YouTube Studio. Read by pipeline/learn/audit.py.
+C1: false   # separate Google account made for this channel only (docs/15 2b), 2-step verification on
+C2: false   # own Google Cloud project + OAuth client; secrets YOUTUBE_*_STORIES added in GitHub
+C10: false  # profile picture is the Minute Zero brand mark
+C11: false  # channel links (website / socials)
+C12: false  # subscribe watermark set (channel-setup workflow sets it; confirm in Studio)
+C13: false  # phone verified: custom thumbnails and > 15 min uploads
+C14: false  # AdSense linked; apply to YPP at 1,000 subs + 4,000 watch hours
