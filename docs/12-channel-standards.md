@@ -23,7 +23,7 @@ Checks the API cannot read are "manual": the owner ticks them in `channels/<chan
 
 | Id | Standard |
 |----|----------|
-| V1 | Custom thumbnail that passed the thumbnail gate (docs/13: 3 variants, T1-T11) |
+| V1 | Custom thumbnail that passed the thumbnail gate (docs/13: 3 variants, T1-T12) |
 | V2 | Title <= 70 chars and <= 10 words (benchmark outliers: median 7 words, 40% start with Why/How) |
 | V3 | Description with chapters from 0:00 (built from the rendered plan) and a sources list |
 | V4 | Tags set |

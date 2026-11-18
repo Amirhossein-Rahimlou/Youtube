@@ -38,8 +38,17 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
     - Sound: generated whoosh/tick/hit effects (`make_sfx.sh`); music bed by Kevin MacLeod (CC BY 4.0) ducked under the voice; loudness normalized to -14 LUFS (`mix.sh`).
     - Credits for music and footage are written to `build/credits.md`; paste into the video description.
 
+21. **Production system v2** (2026-11-16): docs/10, gates G0-G8, R1-R7, final gates, visual review loop.
+22. **Self-hosted Windows runner** (2026-11-17): GitHub-hosted minutes blocked by billing. Every workflow runs on the
+    owner's PC. Runbook: `docs/14-self-hosted-runner.md`.
+23. **Channel checks** (2026-11-17): profile picture (C10) and phone verification (C13) confirmed by the owner in
+    `channels/economics/manual-checks.yaml`.
+24. **Thumbnail standard** (2026-11-17): `docs/13`, Thumb engine, gate T1-T12, 3 variants, **Thumbnail** workflow.
+25. **Video 001 uploaded private** (2026-11-18): `https://youtu.be/oXLwpetTeK8`, captions and thumbnail set. An empty
+    entry from a timed-out upload was deleted with **Clean up uploads** after the owner asked.
+
 ## Next
 
-- Add `PIXABAY_API_KEY` secret, run **Produce video** for 001, review v2.
-- Upgrade ElevenLabs to a paid plan (commercial license) before public upload.
-- Upload stage, only after the owner approves the whole video.
+- Upgrade ElevenLabs to a paid plan (commercial license), set `voice_license: commercial`, then make 001 public.
+- After 001 is public: owner starts Test & Compare with the 3 thumbnails; Channel review reads CTR after 7 days.
+- Video 002 starts from docs/10 stage 0.

@@ -5,6 +5,7 @@ below. YouTube Test & Compare picks the winner by watch-time share. This standar
 
 Sources:
 - vidIQ, study of 500 breakout videos (2026): median 5 words of overlay text; 56% use high contrast; avoid YouTube's red/white/black; keep the bottom-right corner free.
+- Video 001 lesson: the first redesign wrote "$14B EMPIRE", the hook of the #1 competitor video ("QVC: How a $14B Shopping Empire Died"). Copying the leader's packaging makes us the second result for the same promise, so T12 checks it.
 - vidseeds (2026): 0-4 words (2-3 is best); test at 15% zoom and in grayscale; keep the key element out of the bottom-right 18%; the thumbnail must match the first 15 seconds.
 - Benchmarks: an impressions CTR of 4-6% is solid and 8% or more is strong. If retention collapses in the first 20 s, the thumbnail misled the viewer.
 
@@ -42,13 +43,16 @@ Rules the component enforces by construction:
 | T9 | Saturated | Hasler-Süsstrunk colourfulness >= 40 |
 | T10 | Stands out from the YouTube interface | <= 35% of pixels are near-white, near-black or pure red |
 | T11 | House style | a known layout and background |
+| T12 | Differs from the competitors | at most 1 word shared with any top-10 title in `research/topics/<slug>/data.json` (topic words such as "QVC" excluded) |
 
 The video passes when the picked variant passes and at least 3 variants pass. The gate writes
 `build/review/thumbs.md` and `thumbs-sheet.jpg`. The sheet shows each variant at full size, at 320 px (mobile Home) and at 168 px (Suggested).
 
 ## Visual review (manual, on thumbs-sheet.jpg)
 
-Tick each one before the owner sees the sheet:
+Tick each one in `review/visual.json` under `thumbs.checks` (keys `readable_168`, `no_collision`, `bg_not_brand`,
+`one_idea_each`, `paid_off_60s`) before the owner sees the sheet. Final gate F-thumb-review blocks the upload until all
+five are true, and F-owner blocks it until `owner.thumbnail` records the owner's approval:
 - [ ] At 168 px, the subject and every word can be identified within 1 second.
 - [ ] The text does not collide with the logo or the arrow, and the arrow does not cover the logo's wordmark.
 - [ ] The background colour is not the brand's own colour (a teal logo never sits on teal).

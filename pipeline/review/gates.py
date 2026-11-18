@@ -158,6 +158,10 @@ def plan_gates(vdir, pub):
     R.gate("G6c", "Music drops before reveals", len(plan["drops"]) >= 3, f"{len(plan['drops'])}", ">= 3")
     chapters = kinds.count("chapter")
     R.gate("G6d", "Chapter breaks", chapters >= 3, f"{chapters}", ">= 3")
+    # G8 length band (docs/10 section 3): 10-16 min earns more mid-rolls and matches the leaders. 8:00 is the hard
+    # floor (R2); under 10 min is a warning (video 001 shipped at 8:12).
+    R.gate("G8", "Target length 10-16 min", 10 <= mins <= 16, f"{mins:.1f} min", "10-16 min (script 1,500-2,400 words)",
+           ["Lengthen the script: add a beat to the unravel or the aftermath, not padding"], blocker=False)
 
     # G7 design system: no default UI styling, no stray colors or fonts.
     issues = []
@@ -241,6 +245,9 @@ def sheets(vdir, plan, mp4):
         img.save(out / f"sheet-{n // 16 + 1:02d}.jpg", quality=78)
 
 
+THUMB_TICKS = ("readable_168", "no_collision", "bg_not_brand", "one_idea_each", "paid_off_60s")
+
+
 def final_gates(vdir):
     """The visual review: a reviewer scores every sheet; any shot marked fail or any axis < 8 blocks release."""
     R = Report("final")
@@ -257,6 +264,20 @@ def final_gates(vdir):
     R.gate("F-shots", "Every shot passes visual review", not fails, f"{len(fails)} failed", "0", [f"{s['id']}: {s.get('note', '')}" for s in fails])
     low = {k: x for k, x in v.get("scores", {}).items() if x < 8}
     R.gate("F-scores", "Craft scores", not low and v.get("scores"), json.dumps(v.get("scores")), "every axis >= 8/10", [f"{k} scored {x}: {v.get('notes', {}).get(k, '')}" for k, x in low.items()])
+    # Thumbnails (docs/13): the automatic gate T1-T12 passed and the reviewer ticked every manual check on the sheet.
+    tp = vdir / "build/review/thumbs.json"
+    tok = tp.exists() and json.loads(tp.read_text())["pass"]
+    R.gate("F-thumbs", "Thumbnail gate passed", tok, "pass" if tok else "missing/failed", "build/review/thumbs.json pass",
+           ["Run the Thumbnail workflow (docs/13) and fix the failing variants"])
+    ticks = v.get("thumbs", {}).get("checks", {})
+    open_ = [k for k in THUMB_TICKS if ticks.get(k) is not True]
+    R.gate("F-thumb-review", "Thumbnail sheet reviewed", not open_, f"{len(THUMB_TICKS) - len(open_)}/{len(THUMB_TICKS)} ticked", "all ticked",
+           [f"review/visual.json thumbs.checks.{k}: tick after checking thumbs-sheet.jpg" for k in open_])
+    # Owner gate (docs/10 stage 11): the owner approved both the video and the picked thumbnail, in his own words.
+    own = v.get("owner", {})
+    miss = [k for k in ("video", "thumbnail") if not str(own.get(k, "")).startswith("approved")]
+    R.gate("F-owner", "Owner approved video and thumbnail", not miss, json.dumps(own) if own else "not recorded", "owner.video and owner.thumbnail 'approved <date>'",
+           [f"review/visual.json owner.{k}: show the owner and record 'approved <date>' only after he says so" for k in miss])
     return R
 
 

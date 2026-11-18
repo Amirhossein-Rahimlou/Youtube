@@ -84,6 +84,14 @@ jobs:
           ls -la "$mp4"
           python pipeline/publish/upload.py "$V" "$mp4" --thumb dl/thumbnail.png --srt dl/captions.srt \
             --privacy "${{ inputs.privacy }}" --render "${{ inputs.tag }}"
+      - name: Report empty entries left by interrupted uploads (deletes nothing; run Clean up uploads to delete)
+        if: always()
+        continue-on-error: true
+        env:
+          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
+          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
+          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+        run: '[ -f "$V/published.json" ] && python pipeline/publish/cleanup_failed.py "$V" || true'
       - name: Record
         run: |
           git config user.name "Amirhossein Rahimlou"

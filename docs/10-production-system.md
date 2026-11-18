@@ -28,12 +28,14 @@ This is the standard for every channel in this repo, not only Priced In. A new c
 | 8 | Edit decision list | writer session | `shots.json` | plan gates G1-G7 |
 | 9 | Render + mix | Actions: **Produce video** | MP4 + `build/review/sheet-*.jpg` | render gates R1-R7 |
 | 10 | Visual review (forced revision loop) | reviewer session | `review/visual.json` | every shot pass, every axis >= 8 |
-| 11 | **Owner gate:** watch the candidate | project chat | - | human |
-| 11b | Thumbnails: 3 variants per docs/13 | Produce video (or **Thumbnail** workflow) | `build/review/thumbs.md`, `thumbs-sheet.jpg` | thumbnail gate T1-T11 + sheet review |
-| 12 | Upload (private first) + thumbnail + captions | Actions: **Publish video** | `published.json` | final gates + G4d voice license |
-| 13 | Post-publish review (48 h, 7 d, 28 d) | Actions: **Channel review** | lessons for the next video | docs/12 targets |
+| 11 | **Owner gate:** watch the 720p preview from the release | project chat | `review/visual.json` `owner.video` | human |
+| 11b | Thumbnails: 3 variants per docs/13 | Produce video (or **Thumbnail** workflow) | `build/review/thumbs.md`, `thumbs-sheet.jpg` | thumbnail gate T1-T12, sheet ticks, `owner.thumbnail` |
+| 12 | Upload (private first) + thumbnail + captions | Actions: **Publish video** (full file from the runner, resumable) | `published.json` | final gates F-* + G4d voice license |
+| 13 | Owner makes it public, then starts **Test & Compare** with the 3 thumbnails (Studio, desktop only) | owner | - | human |
+| 14 | Post-publish review (48 h, 7 d, 28 d) | Actions: **Channel review** | lessons for the next video | docs/12 targets |
 
-The writer and reviewer sessions follow this document; mechanical work runs in GitHub Actions.
+The writer and reviewer sessions follow this document; mechanical work runs in GitHub Actions on the owner's
+self-hosted Windows runner (docs/14).
 
 ## 2. Topic validation (stage 2)
 
@@ -124,6 +126,7 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G6e | every SFX <= 1.5 s (risers 2.5 s), no effect repeated within 0.3 s | effects are punctuation, never loops (owner, 001) |
 | G6d | >= 3 chapter breaks | |
 | G7 | design lint | |
+| G8 | length 10-16 min (warning; R2 blocks under 8:00) | more mid-rolls; video 001 shipped at 8:12 |
 
 No burned-in subtitles (they read as Shorts/TikTok); the SRT is uploaded as closed captions instead.
 On-screen text is reserved for numbers, names, dates and the one key line per beat (`kinetic`).
@@ -151,6 +154,11 @@ labelled with the shot id and what it should show) and writes `review/visual.jso
  "notes": {"motion": "..."},
  "shots": [{"id": "s001", "verdict": "pass"}, {"id": "s014", "verdict": "fail", "note": "clip shows a forest, line is about cable"}]}
 ```
+
+The final gate (`gates.py final`, run by upload.py before every upload) also needs: the thumbnail gate passed
+(F-thumbs), the five thumbnail sheet ticks in `visual.json` `thumbs.checks` (F-thumb-review), and the owner's own
+approval of the video and the picked thumbnail recorded in `visual.json` `owner` as `approved <date>` (F-owner).
+Record the owner's approval only after he gives it in his own words.
 
 Axes are scored against the benchmark channels, not against our older videos. Any `fail` shot or any
 axis under 8 is a forced revision: fix `shots.json` / `assets.json`, re-render, re-review. Only a full

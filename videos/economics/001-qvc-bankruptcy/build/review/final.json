@@ -1,6 +1,6 @@
 {
  "stage": "final",
- "pass": true,
+ "pass": false,
  "gates": [
   {
    "id": "F-plan",
@@ -33,7 +33,38 @@
    "value": "{\"relevance\": 8, \"variety\": 9, \"typography\": 9, \"motion\": 8, \"sound\": 8, \"brand\": 9, \"legal\": 9, \"hook\": 8}",
    "target": "every axis >= 8/10",
    "blocker": true
+  },
+  {
+   "id": "F-thumbs",
+   "name": "Thumbnail gate passed",
+   "ok": true,
+   "value": "pass",
+   "target": "build/review/thumbs.json pass",
+   "blocker": true
+  },
+  {
+   "id": "F-thumb-review",
+   "name": "Thumbnail sheet reviewed",
+   "ok": false,
+   "value": "0/5 ticked",
+   "target": "all ticked",
+   "blocker": true
+  },
+  {
+   "id": "F-owner",
+   "name": "Owner approved video and thumbnail",
+   "ok": false,
+   "value": "{\"video\": \"approved 2026-11-17 (watched the run 16 preview)\", \"thumbnail\": \"pending (first design rejected 2026-11-17)\"}",
+   "target": "owner.video and owner.thumbnail 'approved <date>'",
+   "blocker": true
   }
  ],
- "fixes": []
+ "fixes": [
+  "[F-thumb-review] review/visual.json thumbs.checks.readable_168: tick after checking thumbs-sheet.jpg",
+  "[F-thumb-review] review/visual.json thumbs.checks.no_collision: tick after checking thumbs-sheet.jpg",
+  "[F-thumb-review] review/visual.json thumbs.checks.bg_not_brand: tick after checking thumbs-sheet.jpg",
+  "[F-thumb-review] review/visual.json thumbs.checks.one_idea_each: tick after checking thumbs-sheet.jpg",
+  "[F-thumb-review] review/visual.json thumbs.checks.paid_off_60s: tick after checking thumbs-sheet.jpg",
+  "[F-owner] review/visual.json owner.thumbnail: show the owner and record 'approved <date>' only after he says so"
+ ]
 }

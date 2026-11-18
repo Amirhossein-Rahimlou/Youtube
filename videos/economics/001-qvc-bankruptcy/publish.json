@@ -24,7 +24,7 @@
  "disclaimer": "This video is for education and entertainment. It is not financial advice.",
  "thumbnails": [
   {
-   "id": "empire-gone",
+   "id": "to-broke",
    "layout": "hero",
    "bg": "purple",
    "hero": {
@@ -39,11 +39,11 @@
      "c": "marker"
     },
     {
-     "t": "EMPIRE",
+     "t": "TO",
      "c": "text"
     },
     {
-     "t": "GONE",
+     "t": "BROKE",
      "c": "red"
     }
    ]
@@ -89,5 +89,5 @@
    ]
   }
  ],
- "thumbnail_pick": "empire-gone"
+ "thumbnail_pick": "to-broke"
 }

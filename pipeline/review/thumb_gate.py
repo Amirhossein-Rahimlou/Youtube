@@ -13,6 +13,8 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 
+ROOT = Path(__file__).resolve().parents[2]
+
 STOP = set("a an the of to in on for and or but is it its was why how what who when it's wasn't not this that".split())
 BG_OK = {"teal", "navy", "orange", "purple"}
 MIN_FONT = 110  # px at 1280 wide: about 9 px cap height on a 168 px Suggested thumbnail
@@ -46,7 +48,24 @@ def lum(a):
     return 0.2126 * a[..., 0] + 0.7152 * a[..., 1] + 0.0722 * a[..., 2]
 
 
-def check(v, png, title, facts):
+def tokens(text):
+    return {x.lower().strip("()$.,!?:;'\"\u2019") for x in text.split()} - STOP - {""}
+
+
+def rivals(vdir):
+    """Top 10 competitor titles (by views) and the topic words from research/topics/<slug>/data.json (docs/10 stage 2)."""
+    pub = json.loads((vdir / "publish.json").read_text())
+    slug = pub.get("topic") or re.sub(r"^\d+-", "", vdir.name)
+    p = ROOT / "research/topics" / slug / "data.json"
+    if not p.exists():
+        return [], set()
+    d = json.loads(p.read_text())
+    vids = sorted(d.get("videos", []), key=lambda x: -x.get("views", 0))[:10]
+    topic = set().union(*[tokens(q) for q in d.get("queries", [])]) if d.get("queries") else set()
+    return [x["title"] for x in vids], topic | {w.rstrip("s") for w in topic}
+
+
+def check(v, png, title, facts, comp=([], set())):
     rows = []
 
     def row(cid, name, ok, value, target):
@@ -84,6 +103,15 @@ def check(v, png, title, facts):
     red = (a[..., 0] > 170) & (a[..., 1] < 70) & (a[..., 2] < 70)
     yt = (white | black | red).mean()
     row("T10", "Stands out from YouTube's red/white/black interface", yt <= 0.35, f"{yt:.0%} of pixels", "<= 35%")
+    # T12: the packaging must differ from the top videos on the topic (docs/10 stage 2). Topic words (e.g. "qvc")
+    # are allowed; two other shared words with one competitor title means we copied their hook.
+    titles, topic = comp
+    mine = tokens(" ".join(w)) - topic
+    echo = [(t, sorted(mine & (tokens(t) - topic))) for t in titles]
+    echo = [(t, s) for t, s in echo if len(s) >= 2]
+    row("T12", "Differs from the top competitor videos", not echo,
+        f"echoes '{echo[0][0][:50]}' ({', '.join(echo[0][1])})" if echo else f"checked against {len(titles)} titles" if titles else "no topic research found",
+        "<= 1 shared word (topic words excluded) with each top-10 title")
     row("T11", "House style (palette and layout from the Thumb component)", v.get("bg", "teal") in BG_OK and v.get("layout", "hero") in ("hero", "versus"),
         f"bg {v.get('bg', 'teal')}, layout {v.get('layout', 'hero')}", f"bg in {sorted(BG_OK)}")
     return rows
@@ -95,11 +123,12 @@ def main():
     title = pub["title"]
     facts = numbers((vdir / "sources.md").read_text() + " " + pub.get("intro", ""))
     variants = pub.get("thumbnails", [])
+    comp = rivals(vdir)
     pick = pub.get("thumbnail_pick") or (variants[0]["id"] if variants else "")
     out, md = [], [f"# Thumbnail gate (docs/13): {vdir.name}", "", f"Title: {title}", f"Picked: {pick}", ""]
     for v in variants:
         png = tdir / f"thumb-{v['id']}.png"
-        rows = check(v, png, title, facts) if png.exists() else [{"id": "T0", "name": "rendered", "ok": False, "value": "missing", "target": "png"}]
+        rows = check(v, png, title, facts, comp) if png.exists() else [{"id": "T0", "name": "rendered", "ok": False, "value": "missing", "target": "png"}]
         ok = all(r["ok"] for r in rows)
         out.append({"id": v["id"], "pass": ok, "checks": rows})
         md += [f"## {v['id']}: {'PASS' if ok else 'FAIL'}", "", "| | Check | Value | Target | |", "|---|---|---|---|---|"]
