@@ -1,23 +1,23 @@
 {
- "pick": "empire-gone",
+ "pick": "to-broke",
  "pass": true,
  "variants": [
   {
-   "id": "empire-gone",
+   "id": "to-broke",
    "pass": true,
    "checks": [
     {
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 916 KB",
+     "value": "1280x720, 943 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
      "id": "T2",
      "name": "Overlay text is short",
      "ok": true,
-     "value": "3 words: $14B EMPIRE GONE",
+     "value": "3 words: $14B TO BROKE",
      "target": "1-4 words"
     },
     {
@@ -38,7 +38,7 @@
      "id": "T5",
      "name": "Readable on a phone",
      "ok": true,
-     "value": "smallest line 129 px",
+     "value": "smallest line 155 px",
      "target": ">= 110 px at 1280 wide"
     },
     {
@@ -59,22 +59,29 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.25",
+     "value": "RMS contrast 0.23",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 91",
+     "value": "colourfulness 92",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "19% of pixels",
+     "value": "17% of pixels",
      "target": "<= 35%"
+    },
+    {
+     "id": "T12",
+     "name": "Differs from the top competitor videos",
+     "ok": true,
+     "value": "checked against 10 titles",
+     "target": "<= 1 shared word (topic words excluded) with each top-10 title"
     },
     {
      "id": "T11",
@@ -160,6 +167,13 @@
      "target": "<= 35%"
     },
     {
+     "id": "T12",
+     "name": "Differs from the top competitor videos",
+     "ok": true,
+     "value": "checked against 10 titles",
+     "target": "<= 1 shared word (topic words excluded) with each top-10 title"
+    },
+    {
      "id": "T11",
      "name": "House style (palette and layout from the Thumb component)",
      "ok": true,
@@ -241,6 +255,13 @@
      "ok": true,
      "value": "9% of pixels",
      "target": "<= 35%"
+    },
+    {
+     "id": "T12",
+     "name": "Differs from the top competitor videos",
+     "ok": true,
+     "value": "checked against 10 titles",
+     "target": "<= 1 shared word (topic words excluded) with each top-10 title"
     },
     {
      "id": "T11",
