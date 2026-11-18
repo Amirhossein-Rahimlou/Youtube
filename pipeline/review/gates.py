@@ -19,8 +19,8 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline/assets"))
 import licenses  # noqa: E402
 
-OWN = {"number", "kinetic", "headline", "docket", "ledger", "chapter", "line", "bars", "map", "timeline", "quote", "endcard"}
-DATA_KINDS = {"line", "bars", "timeline", "docket", "ledger", "map", "quote", "headline"}
+OWN = {"number", "kinetic", "headline", "docket", "ledger", "chapter", "line", "bars", "map", "timeline", "quote", "endcard", "plan"}
+DATA_KINDS = {"line", "bars", "timeline", "docket", "ledger", "map", "quote", "headline", "plan"}
 FACT_KINDS = {"number", "line", "bars", "ledger", "docket", "headline", "quote", "timeline"}
 
 

@@ -111,6 +111,7 @@ for (const s of shots) {
     case "photo": if (p.style === "print" || p.style === "pair") add("paper", fr(0), 0.3); break;
     case "bars": add("whoosh2", fr(16), 0.25); break;
     case "line": add("whoosh2", fr(8), 0.2); break;
+    case "plan": add("whoosh2", fr(2), 0.3); if ((p.active || []).length) add("tick", fr(15), 0.4); (p.marks || []).forEach((_, i) => add("pop", fr(24 + i * 6), 0.3)); break;
   }
   if (s.reveal) { add("riser", t - 1.6, 0.4); drops.push(t); }
 }

@@ -17,10 +17,11 @@ import { Logo } from "./shots/Logo";
 import { Timeline } from "./shots/Timeline";
 import { Quote } from "./shots/Quote";
 import { EndCard } from "./shots/EndCard";
+import { Plan } from "./shots/Plan";
 
 export const KINDS: Record<string, React.FC<any>> = {
   photo: Photo, clip: Clip, number: Number, kinetic: Kinetic, headline: Headline, docket: Docket, ledger: Ledger,
-  chapter: Chapter, line: Line, bars: Bars, map: UsMap, logo: Logo, timeline: Timeline, quote: Quote, endcard: EndCard,
+  chapter: Chapter, line: Line, bars: Bars, map: UsMap, logo: Logo, timeline: Timeline, quote: Quote, endcard: EndCard, plan: Plan,
 };
 
 export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };
