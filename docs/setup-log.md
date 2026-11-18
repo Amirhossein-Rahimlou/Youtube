@@ -55,9 +55,13 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 27. **Video 001 stays as uploaded** (2026-11-18): the owner decided not to re-voice it. It stays private, voiced on the
     ElevenLabs free plan (non-commercial), so it must not be monetized.
 
+28. **Channel 2: Minute Zero** (2026-11-18): true stories minute by minute, `channels/stories/`, docs/16. Own design
+    system "Case File" (render `theme`), story clock (gate G10), floor-plan and map-route reconstructions, brand files.
+    Per-channel YouTube secrets `YOUTUBE_*_STORIES`; `upload.py` checks the account before upload. Owner must create
+    the Google account, channel, Cloud project and secrets (docs/16 "Launch status") before any upload.
+
 ## Next
 
 - Video 002 (Priced In): topic research (Costco, Nvidia, Intel, Boeing, Temu), owner picks a topic, then docs/10.
-- Channel 2 (True stories): promote `channels/candidates/stories.yaml`, first video; needs its own Google account
-  before upload (docs/15 2b).
+- Minute Zero 001 (Gardner heist): asset picks, edit, voice, render, review; upload after the owner's account steps.
 - Chatterbox fallback cloned from each channel's Gemini voice, for days when the Gemini quota is out.

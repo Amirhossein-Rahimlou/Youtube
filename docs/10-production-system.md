@@ -99,14 +99,16 @@ music from incompetech (CC BY 4.0) until a paid library (Epidemic Sound or Artli
 
 ## 5. Edit standards (stage 8, gates G1-G7)
 
-Visual system "The Ledger" (`pipeline/render/src/film/tokens.ts`): newsprint paper vs. ink-black stage,
+Each channel has its own visual system, picked by `theme` in `channels/<channel>/channel.yaml` (docs/15, docs/16).
+Priced In uses "The Ledger"; Minute Zero uses "Case File" (docs/16). Visual system "The Ledger" (`pipeline/render/src/film/tokens.ts`): newsprint paper vs. ink-black stage,
 Fraunces display serif, Inter Tight labels, JetBrains Mono numbers, one signature highlighter yellow,
 red for losses. Hard edges, tape, stamps, price-tag labels. No rounded "app cards", no raw colors,
 no system fonts (lint G7). Film grain and vignette over every frame to unify sources.
 
 Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number`, `kinetic`,
 `headline`, `docket`, `ledger`, `chapter`, `line`, `bars`, `map`, `logo` (single / versus),
-`timeline`, `quote`, `endcard`.
+`timeline`, `quote`, `endcard`, `plan` (floor-plan reconstruction, docs/16). `map` also draws routes
+(`route: [{lon, lat}]`). Any video may add a story clock (`"clock"` in shots.json, docs/16).
 
 | Gate | Rule | Why |
 |------|------|-----|
@@ -128,6 +130,7 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G6d | >= 3 chapter breaks | |
 | G7 | design lint | |
 | G8 | length 10-16 min (warning; R2 blocks under 8:00) | more mid-rolls; video 001 shipped at 8:12 |
+| G10 | casefile theme: story clock has >= 1 stamp per 2 min (min 3), first within 30 s | the "minute by minute" promise (docs/16) |
 
 No burned-in subtitles (they read as Shorts/TikTok); the SRT is uploaded as closed captions instead.
 On-screen text is reserved for numbers, names, dates and the one key line per beat (`kinetic`).

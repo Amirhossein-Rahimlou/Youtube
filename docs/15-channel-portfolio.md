@@ -36,6 +36,8 @@ Tested and expected to fail: city guides (`channels/candidates/cities.yaml`). Tr
 on-camera travel vloggers win that search; a faceless stock-footage city guide has no edge. The niche run decides.
 Rejected: espionage (owner safety), news (low RPM, fast decay), kids, gaming, AI-generated fiction.
 
+Status: channel 2 launched 2026-11-18 as **Minute Zero** (`channels/stories/`, docs/16).
+
 Each candidate lives in `channels/candidates/<name>.yaml` until it passes, then becomes `channels/<name>/` with
 channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the docs/10 system.
 
@@ -69,7 +71,9 @@ One Google account for every channel puts every channel at risk at once. Each ch
 - Google account (own email, own recovery phone, 2-step verification), never a brand account under one login.
 - Google Cloud project and OAuth client, so the API quota (10,000 units a day) is per channel and nothing links
   the accounts in the API console.
-- refresh token secret in GitHub: `YOUTUBE_REFRESH_TOKEN_<CHANNEL>` (plus client id and secret).
+- secrets in GitHub: `YOUTUBE_CLIENT_ID_<CHANNEL>`, `YOUTUBE_CLIENT_SECRET_<CHANNEL>`, `YOUTUBE_REFRESH_TOKEN_<CHANNEL>`
+  (`<CHANNEL>` = the `channels/` folder name, e.g. `STORIES`). Priced In keeps the unsuffixed names. Publish video,
+  Channel setup and Channel review pick them by channel, and `upload.py` checks the token's channel id first.
 - Always signed in from the same stable non-Iranian IP (fixed VPN server), never from an Iranian IP.
 
 Limits: YouTube may still end related channels if one is terminated for a policy breach, and one AdSense
@@ -77,6 +81,8 @@ account (one per person) links them for payment. So the real protection is no st
 
 ## 3. Rules that keep five channels safe
 
+- Each channel's design system lives in `pipeline/render/src/film/tokens.ts` and is chosen by `theme` in its
+  channel.yaml (ledger = Priced In, casefile = Minute Zero).
 - YouTube's inauthentic-content policy (2026) targets mass-produced, templated videos with no human creative
   input, and enforcement is per channel over the last uploads. Every channel gets its own visual system, voice,
   music palette and thumbnail style. No shared template across channels.
