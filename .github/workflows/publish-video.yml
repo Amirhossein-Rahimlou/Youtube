@@ -61,6 +61,9 @@ jobs:
           tag: ${{ inputs.tag }}
           fileName: "*"
           out-file-path: dl
+      - name: Channel (one Google account and one set of YOUTUBE_* secrets per channel, docs/15 2b)
+        id: ch
+        run: echo "up=$(basename "$(dirname "$V")" | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
       - name: Use the candidate's description
         run: |
           rm -f dl/*.zip dl/*.tar.gz dl/*-preview-720p.mp4
@@ -68,9 +71,9 @@ jobs:
           cp dl/description.txt "$V/build/description.txt"
       - name: Upload to YouTube
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_CLIENT_ID || secrets[format('YOUTUBE_CLIENT_ID_{0}', steps.ch.outputs.up)] }}
+          YOUTUBE_CLIENT_SECRET: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_CLIENT_SECRET || secrets[format('YOUTUBE_CLIENT_SECRET_{0}', steps.ch.outputs.up)] }}
+          YOUTUBE_REFRESH_TOKEN: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_REFRESH_TOKEN || secrets[format('YOUTUBE_REFRESH_TOKEN_{0}', steps.ch.outputs.up)] }}
         run: |
           src=$(ls dl/*.mp4 | head -1)
           # Upload copy: x264 CRF 20 capped at 8 Mbit/s (YouTube's 1080p30 recommendation). The render is about
@@ -88,9 +91,9 @@ jobs:
         if: always()
         continue-on-error: true
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_CLIENT_ID || secrets[format('YOUTUBE_CLIENT_ID_{0}', steps.ch.outputs.up)] }}
+          YOUTUBE_CLIENT_SECRET: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_CLIENT_SECRET || secrets[format('YOUTUBE_CLIENT_SECRET_{0}', steps.ch.outputs.up)] }}
+          YOUTUBE_REFRESH_TOKEN: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_REFRESH_TOKEN || secrets[format('YOUTUBE_REFRESH_TOKEN_{0}', steps.ch.outputs.up)] }}
         run: '[ -f "$V/published.json" ] && python pipeline/publish/cleanup_failed.py "$V" || true'
       - name: Record
         run: |

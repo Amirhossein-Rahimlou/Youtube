@@ -33,6 +33,6 @@ jobs:
           channels/${{ inputs.channel }}/seo.yaml
           ${{ inputs.dry_run && '--dry-run' || '' }}
         env:
-          YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
-          YOUTUBE_CLIENT_SECRET: ${{ secrets.YOUTUBE_CLIENT_SECRET }}
-          YOUTUBE_REFRESH_TOKEN: ${{ secrets.YOUTUBE_REFRESH_TOKEN }}
+          YOUTUBE_CLIENT_ID: ${{ inputs.channel == 'economics' && secrets.YOUTUBE_CLIENT_ID || secrets[format('YOUTUBE_CLIENT_ID_{0}', inputs.channel)] }}
+          YOUTUBE_CLIENT_SECRET: ${{ inputs.channel == 'economics' && secrets.YOUTUBE_CLIENT_SECRET || secrets[format('YOUTUBE_CLIENT_SECRET_{0}', inputs.channel)] }}
+          YOUTUBE_REFRESH_TOKEN: ${{ inputs.channel == 'economics' && secrets.YOUTUBE_REFRESH_TOKEN || secrets[format('YOUTUBE_REFRESH_TOKEN_{0}', inputs.channel)] }}

@@ -9,6 +9,7 @@ import argparse
 import http.client
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -93,6 +94,14 @@ def main():
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
     a = ap.parse_args()
     vdir = Path(a.video_dir)
+    # One Google account per channel (docs/15 2b): the token must belong to this video's channel, so a missing
+    # per-channel secret can never upload a Minute Zero video to Priced In.
+    cy = (ROOT / "channels" / vdir.parent.name / "channel.yaml").read_text()
+    want = (re.search(r'^channel_id:\s*"?([A-Za-z0-9_-]*)', cy, re.M) or [None, ""])[1]
+    mine = [c["id"] for c in yt.get("channels", part="id", mine="true").get("items", [])]
+    if not want or want not in mine:
+        sys.exit(f"Wrong YouTube account: channels/{vdir.parent.name}/channel.yaml channel_id={want or '(empty)'}, "
+                 f"token belongs to {mine}. Check the YOUTUBE_*_{vdir.parent.name.upper()} secrets.")
     r = subprocess.run([sys.executable, str(ROOT / "pipeline/review/gates.py"), "final", str(vdir)])
     if r.returncode:
         sys.exit("Final gate failed: fix the review before uploading.")
