@@ -41,17 +41,9 @@ channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the do
 
 ## 2a. Voices (free, commercial)
 
-Narration uses Kokoro-82M (Apache-2.0) on the runner, one distinct voice per channel so the channels never sound
-alike. Samples: `research/voice-samples/` (Voice samples workflow). Chatterbox (MIT) is the upgrade path if its
-samples sound better.
-
-| Channel | Kokoro voice |
-|---|---|
-| Priced In | `am_michael` (American male, calm) |
-| True stories | `bm_george` (British male, documentary) |
-| Tech and AI | `am_puck` (American male, lively) |
-| Space and science | `bm_fable` (British male, storyteller) |
-| History and maps | `am_fenrir` (American male, deep) |
+The owner rejected the Kokoro-82M voices (2026-11-18, samples in `research/voice-samples/`). Next candidates:
+Chatterbox (MIT, needs about 4 GB of free disk on the runner) and Gemini TTS (free tier, needs an API key from a
+separate Google account). One distinct voice per channel once a model is chosen.
 
 ## 2b. Account separation (owner is in Iran)
 

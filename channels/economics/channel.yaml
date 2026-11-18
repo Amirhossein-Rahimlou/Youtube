@@ -13,7 +13,7 @@ schedule:
   long_per_week: 2
 voice:
   provider: kokoro  # free, Apache-2.0 (commercial use allowed), runs on the runner's CPU (docs/15)
-  voice_name: am_michael  # calm American male; picked 2026-11-18 from research/voice-samples
+  voice_name: am_michael  # placeholder: the owner rejected the Kokoro voices on 2026-11-18; replacement pending
   lang: a  # a = American English, b = British English
   speed: 1.0
   accent: american
