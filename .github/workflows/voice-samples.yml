@@ -38,20 +38,22 @@ jobs:
         run: |
           python --version
           out=research/voice-samples
-          for e in ${{ inputs.engines }}; do
-            venv=/c/yt-venv/$e
-            # One persistent virtualenv per engine on the runner (C:\yt-venv), so later runs start fast.
-            if [ ! -f "$venv/.ok" ]; then
-              rm -rf "$venv"; python -m venv "$(cygpath -w $venv)"
-              "$venv/Scripts/python.exe" -m pip install -q --upgrade pip
-              if [ "$e" = kokoro ]; then
-                "$venv/Scripts/python.exe" -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu || "$venv/Scripts/python.exe" -m pip install -q torch
-                "$venv/Scripts/python.exe" -m pip install -q kokoro soundfile pyyaml
-              else
-                "$venv/Scripts/python.exe" -m pip install -q chatterbox-tts pyyaml
-              fi && touch "$venv/.ok"
+          setup() {  # one persistent virtualenv per engine on the runner (C:\yt-venv), so later runs start fast
+            local e=$1 venv=/c/yt-venv/$1
+            [ -f "$venv/.ok" ] && return 0
+            rm -rf "$venv"; python -m venv "$(cygpath -w $venv)" || return 1
+            "$venv/Scripts/python.exe" -m pip install -q --upgrade pip
+            if [ "$e" = kokoro ]; then
+              "$venv/Scripts/python.exe" -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu || "$venv/Scripts/python.exe" -m pip install -q torch
+              "$venv/Scripts/python.exe" -m pip install -q kokoro soundfile pyyaml || return 1
+            else
+              "$venv/Scripts/python.exe" -m pip install -q chatterbox-tts pyyaml || return 1
             fi
-            "$venv/Scripts/python.exe" pipeline/voice/samples.py "$e" "$out" "${{ inputs.video }}" || echo "::warning::$e failed"
+            touch "$venv/.ok"
+          }
+          for e in ${{ inputs.engines }}; do
+            setup "$e" || { echo "::warning::$e install failed"; continue; }
+            /c/yt-venv/$e/Scripts/python.exe pipeline/voice/samples.py "$e" "$out" "${{ inputs.video }}" || echo "::warning::$e failed"
           done
           ls -la "$out"
       - name: Commit
