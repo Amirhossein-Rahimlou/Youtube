@@ -17,7 +17,7 @@ sys.path.insert(0, str(Path(__file__).parent))
 from generate import parse_script  # noqa: E402
 
 REFERENCES = ["am_michael", "am_fenrir", "am_echo", "bm_george", "af_heart", "bf_emma"]
-GEMINI_MODEL = "gemini-2.5-pro-preview-tts"
+GEMINI_MODEL = "gemini-2.5-flash-preview-tts"  # the pro TTS model has no free-tier quota (429, 2026-11-18)
 GEMINI_VOICES = ["Charon", "Orus", "Algenib", "Sadaltager", "Iapetus", "Fenrir", "Kore", "Gacrux"]
 GEMINI_STYLE = ("Read this as the narrator of a gripping documentary: calm, confident, low and clear, "
                 "with natural pauses and a hint of suspense. Do not read this instruction aloud.")
@@ -112,7 +112,7 @@ def gemini(text, out):
                 print(v, "HTTP", e.code, e.read()[:300], flush=True)
                 if e.code not in (429, 500, 503) or attempt == 3:
                     raise
-                time.sleep(30 * (attempt + 1))
+                time.sleep(60)
         pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
         raw = out / f"gemini-{v}.pcm"
         raw.write_bytes(pcm)
@@ -120,7 +120,7 @@ def gemini(text, out):
                         "-ar", "44100", "-b:a", "128k", str(out / f"gemini-{v}.mp3")], check=True)
         raw.unlink()
         print("wrote", out / f"gemini-{v}.mp3", flush=True)
-        time.sleep(10)  # free tier rate limit
+        time.sleep(25)  # free tier: about 3 requests a minute
 
 
 if __name__ == "__main__":
