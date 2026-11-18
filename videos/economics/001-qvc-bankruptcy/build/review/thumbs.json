@@ -10,7 +10,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 892 KB",
+     "value": "1280x720, 916 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -59,28 +59,28 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.23",
+     "value": "RMS contrast 0.25",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 96",
+     "value": "colourfulness 91",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "13% of pixels",
+     "value": "19% of pixels",
      "target": "<= 35%"
     },
     {
      "id": "T11",
      "name": "House style (palette and layout from the Thumb component)",
      "ok": true,
-     "value": "bg teal, layout hero",
+     "value": "bg purple, layout hero",
      "target": "bg in ['navy', 'orange', 'purple', 'teal']"
     }
    ]
@@ -93,7 +93,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 917 KB",
+     "value": "1280x720, 927 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -142,28 +142,28 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.26",
+     "value": "RMS contrast 0.27",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 65",
+     "value": "colourfulness 68",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "26% of pixels",
+     "value": "25% of pixels",
      "target": "<= 35%"
     },
     {
      "id": "T11",
      "name": "House style (palette and layout from the Thumb component)",
      "ok": true,
-     "value": "bg purple, layout versus",
+     "value": "bg orange, layout versus",
      "target": "bg in ['navy', 'orange', 'purple', 'teal']"
     }
    ]
@@ -176,7 +176,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 893 KB",
+     "value": "1280x720, 913 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -232,7 +232,7 @@
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 96",
+     "value": "colourfulness 94",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
