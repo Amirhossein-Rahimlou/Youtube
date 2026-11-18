@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { COLOR, EASE, FONT } from "../tokens";
+import { ACCENT_STYLE, COLOR, EASE, FONT } from "../tokens";
 import { clamp, Marker, Paper, useP } from "../lib";
 
 // A real headline or fact, set as a newspaper clipping in our type (never a fake masthead or logo).
@@ -25,7 +25,7 @@ export const Headline: React.FC<any> = ({ dur, source, date, text, mark, deck, r
             <div style={{ fontFamily: FONT.display, fontWeight: 900, fontSize: 104, lineHeight: 1.02, letterSpacing: "-0.01em", color: COLOR.textInk, marginTop: 30 }}>
               {parts.length === 2 ? (<>{parts[0]}<Marker p={mp}>{mark}</Marker>{parts[1]}</>) : text}
             </div>
-            {deck ? <div style={{ fontFamily: FONT.display, fontStyle: "italic", fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: COLOR.mutedInk, marginTop: 26, borderTop: `1px solid ${COLOR.rule}`, paddingTop: 20 }}>{deck}</div> : null}
+            {deck ? <div style={{ fontFamily: FONT.display, fontStyle: ACCENT_STYLE, fontWeight: 700, fontSize: 40, lineHeight: 1.25, color: COLOR.mutedInk, marginTop: 26, borderTop: `1px solid ${COLOR.rule}`, paddingTop: 20 }}>{deck}</div> : null}
           </div>
         </div>
       </AbsoluteFill>

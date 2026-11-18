@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, staticFile } from "remotion";
-import { COLOR, FONT, THUMB } from "./tokens";
+import { ACCENT_STYLE, COLOR, FONT, THUMB } from "./tokens";
 import { src } from "./lib";
 
 // Thumbnail, 1280x720 (docs/13-thumbnail-standard.md). One focal subject (or two for "versus"), 2-4 words in heavy
@@ -122,7 +122,7 @@ export const Thumb: React.FC<ThumbProps> = ({ layout = "hero", bg = "teal", phot
         <>
           <HeroArt h={hero} box={{ x: 40, y: 230, w: 500, h: 400 }} />
           <HeroArt h={rival} box={{ x: 700, y: 210, w: 420, h: 360 }} />
-          <div style={{ position: "absolute", left: 545, top: 360, fontFamily: FONT.thumb, fontWeight: 900, fontStyle: "italic", fontSize: 110,
+          <div style={{ position: "absolute", left: 545, top: 360, fontFamily: FONT.thumb, fontWeight: 900, fontStyle: ACCENT_STYLE, fontSize: 110,
             color: COLOR.marker, WebkitTextStroke: `12px ${THUMB.stroke}`, paintOrder: "stroke fill" }}>VS</div>
           <div style={{ position: "absolute", left: 40, right: 40, top: 26, display: "flex", flexDirection: "column", alignItems: "center" }}>
             {lines.slice(0, 1).map((w, i) => <Line key={i} w={w} width={1180} max={190} align="center" />)}

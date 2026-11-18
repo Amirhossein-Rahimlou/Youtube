@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, useCurrentFrame } from "remotion";
-import { COLOR, EASE, FONT } from "../tokens";
+import { ACCENT_STYLE, COLOR, EASE, FONT } from "../tokens";
 import { clamp, Credit, Ink, Paper, src, useP, useShake } from "../lib";
 
 // Logo reveal (nominative use: names the company we talk about, never implies endorsement).
@@ -36,7 +36,7 @@ export const Logo: React.FC<any> = ({ dur, logo, label, sub, right, bg = "paper"
           {side({ logo, label, sub, invert }, p, -1)}
           {side({ ...right, dark: true }, pr, 1)}
         </AbsoluteFill>
-        <div style={{ position: "absolute", left: "50%", top: "50%", transform: `translate(-50%,-50%) scale(${0.5 + 0.5 * cut})`, opacity: cut, fontFamily: FONT.display, fontStyle: "italic", fontWeight: 900, fontSize: 110, color: COLOR.marker, textShadow: "0 6px 24px rgba(0,0,0,0.6)" }}>vs</div>
+        <div style={{ position: "absolute", left: "50%", top: "50%", transform: `translate(-50%,-50%) scale(${0.5 + 0.5 * cut})`, opacity: cut, fontFamily: FONT.display, fontStyle: ACCENT_STYLE, fontWeight: 900, fontSize: 110, color: COLOR.marker, textShadow: "0 6px 24px rgba(0,0,0,0.6)" }}>vs</div>
         <Credit text={credit} dark={false} />
       </AbsoluteFill>
     );

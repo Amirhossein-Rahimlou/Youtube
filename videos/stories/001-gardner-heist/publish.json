@@ -1,0 +1,87 @@
+{
+ "title": "81 Minutes Inside the Biggest Art Heist in History",
+ "title_tests": [
+  "$500 Million Stolen in 81 Minutes. Never Found.",
+  "The Museum Heist the FBI Still Can't Close"
+ ],
+ "intro": "At 1:24 a.m. on March 18, 1990, a guard at the Isabella Stewart Gardner Museum in Boston let two men dressed as police officers through the side door. 81 minutes later they left with 13 works of art worth about $500 million: Rembrandt, Vermeer, Manet and Degas. 35 years later, none of it has been found, the reward is $10 million, and the empty frames still hang on the walls.\n\nThis is the night, minute by minute, from the museum's own motion-sensor log to the FBI's 2013 announcement, and the three things about it that still make no sense.",
+ "cold_open": "81 minutes, $500 million, never found",
+ "tags": [
+  "Gardner museum heist",
+  "Isabella Stewart Gardner",
+  "art heist",
+  "biggest art heist in history",
+  "Rembrandt stolen",
+  "Vermeer The Concert",
+  "unsolved heist",
+  "true crime documentary",
+  "heist documentary",
+  "Boston",
+  "FBI",
+  "minute by minute"
+ ],
+ "category_id": "27",
+ "disclaimer": "Reconstructions (floor plans, maps) are our own illustrations based on the sources below, not to scale. Theories are presented as theories.",
+ "thumbnails": [
+  {
+   "id": "still-missing",
+   "layout": "hero",
+   "bg": "navy",
+   "hero": {
+    "img": "@storm-galilee",
+    "kind": "photo",
+    "glow": "bad"
+   },
+   "lines": [
+    {
+     "t": "STILL",
+     "c": "text"
+    },
+    {
+     "t": "MISSING",
+     "c": "marker"
+    }
+   ]
+  },
+  {
+   "id": "500m-gone",
+   "layout": "hero",
+   "bg": "orange",
+   "hero": {
+    "img": "@concert",
+    "kind": "photo",
+    "glow": "bad"
+   },
+   "lines": [
+    {
+     "t": "$500M",
+     "c": "marker"
+    },
+    {
+     "t": "GONE",
+     "c": "text"
+    }
+   ]
+  },
+  {
+   "id": "fake-cops",
+   "layout": "hero",
+   "bg": "teal",
+   "hero": {
+    "img": "@storm-galilee",
+    "kind": "photo"
+   },
+   "lines": [
+    {
+     "t": "FAKE",
+     "c": "text"
+    },
+    {
+     "t": "COPS",
+     "c": "marker"
+    }
+   ]
+  }
+ ],
+ "thumbnail_pick": "still-missing"
+}
