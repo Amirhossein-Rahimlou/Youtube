@@ -12,10 +12,12 @@ format:
 schedule:
   long_per_week: 2
 voice:
-  provider: elevenlabs
-  voice_name: Brian  # premade, deep calm American male narrator
-  voice_id: nPczCjzI2devNBz1zQrb
+  provider: kokoro  # free, Apache-2.0 (commercial use allowed), runs on the runner's CPU (docs/15)
+  voice_name: am_michael  # calm American male; picked 2026-11-18 from research/voice-samples
+  lang: a  # a = American English, b = British English
+  speed: 1.0
   accent: american
+  elevenlabs_voice_id: nPczCjzI2devNBz1zQrb  # Brian, used for video 001 (free plan, non-commercial)
 style:
   visuals: data charts, maps, stock footage; no AI faces
   tone: calm, clear, slightly witty

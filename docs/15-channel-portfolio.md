@@ -39,6 +39,20 @@ Rejected: espionage (owner safety), news (low RPM, fast decay), kids, gaming, AI
 Each candidate lives in `channels/candidates/<name>.yaml` until it passes, then becomes `channels/<name>/` with
 channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the docs/10 system.
 
+## 2a. Voices (free, commercial)
+
+Narration uses Kokoro-82M (Apache-2.0) on the runner, one distinct voice per channel so the channels never sound
+alike. Samples: `research/voice-samples/` (Voice samples workflow). Chatterbox (MIT) is the upgrade path if its
+samples sound better.
+
+| Channel | Kokoro voice |
+|---|---|
+| Priced In | `am_michael` (American male, calm) |
+| True stories | `bm_george` (British male, documentary) |
+| Tech and AI | `am_puck` (American male, lively) |
+| Space and science | `bm_fable` (British male, storyteller) |
+| History and maps | `am_fenrir` (American male, deep) |
+
 ## 2b. Account separation (owner is in Iran)
 
 One Google account for every channel puts every channel at risk at once. Each channel gets its own:
@@ -78,8 +92,7 @@ account (one per person) links them for payment. So the real protection is no st
 
 | Service | Plan | Price | When |
 |---|---|---|---|
-| ElevenLabs | Creator (100k characters, commercial) | $22/month | now: unblocks public upload and new voices |
-| ElevenLabs | Pro (500k characters) | $99/month | when 3 or more channels are live |
+| ElevenLabs | not needed: Kokoro is free and commercial | $0 | only if the owner wants a cloned voice later |
 | Storyblocks | Unlimited All Access (monetized channels) | $30/month billed yearly | when the true-stories channel starts (Pixabay and Pexels have little for it) |
 | Epidemic Sound | Creator tier, every channel linked for Content ID | check live price | optional; incompetech CC BY is enough at launch |
 | Blender, Poly Haven | free | $0 | channels 2 and 4 |
