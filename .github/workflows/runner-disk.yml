@@ -28,14 +28,16 @@ jobs:
         run: |
           H="$(cygpath "$USERPROFILE")"
           df -h /c | tail -1
+          set +e
           for d in /c/yt-out /c/yt-cache /c/yt-venv/* /c/ffmpeg "$H/.cache/huggingface/hub"/* "$H/AppData/Local/pip/cache" \
-                   "$H/AppData/Local/Temp" /c/actions-runner/actions-runner/_work /c/actions-runner/actions-runner/_diag; do
-            [ -e "$d" ] && du -sh "$d" 2>/dev/null
+                   "$H/AppData/Local/Temp" /c/actions-runner/actions-runner/_diag; do
+            [ -e "$d" ] && du -sh "$d" 2>/dev/null || true
           done
           true
       - name: Clean
         if: ${{ inputs.clean }}
         run: |
+          set +e
           H="$(cygpath "$USERPROFILE")"
           rm -rf /c/yt-out/*
           rm -rf /c/yt-venv/kokoro "$H/.cache/huggingface/hub/models--hexgrad--Kokoro-82M"
