@@ -6,3 +6,6 @@
 node_modules/
 out/
 __pycache__/
+
+# Voice auditions are small and meant to be heard
+!research/voice-samples/*.mp3
