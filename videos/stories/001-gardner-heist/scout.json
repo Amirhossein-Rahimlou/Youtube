@@ -1,0 +1,493 @@
+{
+ "needs": [
+  {
+   "id": "isabella-portrait",
+   "media": "image",
+   "q": [
+    "Isabella Stewart Gardner",
+    "Portrait of Isabella Stewart Gardner Sargent",
+    "Isabella Stewart Gardner photograph"
+   ],
+   "note": "Isabella Stewart Gardner herself (Sargent portrait or photo)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "berenson",
+   "media": "image",
+   "q": [
+    "Bernard Berenson",
+    "Bernard Berenson photograph"
+   ],
+   "note": "Bernard Berenson",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "gardner-courtyard",
+   "media": "image",
+   "q": [
+    "Isabella Stewart Gardner Museum courtyard",
+    "Fenway Court courtyard"
+   ],
+   "note": "the museum courtyard",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "gardner-exterior",
+   "media": "image",
+   "q": [
+    "Isabella Stewart Gardner Museum exterior",
+    "Isabella Stewart Gardner Museum building",
+    "Fenway Court Boston"
+   ],
+   "note": "museum outside, street view",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "gardner-palace-road",
+   "media": "image",
+   "q": [
+    "Isabella Stewart Gardner Museum Palace Road",
+    "Palace Road Boston"
+   ],
+   "note": "Palace Road side of the museum, side entrance",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "dutch-room",
+   "media": "image",
+   "q": [
+    "Isabella Stewart Gardner Museum Dutch Room",
+    "Gardner museum Dutch Room empty frame",
+    "Gardner museum empty frames"
+   ],
+   "note": "Dutch Room / empty frames today",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "storm-galilee",
+   "media": "image",
+   "q": [
+    "The Storm on the Sea of Galilee",
+    "Rembrandt Storm on the Sea of Galilee"
+   ],
+   "note": "Rembrandt, The Storm on the Sea of Galilee (1633)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "lady-gentleman",
+   "media": "image",
+   "q": [
+    "A Lady and Gentleman in Black",
+    "Rembrandt Lady and Gentleman in Black"
+   ],
+   "note": "Rembrandt, A Lady and Gentleman in Black",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "concert",
+   "media": "image",
+   "q": [
+    "The Concert Vermeer",
+    "Vermeer The Concert 1664"
+   ],
+   "note": "Vermeer, The Concert",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "chez-tortoni",
+   "media": "image",
+   "q": [
+    "Chez Tortoni Manet",
+    "Manet Chez Tortoni"
+   ],
+   "note": "Manet, Chez Tortoni",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "flinck",
+   "media": "image",
+   "q": [
+    "Landscape with an Obelisk",
+    "Govert Flinck Landscape with an Obelisk"
+   ],
+   "note": "Flinck, Landscape with an Obelisk",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "rembrandt-etching",
+   "media": "image",
+   "q": [
+    "Rembrandt self-portrait etching 1633",
+    "Rembrandt Self-portrait etching Gardner"
+   ],
+   "note": "Rembrandt small self-portrait etching (stolen one, c.1633)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "degas",
+   "media": "image",
+   "q": [
+    "Degas La Sortie du Pesage",
+    "Degas Cortege aux environs de Florence",
+    "Degas Three Mounted Jockeys",
+    "Degas Program for an Artistic Soiree"
+   ],
+   "note": "the five stolen Degas works on paper",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "gu",
+   "media": "image",
+   "q": [
+    "Shang dynasty bronze gu",
+    "Gu ritual wine vessel Shang"
+   ],
+   "note": "Chinese bronze gu beaker (Shang)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "eagle-finial",
+   "media": "image",
+   "q": [
+    "Napoleonic eagle finial",
+    "Imperial Guard eagle flag Napoleon",
+    "French Imperial eagle standard"
+   ],
+   "note": "Napoleonic flag eagle finial",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "titian-europa",
+   "media": "image",
+   "q": [
+    "Titian Rape of Europa",
+    "Titian Europa Gardner"
+   ],
+   "note": "Titian, The Rape of Europa",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "fbi-seal",
+   "media": "image",
+   "q": [
+    "FBI seal",
+    "Federal Bureau of Investigation seal"
+   ],
+   "note": "FBI seal (logo, nominative)",
+   "sources": [
+    "commons"
+   ]
+  },
+  {
+   "id": "boston-1990",
+   "media": "image",
+   "q": [
+    "Boston 1990",
+    "Boston Fenway 1990s",
+    "Boston skyline night"
+   ],
+   "note": "Boston around 1990 / night",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "boston-police-car",
+   "media": "image",
+   "q": [
+    "Boston police car",
+    "Boston Police Department cruiser"
+   ],
+   "note": "Boston police car",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "vermeer-other",
+   "media": "image",
+   "q": [
+    "Vermeer The Music Lesson",
+    "Vermeer paintings"
+   ],
+   "note": "other Vermeer for 'fewer than forty' grid",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "v-night-street",
+   "media": "video",
+   "q": [
+    "empty city street at night",
+    "night street lamp rain",
+    "dark street night car parked"
+   ],
+   "note": "night street, parked car"
+  },
+  {
+   "id": "v-police-lights",
+   "media": "video",
+   "q": [
+    "police lights night",
+    "police car lights flashing"
+   ],
+   "note": "police lights at night (no faces)"
+  },
+  {
+   "id": "v-handcuffs",
+   "media": "video",
+   "q": [
+    "handcuffs",
+    "handcuffs close up"
+   ],
+   "note": "handcuffs"
+  },
+  {
+   "id": "v-duct-tape",
+   "media": "video",
+   "q": [
+    "duct tape",
+    "tape roll"
+   ],
+   "note": "duct tape"
+  },
+  {
+   "id": "v-intercom",
+   "media": "video",
+   "q": [
+    "door buzzer intercom",
+    "intercom button press",
+    "doorbell press night"
+   ],
+   "note": "buzzer / intercom press"
+  },
+  {
+   "id": "v-door-night",
+   "media": "video",
+   "q": [
+    "door opening dark",
+    "heavy door opening night",
+    "door unlock"
+   ],
+   "note": "a door opening at night"
+  },
+  {
+   "id": "v-flashlight",
+   "media": "video",
+   "q": [
+    "flashlight in dark room",
+    "flashlight searching dark",
+    "torch beam dark corridor"
+   ],
+   "note": "flashlight in dark rooms"
+  },
+  {
+   "id": "v-museum-dark",
+   "media": "video",
+   "q": [
+    "museum gallery dark",
+    "art gallery at night",
+    "empty museum hallway"
+   ],
+   "note": "museum gallery in the dark"
+  },
+  {
+   "id": "v-broken-glass",
+   "media": "video",
+   "q": [
+    "glass shattering",
+    "broken glass on floor",
+    "glass breaking slow motion"
+   ],
+   "note": "glass breaking on floor"
+  },
+  {
+   "id": "v-knife-cut",
+   "media": "video",
+   "q": [
+    "knife cutting canvas",
+    "cutting fabric with blade",
+    "box cutter blade"
+   ],
+   "note": "blade cutting (no gore)"
+  },
+  {
+   "id": "v-basement",
+   "media": "video",
+   "q": [
+    "basement pipes",
+    "dark basement",
+    "boiler room pipes"
+   ],
+   "note": "basement with pipes"
+  },
+  {
+   "id": "v-vhs",
+   "media": "video",
+   "q": [
+    "VHS tape",
+    "video cassette recorder",
+    "old security monitor"
+   ],
+   "note": "VHS tape / VCR / security monitors"
+  },
+  {
+   "id": "v-car-night",
+   "media": "video",
+   "q": [
+    "car driving at night",
+    "car tail lights night road",
+    "car leaving at night"
+   ],
+   "note": "car driving away at night"
+  },
+  {
+   "id": "v-morning-boston",
+   "media": "video",
+   "q": [
+    "Boston morning",
+    "city morning sunrise street",
+    "Boston street day"
+   ],
+   "note": "morning, city"
+  },
+  {
+   "id": "v-letter",
+   "media": "video",
+   "q": [
+    "old letter envelope",
+    "typewriter typing",
+    "reading letter"
+   ],
+   "note": "anonymous letter"
+  },
+  {
+   "id": "v-newspaper",
+   "media": "video",
+   "q": [
+    "newspaper printing press",
+    "newspaper stack",
+    "printing press"
+   ],
+   "note": "newspaper printing"
+  },
+  {
+   "id": "v-warehouse",
+   "media": "video",
+   "q": [
+    "dark warehouse flashlight",
+    "abandoned warehouse night"
+   ],
+   "note": "warehouse at night"
+  },
+  {
+   "id": "v-phone-ring",
+   "media": "video",
+   "q": [
+    "old phone ringing",
+    "telephone ringing"
+   ],
+   "note": "phone ringing (tips line)"
+  },
+  {
+   "id": "v-clock",
+   "media": "video",
+   "q": [
+    "clock ticking",
+    "old clock close up",
+    "wall clock"
+   ],
+   "note": "clock ticking"
+  },
+  {
+   "id": "v-paris-auction",
+   "media": "video",
+   "q": [
+    "auction gavel",
+    "auction hammer"
+   ],
+   "note": "auction gavel"
+  },
+  {
+   "id": "v-paint-detail",
+   "media": "video",
+   "q": [
+    "oil painting close up",
+    "old painting texture",
+    "oil paint brush strokes"
+   ],
+   "note": "oil painting detail"
+  }
+ ]
+}
