@@ -19,21 +19,38 @@ That is a "fine" topic, not a big one. From now on:
 
 A niche that fails N1-N3 does not get a channel. A topic that fails the bar is not produced, whatever its score.
 
-## 2. The five channels
+## 2. The five channels (revised 2026-11-18 with the owner)
+
+Rule: no two channels share an audience. Heists, unsolved cases, disasters and frauds share one audience (people
+who watch "what really happened" stories), so they are one channel, not four.
 
 | # | Channel | Format | RPM (US, directional) | Why it can be big |
 |---|---|---|---|---|
 | 1 | **Priced In** (live) | economics and business stories with real data | $10-28 | finance/business has the highest RPM and the highest outlier rate (16.7%) |
-| 2 | **Heists and unsolved cases** (owner's pick) | real heists, escapes and unsolved cases, minute by minute, with 3D reconstructions of the place and route | $5-12 | true crime and unsolved mysteries have the second-highest outlier rate (12.5%); heists are advertiser-safer than violent crime |
-| 3 | **Disasters minute by minute** | aviation, engineering and industrial disasters from the official reports, with 3D of what failed | $6-12 | evergreen, huge search demand, reuses the same 3D and timeline engine as channel 2 |
-| 4 | **Tech and AI stories** (rebuild the existing Tech Arena channel) | how tech and AI companies won and lost, how the technology works | $8-20 | AI has a 10% outlier rate and tech RPM is the second highest |
-| 5 | **Frauds and scams** | Ponzi schemes, corporate frauds and con artists, from the first lie to the collapse | $10-25 | story format of true crime with finance-level advertisers |
+| 2 | **True stories, minute by minute** (owner's idea) | heists, unsolved cases, disasters and frauds, minute by minute, with 3D reconstructions | $5-12 | true crime and unsolved mysteries have the second-highest outlier rate (12.5%); four topic pools never run dry |
+| 3 | **Tech and AI stories** (rebuild Tech Arena) | how tech and AI companies won and lost, how the technology works | $8-20 | AI has a 10% outlier rate; tech RPM is high |
+| 4 | **Space and science** | black holes, scale of the universe, what-if scenarios, new discoveries, in 3D | $5-11 | evergreen, huge views, a different audience from the other four |
+| 5 | **History and maps** | rise and fall of empires, lost cities, why a city exists where it does, with animated maps | $6-14 | evergreen; takes the owner's geography idea and gives it story and RPM |
 
-Backups if a candidate fails N1-N3: maps and geography explained, survival stories. Rejected: espionage (owner
-safety), news (low RPM, fast decay), kids, gaming, AI-generated fiction.
+Tested and expected to fail: city guides (`channels/candidates/cities.yaml`). Travel RPM is low ($3-10) and
+on-camera travel vloggers win that search; a faceless stock-footage city guide has no edge. The niche run decides.
+Rejected: espionage (owner safety), news (low RPM, fast decay), kids, gaming, AI-generated fiction.
 
 Each candidate lives in `channels/candidates/<name>.yaml` until it passes, then becomes `channels/<name>/` with
 channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the docs/10 system.
+
+## 2b. Account separation (owner is in Iran)
+
+One Google account for every channel puts every channel at risk at once. Each channel gets its own:
+
+- Google account (own email, own recovery phone, 2-step verification), never a brand account under one login.
+- Google Cloud project and OAuth client, so the API quota (10,000 units a day) is per channel and nothing links
+  the accounts in the API console.
+- refresh token secret in GitHub: `YOUTUBE_REFRESH_TOKEN_<CHANNEL>` (plus client id and secret).
+- Always signed in from the same stable non-Iranian IP (fixed VPN server), never from an Iranian IP.
+
+Limits: YouTube may still end related channels if one is terminated for a policy breach, and one AdSense
+account (one per person) links them for payment. So the real protection is no strikes: every gate stays on.
 
 ## 3. Rules that keep five channels safe
 
@@ -63,9 +80,9 @@ channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the do
 |---|---|---|---|
 | ElevenLabs | Creator (100k characters, commercial) | $22/month | now: unblocks public upload and new voices |
 | ElevenLabs | Pro (500k characters) | $99/month | when 3 or more channels are live |
-| Storyblocks | Unlimited All Access (monetized channels) | $30/month billed yearly | when the heist and disaster channels start (Pixabay and Pexels have little for them) |
+| Storyblocks | Unlimited All Access (monetized channels) | $30/month billed yearly | when the true-stories channel starts (Pixabay and Pexels have little for it) |
 | Epidemic Sound | Creator tier, every channel linked for Content ID | check live price | optional; incompetech CC BY is enough at launch |
-| Blender, Poly Haven | free | $0 | channel 2 and 3 |
+| Blender, Poly Haven | free | $0 | channels 2 and 4 |
 
 Sources: OutlierKit trending niches report (August 2026), Fluxnote RPM by niche 2026, BigVU ElevenLabs pricing
 2026, Activepieces Storyblocks pricing (November 2026), The Next Web on the 2026 inauthentic-content crackdown.
