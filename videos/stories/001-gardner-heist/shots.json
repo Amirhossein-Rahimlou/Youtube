@@ -1,0 +1,3296 @@
+{
+ "endcard": {
+  "line": "Another case, minute by minute."
+ },
+ "clock": [
+  {
+   "at": "At one twenty",
+   "label": "1:24 AM",
+   "sub": "March 18, 1990 \u00b7 Boston"
+  },
+  {
+   "at": "Thirty five years later",
+   "label": "TODAY",
+   "sub": "35 years later"
+  },
+  {
+   "at": "In eighteen ninety two",
+   "label": "1892",
+   "sub": "Paris"
+  },
+  {
+   "at": "She built a Venetian",
+   "label": "1903",
+   "sub": "Fenway Court, Boston"
+  },
+  {
+   "at": "By nineteen ninety",
+   "label": "MARCH 17, 1990",
+   "sub": "Night shift"
+  },
+  {
+   "at": "Around twelve thirty",
+   "label": "12:30 AM",
+   "sub": "Palace Road"
+  },
+  {
+   "at": "Inside, Abath made",
+   "label": "~1:00 AM",
+   "sub": "Guard's rounds"
+  },
+  {
+   "at": "At one twenty four",
+   "label": "1:24 AM",
+   "sub": "Side entrance"
+  },
+  {
+   "at": "walked up to the",
+   "label": "1:25 AM",
+   "sub": "Security desk"
+  },
+  {
+   "at": "Now the thieves had",
+   "label": "~1:30 AM",
+   "sub": "Museum unguarded"
+  },
+  {
+   "at": "a sensor on the",
+   "label": "1:48 AM",
+   "sub": "Dutch Room \u00b7 2nd floor"
+  },
+  {
+   "at": "down the hall to",
+   "label": "~1:51 AM",
+   "sub": "Short Gallery"
+  },
+  {
+   "at": "Downstairs in the Blue",
+   "label": "~2:00 AM",
+   "sub": "Blue Room \u00b7 ground floor"
+  },
+  {
+   "at": "At two forty, the",
+   "label": "2:40 AM",
+   "sub": "Side door opens"
+  },
+  {
+   "at": "At two forty five",
+   "label": "2:45 AM",
+   "sub": "Side door opens again"
+  },
+  {
+   "at": "In the morning, the",
+   "label": "~8:00 AM",
+   "sub": "Day shift arrives"
+  },
+  {
+   "at": "In nineteen ninety four",
+   "label": "1994",
+   "sub": "Anonymous letter"
+  },
+  {
+   "at": "In nineteen ninety seven",
+   "label": "1997",
+   "sub": "A warehouse, at night"
+  },
+  {
+   "at": "In twenty seventeen, the",
+   "label": "2017",
+   "sub": "Reward doubled"
+  },
+  {
+   "at": "the FBI made a",
+   "label": "MARCH 18, 2013",
+   "sub": "FBI announcement"
+  },
+  {
+   "at": "So where does that",
+   "label": "TODAY",
+   "sub": "Dutch Room"
+  }
+ ],
+ "music": [
+  {
+   "at": "At one twenty",
+   "track": "tension",
+   "gain": 0.45
+  },
+  {
+   "at": "To understand why",
+   "track": "warm",
+   "gain": 0.4
+  },
+  {
+   "at": "It was Saint Patrick's",
+   "track": "pulse",
+   "gain": 0.45
+  },
+  {
+   "at": "The two officers walked",
+   "track": "dark",
+   "gain": 0.45
+  },
+  {
+   "at": "At one forty eight",
+   "track": "tension",
+   "gain": 0.45
+  },
+  {
+   "at": "There is one more",
+   "track": "dark",
+   "gain": 0.45
+  },
+  {
+   "at": "The guards sat there",
+   "track": "pulse",
+   "gain": 0.4
+  },
+  {
+   "at": "On the twenty third",
+   "track": "rise",
+   "gain": 0.4
+  },
+  {
+   "at": "So where does that",
+   "track": "resolve",
+   "gain": 0.45
+  }
+ ],
+ "shots": [
+  {
+   "id": "s001",
+   "kind": "clip",
+   "shows": "Boston street at night, 1:24 AM",
+   "props": {
+    "video": "@v-night-street-1",
+    "kicker": "Boston"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s002",
+   "at": "a security guard",
+   "kind": "clip",
+   "shows": "a finger presses a door buzzer",
+   "props": {
+    "video": "@v-intercom-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s003",
+   "at": "let two police officers",
+   "kind": "clip",
+   "shows": "police lights at night",
+   "props": {
+    "video": "@v-police-lights-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s004",
+   "at": "into a museum",
+   "kind": "photo",
+   "shows": "the Isabella Stewart Gardner Museum",
+   "props": {
+    "img": "@gardner-exterior",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s005",
+   "at": "They were not police",
+   "kind": "kinetic",
+   "shows": "they were not police",
+   "props": {
+    "lines": [
+     "They were *not*",
+     "police officers."
+    ]
+   }
+  },
+  {
+   "id": "s006",
+   "at": "Eighty one minutes later",
+   "kind": "photo",
+   "shows": "empty frames in the Dutch Room",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full"
+   },
+   "match": "exact",
+   "in": "flash"
+  },
+  {
+   "id": "s007",
+   "at": "thirteen works of art",
+   "kind": "number",
+   "shows": "13 works",
+   "props": {
+    "value": 13,
+    "label": "works of art",
+    "tone": "text"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s008",
+   "at": "worth around five hundred",
+   "kind": "number",
+   "shows": "about $500 million",
+   "props": {
+    "value": 500,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "estimated value"
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "sources.md"
+  },
+  {
+   "id": "s009",
+   "at": "A Rembrandt.",
+   "kind": "photo",
+   "shows": "Rembrandt, The Storm on the Sea of Galilee",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "print",
+    "title": "Rembrandt"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s010",
+   "at": "A Vermeer.",
+   "kind": "photo",
+   "shows": "Vermeer, The Concert",
+   "props": {
+    "img": "@concert",
+    "style": "print",
+    "title": "Vermeer",
+    "rot": 2
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s011",
+   "at": "A Manet.",
+   "kind": "photo",
+   "shows": "Manet, Chez Tortoni",
+   "props": {
+    "img": "@chez-tortoni",
+    "style": "print",
+    "title": "Manet"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s012",
+   "at": "Five drawings by Degas",
+   "kind": "photo",
+   "shows": "Degas works on paper",
+   "props": {
+    "img": "@degas",
+    "style": "print",
+    "title": "Degas",
+    "rot": 2
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s013",
+   "at": "Thirty five years later",
+   "kind": "number",
+   "shows": "35 years",
+   "props": {
+    "value": 35,
+    "suffix": " years",
+    "label": "since the theft",
+    "tone": "text"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s014",
+   "at": "not one of them",
+   "kind": "kinetic",
+   "shows": "none recovered",
+   "props": {
+    "lines": [
+     "Not *one*",
+     "has been found."
+    ]
+   }
+  },
+  {
+   "id": "s015",
+   "at": "The reward is ten",
+   "kind": "number",
+   "shows": "$10 million reward",
+   "props": {
+    "value": 10,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "reward",
+    "tone": "marker"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s016",
+   "at": "And the empty frames",
+   "kind": "photo",
+   "shows": "empty frames still on the walls",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "move": "out"
+   },
+   "match": "exact",
+   "in": "push"
+  },
+  {
+   "id": "s017",
+   "at": "This is the night",
+   "kind": "plan",
+   "shows": "reconstruction floor plan, ground floor",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "floor": "Ground floor",
+    "title": "The Gardner Museum"
+   }
+  },
+  {
+   "id": "s018",
+   "at": "minute by minute",
+   "kind": "kinetic",
+   "shows": "minute by minute",
+   "props": {
+    "lines": [
+     "_Minute_",
+     "by minute."
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s019",
+   "at": "three things about that",
+   "kind": "kinetic",
+   "shows": "three open questions",
+   "props": {
+    "lines": [
+     "3 things",
+     "that still make",
+     "*no sense.*"
+    ]
+   }
+  },
+  {
+   "id": "s020",
+   "at": "To understand why",
+   "kind": "chapter",
+   "shows": "chapter 1: The museum that could not change",
+   "props": {
+    "n": 1,
+    "title": "The museum that could not change"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s021",
+   "at": "meet the woman who",
+   "kind": "photo",
+   "shows": "Isabella Stewart Gardner",
+   "props": {
+    "img": "@isabella-portrait",
+    "style": "full",
+    "tag": "Isabella Stewart Gardner"
+   },
+   "match": "exact",
+   "in": "whipL"
+  },
+  {
+   "id": "s022",
+   "at": "Isabella Stewart Gardner was",
+   "kind": "photo",
+   "shows": "Isabella Stewart Gardner, closer",
+   "props": {
+    "img": "@isabella-portrait",
+    "style": "print",
+    "focus": [
+     0.5,
+     0.3
+    ]
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s023",
+   "at": "lot of money",
+   "kind": "clip",
+   "shows": "old master painting detail",
+   "props": {
+    "video": "@v-paint-detail-1"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s024",
+   "at": "In eighteen ninety two",
+   "kind": "timeline",
+   "shows": "1892 Paris auction to 1903 opening",
+   "props": {
+    "title": "Fenway Court",
+    "events": [
+     {
+      "year": "1892",
+      "label": "Buys The Concert, Paris"
+     },
+     {
+      "year": "1903",
+      "label": "Museum opens"
+     },
+     {
+      "year": "1924",
+      "label": "Isabella dies"
+     }
+    ]
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s025",
+   "at": "bought a small Vermeer",
+   "kind": "photo",
+   "shows": "The Concert, Vermeer",
+   "props": {
+    "img": "@concert",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ]
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s026",
+   "at": "Boston's gossip pages",
+   "kind": "clip",
+   "shows": "newspaper printing",
+   "props": {
+    "video": "@v-newspaper-1"
+   },
+   "match": "generic",
+   "in": "zoom"
+  },
+  {
+   "id": "s027",
+   "at": "walked a lion cub",
+   "kind": "kinetic",
+   "shows": "the lion cub story (anecdote)",
+   "props": {
+    "lines": [
+     "A lion cub",
+     "on a _leash._"
+    ]
+   }
+  },
+  {
+   "id": "s028",
+   "at": "She spent most",
+   "kind": "photo",
+   "shows": "a Rembrandt she bought",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "full",
+    "focus": [
+     0.4,
+     0.5
+    ]
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s029",
+   "at": "Her agent in Europe",
+   "kind": "photo",
+   "shows": "Bernard Berenson",
+   "props": {
+    "img": "@berenson",
+    "style": "full",
+    "tag": "Bernard Berenson"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s030",
+   "at": "Together they bought",
+   "kind": "photo",
+   "shows": "Titian, The Rape of Europa",
+   "props": {
+    "img": "@titian-europa",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s031",
+   "at": "works almost nobody",
+   "kind": "photo",
+   "shows": "Rembrandt, A Lady and Gentleman in Black",
+   "props": {
+    "img": "@lady-gentleman",
+    "style": "print",
+    "rot": 2
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s032",
+   "at": "She built a Venetian",
+   "kind": "photo",
+   "shows": "the museum courtyard",
+   "props": {
+    "img": "@gardner-courtyard",
+    "style": "full",
+    "tag": "Fenway Court"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s033",
+   "at": "It opened in nineteen",
+   "kind": "photo",
+   "shows": "the museum building",
+   "props": {
+    "img": "@gardner-exterior",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s034",
+   "at": "She arranged every painting",
+   "kind": "photo",
+   "shows": "the Dutch Room arrangement",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full",
+    "focus": [
+     0.3,
+     0.5
+    ]
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s035",
+   "at": "When she died in",
+   "kind": "docket",
+   "shows": "the will's rule (paraphrased)",
+   "props": {
+    "lines": [
+     "LAST WILL OF ISABELLA STEWART GARDNER",
+     "The collection shall be kept",
+     "as I arranged it.",
+     "If changed: sell everything,",
+     "proceeds to Harvard College."
+    ],
+    "stamp": "NOTHING CHANGES"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s036",
+   "at": "If the trustees changed",
+   "kind": "kinetic",
+   "shows": "the Harvard clause",
+   "props": {
+    "lines": [
+     "Change it,",
+     "and *Harvard* gets it all."
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s037",
+   "at": "Hold on to that",
+   "kind": "kinetic",
+   "shows": "open loop",
+   "props": {
+    "lines": [
+     "Hold on to",
+     "_that rule._"
+    ]
+   }
+  },
+  {
+   "id": "s038",
+   "at": "It is why, today",
+   "kind": "photo",
+   "shows": "an empty frame today",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s039",
+   "at": "By nineteen ninety",
+   "kind": "kinetic",
+   "shows": "1990 night security",
+   "props": {
+    "lines": [
+     "Two guards.",
+     "One _alarm button._"
+    ]
+   }
+  },
+  {
+   "id": "s040",
+   "at": "young part time staff",
+   "kind": "clip",
+   "shows": "a dark museum gallery at night",
+   "props": {
+    "video": "@v-museum-dark-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s041",
+   "at": "the overnight shift had",
+   "kind": "number",
+   "shows": "two guards",
+   "props": {
+    "value": 2,
+    "label": "guards on the night shift",
+    "tone": "text"
+   },
+   "src": "sources.md",
+   "in": "whipL"
+  },
+  {
+   "id": "s042",
+   "at": "One of them was",
+   "kind": "kinetic",
+   "shows": "the guard, Rick Abath",
+   "props": {
+    "lines": [
+     "Rick Abath,",
+     "23."
+    ]
+   }
+  },
+  {
+   "id": "s043",
+   "at": "a musician working nights",
+   "kind": "clip",
+   "shows": "a flashlight in a dark corridor",
+   "props": {
+    "video": "@v-flashlight-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s044",
+   "at": "There was one alarm",
+   "kind": "plan",
+   "shows": "security office, alarm button",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "office"
+    ],
+    "marks": [
+     {
+      "x": 1250,
+      "y": 440,
+      "label": "ALARM BUTTON"
+     }
+    ],
+    "floor": "Ground floor",
+    "sensor": "ALARM"
+   }
+  },
+  {
+   "id": "s045",
+   "at": "It was Saint Patrick's",
+   "kind": "chapter",
+   "shows": "chapter 2: The night",
+   "props": {
+    "n": 2,
+    "title": "The night"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s046",
+   "at": "The streets were full",
+   "kind": "clip",
+   "shows": "Boston streets at night",
+   "props": {
+    "video": "@v-night-street-2"
+   },
+   "match": "related",
+   "in": "zoom"
+  },
+  {
+   "id": "s047",
+   "at": "Around twelve thirty",
+   "kind": "clip",
+   "shows": "a parked car at night",
+   "props": {
+    "video": "@v-car-night-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s048",
+   "at": "noticed a hatchback parked",
+   "kind": "plan",
+   "shows": "Palace Road beside the museum",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "side"
+    ],
+    "marks": [
+     {
+      "x": 1600,
+      "y": 640,
+      "label": "HATCHBACK"
+     }
+    ],
+    "floor": "Outside",
+    "title": "Palace Road"
+   }
+  },
+  {
+   "id": "s049",
+   "at": "Two men sat inside",
+   "kind": "kinetic",
+   "shows": "two men in uniform",
+   "props": {
+    "lines": [
+     "Two men.",
+     "Police *uniforms.*"
+    ]
+   }
+  },
+  {
+   "id": "s050",
+   "at": "Inside, Abath made",
+   "kind": "clip",
+   "shows": "a guard's flashlight on rounds",
+   "props": {
+    "video": "@v-flashlight-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s051",
+   "at": "he opened the museum's",
+   "kind": "plan",
+   "shows": "the side door",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "side"
+    ],
+    "marks": [
+     {
+      "x": 1240,
+      "y": 650,
+      "label": "SIDE DOOR"
+     }
+    ],
+    "floor": "Ground floor"
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s052",
+   "at": "He later said",
+   "kind": "clip",
+   "shows": "a door opening at night",
+   "props": {
+    "video": "@v-door-night-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s053",
+   "at": "Remember that door",
+   "kind": "kinetic",
+   "shows": "open loop two",
+   "props": {
+    "lines": [
+     "Remember",
+     "_that door._"
+    ]
+   }
+  },
+  {
+   "id": "s054",
+   "at": "At one twenty four",
+   "kind": "clip",
+   "shows": "the buzzer at 1:24 AM",
+   "props": {
+    "video": "@v-intercom-2"
+   },
+   "match": "related",
+   "reveal": true
+  },
+  {
+   "id": "s055",
+   "at": "Two men in police",
+   "kind": "plan",
+   "shows": "the side entrance",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "side"
+    ],
+    "marks": [
+     {
+      "x": 1240,
+      "y": 650,
+      "label": "2 MEN"
+     }
+    ],
+    "floor": "Ground floor",
+    "title": "1:24 AM"
+   }
+  },
+  {
+   "id": "s056",
+   "at": "Through the intercom",
+   "kind": "clip",
+   "shows": "police lights, a claimed disturbance",
+   "props": {
+    "video": "@v-police-lights-2"
+   },
+   "match": "related",
+   "in": "push"
+  },
+  {
+   "id": "s057",
+   "at": "The rule was clear",
+   "kind": "kinetic",
+   "shows": "the night rule",
+   "props": {
+    "lines": [
+     "Nobody gets in",
+     "_at night._"
+    ]
+   }
+  },
+  {
+   "id": "s058",
+   "at": "Not even the police",
+   "kind": "kinetic",
+   "shows": "not even police",
+   "props": {
+    "lines": [
+     "Not even",
+     "the *police.*"
+    ]
+   }
+  },
+  {
+   "id": "s059",
+   "at": "Abath pressed the button",
+   "kind": "clip",
+   "shows": "a finger presses the buzzer",
+   "props": {
+    "video": "@v-intercom-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s060",
+   "at": "The door opened",
+   "kind": "clip",
+   "shows": "the door opens",
+   "props": {
+    "video": "@v-door-night-2"
+   },
+   "match": "related",
+   "in": "flash",
+   "reveal": true
+  },
+  {
+   "id": "s061",
+   "at": "The two officers walked",
+   "kind": "chapter",
+   "shows": "chapter 3: Gentlemen, this is a robbery",
+   "props": {
+    "n": 3,
+    "title": "Gentlemen, this is a robbery"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s062",
+   "at": "walked up to the",
+   "kind": "plan",
+   "shows": "the security desk",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "office"
+    ],
+    "path": [
+     [
+      1340,
+      640
+     ],
+     [
+      1340,
+      520
+     ],
+     [
+      1300,
+      440
+     ]
+    ],
+    "floor": "Ground floor",
+    "title": "1:25 AM"
+   }
+  },
+  {
+   "id": "s063",
+   "at": "he seemed familiar",
+   "kind": "kinetic",
+   "shows": "the warrant pretext",
+   "props": {
+    "lines": [
+     "\"You look",
+     "*familiar.*\""
+    ]
+   }
+  },
+  {
+   "id": "s064",
+   "at": "There might be a",
+   "kind": "kinetic",
+   "shows": "the warrant line",
+   "props": {
+    "lines": [
+     "A _warrant_",
+     "for your arrest."
+    ]
+   }
+  },
+  {
+   "id": "s065",
+   "at": "Could he step out",
+   "kind": "plan",
+   "shows": "away from the alarm",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "office"
+    ],
+    "marks": [
+     {
+      "x": 1250,
+      "y": 440,
+      "label": "ALARM BUTTON"
+     }
+    ],
+    "path": [
+     [
+      1300,
+      440
+     ],
+     [
+      1450,
+      480
+     ]
+    ],
+    "floor": "Ground floor"
+   }
+  },
+  {
+   "id": "s066",
+   "at": "Away from the only",
+   "kind": "kinetic",
+   "shows": "away from the alarm",
+   "props": {
+    "lines": [
+     "Away from the",
+     "_only_ alarm."
+    ]
+   },
+   "reveal": true,
+   "in": "whipL"
+  },
+  {
+   "id": "s067",
+   "at": "They pushed him against",
+   "kind": "clip",
+   "shows": "handcuffs",
+   "props": {
+    "video": "@v-handcuffs-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s068",
+   "at": "Then they asked him",
+   "kind": "clip",
+   "shows": "the second guard is called",
+   "props": {
+    "video": "@v-flashlight-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s069",
+   "at": "When Randy Hestand walked",
+   "kind": "clip",
+   "shows": "the second guard cuffed",
+   "props": {
+    "video": "@v-handcuffs-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s070",
+   "at": "Gentlemen, this is a",
+   "kind": "kinetic",
+   "shows": "the line, as the guards recalled it",
+   "props": {
+    "lines": [
+     "\"Gentlemen,",
+     "this is a",
+     "_robbery._\""
+    ],
+    "every": 6
+   },
+   "reveal": true
+  },
+  {
+   "id": "s071",
+   "at": "They wrapped duct tape",
+   "kind": "clip",
+   "shows": "duct tape",
+   "props": {
+    "video": "@v-duct-tape-1"
+   },
+   "match": "related",
+   "in": "zoom"
+  },
+  {
+   "id": "s072",
+   "at": "They walked them down",
+   "kind": "plan",
+   "shows": "to the basement",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "path": [
+     [
+      1300,
+      440
+     ],
+     [
+      900,
+      680
+     ],
+     [
+      700,
+      700
+     ]
+    ],
+    "marks": [
+     {
+      "x": 700,
+      "y": 700,
+      "label": "BASEMENT STAIRS"
+     }
+    ],
+    "floor": "Ground floor"
+   }
+  },
+  {
+   "id": "s073",
+   "at": "chained them to pipes",
+   "kind": "clip",
+   "shows": "basement pipes",
+   "props": {
+    "video": "@v-basement-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s074",
+   "at": "Now the thieves had",
+   "kind": "number",
+   "shows": "zero alarms",
+   "props": {
+    "value": 0,
+    "label": "alarms triggered",
+    "tone": "red"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s075",
+   "at": "Nobody outside knew",
+   "kind": "kinetic",
+   "shows": "no one knew",
+   "props": {
+    "lines": [
+     "Nobody outside",
+     "_knew._"
+    ]
+   }
+  },
+  {
+   "id": "s076",
+   "at": "The museum did have",
+   "kind": "plan",
+   "shows": "motion sensors in every gallery",
+   "props": {
+    "rooms": [
+     {
+      "id": "dutch",
+      "label": "Dutch Room",
+      "x": 60,
+      "y": 40,
+      "w": 400,
+      "h": 350
+     },
+     {
+      "id": "short",
+      "label": "Short Gallery",
+      "x": 60,
+      "y": 430,
+      "w": 400,
+      "h": 200
+     },
+     {
+      "id": "court",
+      "label": "Courtyard (open)",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "tapestry",
+      "label": "Tapestry Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 590
+     },
+     {
+      "id": "stairs",
+      "label": "Stairs",
+      "x": 520,
+      "y": 40,
+      "w": 220,
+      "h": 90
+     }
+    ],
+    "marks": [
+     {
+      "x": 400,
+      "y": 100,
+      "label": "SENSOR"
+     },
+     {
+      "x": 400,
+      "y": 470,
+      "label": "SENSOR"
+     },
+     {
+      "x": 1480,
+      "y": 100,
+      "label": "SENSOR"
+     }
+    ],
+    "floor": "2nd floor",
+    "sensor": "SENSORS"
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s077",
+   "at": "But they did record",
+   "kind": "kinetic",
+   "shows": "the log",
+   "props": {
+    "lines": [
+     "They could not call.",
+     "They could _record._"
+    ]
+   }
+  },
+  {
+   "id": "s078",
+   "at": "At one forty eight",
+   "kind": "chapter",
+   "shows": "chapter 4: The Dutch Room",
+   "props": {
+    "n": 4,
+    "title": "The Dutch Room"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s079",
+   "at": "a sensor on the",
+   "kind": "plan",
+   "shows": "Dutch Room motion at 1:48",
+   "props": {
+    "rooms": [
+     {
+      "id": "dutch",
+      "label": "Dutch Room",
+      "x": 60,
+      "y": 40,
+      "w": 400,
+      "h": 350
+     },
+     {
+      "id": "short",
+      "label": "Short Gallery",
+      "x": 60,
+      "y": 430,
+      "w": 400,
+      "h": 200
+     },
+     {
+      "id": "court",
+      "label": "Courtyard (open)",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "tapestry",
+      "label": "Tapestry Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 590
+     },
+     {
+      "id": "stairs",
+      "label": "Stairs",
+      "x": 520,
+      "y": 40,
+      "w": 220,
+      "h": 90
+     }
+    ],
+    "active": [
+     "dutch"
+    ],
+    "path": [
+     [
+      630,
+      90
+     ],
+     [
+      460,
+      90
+     ],
+     [
+      260,
+      220
+     ]
+    ],
+    "floor": "2nd floor",
+    "title": "Dutch Room"
+   }
+  },
+  {
+   "id": "s080",
+   "at": "On the wall hung",
+   "kind": "photo",
+   "shows": "The Storm on the Sea of Galilee",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "full",
+    "tag": "Rembrandt, 1633"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s081",
+   "at": "It is the only",
+   "kind": "photo",
+   "shows": "the wave and the boat",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "full",
+    "focus": [
+     0.35,
+     0.3
+    ],
+    "move": "in"
+   },
+   "match": "exact",
+   "in": "push"
+  },
+  {
+   "id": "s082",
+   "at": "A tiny boat, a",
+   "kind": "photo",
+   "shows": "Rembrandt's self-portrait in the boat",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "full",
+    "focus": [
+     0.55,
+     0.6
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s083",
+   "at": "The thieves pulled it",
+   "kind": "clip",
+   "shows": "glass breaking",
+   "props": {
+    "video": "@v-broken-glass-1"
+   },
+   "match": "related",
+   "reveal": true
+  },
+  {
+   "id": "s084",
+   "at": "instead of carrying the",
+   "kind": "clip",
+   "shows": "a blade cutting",
+   "props": {
+    "video": "@v-knife-cut-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s085",
+   "at": "Next to it, they",
+   "kind": "photo",
+   "shows": "A Lady and Gentleman in Black",
+   "props": {
+    "img": "@lady-gentleman",
+    "style": "full",
+    "tag": "Rembrandt, 1633"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s086",
+   "at": "Then they took The",
+   "kind": "photo",
+   "shows": "The Concert, Vermeer",
+   "props": {
+    "img": "@concert",
+    "style": "full",
+    "tag": "Vermeer"
+   },
+   "match": "exact",
+   "in": "whipL"
+  },
+  {
+   "id": "s087",
+   "at": "The Vermeer that Isabella",
+   "kind": "photo",
+   "shows": "The Concert detail",
+   "props": {
+    "img": "@concert",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s088",
+   "at": "There are fewer than",
+   "kind": "photo",
+   "shows": "another Vermeer, for scale of rarity",
+   "props": {
+    "img": "@vermeer-other",
+    "style": "print"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s089",
+   "at": "This one alone may",
+   "kind": "number",
+   "shows": "most valuable stolen painting",
+   "props": {
+    "value": 1,
+    "prefix": "#",
+    "label": "most valuable stolen painting",
+    "tone": "marker"
+   },
+   "reveal": true,
+   "src": "sources.md",
+   "in": "zoom"
+  },
+  {
+   "id": "s090",
+   "at": "They also took a",
+   "kind": "photo",
+   "shows": "Flinck, Landscape with an Obelisk",
+   "props": {
+    "img": "@flinck",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s091",
+   "at": "A Rembrandt self portrait",
+   "kind": "photo",
+   "shows": "the stamp-sized Rembrandt etching",
+   "props": {
+    "img": "@rembrandt-etching",
+    "style": "print",
+    "rot": 2
+   },
+   "match": "exact",
+   "in": "zoom"
+  },
+  {
+   "id": "s092",
+   "at": "And a bronze Chinese",
+   "kind": "photo",
+   "shows": "Shang bronze gu",
+   "props": {
+    "img": "@gu",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s093",
+   "at": "Then the sensors tracked",
+   "kind": "chapter",
+   "shows": "chapter 5: The Short Gallery",
+   "props": {
+    "n": 5,
+    "title": "The Short Gallery"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s094",
+   "at": "down the hall to",
+   "kind": "plan",
+   "shows": "Short Gallery motion",
+   "props": {
+    "rooms": [
+     {
+      "id": "dutch",
+      "label": "Dutch Room",
+      "x": 60,
+      "y": 40,
+      "w": 400,
+      "h": 350
+     },
+     {
+      "id": "short",
+      "label": "Short Gallery",
+      "x": 60,
+      "y": 430,
+      "w": 400,
+      "h": 200
+     },
+     {
+      "id": "court",
+      "label": "Courtyard (open)",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "tapestry",
+      "label": "Tapestry Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 590
+     },
+     {
+      "id": "stairs",
+      "label": "Stairs",
+      "x": 520,
+      "y": 40,
+      "w": 220,
+      "h": 90
+     }
+    ],
+    "active": [
+     "short"
+    ],
+    "path": [
+     [
+      260,
+      220
+     ],
+     [
+      260,
+      410
+     ],
+     [
+      260,
+      530
+     ]
+    ],
+    "floor": "2nd floor",
+    "title": "Short Gallery"
+   }
+  },
+  {
+   "id": "s095",
+   "at": "Here, they took five",
+   "kind": "photo",
+   "shows": "Degas works on paper",
+   "props": {
+    "img": "@degas",
+    "style": "full",
+    "tag": "Edgar Degas"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s096",
+   "at": "Pencil and ink",
+   "kind": "kinetic",
+   "shows": "small works on paper",
+   "props": {
+    "lines": [
+     "Pencil.",
+     "Ink.",
+     "Wash."
+    ],
+    "every": 6
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s097",
+   "at": "Worth far less",
+   "kind": "kinetic",
+   "shows": "lesser value",
+   "props": {
+    "lines": [
+     "Worth far less",
+     "than the *Rembrandts.*"
+    ]
+   }
+  },
+  {
+   "id": "s098",
+   "at": "And then they tried",
+   "kind": "photo",
+   "shows": "Napoleonic flag eagle finial",
+   "props": {
+    "img": "@eagle-finial",
+    "style": "full"
+   },
+   "match": "related",
+   "in": "whip"
+  },
+  {
+   "id": "s099",
+   "at": "They worked at the",
+   "kind": "kinetic",
+   "shows": "the flag case screws",
+   "props": {
+    "lines": [
+     "They gave up",
+     "on the _flag._"
+    ]
+   }
+  },
+  {
+   "id": "s100",
+   "at": "So they took the",
+   "kind": "photo",
+   "shows": "the bronze eagle finial",
+   "props": {
+    "img": "@eagle-finial",
+    "style": "print"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s101",
+   "at": "Think about that",
+   "kind": "kinetic",
+   "shows": "the odd choice",
+   "props": {
+    "lines": [
+     "Two Rembrandts down.",
+     "Time for a _flagpole?_"
+    ]
+   },
+   "reveal": true,
+   "in": "push"
+  },
+  {
+   "id": "s102",
+   "at": "Upstairs, on the third",
+   "kind": "plan",
+   "shows": "third floor, Titian Room",
+   "props": {
+    "rooms": [
+     {
+      "id": "titian",
+      "label": "Titian Room",
+      "x": 60,
+      "y": 40,
+      "w": 400,
+      "h": 350
+     },
+     {
+      "id": "court",
+      "label": "Courtyard (open)",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "gothic",
+      "label": "Gothic Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 590
+     }
+    ],
+    "active": [
+     "titian"
+    ],
+    "floor": "3rd floor",
+    "title": "Titian Room",
+    "sensor": "NO MOTION"
+   }
+  },
+  {
+   "id": "s103",
+   "at": "Many experts call it",
+   "kind": "photo",
+   "shows": "Titian, The Rape of Europa",
+   "props": {
+    "img": "@titian-europa",
+    "style": "full",
+    "tag": "Titian"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s104",
+   "at": "The thieves never went",
+   "kind": "kinetic",
+   "shows": "never went upstairs",
+   "props": {
+    "lines": [
+     "They never",
+     "went *up.*"
+    ]
+   }
+  },
+  {
+   "id": "s105",
+   "at": "There is one more",
+   "kind": "chapter",
+   "shows": "chapter 6: Two trips to the car",
+   "props": {
+    "n": 6,
+    "title": "Two trips to the car"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s106",
+   "at": "Downstairs in the Blue",
+   "kind": "plan",
+   "shows": "the Blue Room",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "blue"
+    ],
+    "floor": "Ground floor",
+    "title": "Blue Room"
+   },
+   "in": "whipL"
+  },
+  {
+   "id": "s107",
+   "at": "A man in a",
+   "kind": "photo",
+   "shows": "Manet, Chez Tortoni",
+   "props": {
+    "img": "@chez-tortoni",
+    "style": "full",
+    "tag": "Manet"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s108",
+   "at": "It was taken that",
+   "kind": "clip",
+   "shows": "dark gallery",
+   "props": {
+    "video": "@v-museum-dark-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s109",
+   "at": "But the motion sensor",
+   "kind": "plan",
+   "shows": "Blue Room, no motion logged",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "floor": "Ground floor",
+    "title": "Blue Room",
+    "sensor": "NO MOTION LOGGED",
+    "marks": [
+     {
+      "x": 1340,
+      "y": 170,
+      "label": "0 ENTRIES"
+     }
+    ]
+   }
+  },
+  {
+   "id": "s110",
+   "at": "The only footsteps it",
+   "kind": "kinetic",
+   "shows": "only the guard's rounds",
+   "props": {
+    "lines": [
+     "Only the",
+     "_guard's_ footsteps."
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s111",
+   "at": "And Manet's empty frame",
+   "kind": "plan",
+   "shows": "the frame found in the security office",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "office"
+    ],
+    "marks": [
+     {
+      "x": 1340,
+      "y": 430,
+      "label": "EMPTY FRAME, ON A CHAIR"
+     }
+    ],
+    "floor": "Ground floor"
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s112",
+   "at": "It was found on",
+   "kind": "photo",
+   "shows": "an empty frame",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s113",
+   "at": "The thieves also went",
+   "kind": "clip",
+   "shows": "a VHS tape pulled from the recorder",
+   "props": {
+    "video": "@v-vhs-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s114",
+   "at": "They took the printouts",
+   "kind": "kinetic",
+   "shows": "motion log printouts",
+   "props": {
+    "lines": [
+     "They took",
+     "the _printouts._"
+    ]
+   }
+  },
+  {
+   "id": "s115",
+   "at": "They did not know",
+   "kind": "kinetic",
+   "shows": "the log survived",
+   "props": {
+    "lines": [
+     "The data was",
+     "still on the *computer.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s116",
+   "at": "At two forty, the",
+   "kind": "plan",
+   "shows": "side door opens at 2:40",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "side"
+    ],
+    "path": [
+     [
+      1340,
+      440
+     ],
+     [
+      1340,
+      640
+     ]
+    ],
+    "floor": "Ground floor",
+    "title": "2:40 AM"
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s117",
+   "at": "At two forty five",
+   "kind": "plan",
+   "shows": "side door opens again at 2:45",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "side"
+    ],
+    "path": [
+     [
+      1340,
+      440
+     ],
+     [
+      1340,
+      640
+     ]
+    ],
+    "floor": "Ground floor",
+    "title": "2:45 AM"
+   }
+  },
+  {
+   "id": "s118",
+   "at": "Two trips to the",
+   "kind": "clip",
+   "shows": "car at night",
+   "props": {
+    "video": "@v-car-night-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s119",
+   "at": "Eighty one minutes after",
+   "kind": "number",
+   "shows": "81 minutes",
+   "props": {
+    "value": 81,
+    "suffix": " min",
+    "label": "inside the museum",
+    "tone": "marker"
+   },
+   "reveal": true,
+   "src": "sources.md",
+   "in": "zoom"
+  },
+  {
+   "id": "s120",
+   "at": "the two men drove",
+   "kind": "clip",
+   "shows": "car drives away, tail lights",
+   "props": {
+    "video": "@v-car-night-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s121",
+   "at": "Behind them, two guards",
+   "kind": "clip",
+   "shows": "the basement",
+   "props": {
+    "video": "@v-basement-2"
+   },
+   "match": "related",
+   "in": "push"
+  },
+  {
+   "id": "s122",
+   "at": "The guards sat there",
+   "kind": "chapter",
+   "shows": "chapter 7: The morning",
+   "props": {
+    "n": 7,
+    "title": "The morning"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s123",
+   "at": "In the morning, the",
+   "kind": "clip",
+   "shows": "morning in the city",
+   "props": {
+    "video": "@v-morning-boston-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s124",
+   "at": "Nobody answered the door",
+   "kind": "photo",
+   "shows": "the Palace Road entrance",
+   "props": {
+    "img": "@gardner-palace-road",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s125",
+   "at": "When police finally went",
+   "kind": "clip",
+   "shows": "police arrive",
+   "props": {
+    "video": "@v-police-lights-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s126",
+   "at": "Then they found the",
+   "kind": "photo",
+   "shows": "the empty frames",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full"
+   },
+   "match": "exact",
+   "in": "flash",
+   "reveal": true
+  },
+  {
+   "id": "s127",
+   "at": "Thirteen works were gone",
+   "kind": "number",
+   "shows": "13 works",
+   "props": {
+    "value": 13,
+    "label": "works gone",
+    "tone": "red"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s128",
+   "at": "The value was put",
+   "kind": "number",
+   "shows": "$500 million",
+   "props": {
+    "value": 500,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "estimated value",
+    "tone": "marker"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s129",
+   "at": "It is still called",
+   "kind": "kinetic",
+   "shows": "largest property theft",
+   "props": {
+    "lines": [
+     "The largest theft",
+     "of _private property._"
+    ]
+   }
+  },
+  {
+   "id": "s130",
+   "at": "The FBI took the",
+   "kind": "photo",
+   "shows": "FBI seal",
+   "props": {
+    "img": "@fbi-seal",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s131",
+   "at": "Agents chased tips across",
+   "kind": "map",
+   "shows": "tips across the US",
+   "props": {
+    "focus": [
+     "MA",
+     "CT",
+     "PA",
+     "NY"
+    ],
+    "label": "Tips",
+    "pins": [
+     {
+      "lon": -71.06,
+      "lat": 42.36,
+      "label": "BOSTON"
+     }
+    ]
+   },
+   "src": "sources.md (FBI 2013)",
+   "in": "whipL"
+  },
+  {
+   "id": "s132",
+   "at": "They looked at Boston",
+   "kind": "clip",
+   "shows": "searching",
+   "props": {
+    "video": "@v-flashlight-4"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s133",
+   "at": "and at the guard",
+   "kind": "photo",
+   "shows": "the door the guard opened",
+   "props": {
+    "img": "@gardner-palace-road",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s134",
+   "at": "Abath was questioned for",
+   "kind": "kinetic",
+   "shows": "Abath's position",
+   "props": {
+    "lines": [
+     "\"A terrible mistake,",
+     "not a *deal.*\""
+    ]
+   }
+  },
+  {
+   "id": "s135",
+   "at": "He was never charged",
+   "kind": "kinetic",
+   "shows": "never charged",
+   "props": {
+    "lines": [
+     "Never",
+     "_charged._"
+    ]
+   }
+  },
+  {
+   "id": "s136",
+   "at": "In nineteen ninety four",
+   "kind": "docket",
+   "shows": "the 1994 anonymous letter (our summary)",
+   "props": {
+    "lines": [
+     "TO: MUSEUM DIRECTOR, 1994",
+     "Offer: return of the art",
+     "Price: $2,600,000",
+     "Condition: immunity",
+     "Signal: a coded line in the Boston Globe"
+    ],
+    "stamp": "ANONYMOUS"
+   },
+   "src": "sources.md",
+   "in": "zoom"
+  },
+  {
+   "id": "s137",
+   "at": "The writer offered to",
+   "kind": "clip",
+   "shows": "an anonymous letter",
+   "props": {
+    "video": "@v-letter-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s138",
+   "at": "asked the Boston Globe",
+   "kind": "clip",
+   "shows": "newspaper presses",
+   "props": {
+    "video": "@v-newspaper-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s139",
+   "at": "The Globe printed it",
+   "kind": "kinetic",
+   "shows": "the code was printed",
+   "props": {
+    "lines": [
+     "The Globe",
+     "_printed it._"
+    ]
+   }
+  },
+  {
+   "id": "s140",
+   "at": "Then a second letter",
+   "kind": "clip",
+   "shows": "a second letter: the writer backs out",
+   "props": {
+    "video": "@v-letter-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s141",
+   "at": "He was never heard",
+   "kind": "kinetic",
+   "shows": "silence",
+   "props": {
+    "lines": [
+     "Never heard",
+     "from _again._"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s142",
+   "at": "In nineteen ninety seven",
+   "kind": "clip",
+   "shows": "warehouse at night",
+   "props": {
+    "video": "@v-warehouse-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s143",
+   "at": "Someone showed him a",
+   "kind": "clip",
+   "shows": "a canvas by flashlight",
+   "props": {
+    "video": "@v-flashlight-5"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s144",
+   "at": "said it was the",
+   "kind": "photo",
+   "shows": "the Storm, as claimed",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s145",
+   "at": "Paint chips were tested",
+   "kind": "kinetic",
+   "shows": "the test",
+   "props": {
+    "lines": [
+     "Paint chips:",
+     "_not_ Rembrandt."
+    ]
+   }
+  },
+  {
+   "id": "s146",
+   "at": "In twenty seventeen, the",
+   "kind": "number",
+   "shows": "reward doubled to $10M",
+   "props": {
+    "value": 10,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "reward, 2017",
+    "tone": "marker",
+    "from": 5
+   },
+   "src": "sources.md",
+   "in": "push"
+  },
+  {
+   "id": "s147",
+   "at": "The phones rang",
+   "kind": "clip",
+   "shows": "a phone ringing",
+   "props": {
+    "video": "@v-phone-ring-1"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s148",
+   "at": "The paintings did not",
+   "kind": "kinetic",
+   "shows": "nothing returned",
+   "props": {
+    "lines": [
+     "The paintings",
+     "did not *come back.*"
+    ]
+   }
+  },
+  {
+   "id": "s149",
+   "at": "On the twenty third",
+   "kind": "chapter",
+   "shows": "chapter 8: What the FBI says now",
+   "props": {
+    "n": 8,
+    "title": "What the FBI says now"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s150",
+   "at": "the FBI made a",
+   "kind": "photo",
+   "shows": "FBI",
+   "props": {
+    "img": "@fbi-seal",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s151",
+   "at": "It said it believed",
+   "kind": "kinetic",
+   "shows": "FBI 2013 statement",
+   "props": {
+    "lines": [
+     "\"A high degree",
+     "of _confidence.\"_"
+    ]
+   },
+   "in": "whipL"
+  },
+  {
+   "id": "s152",
+   "at": "It said the thieves",
+   "kind": "map",
+   "shows": "New England and Mid-Atlantic",
+   "props": {
+    "focus": [
+     "MA",
+     "CT",
+     "RI",
+     "PA",
+     "NJ",
+     "NY"
+    ],
+    "label": "New England / Mid-Atlantic"
+   },
+   "src": "sources.md (FBI 2013)"
+  },
+  {
+   "id": "s153",
+   "at": "It said the art",
+   "kind": "map",
+   "shows": "Connecticut to Philadelphia",
+   "props": {
+    "route": [
+     {
+      "lon": -71.06,
+      "lat": 42.36
+     },
+     {
+      "lon": -72.68,
+      "lat": 41.76
+     },
+     {
+      "lon": -75.16,
+      "lat": 39.95
+     }
+    ],
+    "pins": [
+     {
+      "lon": -71.06,
+      "lat": 42.36,
+      "label": "BOSTON"
+     },
+     {
+      "lon": -72.68,
+      "lat": 41.76,
+      "label": "CONNECTICUT"
+     },
+     {
+      "lon": -75.16,
+      "lat": 39.95,
+      "label": "PHILADELPHIA"
+     }
+    ],
+    "routeLabel": "The art's path (FBI)"
+   },
+   "src": "sources.md (FBI 2013)"
+  },
+  {
+   "id": "s154",
+   "at": "But the FBI named",
+   "kind": "kinetic",
+   "shows": "no names",
+   "props": {
+    "lines": [
+     "They named",
+     "_no one._"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s155",
+   "at": "And it said the",
+   "kind": "kinetic",
+   "shows": "suspects dead",
+   "props": {
+    "lines": [
+     "The suspects?",
+     "*Dead.*"
+    ]
+   }
+  },
+  {
+   "id": "s156",
+   "at": "One name did come",
+   "kind": "docket",
+   "shows": "court-record summary",
+   "props": {
+    "lines": [
+     "UNITED STATES v. ROBERT GENTILE",
+     "D. Conn., 2012-2015",
+     "Search of home, Manchester CT",
+     "Found: list of stolen Gardner works",
+     "with prices next to them"
+    ],
+    "stamp": "NO ART FOUND"
+   },
+   "src": "sources.md",
+   "in": "zoom"
+  },
+  {
+   "id": "s157",
+   "at": "He denied knowing anything",
+   "kind": "kinetic",
+   "shows": "denial",
+   "props": {
+    "lines": [
+     "He denied",
+     "_everything._"
+    ]
+   }
+  },
+  {
+   "id": "s158",
+   "at": "He died in twenty",
+   "kind": "number",
+   "shows": "Gentile died 2021",
+   "props": {
+    "value": 2021,
+    "label": "Gentile dies",
+    "tone": "text",
+    "from": 1990
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s159",
+   "at": "That is a lead",
+   "kind": "kinetic",
+   "shows": "lead not answer",
+   "props": {
+    "lines": [
+     "A lead.",
+     "Not an _answer._"
+    ]
+   }
+  },
+  {
+   "id": "s160",
+   "at": "So where does",
+   "kind": "chapter",
+   "shows": "chapter 9: The empty frames",
+   "props": {
+    "n": 9,
+    "title": "The empty frames"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s161",
+   "at": "leave us",
+   "kind": "photo",
+   "shows": "the Dutch Room today",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s162",
+   "at": "Three questions from that",
+   "kind": "kinetic",
+   "shows": "the three questions",
+   "props": {
+    "lines": [
+     "3 questions.",
+     "_No answers._"
+    ]
+   }
+  },
+  {
+   "id": "s163",
+   "at": "One. Why did professional",
+   "kind": "kinetic",
+   "shows": "question one",
+   "props": {
+    "lines": [
+     "1.",
+     "Degas and a flagpole.",
+     "*Not the Titian.*"
+    ],
+    "every": 5
+   }
+  },
+  {
+   "id": "s164",
+   "at": "walk past a Titian",
+   "kind": "photo",
+   "shows": "the Titian they skipped",
+   "props": {
+    "img": "@titian-europa",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s165",
+   "at": "Two. How did a",
+   "kind": "kinetic",
+   "shows": "question two",
+   "props": {
+    "lines": [
+     "2.",
+     "A painting left a room",
+     "*nobody entered.*"
+    ],
+    "every": 5
+   }
+  },
+  {
+   "id": "s166",
+   "at": "how did its frame",
+   "kind": "plan",
+   "shows": "the frame in the security office",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "office",
+     "blue"
+    ],
+    "floor": "Ground floor",
+    "title": "Blue Room \u2192 office"
+   },
+   "in": "push"
+  },
+  {
+   "id": "s167",
+   "at": "Three. Why did the",
+   "kind": "kinetic",
+   "shows": "question three",
+   "props": {
+    "lines": [
+     "3.",
+     "Why was the side door",
+     "*opened earlier?*"
+    ],
+    "every": 5
+   }
+  },
+  {
+   "id": "s168",
+   "at": "earlier that same night",
+   "kind": "plan",
+   "shows": "the side door",
+   "props": {
+    "rooms": [
+     {
+      "id": "spanish",
+      "label": "Spanish Cloister",
+      "x": 60,
+      "y": 160,
+      "w": 400,
+      "h": 470
+     },
+     {
+      "id": "court",
+      "label": "Courtyard",
+      "x": 520,
+      "y": 160,
+      "w": 560,
+      "h": 470
+     },
+     {
+      "id": "blue",
+      "label": "Blue Room",
+      "x": 1140,
+      "y": 40,
+      "w": 400,
+      "h": 260
+     },
+     {
+      "id": "office",
+      "label": "Security office",
+      "x": 1140,
+      "y": 340,
+      "w": 400,
+      "h": 180
+     },
+     {
+      "id": "side",
+      "label": "Palace Rd entrance",
+      "x": 1140,
+      "y": 560,
+      "w": 400,
+      "h": 150
+     }
+    ],
+    "active": [
+     "side"
+    ],
+    "floor": "Ground floor",
+    "title": "Before 1:24 AM"
+   }
+  },
+  {
+   "id": "s169",
+   "at": "The museum's reward is",
+   "kind": "number",
+   "shows": "$10 million reward",
+   "props": {
+    "value": 10,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "reward, still open",
+    "tone": "marker"
+   },
+   "src": "sources.md"
+  },
+  {
+   "id": "s170",
+   "at": "for information that leads",
+   "kind": "photo",
+   "shows": "the museum courtyard",
+   "props": {
+    "img": "@gardner-courtyard",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s171",
+   "at": "And because of Isabella's",
+   "kind": "photo",
+   "shows": "Isabella",
+   "props": {
+    "img": "@isabella-portrait",
+    "style": "print"
+   },
+   "match": "exact",
+   "in": "whipL"
+  },
+  {
+   "id": "s172",
+   "at": "Her collection still stands",
+   "kind": "photo",
+   "shows": "the arranged Dutch Room",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.5
+    ],
+    "move": "out"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s173",
+   "at": "Only now, in the",
+   "kind": "photo",
+   "shows": "empty frames in the middle of it",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.45
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s174",
+   "at": "They are not a",
+   "kind": "kinetic",
+   "shows": "not a memorial",
+   "props": {
+    "lines": [
+     "Not a",
+     "_memorial._"
+    ]
+   }
+  },
+  {
+   "id": "s175",
+   "at": "They are waiting",
+   "kind": "kinetic",
+   "shows": "they are waiting",
+   "props": {
+    "lines": [
+     "They are",
+     "*waiting.*"
+    ]
+   },
+   "reveal": true
+  }
+ ]
+}
