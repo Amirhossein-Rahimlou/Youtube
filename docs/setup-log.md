@@ -47,8 +47,17 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
 25. **Video 001 uploaded private** (2026-11-18): `https://youtu.be/oXLwpetTeK8`, captions and thumbnail set. An empty
     entry from a timed-out upload was deleted with **Clean up uploads** after the owner asked.
 
+26. **Voice: Gemini TTS** (2026-11-18): the owner rejected Kokoro-82M and ElevenLabs is too expensive. Samples of
+    Kokoro, Chatterbox (plain and 6 cloned characters) and Gemini are in `research/voice-samples/` (**Voice samples**
+    workflow). Gemini TTS (`gemini-2.5-flash-preview-tts`, free tier) is the main voice; secret `GEMINI_API_KEY` comes
+    from a separate Google account. One voice per channel (docs/15 2a). **Runner disk** workflow reports and cleans
+    the runner's C: drive (11 GB free after the cleanup).
+27. **Video 001 stays as uploaded** (2026-11-18): the owner decided not to re-voice it. It stays private, voiced on the
+    ElevenLabs free plan (non-commercial), so it must not be monetized.
+
 ## Next
 
-- Upgrade ElevenLabs to a paid plan (commercial license), set `voice_license: commercial`, then make 001 public.
-- After 001 is public: owner starts Test & Compare with the 3 thumbnails; Channel review reads CTR after 7 days.
-- Video 002 starts from docs/10 stage 0.
+- Video 002 (Priced In): topic research (Costco, Nvidia, Intel, Boeing, Temu), owner picks a topic, then docs/10.
+- Channel 2 (True stories): promote `channels/candidates/stories.yaml`, first video; needs its own Google account
+  before upload (docs/15 2b).
+- Chatterbox fallback cloned from each channel's Gemini voice, for days when the Gemini quota is out.
