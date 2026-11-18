@@ -139,10 +139,14 @@ def plan_gates(vdir, pub):
     R.gate("G4b", "Sound licenses", not abad and alock.get("music"), f"{len(abad)} problems", "0", abad or ["audio.lock.json missing"])
     cred = vdir / "build/credits.md"
     R.gate("G4c", "Credits file for the description", cred.exists() and "Music" in cred.read_text(), "present" if cred.exists() else "missing", "build/credits.md")
-    ch = (ROOT / "channels/economics/channel.yaml").read_text() if (ROOT / "channels/economics/channel.yaml").exists() else ""
-    voice_ok = re.search(r"voice_license:\s*commercial", ch) is not None
-    R.gate("G4d", "Voice licensed for monetization", voice_ok, "commercial" if voice_ok else "ElevenLabs free tier (non-commercial)",
-           "paid ElevenLabs plan", ["Upgrade ElevenLabs to a paid plan, then set voice_license: commercial in channels/economics/channel.yaml"], blocker=False)
+    # G4d: the licence of THIS narration (timeline.json, written by the voice step). Kokoro-82M is Apache-2.0;
+    # ElevenLabs is commercial only on a paid plan. Old timelines without the field count as non-commercial.
+    tlp = vdir / "build/timeline.json"
+    tl = json.loads(tlp.read_text()) if tlp.exists() else {}
+    voice_ok = tl.get("voice_license") == "commercial"
+    R.gate("G4d", "Voice licensed for monetization", voice_ok,
+           f"{tl.get('provider', 'elevenlabs')} {tl.get('model', '')}: {tl.get('voice_license', 'non-commercial (free ElevenLabs)')}",
+           "commercial (Kokoro, or a paid ElevenLabs plan)", ["Voice the script again with voice.provider: kokoro (free, commercial) and re-render"], blocker=False)
 
     # G5 facts: every number on screen has a source.
     nofact = [sid for sid, s in src_by_id.items() if s.get("kind") in FACT_KINDS and not s.get("src")]

@@ -3,7 +3,7 @@
 Usage: python3 pipeline/publish/upload.py <videoDir> <video.mp4> [--thumb thumb.png] [--srt captions.srt]
                                           [--privacy private|unlisted|public] [--render <release tag>]
 Refuses to run unless the final gate passed (review/visual.json all pass, every axis >= 8).
-Public needs voice_license: commercial in the channel config (gate G4d). Writes <videoDir>/published.json.
+Public needs a commercial narration licence in build/timeline.json (gate G4d). Writes <videoDir>/published.json.
 """
 import argparse
 import http.client
@@ -96,9 +96,9 @@ def main():
     r = subprocess.run([sys.executable, str(ROOT / "pipeline/review/gates.py"), "final", str(vdir)])
     if r.returncode:
         sys.exit("Final gate failed: fix the review before uploading.")
-    chan = yaml.safe_load((vdir.parents[1].parent / "channels" / vdir.parent.name / "channel.yaml").read_text())
-    if a.privacy == "public" and chan.get("voice_license") != "commercial":
-        sys.exit("G4d: voice is on a non-commercial ElevenLabs plan. Upload private/unlisted, or upgrade first.")
+    tl = json.loads((vdir / "build/timeline.json").read_text())
+    if a.privacy == "public" and tl.get("voice_license") != "commercial":
+        sys.exit("G4d: this narration is not licensed for commercial use. Upload private, or voice it again with Kokoro.")
     pub = json.loads((vdir / "publish.json").read_text())
     desc = (vdir / "build/description.txt").read_text()
     meta = {"snippet": {"title": pub["title"][:100], "description": desc[:5000], "tags": pub.get("tags", []),
