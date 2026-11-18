@@ -4,9 +4,11 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { applyTheme } from "./theme.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const vdir = path.resolve(process.argv[2]);
+applyTheme(vdir); // thumbnails use the channel's own design system too
 const pub = JSON.parse(fs.readFileSync(path.join(vdir, "publish.json"), "utf8"));
 const lock = JSON.parse(fs.readFileSync(path.join(here, "public/assets.lock.json"), "utf8"));
 const res = (img) => {

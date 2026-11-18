@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { COLOR } from "./tokens";
+import { COLOR, EASE, FONT } from "./tokens";
 import { clamp } from "./lib";
 import { Photo } from "./shots/Photo";
 import { Clip } from "./shots/Clip";
@@ -26,7 +26,32 @@ export const KINDS: Record<string, React.FC<any>> = {
 export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };
 export type Sfx = { id: string; at: number; vol: number; len?: number };
 export type Cue = { track: string; from: number; to: number; gain: number };
-export type FilmProps = { duration: number; voice: string | null; shots: Shot[]; sfx: Sfx[]; music: Cue[]; duck: number[]; drops: number[] };
+export type Stamp = { from: number; to: number; label: string; sub?: string };
+export type FilmProps = { duration: number; voice: string | null; shots: Shot[]; sfx: Sfx[]; music: Cue[]; duck: number[]; drops: number[]; clock?: Stamp[] };
+
+// Story clock (Minute Zero signature, shots.json "clock"): the time of day / date of the story, top left,
+// over every shot except chapter cards and the end screen. A new stamp types itself in.
+const Clock: React.FC<{ stamps: Stamp[]; shots: Shot[] }> = ({ stamps, shots }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const t = f / fps;
+  const st = stamps.find((c) => t >= c.from && t < c.to);
+  const shot = shots.find((x) => t >= x.from && t < x.to);
+  if (!st || !shot || shot.kind === "chapter" || shot.kind === "endcard") return null;
+  const k = (t - st.from) * fps;
+  const chars = Math.floor(interpolate(k, [0, 14], [0, st.label.length], clamp));
+  const o = interpolate(k, [0, 6], [0, 1], { ...clamp, easing: EASE.out });
+  const blink = Math.floor(f / 15) % 2 === 0;
+  return (
+    <div style={{ position: "absolute", left: 72, top: 60, opacity: o, textShadow: "0 2px 10px rgba(0,0,0,0.85)" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 16 }}>
+        <div style={{ width: 16, height: 16, background: COLOR.red, opacity: blink ? 1 : 0.25 }} />
+        <div style={{ fontFamily: FONT.mono, fontWeight: 700, fontSize: 54, color: COLOR.marker, letterSpacing: 2 }}>{st.label.slice(0, chars)}</div>
+      </div>
+      {st.sub ? <div style={{ fontFamily: FONT.label, fontWeight: 700, fontSize: 24, color: COLOR.text, letterSpacing: 5, marginLeft: 32, marginTop: 4, textTransform: "uppercase" }}>{st.sub}</div> : null}
+    </div>
+  );
+};
 
 // Incoming-shot transition. Every shot change is either a hard cut on the beat or one of these.
 const Enter: React.FC<{ type?: string; children: React.ReactNode }> = ({ type = "cut", children }) => {
@@ -71,7 +96,7 @@ const Texture: React.FC = () => {
   );
 };
 
-export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck }) => {
+export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, clock }) => {
   const { fps } = useVideoConfig();
   return (
     <AbsoluteFill style={{ background: COLOR.ink }}>
@@ -86,6 +111,7 @@ export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck }) =>
         );
       })}
       <Texture />
+      {clock && clock.length ? <Clock stamps={clock} shots={shots} /> : null}
       {voice ? <Audio src={staticFile(voice)} /> : null}
       {music.map((c, i) => {
         const from = Math.round(c.from * fps);

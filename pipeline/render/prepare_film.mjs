@@ -8,6 +8,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { applyTheme } from "./theme.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const pub = path.join(here, "public");
@@ -61,6 +62,8 @@ function resolve(v, credits) {
   return v;
 }
 
+const theme = applyTheme(videoDir); // channels/<channel>/channel.yaml theme -> src/film/theme.gen.ts
+
 const narrationEnd = timeline.duration;
 const raw = edit.shots.map((s, i) => ({ ...s, start: i === 0 && !s.at ? 0 : anchor(s.at, s.id || `shot ${i}`) }));
 for (let i = 1; i < raw.length; i++) {
@@ -113,6 +116,11 @@ for (const s of shots) {
 }
 for (const [i, s] of edit.shots.entries()) for (const x of s.sfx || []) add(x[0], shots[i].from + (x[1] || 0), x[2] ?? 0.5);
 
+// ---------- story clock (shots.json "clock": [{at, label, sub}], Minute Zero signature) ----------
+cursor = 0;
+const stamps = (edit.clock || []).map((c) => ({ from: anchor(c.at, `clock ${c.label}`), label: c.label, sub: c.sub || "" }));
+const clock = stamps.map((c, i) => ({ ...c, from: +c.from.toFixed(3), to: +(i + 1 < stamps.length ? stamps[i + 1].from : narrationEnd).toFixed(3) }));
+
 // ---------- music: cues, ducking under the voice, drops before reveals ----------
 cursor = 0;
 const cues = (edit.music || []).map((c) => ({ track: c.track, from: anchor(c.at, `music ${c.track}`), gain: c.gain ?? 0.5 }));
@@ -135,10 +143,10 @@ for (let f = 0; f < N; f++) {
 // Play length of each effect = its trimmed file length (pipeline/audio/library.py PLAY caps).
 const alock = fs.existsSync(path.join(pub, "audio.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "audio.lock.json"), "utf8")) : { sfx: {} };
 for (const x of sfx) x.len = alock.sfx?.[x.id]?.seconds ?? 1.0;
-const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops };
+const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops, clock };
 fs.mkdirSync(pub, { recursive: true });
 fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));
-fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, shots, sfx, music, drops, assetsUsed: [...used] }, null, 1));
+fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, theme, shots, sfx, music, drops, clock, assetsUsed: [...used] }, null, 1));
 if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(pub, "narration.mp3"));
 const lens = shots.slice(0, -1).map((s) => s.to - s.from).sort((a, b) => a - b);
-console.log(`${shots.length} shots, ${duration.toFixed(1)} s, median shot ${lens[Math.floor(lens.length / 2)].toFixed(2)} s, max ${lens[lens.length - 1].toFixed(2)} s, ${sfx.length} sfx, ${music.length} music cues, ${drops.length} drops`);
+console.log(`theme ${theme}, ${clock.length} clock stamps, ${shots.length} shots, ${duration.toFixed(1)} s, median shot ${lens[Math.floor(lens.length / 2)].toFixed(2)} s, max ${lens[lens.length - 1].toFixed(2)} s, ${sfx.length} sfx, ${music.length} music cues, ${drops.length} drops`);

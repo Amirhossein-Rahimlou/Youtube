@@ -189,6 +189,16 @@ def plan_gates(vdir, pub):
         if re.search(r"fontFamily:\s*[\"']", t):
             issues.append(f"{f.name}: literal font (use FONT tokens)")
     R.gate("G7", "Design system lint", not issues, f"{len(issues)} issues", "0", issues)
+
+    # G10 story clock (Minute Zero, theme casefile): the channel promises "minute by minute", so the story clock
+    # must move through the video: at least one stamp per 2 minutes of narration and one in the first 30 s.
+    if plan.get("theme") == "casefile":
+        clock = plan.get("clock") or []
+        need = max(3, int(plan["narrationEnd"] // 120))
+        early = bool(clock) and clock[0]["from"] <= 30
+        R.gate("G10", "Story clock moves (minute by minute)", len(clock) >= need and early,
+               f"{len(clock)} stamps, first at {clock[0]['from']:.0f}s" if clock else "0 stamps", f">= {need}, first <= 30 s",
+               ["Add shots.json \"clock\" stamps [{at, label, sub}] at each time jump of the story"])
     return R
 
 
