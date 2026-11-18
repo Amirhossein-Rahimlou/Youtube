@@ -599,15 +599,15 @@
   }
  ],
  "thumbs": {
-  "sheet": "build/review/thumbs-sheet.jpg (Thumbnail run 4)",
+  "sheet": "build/review/thumbs-sheet.jpg (Thumbnail run 5, variants to-broke, copycat, debt)",
   "checks": {
-   "readable_168": false,
-   "no_collision": false,
-   "bg_not_brand": false,
-   "one_idea_each": false,
-   "paid_off_60s": false
+   "readable_168": true,
+   "no_collision": true,
+   "bg_not_brand": true,
+   "one_idea_each": true,
+   "paid_off_60s": true
   },
-  "note": "Arrow moved off the wordmark and the teal background dropped after review (run 2-4). Variant empire-gone replaced by to-broke on 2026-11-18: its '$14B EMPIRE' echoed the top competitor title (new check T12); the new variant needs a re-render and a fresh tick."
+  "note": "Run 5 sheet checked 2026-11-18: words and logo readable at 168 px, arrow below the wordmark, purple/orange/navy never the teal logo colour, one idea each (sales to broke, TikTok copy, debt), all three paid off in the intro."
  },
  "owner": {
   "video": "approved 2026-11-17 (watched the run 16 preview)",
