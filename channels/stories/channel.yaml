@@ -1,7 +1,7 @@
 # Channel 2 (docs/15): true stories told minute by minute. Promoted from channels/candidates/stories.yaml
 # after the niche gate passed (research/niches/stories/report.md, N1-N3, median of seed medians 3.78M).
 name: Minute Zero
-handle: "@MinuteZeroFiles"  # fallbacks: @MinuteZeroStories, @MinuteZeroTV (pick the first free one at creation)
+handle: "@MinuteZeroM0"       # created by the owner 2026-11-18
 channel_id: ""              # filled after the owner creates the channel (docs/15 2b, separate Google account)
 language: en
 niche: heists, unsolved cases, disasters and frauds reconstructed minute by minute

@@ -9,7 +9,7 @@
 {{SOURCES}}
 
 🔔 Subscribe to Minute Zero for one true story a week, told minute by minute:
-https://www.youtube.com/@MinuteZeroFiles?sub_confirmation=1
+https://www.youtube.com/@MinuteZeroM0?sub_confirmation=1
 
 Reconstructions are labelled. Theories are presented as theories, not facts.
 
