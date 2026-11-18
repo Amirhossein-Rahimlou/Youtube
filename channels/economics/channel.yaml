@@ -12,10 +12,10 @@ format:
 schedule:
   long_per_week: 2
 voice:
-  provider: kokoro  # free, Apache-2.0 (commercial use allowed), runs on the runner's CPU (docs/15)
-  voice_name: am_michael  # placeholder: the owner rejected the Kokoro voices on 2026-11-18; replacement pending
-  lang: a  # a = American English, b = British English
-  speed: 1.0
+  provider: gemini  # Gemini TTS free tier, chosen by the owner 2026-11-18 (docs/15 2a); one request per section
+  model: gemini-2.5-flash-preview-tts  # the pro TTS model has no free quota
+  voice_name: Kore  # owner's pick from research/voice-samples (2026-11-18)
+  style: Say in a calm, confident documentary narrator voice, clear and steady, with natural pauses
   accent: american
   elevenlabs_voice_id: nPczCjzI2devNBz1zQrb  # Brian, used for video 001 (free plan, non-commercial)
 style:

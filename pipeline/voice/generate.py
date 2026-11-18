@@ -1,6 +1,11 @@
-"""Generate the voice-over for one video (Kokoro-82M on the runner, or ElevenLabs).
+"""Generate the voice-over for one video (Gemini TTS, Kokoro-82M on the runner, or ElevenLabs).
 
 The provider comes from channels/<channel>/channel.yaml `voice.provider`:
+  gemini      Gemini TTS (needs GEMINI_API_KEY; free tier about 15 requests a day, one request per section).
+              voice.voice_name is a prebuilt voice such as Kore; voice.style is the delivery instruction.
+              Gemini returns no timings, so faster-whisper transcribes each section and the script words are
+              aligned to the transcript. Anything spoken before the first script word (a read-aloud
+              instruction) is cut off.
   kokoro      free, Apache-2.0 (commercial use allowed), runs on CPU; voice.voice_name is a Kokoro voice id
               such as am_michael or bm_george; voice.speed (default 1.0). Word timings come from Kokoro itself.
   elevenlabs  needs ELEVENLABS_API_KEY; commercial only on a paid plan (voice_license: commercial).
@@ -22,6 +27,7 @@ import re
 import subprocess
 import sys
 import tempfile
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -56,7 +62,105 @@ def voice_cfg(video_dir):
     cfg = yaml.safe_load((Path("channels") / video_dir.parent.name / "channel.yaml").read_text())
     v = cfg.get("voice", {})
     return {"provider": v.get("provider", "elevenlabs"), "voice_id": v.get("voice_id"), "voice_name": v.get("voice_name"),
-            "speed": float(v.get("speed", 1.0)), "lang": v.get("lang", "a"), "license": cfg.get("voice_license", "non-commercial")}
+            "speed": float(v.get("speed", 1.0)), "lang": v.get("lang", "a"), "license": cfg.get("voice_license", "non-commercial"),
+            "model": v.get("model", "gemini-2.5-flash-preview-tts"),
+            "style": v.get("style", "Say in a calm, confident documentary narrator voice, clear and steady, with natural pauses")}
+
+
+WHISPER = {}
+
+
+def gemini_audio(cfg, text, wav):
+    """One Gemini TTS request; writes 24 kHz mono WAV. Retries on rate limits (free tier)."""
+    import time
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{cfg['model']}:generateContent"
+    body = {"contents": [{"parts": [{"text": f"{cfg['style']}:\n\n{text}"}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": cfg["voice_name"]}}}}}
+    req = urllib.request.Request(url, json.dumps(body).encode(), {
+        "Content-Type": "application/json", "x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()})
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                data = json.load(r)
+            break
+        except urllib.error.HTTPError as e:
+            msg = e.read()[:400]
+            print("  Gemini HTTP", e.code, msg, flush=True)
+            if e.code not in (429, 500, 503) or attempt == 4 or b"PerDay" in msg:
+                raise
+            time.sleep(65)
+    pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    raw = wav.with_suffix(".pcm")
+    raw.write_bytes(pcm)
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw), str(wav)], check=True)
+    raw.unlink()
+    time.sleep(21)  # free tier: about 3 requests a minute
+
+
+def norm(w):
+    return re.sub(r"[^a-z0-9]", "", w.lower())
+
+
+def align(script_words, heard):
+    """Give every script word a time from the whisper words (difflib match; gaps interpolated)."""
+    import difflib
+    a = [norm(w) for w in script_words]
+    b = [norm(h["w"]) for h in heard]
+    times = [None] * len(a)
+    for blk in difflib.SequenceMatcher(None, a, b, autojunk=False).get_matching_blocks():
+        for k in range(blk.size):
+            times[blk.a + k] = (heard[blk.b + k]["s"], heard[blk.b + k]["e"])
+    known = [i for i, t in enumerate(times) if t]
+    if not known:
+        raise SystemExit("alignment failed: no script word heard")
+    for i in range(len(a)):
+        if times[i]:
+            continue
+        lo = max([k for k in known if k < i], default=None)
+        hi = min([k for k in known if k > i], default=None)
+        if lo is None:  # unheard words before the first match: about 0.4 s each, ending at that match
+            s0 = max(0.0, times[hi][0] - 0.4 * (hi - i))
+            times[i] = (s0, s0 + 0.35)
+            continue
+        s = times[lo][1] if lo is not None else times[hi][0]
+        e = times[hi][0] if hi is not None else times[lo][1]
+        n0 = lo if lo is not None else i - 1
+        n1 = hi if hi is not None else i + 1
+        frac0, frac1 = (i - n0) / (n1 - n0), (i - n0 + 1) / (n1 - n0)
+        times[i] = (s + (e - s) * frac0 if lo is not None else s, s + (e - s) * min(frac1, 1.0))
+    return [{"w": w, "s": round(t[0], 3), "e": round(max(t[1], t[0] + 0.05), 3)} for w, t in zip(script_words, times)]
+
+
+def tts_gemini(cfg, text, part):
+    from faster_whisper import WhisperModel
+    import hashlib
+    import shutil
+    wav = part.with_suffix(".wav")
+    # Cache each section's audio on the runner, so a failed or repeated run never spends the daily quota twice.
+    cache = Path(os.environ.get("VOICE_CACHE", "C:/yt-cache/voice"))
+    key = hashlib.sha1(json.dumps([cfg["model"], cfg["voice_name"], cfg["style"], text]).encode()).hexdigest()[:16]
+    hit = cache / f"gemini-{key}.wav"
+    if hit.exists():
+        shutil.copy(hit, wav)
+        print("  cached", hit.name, flush=True)
+    else:
+        gemini_audio(cfg, text, wav)
+        cache.mkdir(parents=True, exist_ok=True)
+        shutil.copy(wav, hit)
+    model = WHISPER.get("m") or WHISPER.setdefault("m", WhisperModel("small.en", device="cpu", compute_type="int8"))
+    segs, _ = model.transcribe(str(wav), word_timestamps=True, language="en", initial_prompt=text[:200])
+    heard = [{"w": w.word.strip(), "s": w.start, "e": w.end} for sg in segs for w in (sg.words or [])]
+    words = align(text.split(), heard)
+    # Cut anything spoken before the first script word (the model sometimes reads the instruction).
+    cut = max(0.0, words[0]["s"] - 0.15) if words[0]["s"] > 1.5 else 0.0
+    if cut:
+        print(f"  cut {cut:.1f}s of extra speech at the start", flush=True)
+        words = [{"w": w["w"], "s": round(w["s"] - cut, 3), "e": round(w["e"] - cut, 3)} for w in words]
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", f"{cut:.3f}", "-i", str(wav), "-ar", "44100", "-ac", "1",
+                    "-b:a", "128k", str(part)], check=True)
+    wav.unlink()
+    return words
 
 
 KOKORO = {}
@@ -155,7 +259,9 @@ def main():
     parts, offset, timeline = [], 0.0, []
     for i, (sec, text) in enumerate(zip(sections, texts)):
         part = tmp / f"s{i:02d}.mp3"
-        if cfg["provider"] == "kokoro":
+        if cfg["provider"] == "gemini":
+            words = [{"w": w["w"], "s": round(w["s"] + offset, 3), "e": round(w["e"] + offset, 3)} for w in tts_gemini(cfg, text, part)]
+        elif cfg["provider"] == "kokoro":
             words = [{"w": w["w"], "s": round(w["s"] + offset, 3), "e": round(w["e"] + offset, 3)} for w in tts_kokoro(cfg, text, part)]
         else:
             res = tts(voice_id, text, texts[i - 1] if i else "", texts[i + 1] if i + 1 < len(texts) else "")
@@ -174,8 +280,10 @@ def main():
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(listfile),
                     "-c:a", "libmp3lame", "-b:a", "128k", str(out)], check=True)
     total = duration(out)
-    lic = "commercial" if cfg["provider"] == "kokoro" else cfg["license"]  # Kokoro-82M is Apache-2.0
-    data = {"duration": round(total, 3), "provider": cfg["provider"], "model": "Kokoro-82M" if cfg["provider"] == "kokoro" else MODEL_ID,
+    # Kokoro-82M is Apache-2.0; Gemini API output belongs to the caller (Gemini API terms), SynthID watermarked.
+    lic = "commercial" if cfg["provider"] in ("kokoro", "gemini") else cfg["license"]
+    model = {"kokoro": "Kokoro-82M", "gemini": cfg["model"]}.get(cfg["provider"], MODEL_ID)
+    data = {"duration": round(total, 3), "provider": cfg["provider"], "model": model,
             "voice_id": voice_id, "voice_license": lic, "tempo": 1.0, "sections": timeline}
     (build / "timeline.json").write_text(json.dumps(data, indent=1))
     pace(build)

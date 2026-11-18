@@ -53,10 +53,19 @@ jobs:
         if: ${{ inputs.regenerate_voice || hashFiles(format('{0}/build/timeline.json', inputs.video)) == '' }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
         run: |
-          # Kokoro runs in its own virtualenv on the runner (C:\yt-venv\kokoro, made by the Voice samples workflow).
+          # Gemini and Kokoro run in their own virtualenvs on the runner (C:\yt-venv\<provider>), kept between runs.
           py=python
-          if grep -qE "^\s*provider:\s*kokoro" "channels/$(basename "$(dirname "$V")")/channel.yaml"; then
+          if grep -qE "^\s*provider:\s*gemini" "channels/$(basename "$(dirname "$V")")/channel.yaml"; then
+            venv=/c/yt-venv/gemini  # faster-whisper aligns the script words to the Gemini audio
+            if [ ! -f "$venv/.ok" ]; then
+              rm -rf "$venv"; python -m venv "$(cygpath -w $venv)"
+              "$venv/Scripts/python.exe" -m pip install -q faster-whisper pyyaml && touch "$venv/.ok"
+            fi
+            py="$venv/Scripts/python.exe"
+          elif grep -qE "^\s*provider:\s*kokoro" "channels/$(basename "$(dirname "$V")")/channel.yaml"; then
             venv=/c/yt-venv/kokoro
             if [ ! -f "$venv/.ok" ]; then
               rm -rf "$venv"; python -m venv "$(cygpath -w $venv)"

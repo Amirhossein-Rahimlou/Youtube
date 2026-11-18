@@ -41,9 +41,26 @@ channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the do
 
 ## 2a. Voices (free, commercial)
 
-The owner rejected the Kokoro-82M voices (2026-11-18, samples in `research/voice-samples/`). Next candidates:
-Chatterbox (MIT, needs about 4 GB of free disk on the runner) and Gemini TTS (free tier, needs an API key from a
-separate Google account). One distinct voice per channel once a model is chosen.
+Decided 2026-11-18 with the owner, after listening to the samples in `research/voice-samples/`:
+
+- Kokoro-82M: rejected (sounds synthetic).
+- **Gemini TTS is the main voice** (`gemini-2.5-flash-preview-tts`, free tier, key in the `GEMINI_API_KEY` secret from
+  a separate Google account). The pro TTS model has no free quota. The free tier allows about 15 requests a day and
+  `generate.py` makes one request per script section (8 for video 001), so about one video a day per key. Section
+  audio is cached in `C:\yt-cache\voice`, so a failed run does not spend the quota twice. Gemini returns no word
+  timings: faster-whisper (`small.en`) transcribes each section and the script words are aligned to it.
+- Fallback when the quota is out: Chatterbox (MIT) cloned from the channel's own Gemini sample, so the character
+  stays the same. Not built yet.
+- ElevenLabs free is non-commercial: never on a monetized video.
+- Never mix two voices inside one video.
+
+| Channel | Gemini voice |
+|---|---|
+| Priced In | Kore (owner's pick) |
+| True stories | Charon |
+| Tech and AI | Orus |
+| Space and science | Iapetus |
+| History and maps | Algenib |
 
 ## 2b. Account separation (owner is in Iran)
 
@@ -74,7 +91,7 @@ account (one per person) links them for payment. So the real protection is no st
 
 | Resource | Need at 5 channels x 1 video/week | Today |
 |---|---|---|
-| Voice (ElevenLabs) | about 300k characters a month (12-minute scripts) | free tier, non-commercial |
+| Voice (Gemini TTS) | about 8-10 requests per video | free tier, about 15 requests a day per key |
 | Render | about 20 x 20 min a month | one Windows PC, fine |
 | Upload | 20 x about 500 MB a month | 0.2 Mbit/s uplink, about 5 h per video: the bottleneck |
 | YouTube API quota | about 2,100 units per upload (video, thumbnail, captions), plus research | 10,000 a day per Google Cloud project |
@@ -84,7 +101,7 @@ account (one per person) links them for payment. So the real protection is no st
 
 | Service | Plan | Price | When |
 |---|---|---|---|
-| ElevenLabs | not needed: Kokoro is free and commercial | $0 | only if the owner wants a cloned voice later |
+| ElevenLabs | not needed: Gemini TTS free tier | $0 | only if the owner wants a cloned voice later |
 | Storyblocks | Unlimited All Access (monetized channels) | $30/month billed yearly | when the true-stories channel starts (Pixabay and Pexels have little for it) |
 | Epidemic Sound | Creator tier, every channel linked for Content ID | check live price | optional; incompetech CC BY is enough at launch |
 | Blender, Poly Haven | free | $0 | channels 2 and 4 |
