@@ -48,11 +48,25 @@ jobs:
           SCOUT_DEADLINE: ${{ inputs.minutes }}
           SCOUT_RESUME: ${{ inputs.resume && '1' || '0' }}
         run: |
-          SCOUT_DEADLINE=$(( SCOUT_DEADLINE * 60 )) python pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }}
+          # Every scout result is also kept on the runner (C:\yt-cache\scout\<video>), so a failed push or a
+          # cancelled job never throws away 40 minutes of searching: the next run restores it and resumes.
+          C="/c/yt-cache/scout/$(basename "${{ inputs.video }}")"; O="${{ inputs.video }}/build/scout"
+          if [ -f "$C/candidates.json" ] && [ ! -f "$O/candidates.json" ]; then mkdir -p "$O"; cp "$C"/* "$O"/; echo "restored $(ls "$O" | wc -l) files from $C"; fi
+          SCOUT_DEADLINE=$(( SCOUT_DEADLINE * 60 )) python pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }} || rc=$?
+          mkdir -p "$C"; cp "$O"/* "$C"/ 2>/dev/null || true
+          exit ${rc:-0}
       - name: Commit sheets
         if: always()
         run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add -f "${{ inputs.video }}/build/scout"
-          git diff --cached --quiet || { git commit -q -m "build: asset scout for $(basename ${{ inputs.video }})"; git pull -q --rebase --autostash; git push -q; }
+          # Push in small batches with retries: one 20 MB push times out (HTTP 408) on the home uplink.
+          O="${{ inputs.video }}/build/scout"; n=0
+          push() { for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 15)); done; return 1; }
+          for f in "$O"/candidates.json "$O"/*.jpg; do
+            [ -f "$f" ] || continue
+            git add -f "$f"; n=$((n + 1))
+            if [ $((n % 6)) -eq 0 ]; then git diff --cached --quiet || { git commit -q -m "build: asset scout for $(basename ${{ inputs.video }}) ($n)"; push; }; fi
+          done
+          git diff --cached --quiet || { git commit -q -m "build: asset scout for $(basename ${{ inputs.video }})"; push; }
+          git log origin/main..HEAD --oneline | grep -q . && { push || exit 1; } || true

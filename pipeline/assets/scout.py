@@ -115,7 +115,7 @@ def sheet(need, cands, path):
         dur = f" {c['duration']:.0f}s" if c["media"] == "video" else ""
         d.text((x + 4, y + TH + 2), f"{c['source']} {c['width']}x{c['height']}{dur}"[:44], fill=(230, 230, 230), font=font)
         d.text((x + 4, y + TH + 22), f"{c['license']} | {c['title']}"[:44], fill=(150, 150, 150), font=font)
-    img.save(path, quality=80)
+    img.save(path, quality=62, optimize=True)  # small files: the runner uplink is about 0.2 Mbit/s
 
 
 def main():

@@ -45,6 +45,7 @@ GitHub-hosted minutes were blocked by billing. This page is the runbook to rebui
 | Release upload never finishes | 0.2 Mbit/s uplink | full file stays on the runner |
 | Upload killed at the timeout, empty video in Studio | single-request upload | resumable upload; **Publish video** lists leftovers, **Clean up uploads** (`delete: true`) removes them |
 | "cannot pull with rebase: You have unstaged changes" | generated files in the work tree | `--autostash` |
+| Push of scout sheets fails with HTTP 408 | 20 MB in one push over the 0.2 Mbit/s uplink | sheets saved at JPEG quality 62, pushed in batches of 6 with retries; results kept in `C:\yt-cache\scout\<video>` and restored by the next run |
 
 ## Rebuild from scratch
 
