@@ -30,6 +30,8 @@ GitHub-hosted minutes were blocked by billing. This page is the runbook to rebui
 5. Render retries 3 times: a VPN reconnect causes `net::ERR_NETWORK_CHANGED` in Chrome. Keep the VPN stable
    during a render (about 20 min).
 6. Pixabay image URLs expire: `fetch.py` resolves them again by id through the API before downloading.
+7. When the owner will shut the PC down soon, start only short jobs. **Scout assets** takes `minutes` (stop
+   starting new needs after that) and `resume` (skip needs already scouted), so a long scout runs in short parts.
 
 ## Failures seen and the fix
 

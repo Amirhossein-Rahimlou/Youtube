@@ -30,6 +30,8 @@ PER_NEED = 24
 TW, TH = 400, 225
 # Stop starting new needs after this many seconds, so the job always reaches its commit step.
 DEADLINE = float(os.environ.get("SCOUT_DEADLINE", 2400))
+# SCOUT_RESUME=1 skips needs that already have candidates, so a short run can continue where the last one stopped.
+RESUME = os.environ.get("SCOUT_RESUME") == "1"
 
 
 def wikimedia_thumb(url):
@@ -127,6 +129,8 @@ def main():
     t0, skipped = time.time(), []
     for need in needs:
         if only and need["id"] not in only:
+            continue
+        if RESUME and not only and need["id"] in allc:  # finished by an earlier, shorter run
             continue
         if time.time() - t0 > DEADLINE:
             skipped.append(need["id"])

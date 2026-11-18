@@ -12,6 +12,14 @@ on:
         description: "Optional: space-separated need ids to re-scout (default: all)"
         required: false
         default: ""
+      minutes:
+        description: "Stop starting new needs after this many minutes (the runner may be shut down soon)"
+        required: false
+        default: "45"
+      resume:
+        description: "Skip needs that already have candidates (continue an earlier short run)"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -37,8 +45,10 @@ jobs:
         env:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
-          SCOUT_DEADLINE: "2700"
-        run: python pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }}
+          SCOUT_DEADLINE: ${{ inputs.minutes }}
+          SCOUT_RESUME: ${{ inputs.resume && '1' || '0' }}
+        run: |
+          SCOUT_DEADLINE=$(( SCOUT_DEADLINE * 60 )) python pipeline/assets/scout.py "${{ inputs.video }}" ${{ inputs.needs }}
       - name: Commit sheets
         if: always()
         run: |
