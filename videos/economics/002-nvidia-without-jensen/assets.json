@@ -1,0 +1,454 @@
+{
+ "assets": {
+  "nvidia-logo": {
+   "need": "nvidia-logo",
+   "pick": "commons:53138542"
+  },
+  "apple-logo": {
+   "need": "apple-logo",
+   "pick": "commons:10472152"
+  },
+  "mediatek-logo": {
+   "need": "mediatek-logo",
+   "pick": "commons:66509676"
+  },
+  "microsoft-logo": {
+   "need": "microsoft-logo",
+   "pick": "commons:20799781"
+  },
+  "sega-logo": {
+   "need": "sega-logo",
+   "pick": "commons:12472899"
+  },
+  "google-logo": {
+   "need": "google-logo",
+   "pick": "commons:192567021"
+  },
+  "amazon-logo": {
+   "need": "amazon-logo",
+   "pick": "commons:131955091"
+  },
+  "jensen": {
+   "need": "jensen-huang",
+   "pick": "commons:202334708"
+  },
+  "jensen-ces": {
+   "need": "jensen-huang",
+   "pick": "openverse:00d58e65-bb09-4fa3-bb1f-19799f790a61"
+  },
+  "jensen-ces2": {
+   "need": "jensen-huang",
+   "pick": "openverse:96116fae-c314-4119-9e79-46caf9ef6ac6"
+  },
+  "jensen-2": {
+   "need": "jensen-huang",
+   "pick": "commons:203194009"
+  },
+  "jensen-crowd": {
+   "need": "jensen-huang",
+   "pick": "commons:203194068"
+  },
+  "jensen-2016": {
+   "need": "jensen-young",
+   "pick": "commons:59106942"
+  },
+  "jensen-2010": {
+   "need": "jensen-young",
+   "pick": "commons:58731417"
+  },
+  "jensen-old": {
+   "need": "jensen-young",
+   "pick": "commons:2230391"
+  },
+  "kress": {
+   "need": "colette-kress",
+   "pick": "commons:203176376"
+  },
+  "dennys-inside": {
+   "need": "dennys",
+   "pick": "commons:116432866"
+  },
+  "hq": {
+   "need": "nvidia-hq",
+   "pick": "commons:150379957"
+  },
+  "hq-endeavor": {
+   "need": "nvidia-hq",
+   "pick": "commons:74676142"
+  },
+  "hq-sign": {
+   "need": "nvidia-hq",
+   "pick": "commons:132654612"
+  },
+  "hq-voyager": {
+   "need": "nvidia-hq",
+   "pick": "commons:134851731"
+  },
+  "jobs": {
+   "need": "steve-jobs",
+   "pick": "commons:10584359"
+  },
+  "jobs-wwdc": {
+   "need": "steve-jobs",
+   "pick": "commons:4964305"
+  },
+  "cook": {
+   "need": "tim-cook",
+   "pick": "commons:91537578"
+  },
+  "riva": {
+   "need": "riva128",
+   "pick": "commons:11195813"
+  },
+  "riva-2": {
+   "need": "riva128",
+   "pick": "commons:53922955"
+  },
+  "geforce": {
+   "need": "geforce256",
+   "pick": "commons:11968119"
+  },
+  "geforce-chip": {
+   "need": "geforce256",
+   "pick": "commons:65929168"
+  },
+  "gtx580": {
+   "need": "gtx580",
+   "pick": "commons:65948031"
+  },
+  "gtx580-b": {
+   "need": "gtx580",
+   "pick": "commons:128582154"
+  },
+  "h100": {
+   "need": "h100",
+   "pick": "commons:147108816"
+  },
+  "h100-b": {
+   "need": "h100",
+   "pick": "commons:147108810"
+  },
+  "dgx": {
+   "need": "dgx",
+   "pick": "openverse:ff0c80b8-5ac1-4cf9-b79c-e8f3d03c6ae8"
+  },
+  "xbox": {
+   "need": "xbox-original",
+   "pick": "commons:11333075"
+  },
+  "nv1": {
+   "need": "nv1-chip",
+   "pick": "commons:146865730"
+  },
+  "die-nvidia": {
+   "need": "gpu-die",
+   "pick": "openverse:4e159909-a6bc-4ea5-95a4-e71416d76b7f"
+  },
+  "die-fermi": {
+   "need": "gpu-die",
+   "pick": "openverse:0125a1dc-2618-4d64-94a8-0067635bc154"
+  },
+  "dc-aisle": {
+   "need": "datacenter",
+   "pick": "commons:110874437"
+  },
+  "gtc": {
+   "need": "gtc-keynote",
+   "pick": "openverse:d9d893e1-2bdd-44e9-8249-669b05061935"
+  },
+  "gtc-cpu-gpu": {
+   "need": "gtc-keynote",
+   "pick": "openverse:94b2491b-410c-4350-ab63-a00c97c81bcc"
+  },
+  "gtc-2": {
+   "need": "gtc-keynote",
+   "pick": "openverse:b72b75d0-0e11-4325-b474-f159acdfe072"
+  },
+  "nasdaq": {
+   "need": "nyse-nasdaq",
+   "pick": "openverse:d737bcfe-3f05-4d6f-83e5-d63c83fa8254"
+  },
+  "nasdaq-tower": {
+   "need": "nyse-nasdaq",
+   "pick": "commons:110229084"
+  },
+  "uoft": {
+   "need": "u-toronto",
+   "pick": "commons:4328864"
+  },
+  "capitol": {
+   "need": "us-capitol",
+   "pick": "commons:28359026"
+  },
+  "capitol-dusk": {
+   "need": "us-capitol",
+   "pick": "commons:28253642"
+  },
+  "taipei": {
+   "need": "taipei",
+   "pick": "commons:37636123"
+  },
+  "singapore": {
+   "need": "singapore",
+   "pick": "commons:73630544"
+  },
+  "tick-red": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:33805",
+   "start": 0,
+   "seconds": 8
+  },
+  "tick-red2": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:33805",
+   "start": 9,
+   "seconds": 8
+  },
+  "tick-blue": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:204306",
+   "start": 0,
+   "seconds": 8
+  },
+  "tick-green": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:88697",
+   "start": 0,
+   "seconds": 8
+  },
+  "bars-down": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:166289",
+   "start": 0,
+   "seconds": 8
+  },
+  "bars-up": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:166285",
+   "start": 0,
+   "seconds": 8
+  },
+  "dc-fly": {
+   "need": "v-datacenter",
+   "pick": "pixabay:380334",
+   "start": 0,
+   "seconds": 7
+  },
+  "dc-fly2": {
+   "need": "v-datacenter",
+   "pick": "pixabay:380332",
+   "start": 0,
+   "seconds": 7
+  },
+  "dc-hall": {
+   "need": "v-datacenter",
+   "pick": "pixabay:242599",
+   "start": 0,
+   "seconds": 5
+  },
+  "dc-leds": {
+   "need": "v-datacenter",
+   "pick": "pixabay:316736",
+   "start": 0,
+   "seconds": 5
+  },
+  "chip-board": {
+   "need": "v-chip-macro",
+   "pick": "pixabay:13370",
+   "start": 0,
+   "seconds": 8
+  },
+  "cpu-pins": {
+   "need": "v-chip-macro",
+   "pick": "pixabay:27593",
+   "start": 0,
+   "seconds": 5
+  },
+  "gpu-red": {
+   "need": "v-chip-macro",
+   "pick": "pixabay:267057",
+   "start": 0,
+   "seconds": 8
+  },
+  "pad": {
+   "need": "v-gaming",
+   "pick": "pixabay:64597",
+   "start": 0,
+   "seconds": 8
+  },
+  "game-tv": {
+   "need": "v-gaming",
+   "pick": "pixabay:37255",
+   "start": 10,
+   "seconds": 8
+  },
+  "code-dark": {
+   "need": "v-coding",
+   "pick": "pixabay:4733",
+   "start": 0,
+   "seconds": 8
+  },
+  "code-blue": {
+   "need": "v-coding",
+   "pick": "pixabay:27920",
+   "start": 0,
+   "seconds": 8
+  },
+  "code-js": {
+   "need": "v-coding",
+   "pick": "pixabay:23355",
+   "start": 0,
+   "seconds": 8
+  },
+  "coder": {
+   "need": "v-coding",
+   "pick": "pixabay:215189",
+   "start": 10,
+   "seconds": 8
+  },
+  "ai-head": {
+   "need": "v-ai-neural",
+   "pick": "pixabay:345600",
+   "start": 0,
+   "seconds": 8
+  },
+  "ai-tunnel": {
+   "need": "v-ai-neural",
+   "pick": "pixabay:329209",
+   "start": 0,
+   "seconds": 8
+  },
+  "ai-net": {
+   "need": "v-ai-neural",
+   "pick": "pixabay:329185",
+   "start": 0,
+   "seconds": 8
+  },
+  "board-stand": {
+   "need": "v-boardroom",
+   "pick": "pixabay:365403",
+   "start": 0,
+   "seconds": 5
+  },
+  "board-table": {
+   "need": "v-boardroom",
+   "pick": "pixabay:358513",
+   "start": 0,
+   "seconds": 8
+  },
+  "board-empty": {
+   "need": "v-boardroom",
+   "pick": "pixabay:1191",
+   "start": 0,
+   "seconds": 8
+  },
+  "chess": {
+   "need": "v-boardroom",
+   "pick": "pixabay:19600",
+   "start": 0,
+   "seconds": 6
+  },
+  "press": {
+   "need": "v-newspaper",
+   "pick": "pixabay:34594",
+   "start": 0,
+   "seconds": 8
+  },
+  "press-rolls": {
+   "need": "v-newspaper",
+   "pick": "pixabay:5807",
+   "start": 0,
+   "seconds": 8
+  },
+  "paper-read": {
+   "need": "v-newspaper",
+   "pick": "pixabay:2241",
+   "start": 0,
+   "seconds": 8
+  },
+  "newsstand": {
+   "need": "v-newspaper",
+   "pick": "pixabay:99856",
+   "start": 0,
+   "seconds": 8
+  },
+  "screens": {
+   "need": "v-wall-street",
+   "pick": "pixabay:308080",
+   "start": 0,
+   "seconds": 8
+  },
+  "screens-blue": {
+   "need": "v-wall-street",
+   "pick": "pixabay:204306",
+   "start": 0,
+   "seconds": 8
+  },
+  "candles": {
+   "need": "v-wall-street",
+   "pick": "pixabay:307615",
+   "start": 0,
+   "seconds": 8
+  },
+  "nyc": {
+   "need": "v-wall-street",
+   "pick": "pixabay:124287",
+   "start": 0,
+   "seconds": 8
+  },
+  "diner": {
+   "need": "v-diner",
+   "pick": "pixabay:52842",
+   "start": 0,
+   "seconds": 6
+  },
+  "chip-closeup": {
+   "need": "v-chip-factory",
+   "pick": "pixabay:13370",
+   "start": 0,
+   "seconds": 8
+  },
+  "cash-100": {
+   "need": "v-money",
+   "pick": "pixabay:11971",
+   "start": 0,
+   "seconds": 8
+  },
+  "cash-fly": {
+   "need": "v-money",
+   "pick": "pixabay:50630",
+   "start": 0,
+   "seconds": 8
+  },
+  "cash-rain": {
+   "need": "v-money",
+   "pick": "pixabay:179649",
+   "start": 0,
+   "seconds": 6
+  },
+  "cash-stack": {
+   "need": "v-money",
+   "pick": "pixabay:50627",
+   "start": 0,
+   "seconds": 7
+  },
+  "board-table2": {
+   "need": "v-boardroom",
+   "pick": "pixabay:3134",
+   "start": 10,
+   "seconds": 6
+  },
+  "timer": {
+   "need": "v-countdown",
+   "pick": "pixabay:43613",
+   "start": 20,
+   "seconds": 8
+  },
+  "watch": {
+   "need": "v-countdown",
+   "pick": "pixabay:15615",
+   "start": 0,
+   "seconds": 8
+  }
+ }
+}

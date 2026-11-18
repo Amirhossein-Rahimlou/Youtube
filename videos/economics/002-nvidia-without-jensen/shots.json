@@ -1,0 +1,2472 @@
+{
+ "music": [
+  {
+   "at": "",
+   "track": "tension",
+   "gain": 0.5
+  },
+  {
+   "at": "The story starts in late 1992",
+   "track": "rise",
+   "gain": 0.45
+  },
+  {
+   "at": "Nvidia goes public in January 1999",
+   "track": "pulse",
+   "gain": 0.42
+  },
+  {
+   "at": "When ChatGPT arrives",
+   "track": "rise",
+   "gain": 0.45
+  },
+  {
+   "at": "Here is the part most people miss",
+   "track": "tension",
+   "gain": 0.5
+  },
+  {
+   "at": "Then come fourteen days",
+   "track": "dark",
+   "gain": 0.6
+  },
+  {
+   "at": "Now put the numbers together",
+   "track": "pulse",
+   "gain": 0.42
+  },
+  {
+   "at": "Wall Street has seen this movie",
+   "track": "warm",
+   "gain": 0.45
+  },
+  {
+   "at": "So whoever gets the job",
+   "track": "tension",
+   "gain": 0.5
+  },
+  {
+   "at": "Remember the motto",
+   "track": "resolve",
+   "gain": 0.5
+  }
+ ],
+ "endcard": {
+  "line": "Who's the next founder the market can't price?"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "at": "",
+   "kind": "clip",
+   "shows": "a digital clock counting in the dark, before dawn",
+   "props": {
+    "video": "@timer"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s002",
+   "at": "before the stock market opened",
+   "kind": "photo",
+   "shows": "Nasdaq tower in Times Square, where NVDA trades",
+   "props": {
+    "img": "@nasdaq-tower",
+    "style": "full",
+    "kicker": "Nov 12, 2026 · before the bell"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s003",
+   "at": "put out a press release",
+   "kind": "docket",
+   "shows": "Nvidia press release: CEO transition",
+   "props": {
+    "lines": [
+     "NVIDIA NEWSROOM",
+     "Santa Clara, Calif. · Nov 12, 2026",
+     "",
+     "NVIDIA Announces CEO Transition",
+     "",
+     "Jensen Huang resigned as President,",
+     "Chief Executive Officer and Board member,",
+     "effective immediately."
+    ],
+    "stamp": "Effective immediately",
+    "stampAt": 150,
+    "focusLine": 7,
+    "cps": 2.6
+   },
+   "src": "Resignation"
+  },
+  {
+   "id": "s004",
+   "at": "Jensen Huang, the man",
+   "kind": "photo",
+   "shows": "Jensen Huang portrait",
+   "props": {
+    "img": "@jensen",
+    "style": "print",
+    "tag": "Jensen Huang · CEO, 1993 – 2026"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s005",
+   "at": "at a diner booth",
+   "kind": "clip",
+   "shows": "a diner with booths",
+   "props": {
+    "video": "@diner"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s006",
+   "at": "Effective immediately",
+   "kind": "kinetic",
+   "shows": "key line: Effective immediately.",
+   "props": {
+    "lines": [
+     "Effective",
+     "*immediately.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s007",
+   "at": "The stock fell",
+   "kind": "clip",
+   "shows": "red stock chart falling",
+   "props": {
+    "video": "@tick-red"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s008",
+   "at": "fourteen percent in the first",
+   "kind": "number",
+   "shows": "NVDA -14% intraday Nov 12",
+   "props": {
+    "value": 14,
+    "prefix": "-",
+    "suffix": "%",
+    "kicker": "NVDA · first hours, Nov 12",
+    "tone": "red"
+   },
+   "in": "zoom",
+   "src": "Nov 12 trading"
+  },
+  {
+   "id": "s009",
+   "at": "In one week",
+   "kind": "number",
+   "shows": "almost $500B of value lost in one week",
+   "props": {
+    "value": 500,
+    "prefix": "-$",
+    "suffix": "B",
+    "kicker": "Value lost in one week",
+    "sub": "almost",
+    "tone": "red"
+   },
+   "src": "Almost $500B lost"
+  },
+  {
+   "id": "s010",
+   "at": "Five days later",
+   "kind": "clip",
+   "shows": "a data center aisle: the business kept running",
+   "props": {
+    "video": "@dc-fly"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s011",
+   "at": "One hundred fifteen point eight",
+   "kind": "number",
+   "shows": "$115.8B revenue in one quarter",
+   "props": {
+    "value": 115.8,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Revenue · one quarter",
+    "land": 30
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s012",
+   "at": "Sixty five billion dollars in profit",
+   "kind": "number",
+   "shows": "$65.3B profit",
+   "props": {
+    "value": 65.3,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Profit · Aug – Oct 2026",
+    "tone": "green"
+   },
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s013",
+   "at": "In three months",
+   "kind": "kinetic",
+   "shows": "key line: In three months.",
+   "props": {
+    "lines": [
+     "In *three*",
+     "months."
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s014",
+   "at": "So which one is the real Nvidia",
+   "kind": "logo",
+   "shows": "Nvidia logo",
+   "props": {
+    "logo": "@nvidia-logo",
+    "label": "Which one is real?",
+    "sub": "Nvidia, November 2026"
+   },
+   "match": "exact",
+   "in": "push"
+  },
+  {
+   "id": "s015",
+   "at": "The company that lost half",
+   "kind": "clip",
+   "shows": "stock screen in red",
+   "props": {
+    "video": "@tick-red2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s016",
+   "at": "Or the machine that printed",
+   "kind": "clip",
+   "shows": "dollar bills flying",
+   "props": {
+    "video": "@cash-fly"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s017",
+   "at": "The story starts in late 1992",
+   "kind": "chapter",
+   "shows": "chapter 1 title",
+   "props": {
+    "n": 1,
+    "title": "Thirty days from going out of business",
+    "sub": "1992 – 1997"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s018",
+   "at": "in a Denny's on Berryessa Road",
+   "kind": "map",
+   "shows": "map: East San Jose, California",
+   "props": {
+    "focus": [
+     "CA"
+    ],
+    "label": "East San Jose, California",
+    "pins": [
+     {
+      "lon": -121.86,
+      "lat": 37.37,
+      "label": "Denny's, Berryessa Rd"
+     }
+    ],
+    "zoom": 4.5
+   },
+   "in": "zoom",
+   "src": "Denny's, Berryessa Road, late 1992"
+  },
+  {
+   "id": "s019",
+   "at": "Three engineers sit in a booth",
+   "kind": "photo",
+   "shows": "inside a Denny's: booths",
+   "props": {
+    "img": "@dennys-inside",
+    "style": "full",
+    "kicker": "A Denny's booth",
+    "title": "Late 1992"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s020",
+   "at": "Jensen Huang, Chris Malachowsky",
+   "kind": "photo",
+   "shows": "Jensen Huang, co-founder",
+   "props": {
+    "img": "@jensen-old",
+    "style": "print",
+    "tag": "Co-founder Jensen Huang"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s021",
+   "at": "They want to build chips",
+   "kind": "clip",
+   "shows": "a chip on a circuit board, close up",
+   "props": {
+    "video": "@chip-board"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s022",
+   "at": "On April fifth, 1993",
+   "kind": "ledger",
+   "shows": "Nvidia's first bank balance",
+   "props": {
+    "title": "Nvidia · April 5, 1993",
+    "rows": [
+     {
+      "label": "Incorporated",
+      "detail": "three founders",
+      "stamp": "Day one",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Cash in the bank",
+      "detail": "founders' money",
+      "stamp": "$40,000",
+      "tone": "green",
+      "at": 70
+     },
+     {
+      "label": "Venture money",
+      "detail": "Sequoia and others",
+      "stamp": "$20M",
+      "tone": "ink",
+      "at": 150
+     }
+    ]
+   },
+   "src": "Incorporated"
+  },
+  {
+   "id": "s023",
+   "at": "Later, Sequoia",
+   "kind": "clip",
+   "shows": "stacks of cash",
+   "props": {
+    "video": "@cash-stack"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s024",
+   "at": "Their first chip, the NV1",
+   "kind": "clip",
+   "shows": "chip pins, macro",
+   "props": {
+    "video": "@cpu-pins"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s025",
+   "at": "is a bet on the wrong shape",
+   "kind": "photo",
+   "shows": "the NV1 chip",
+   "props": {
+    "img": "@nv1",
+    "style": "print",
+    "tag": "NV1 · Nvidia's first chip",
+    "ring": true
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s026",
+   "at": "It draws with squares",
+   "kind": "kinetic",
+   "shows": "key line: It draws with squares.",
+   "props": {
+    "lines": [
+     "It draws with",
+     "*squares.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s027",
+   "at": "Microsoft's new standard",
+   "kind": "logo",
+   "shows": "Microsoft logo: Direct3D",
+   "props": {
+    "logo": "@microsoft-logo",
+    "label": "Direct3D",
+    "sub": "draws with triangles"
+   },
+   "match": "exact",
+   "src": "NV1"
+  },
+  {
+   "id": "s028",
+   "at": "The whole industry follows Microsoft",
+   "kind": "clip",
+   "shows": "a hand on a game controller",
+   "props": {
+    "video": "@pad"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s029",
+   "at": "By 1996, Nvidia is dying",
+   "kind": "bars",
+   "shows": "Nvidia headcount 100 to 40",
+   "props": {
+    "title": "Nvidia employees",
+    "items": [
+     {
+      "label": "Before",
+      "value": 100,
+      "tone": "ink"
+     },
+     {
+      "label": "1996",
+      "value": 40,
+      "tone": "red"
+     }
+    ],
+    "decimals": 0,
+    "source": "Wikipedia: Nvidia"
+   },
+   "in": "push",
+   "src": "1996"
+  },
+  {
+   "id": "s030",
+   "at": "Sega, a customer",
+   "kind": "logo",
+   "shows": "Sega logo",
+   "props": {
+    "logo": "@sega-logo",
+    "label": "Sega invests $5M",
+    "sub": "after dropping Nvidia's chip"
+   },
+   "match": "exact",
+   "src": "1996"
+  },
+  {
+   "id": "s031",
+   "at": "Huang later said that money",
+   "kind": "kinetic",
+   "shows": "key line: Six months to live.",
+   "props": {
+    "lines": [
+     "Six months",
+     "to *live.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s032",
+   "at": "In August 1997",
+   "kind": "photo",
+   "shows": "RIVA 128 graphics card",
+   "props": {
+    "img": "@riva",
+    "style": "print",
+    "tag": "RIVA 128 · August 1997"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s033",
+   "at": "On launch day",
+   "kind": "ledger",
+   "shows": "cash left on launch day",
+   "props": {
+    "title": "RIVA 128 launch day",
+    "rows": [
+     {
+      "label": "Payroll left",
+      "detail": "cash in the bank",
+      "stamp": "1 month",
+      "tone": "red",
+      "at": 20
+     }
+    ]
+   },
+   "src": "RIVA 128"
+  },
+  {
+   "id": "s034",
+   "at": "It sells a million units",
+   "kind": "number",
+   "shows": "1M units in 4 months",
+   "props": {
+    "value": 1,
+    "suffix": "M",
+    "kicker": "RIVA 128 sold · first 4 months",
+    "tone": "green"
+   },
+   "src": "RIVA 128"
+  },
+  {
+   "id": "s035",
+   "at": "The company lives",
+   "kind": "photo",
+   "shows": "RIVA 128 chip",
+   "props": {
+    "img": "@riva-2",
+    "style": "full",
+    "kicker": "RIVA 128",
+    "title": "The company lives"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s036",
+   "at": "And Huang turns that near-death",
+   "kind": "photo",
+   "shows": "Jensen Huang, 2010",
+   "props": {
+    "img": "@jensen-2010",
+    "style": "full",
+    "kicker": "Jensen Huang"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s037",
+   "at": "Our company is thirty days",
+   "kind": "quote",
+   "shows": "Huang's motto",
+   "props": {
+    "text": "Our company is thirty days from going out of business.",
+    "by": "Jensen Huang",
+    "role": "Nvidia's unofficial motto",
+    "img": "@jensen"
+   },
+   "src": "Motto"
+  },
+  {
+   "id": "s038",
+   "at": "Hold on to that line",
+   "kind": "clip",
+   "shows": "a watch ticking",
+   "props": {
+    "video": "@watch"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s039",
+   "at": "It explains everything Nvidia did",
+   "kind": "photo",
+   "shows": "Huang at GTC 2010",
+   "props": {
+    "img": "@gtc-2",
+    "style": "full",
+    "kicker": "Jensen Huang · GTC 2010"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s040",
+   "at": "And it explains why the stock",
+   "kind": "clip",
+   "shows": "stock candles on a screen",
+   "props": {
+    "video": "@candles"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s041",
+   "at": "Nvidia goes public in January 1999",
+   "kind": "chapter",
+   "shows": "chapter 2 title",
+   "props": {
+    "n": 2,
+    "title": "The bet nobody wanted",
+    "sub": "1999 – 2012"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s042",
+   "at": "The same year, it sells",
+   "kind": "timeline",
+   "shows": "Nvidia 1999-2000 timeline",
+   "props": {
+    "title": "Nvidia, 1999 – 2000",
+    "events": [
+     {
+      "year": "1999",
+      "label": "IPO, January 22",
+      "img": "@nasdaq"
+     },
+     {
+      "year": "1999",
+      "label": "GeForce 256, \"a GPU\"",
+      "img": "@geforce"
+     },
+     {
+      "year": "2000",
+      "label": "Xbox deal · $200M advance",
+      "img": "@xbox"
+     }
+    ]
+   },
+   "src": "GeForce 256, Xbox"
+  },
+  {
+   "id": "s043",
+   "at": "and calls it a new kind",
+   "kind": "photo",
+   "shows": "GeForce 256 chip",
+   "props": {
+    "img": "@geforce-chip",
+    "style": "print",
+    "tag": "GeForce 256 · 1999"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s044",
+   "at": "Microsoft picks Nvidia",
+   "kind": "photo",
+   "shows": "original Xbox",
+   "props": {
+    "img": "@xbox",
+    "style": "print",
+    "tag": "Xbox · $200M advance"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s045",
+   "at": "For a while, Nvidia is a video game",
+   "kind": "clip",
+   "shows": "a game on a TV, hands on a controller",
+   "props": {
+    "video": "@game-tv"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s046",
+   "at": "But a graphics chip",
+   "kind": "photo",
+   "shows": "Nvidia Fermi GPU die",
+   "props": {
+    "img": "@die-fermi",
+    "style": "full",
+    "kicker": "Inside a GPU",
+    "title": "Nvidia Fermi die"
+   },
+   "match": "exact",
+   "in": "zoom"
+  },
+  {
+   "id": "s047",
+   "at": "A normal processor",
+   "kind": "clip",
+   "shows": "a processor on a board",
+   "props": {
+    "video": "@chip-closeup"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s048",
+   "at": "A GPU does thousands",
+   "kind": "clip",
+   "shows": "GPU surface, lights moving",
+   "props": {
+    "video": "@gpu-red"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s049",
+   "at": "That is what you need",
+   "kind": "kinetic",
+   "shows": "key line: Thousands of small jobs. At once.",
+   "props": {
+    "lines": [
+     "Thousands of small jobs.",
+     "*At once.*"
+    ]
+   }
+  },
+  {
+   "id": "s050",
+   "at": "In the mid two thousands",
+   "kind": "photo",
+   "shows": "Huang on stage: CPU vs GPU slide",
+   "props": {
+    "img": "@gtc-cpu-gpu",
+    "style": "full",
+    "kicker": "GPU Technology Conference",
+    "title": "CPU vs. GPU"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s051",
+   "at": "Scientists, banks and labs",
+   "kind": "clip",
+   "shows": "financial data screens",
+   "props": {
+    "video": "@screens"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s052",
+   "at": "So Nvidia builds CUDA",
+   "kind": "kinetic",
+   "shows": "key line: CUDA any math, on a GPU",
+   "props": {
+    "lines": [
+     "*CUDA*",
+     "any math, on a GPU"
+    ],
+    "bg": "paper"
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s053",
+   "at": "software that lets any programmer",
+   "kind": "clip",
+   "shows": "code on a screen",
+   "props": {
+    "video": "@code-js"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s054",
+   "at": "It costs more than one billion",
+   "kind": "number",
+   "shows": "CUDA cost over $1B",
+   "props": {
+    "value": 1,
+    "prefix": "$",
+    "suffix": "B+",
+    "kicker": "Cost to develop CUDA"
+   },
+   "in": "zoom",
+   "src": "CUDA"
+  },
+  {
+   "id": "s055",
+   "at": "For years, almost nobody needs it",
+   "kind": "kinetic",
+   "shows": "key line: Why is a gaming company paying for science?",
+   "props": {
+    "lines": [
+     "Why is a *gaming* company",
+     "paying for science?"
+    ]
+   }
+  },
+  {
+   "id": "s056",
+   "at": "The money goes out",
+   "kind": "clip",
+   "shows": "money falling",
+   "props": {
+    "video": "@cash-rain"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s057",
+   "at": "This is the decision",
+   "kind": "clip",
+   "shows": "a chess move",
+   "props": {
+    "video": "@chess"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s058",
+   "at": "A founder who owns the company",
+   "kind": "photo",
+   "shows": "Jensen Huang, 2016",
+   "props": {
+    "img": "@jensen-2016",
+    "style": "print",
+    "tag": "Founder · CEO since 1993"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s059",
+   "at": "can make a bet like that",
+   "kind": "kinetic",
+   "shows": "key line: A founder can make that bet.",
+   "props": {
+    "lines": [
+     "A founder can make",
+     "*that* bet."
+    ]
+   }
+  },
+  {
+   "id": "s060",
+   "at": "A hired manager",
+   "kind": "clip",
+   "shows": "a business meeting",
+   "props": {
+    "video": "@board-table"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s061",
+   "at": "Then, in 2012, a team",
+   "kind": "photo",
+   "shows": "University of Toronto campus",
+   "props": {
+    "img": "@uoft",
+    "style": "full",
+    "kicker": "2012",
+    "title": "University of Toronto"
+   },
+   "match": "exact",
+   "in": "flash"
+  },
+  {
+   "id": "s062",
+   "at": "trains a neural network",
+   "kind": "clip",
+   "shows": "neural network visual",
+   "props": {
+    "video": "@ai-net"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s063",
+   "at": "on two Nvidia gaming cards",
+   "kind": "photo",
+   "shows": "two GeForce GTX 580 cards",
+   "props": {
+    "img": "@gtx580",
+    "style": "pair",
+    "img2": "@gtx580-b"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s064",
+   "at": "It crushes the best",
+   "kind": "number",
+   "shows": "AlexNet won ImageNet by 10.8 points",
+   "props": {
+    "value": 10.8,
+    "suffix": " pts",
+    "decimals": 1,
+    "kicker": "AlexNet's winning margin · 2012"
+   },
+   "src": "AlexNet"
+  },
+  {
+   "id": "s065",
+   "at": "Every AI lab that follows",
+   "kind": "clip",
+   "shows": "code on a screen",
+   "props": {
+    "video": "@code-blue"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s066",
+   "at": "They write their code on CUDA",
+   "kind": "clip",
+   "shows": "a programmer at a computer",
+   "props": {
+    "video": "@coder"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s067",
+   "at": "And CUDA only runs on Nvidia",
+   "kind": "kinetic",
+   "shows": "key line: The AI boom runs on CUDA.",
+   "props": {
+    "lines": [
+     "The AI boom",
+     "runs on *CUDA.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s068",
+   "at": "When ChatGPT arrives",
+   "kind": "chapter",
+   "shows": "chapter 3 title",
+   "props": {
+    "n": 3,
+    "title": "The most valuable company on Earth",
+    "sub": "2022 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s069",
+   "at": "every tech giant needs",
+   "kind": "clip",
+   "shows": "data center racks, flying through",
+   "props": {
+    "video": "@dc-fly2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s070",
+   "at": "Nvidia passes one trillion",
+   "kind": "bars",
+   "shows": "Nvidia market value milestones",
+   "props": {
+    "title": "Nvidia market value",
+    "items": [
+     {
+      "label": "May 2023",
+      "value": 1,
+      "tone": "ink"
+     },
+     {
+      "label": "Mar 2024",
+      "value": 2,
+      "tone": "ink"
+     },
+     {
+      "label": "Jun 2024",
+      "value": 3.3,
+      "tone": "ink"
+     },
+     {
+      "label": "Jul 2025",
+      "value": 4,
+      "tone": "ink"
+     },
+     {
+      "label": "Oct 2025",
+      "value": 5,
+      "tone": "marker",
+      "logo": "@nvidia-logo"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "T",
+    "source": "Wikipedia: Nvidia"
+   },
+   "in": "push",
+   "src": "Market value milestones"
+  },
+  {
+   "id": "s071",
+   "at": "In June 2024, it becomes",
+   "kind": "photo",
+   "shows": "Nvidia Endeavor headquarters",
+   "props": {
+    "img": "@hq-endeavor",
+    "style": "full",
+    "kicker": "June 2024",
+    "title": "Most valuable company in the world"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s072",
+   "at": "In October 2025",
+   "kind": "number",
+   "shows": "first company worth $5T",
+   "props": {
+    "value": 5,
+    "prefix": "$",
+    "suffix": "T",
+    "kicker": "First company ever · Oct 2025"
+   },
+   "in": "zoom",
+   "src": "Market value milestones"
+  },
+  {
+   "id": "s073",
+   "at": "Look at the revenue",
+   "kind": "clip",
+   "shows": "a hundred dollar bill",
+   "props": {
+    "video": "@cash-100"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s074",
+   "at": "In fiscal 2014",
+   "kind": "number",
+   "shows": "Nvidia revenue FY2014 $4.13B",
+   "props": {
+    "value": 4.13,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 2,
+    "kicker": "Revenue · fiscal 2014"
+   },
+   "in": "zoom",
+   "src": "Revenue FY2014 to FY2026"
+  },
+  {
+   "id": "s075",
+   "at": "In fiscal 2026",
+   "kind": "bars",
+   "shows": "Nvidia annual revenue FY2014 vs FY2026",
+   "props": {
+    "title": "Nvidia revenue, one year",
+    "items": [
+     {
+      "label": "Fiscal 2014",
+      "value": 4.13,
+      "tone": "ink"
+     },
+     {
+      "label": "Fiscal 2026",
+      "value": 215.9,
+      "tone": "green"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "source": "Al Jazeera"
+   },
+   "in": "push",
+   "src": "Revenue FY2014 to FY2026"
+  },
+  {
+   "id": "s076",
+   "at": "More than fifty times",
+   "kind": "kinetic",
+   "shows": "key line: More than fifty times.",
+   "props": {
+    "lines": [
+     "More than",
+     "*fifty times.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s077",
+   "at": "By most estimates",
+   "kind": "number",
+   "shows": "about 90% of advanced AI chips",
+   "props": {
+    "value": 90,
+    "suffix": "%",
+    "kicker": "Nvidia share of advanced AI chips",
+    "sub": "estimate"
+   },
+   "src": "AI chip share"
+  },
+  {
+   "id": "s078",
+   "at": "for advanced AI chips",
+   "kind": "photo",
+   "shows": "Nvidia H100 chip",
+   "props": {
+    "img": "@h100",
+    "style": "full",
+    "kicker": "Nvidia H100"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s079",
+   "at": "On October sixth, 2026",
+   "kind": "clip",
+   "shows": "stock prices on a blue screen",
+   "props": {
+    "video": "@screens-blue"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s080",
+   "at": "Nvidia is worth about five",
+   "kind": "number",
+   "shows": "$5.78T record",
+   "props": {
+    "value": 5.78,
+    "prefix": "$",
+    "suffix": "T",
+    "decimals": 2,
+    "kicker": "Record close · Oct 6, 2026",
+    "land": 30
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "Record"
+  },
+  {
+   "id": "s081",
+   "at": "Remember that number",
+   "kind": "photo",
+   "shows": "Nvidia HGX server board",
+   "props": {
+    "img": "@dgx",
+    "style": "full",
+    "kicker": "Nvidia data center chips"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s082",
+   "at": "Because the slide",
+   "kind": "clip",
+   "shows": "red bars falling",
+   "props": {
+    "video": "@bars-down"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s083",
+   "at": "Here is the part most people miss",
+   "kind": "chapter",
+   "shows": "chapter 4 title",
+   "props": {
+    "n": 4,
+    "title": "One man, sixty direct reports",
+    "sub": "how Nvidia is run"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s084",
+   "at": "Nvidia was not built",
+   "kind": "photo",
+   "shows": "Nvidia Voyager building",
+   "props": {
+    "img": "@hq-voyager",
+    "style": "full",
+    "kicker": "Santa Clara, California",
+    "title": "Nvidia HQ"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s085",
+   "at": "Most CEOs have eight",
+   "kind": "bars",
+   "shows": "direct reports: typical CEO vs Huang",
+   "props": {
+    "title": "People reporting to the CEO",
+    "items": [
+     {
+      "label": "Typical CEO",
+      "value": 10,
+      "tone": "ink",
+      "display": "8 – 10"
+     },
+     {
+      "label": "Jensen Huang",
+      "value": 60,
+      "tone": "red",
+      "display": "about 60"
+     }
+    ],
+    "decimals": 0,
+    "source": "Wikipedia: Jensen Huang"
+   },
+   "in": "push",
+   "src": "About 60 direct reports, no fixed office"
+  },
+  {
+   "id": "s086",
+   "at": "He kept no fixed office",
+   "kind": "clip",
+   "shows": "an empty conference room",
+   "props": {
+    "video": "@board-empty"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s087",
+   "at": "He set the roadmap",
+   "kind": "photo",
+   "shows": "Huang on a keynote stage",
+   "props": {
+    "img": "@gtc",
+    "style": "full",
+    "kicker": "Keynote, GPU Technology Conference"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s088",
+   "at": "and sold the chips",
+   "kind": "photo",
+   "shows": "Huang presenting at CES",
+   "props": {
+    "img": "@jensen-ces",
+    "style": "print",
+    "tag": "Jensen Huang · CES"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s089",
+   "at": "That design is fast",
+   "kind": "kinetic",
+   "shows": "key line: The founder is the operating system.",
+   "props": {
+    "lines": [
+     "The founder is",
+     "the *operating system.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s090",
+   "at": "But it has a price",
+   "kind": "clip",
+   "shows": "a man standing at the head of a boardroom table",
+   "props": {
+    "video": "@board-stand"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s091",
+   "at": "the company has a single point",
+   "kind": "kinetic",
+   "shows": "key line: A single point of failure.",
+   "props": {
+    "lines": [
+     "A single point",
+     "of *failure.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s092",
+   "at": "Wall Street knew it",
+   "kind": "ledger",
+   "shows": "Huang's stake and wealth",
+   "props": {
+    "title": "Jensen Huang",
+    "rows": [
+     {
+      "label": "Stake",
+      "detail": "of Nvidia stock",
+      "stamp": "3.6%",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Net worth",
+      "detail": "Forbes, 2026",
+      "stamp": "$200B+",
+      "tone": "green",
+      "at": 60
+     }
+    ]
+   },
+   "src": "Stake and wealth"
+  },
+  {
+   "id": "s093",
+   "at": "Analysts even put a number",
+   "kind": "clip",
+   "shows": "Manhattan towers",
+   "props": {
+    "video": "@nyc"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s094",
+   "at": "said the stock was worth",
+   "kind": "bars",
+   "shows": "Dan Ives: $300 with Huang, $225 without",
+   "props": {
+    "title": "Dan Ives (Wedbush): NVDA per share",
+    "items": [
+     {
+      "label": "With Huang",
+      "value": 300,
+      "tone": "ink"
+     },
+     {
+      "label": "Without",
+      "value": 225,
+      "tone": "red"
+     }
+    ],
+    "prefix": "$",
+    "decimals": 0,
+    "source": "Wedbush via press"
+   },
+   "in": "push",
+   "src": "Dan Ives"
+  },
+  {
+   "id": "s095",
+   "at": "That is a seventy five dollar",
+   "kind": "number",
+   "shows": "$75 per share on one person",
+   "props": {
+    "value": 75,
+    "prefix": "$",
+    "kicker": "Per share, on one human being"
+   },
+   "in": "zoom",
+   "src": "Dan Ives"
+  },
+  {
+   "id": "s096",
+   "at": "Across about twenty four",
+   "kind": "number",
+   "shows": "about $1.8T",
+   "props": {
+    "value": 1.8,
+    "prefix": "$",
+    "suffix": "T",
+    "decimals": 1,
+    "kicker": "$75 × 24.1B shares",
+    "tone": "red"
+   },
+   "reveal": true,
+   "src": "About 24 billion shares"
+  },
+  {
+   "id": "s097",
+   "at": "Then come fourteen days",
+   "kind": "chapter",
+   "shows": "chapter 5 title",
+   "props": {
+    "n": 5,
+    "title": "Fourteen days",
+    "sub": "Oct 29 – Nov 12, 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s098",
+   "at": "On October twenty ninth",
+   "kind": "headline",
+   "shows": "NYT report Oct 29",
+   "props": {
+    "source": "The New York Times",
+    "date": "October 29, 2026",
+    "text": "Report: Huang had a close relationship with an executive at a Singapore chip reseller",
+    "deck": "Nvidia: the contact was normal business."
+   },
+   "src": "Timeline Oct 29 - Nov 12"
+  },
+  {
+   "id": "s099",
+   "at": "a chip reseller in Singapore",
+   "kind": "photo",
+   "shows": "Singapore skyline",
+   "props": {
+    "img": "@singapore",
+    "style": "full",
+    "kicker": "Singapore"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s100",
+   "at": "Nvidia says the contact",
+   "kind": "clip",
+   "shows": "someone reading a newspaper",
+   "props": {
+    "video": "@paper-read"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s101",
+   "at": "A week later",
+   "kind": "headline",
+   "shows": "NYT report on a US memo",
+   "props": {
+    "source": "The New York Times",
+    "date": "November 5, 2026",
+    "text": "Report: a secret US memo warned the executive worked for Chinese intelligence",
+    "deck": "Not proven."
+   },
+   "in": "flash",
+   "src": "Timeline Oct 29 - Nov 12"
+  },
+  {
+   "id": "s102",
+   "at": "It reportedly warned",
+   "kind": "photo",
+   "shows": "US Capitol at dusk: a US government memo",
+   "props": {
+    "img": "@capitol-dusk",
+    "style": "full",
+    "kicker": "Reported",
+    "title": "A secret US memo"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s103",
+   "at": "Those claims have not been proven",
+   "kind": "kinetic",
+   "shows": "key line: Reported. Not proven.",
+   "props": {
+    "lines": [
+     "*Reported.*",
+     "Not proven."
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s104",
+   "at": "and Nvidia's board says",
+   "kind": "photo",
+   "shows": "Nvidia headquarters sign",
+   "props": {
+    "img": "@hq-sign",
+    "style": "full",
+    "kicker": "Nvidia board, Nov 8"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s105",
+   "at": "no reason to believe any secrets",
+   "kind": "kinetic",
+   "shows": "key line: No reason to believe secrets were compromised.",
+   "props": {
+    "lines": [
+     "No reason to believe",
+     "secrets were *compromised.*"
+    ],
+    "bg": "paper"
+   },
+   "src": "Board: no reason to believe security compromised"
+  },
+  {
+   "id": "s106",
+   "at": "On November eighth",
+   "kind": "docket",
+   "shows": "Huang's email to staff, Nov 8",
+   "props": {
+    "lines": [
+     "From: Jensen Huang",
+     "To: Nvidia staff",
+     "Date: November 8, 2026",
+     "",
+     "Admits he was unfaithful to his wife.",
+     "",
+     "Board opens an independent investigation."
+    ],
+    "stamp": "Investigation",
+    "stampAt": 120,
+    "focusLine": 4,
+    "cps": 2.6
+   },
+   "src": "Timeline Oct 29 - Nov 12"
+  },
+  {
+   "id": "s107",
+   "at": "The board opens an independent",
+   "kind": "clip",
+   "shows": "a printing press running",
+   "props": {
+    "video": "@press"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s108",
+   "at": "Huang cancels his public events",
+   "kind": "photo",
+   "shows": "Huang in a crowd",
+   "props": {
+    "img": "@jensen-crowd",
+    "style": "full",
+    "kicker": "Nov 9",
+    "title": "Public events cancelled"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s109",
+   "at": "In two trading days",
+   "kind": "number",
+   "shows": "NVDA -9.6% in two days",
+   "props": {
+    "value": 9.6,
+    "prefix": "-",
+    "suffix": "%",
+    "decimals": 1,
+    "kicker": "NVDA · Nov 9 – 10",
+    "tone": "red"
+   },
+   "in": "zoom",
+   "src": "Timeline Oct 29 - Nov 12"
+  },
+  {
+   "id": "s110",
+   "at": "On November eleventh",
+   "kind": "clip",
+   "shows": "a newsstand",
+   "props": {
+    "video": "@newsstand"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s111",
+   "at": "he also had a relationship",
+   "kind": "kinetic",
+   "shows": "key line: Nov 11 report: a relationship with a direct report.",
+   "props": {
+    "lines": [
+     "Nov 11 report:",
+     "a relationship with a *direct report.*"
+    ]
+   }
+  },
+  {
+   "id": "s112",
+   "at": "That is the line no board",
+   "kind": "photo",
+   "shows": "Huang on stage",
+   "props": {
+    "img": "@jensen-ces2",
+    "style": "print",
+    "tag": "Nov 11 · the board meets"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s113",
+   "at": "That night, the board meets",
+   "kind": "clip",
+   "shows": "boardroom at night",
+   "props": {
+    "video": "@board-table2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s114",
+   "at": "The next morning",
+   "kind": "docket",
+   "shows": "the press release again",
+   "props": {
+    "lines": [
+     "NVIDIA NEWSROOM",
+     "Santa Clara, Calif. · Nov 12, 2026",
+     "",
+     "NVIDIA Announces CEO Transition",
+     "",
+     "Jensen Huang resigned as President,",
+     "Chief Executive Officer and Board member,",
+     "effective immediately."
+    ],
+    "stamp": "Out",
+    "stampAt": 110,
+    "focusLine": 7,
+    "cps": 3.2
+   },
+   "in": "flash",
+   "reveal": true,
+   "src": "Resignation"
+  },
+  {
+   "id": "s115",
+   "at": "Now put the numbers together",
+   "kind": "chapter",
+   "shows": "chapter 6 title",
+   "props": {
+    "n": 6,
+    "title": "The math of losing a founder",
+    "sub": "Oct 6 – Nov 17, 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s116",
+   "at": "From the October record",
+   "kind": "ledger",
+   "shows": "value lost from the record",
+   "props": {
+    "title": "Nvidia market value",
+    "rows": [
+     {
+      "label": "Oct 6 record",
+      "detail": "close",
+      "stamp": "$5.78T",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Week he left",
+      "detail": "from the record",
+      "stamp": "-$1.7T",
+      "tone": "red",
+      "at": 80
+     }
+    ]
+   },
+   "src": "Six weekly declines, longest since 2012; about $1.7T lost from the record"
+  },
+  {
+   "id": "s117",
+   "at": "It fell for six weeks",
+   "kind": "number",
+   "shows": "six weekly declines",
+   "props": {
+    "value": 6,
+    "suffix": " weeks",
+    "kicker": "Longest losing streak since 2012",
+    "tone": "red"
+   },
+   "src": "Six weekly declines, longest since 2012; about $1.7T lost from the record"
+  },
+  {
+   "id": "s118",
+   "at": "And here is the strange part",
+   "kind": "clip",
+   "shows": "a huge data center hall",
+   "props": {
+    "video": "@dc-hall"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s119",
+   "at": "The business did not shrink",
+   "kind": "kinetic",
+   "shows": "key line: The business didn't shrink. The price did.",
+   "props": {
+    "lines": [
+     "The business didn't shrink.",
+     "The *price* did."
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s120",
+   "at": "Investors now pay about twelve",
+   "kind": "number",
+   "shows": "12x forward multiple",
+   "props": {
+    "value": 12,
+    "suffix": "x",
+    "kicker": "Price per $1 of next year's profit",
+    "tone": "red"
+   },
+   "in": "zoom",
+   "src": "Forward multiple"
+  },
+  {
+   "id": "s121",
+   "at": "At the end of September",
+   "kind": "bars",
+   "shows": "forward P/E 17x to 12x",
+   "props": {
+    "title": "Price per $1 of expected profit",
+    "items": [
+     {
+      "label": "End of Sept",
+      "value": 17,
+      "tone": "ink"
+     },
+     {
+      "label": "Mid Nov",
+      "value": 12,
+      "tone": "red"
+     }
+    ],
+    "prefix": "$",
+    "decimals": 0,
+    "source": "press reports"
+   },
+   "in": "push",
+   "src": "Forward multiple"
+  },
+  {
+   "id": "s122",
+   "at": "That is the cheapest",
+   "kind": "kinetic",
+   "shows": "key line: Cheapest since 2012.",
+   "props": {
+    "lines": [
+     "Cheapest since",
+     "*2012.*"
+    ],
+    "bg": "paper"
+   },
+   "src": "Forward multiple"
+  },
+  {
+   "id": "s123",
+   "at": "So the market was not saying",
+   "kind": "clip",
+   "shows": "green bars rising",
+   "props": {
+    "video": "@bars-up"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s124",
+   "at": "we are less sure",
+   "kind": "clip",
+   "shows": "market numbers on a screen",
+   "props": {
+    "video": "@tick-blue"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s125",
+   "at": "without the man who made",
+   "kind": "photo",
+   "shows": "Jensen Huang",
+   "props": {
+    "img": "@jensen-2",
+    "style": "full",
+    "kicker": "Jensen Huang",
+    "title": "33 years"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s126",
+   "at": "The board named Colette Kress",
+   "kind": "photo",
+   "shows": "Colette Kress",
+   "props": {
+    "img": "@kress",
+    "style": "print",
+    "tag": "Colette Kress · interim CEO"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s127",
+   "at": "She has been Nvidia's chief",
+   "kind": "ledger",
+   "shows": "Kress career",
+   "props": {
+    "title": "Colette Kress",
+    "rows": [
+     {
+      "label": "Cisco, Microsoft",
+      "detail": "before Nvidia",
+      "stamp": "25 yrs",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Nvidia CFO",
+      "detail": "since 2013",
+      "stamp": "CFO",
+      "tone": "ink",
+      "at": 70
+     },
+     {
+      "label": "Nov 12, 2026",
+      "detail": "interim",
+      "stamp": "CEO",
+      "tone": "green",
+      "at": 120
+     }
+    ]
+   },
+   "src": "Interim CEO"
+  },
+  {
+   "id": "s128",
+   "at": "Harvey Jones, on the board",
+   "kind": "kinetic",
+   "shows": "key line: Harvey Jones: first ever board chair.",
+   "props": {
+    "lines": [
+     "Harvey Jones:",
+     "first ever *board chair.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s129",
+   "at": "Then, on November seventeenth",
+   "kind": "docket",
+   "shows": "Q3 results release",
+   "props": {
+    "lines": [
+     "NVIDIA · Q3 FISCAL 2027",
+     "November 17, 2026",
+     "",
+     "Revenue        $115.8B  (+103%)",
+     "Net income     $65.3B",
+     "Next quarter   about $130B"
+    ],
+    "stamp": "Record",
+    "stampAt": 130,
+    "focusLine": 3,
+    "cps": 3
+   },
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s130",
+   "at": "Revenue up one hundred three",
+   "kind": "number",
+   "shows": "+103% revenue",
+   "props": {
+    "value": 103,
+    "prefix": "+",
+    "suffix": "%",
+    "kicker": "Revenue vs. a year earlier",
+    "tone": "green"
+   },
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s131",
+   "at": "Sixty five billion dollars of profit",
+   "kind": "kinetic",
+   "shows": "key line: $65.3 billion of profit.",
+   "props": {
+    "lines": [
+     "*$65.3 billion*",
+     "of profit."
+    ],
+    "bg": "paper"
+   },
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s132",
+   "at": "And a forecast of about",
+   "kind": "number",
+   "shows": "$130B forecast",
+   "props": {
+    "value": 130,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Forecast · next three months"
+   },
+   "in": "zoom",
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s133",
+   "at": "The stock rose about four",
+   "kind": "clip",
+   "shows": "green market chart",
+   "props": {
+    "video": "@tick-green"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s134",
+   "at": "A good day",
+   "kind": "kinetic",
+   "shows": "key line: A good day. Not a recovery.",
+   "props": {
+    "lines": [
+     "A good day.",
+     "*Not* a recovery."
+    ]
+   }
+  },
+  {
+   "id": "s135",
+   "at": "Wall Street has seen this movie",
+   "kind": "chapter",
+   "shows": "chapter 7 title",
+   "props": {
+    "n": 7,
+    "title": "Has this happened before?",
+    "sub": "Apple, 2011"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s136",
+   "at": "In August 2011, Steve Jobs",
+   "kind": "photo",
+   "shows": "Steve Jobs with an iPhone",
+   "props": {
+    "img": "@jobs",
+    "style": "print",
+    "tag": "Steve Jobs · Apple"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s137",
+   "at": "Apple was worth about",
+   "kind": "number",
+   "shows": "Apple $349B Aug 2011",
+   "props": {
+    "value": 349,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Apple · Aug 24, 2011"
+   },
+   "in": "zoom",
+   "src": "Apple, Aug 24 2011"
+  },
+  {
+   "id": "s138",
+   "at": "Many people said Apple",
+   "kind": "logo",
+   "shows": "Apple logo",
+   "props": {
+    "logo": "@apple-logo",
+    "label": "Apple without Jobs?",
+    "sub": "August 2011"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s139",
+   "at": "Tim Cook, the operations chief",
+   "kind": "photo",
+   "shows": "Tim Cook",
+   "props": {
+    "img": "@cook",
+    "style": "print",
+    "tag": "Tim Cook · CEO since 2011"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s140",
+   "at": "never invented a product",
+   "kind": "photo",
+   "shows": "Jobs on stage, 2007",
+   "props": {
+    "img": "@jobs-wwdc",
+    "style": "full",
+    "kicker": "WWDC 2007"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s141",
+   "at": "But in January 2022",
+   "kind": "bars",
+   "shows": "Apple value 2011 vs 2022",
+   "props": {
+    "title": "Apple market value",
+    "items": [
+     {
+      "label": "Aug 2011",
+      "value": 349,
+      "tone": "ink"
+     },
+     {
+      "label": "Jan 2022",
+      "value": 3000,
+      "tone": "green",
+      "display": "$3T"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 0,
+    "source": "MPR; Al Jazeera"
+   },
+   "in": "push",
+   "reveal": true,
+   "src": "Apple $3T"
+  },
+  {
+   "id": "s142",
+   "at": "The lesson from Apple",
+   "kind": "kinetic",
+   "shows": "key line: Founders build the moat. Systems defend it.",
+   "props": {
+    "lines": [
+     "Founders build the moat.",
+     "*Systems* defend it."
+    ]
+   }
+  },
+  {
+   "id": "s143",
+   "at": "a great founder builds",
+   "kind": "photo",
+   "shows": "Nvidia headquarters",
+   "props": {
+    "img": "@hq",
+    "style": "full",
+    "kicker": "Santa Clara"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s144",
+   "at": "For Apple, it was the iPhone",
+   "kind": "logo",
+   "shows": "Apple vs Nvidia: iPhone vs CUDA",
+   "props": {
+    "logo": "@apple-logo",
+    "label": "iPhone",
+    "sub": "Apple's moat",
+    "right": {
+     "logo": "@nvidia-logo",
+     "label": "CUDA",
+     "sub": "Nvidia's moat"
+    }
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s145",
+   "at": "For Nvidia, it is CUDA",
+   "kind": "photo",
+   "shows": "Nvidia GPU chip",
+   "props": {
+    "img": "@die-nvidia",
+    "style": "full",
+    "kicker": "Nvidia",
+    "title": "CUDA runs here"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s146",
+   "at": "Twenty years of code",
+   "kind": "clip",
+   "shows": "code scrolling",
+   "props": {
+    "video": "@code-dark"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s147",
+   "at": "that millions of developers",
+   "kind": "number",
+   "shows": "CUDA since 2007",
+   "props": {
+    "value": 20,
+    "suffix": " yrs",
+    "kicker": "of CUDA code · SDK since 2007"
+   },
+   "src": "CUDA"
+  },
+  {
+   "id": "s148",
+   "at": "You can replace a CEO",
+   "kind": "kinetic",
+   "shows": "key line: Replace a CEO: one morning.",
+   "props": {
+    "lines": [
+     "Replace a CEO:",
+     "*one morning.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s149",
+   "at": "You can't rewrite",
+   "kind": "clip",
+   "shows": "data tunnel",
+   "props": {
+    "video": "@ai-tunnel"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s150",
+   "at": "So whoever gets the job",
+   "kind": "chapter",
+   "shows": "chapter 8 title",
+   "props": {
+    "n": 8,
+    "title": "What the next CEO inherits",
+    "sub": "three problems"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s151",
+   "at": "three hard problems",
+   "kind": "kinetic",
+   "shows": "key line: China. MediaTek. Customers.",
+   "props": {
+    "lines": [
+     "China.",
+     "MediaTek.",
+     "*Customers.*"
+    ],
+    "bg": "paper"
+   }
+  },
+  {
+   "id": "s152",
+   "at": "The first is China",
+   "kind": "photo",
+   "shows": "Nvidia data center GPU",
+   "props": {
+    "img": "@h100-b",
+    "style": "full",
+    "kicker": "Problem 1",
+    "title": "China"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s153",
+   "at": "In December 2025",
+   "kind": "photo",
+   "shows": "US Capitol",
+   "props": {
+    "img": "@capitol",
+    "style": "full",
+    "kicker": "Dec 2025",
+    "title": "US allows H200 sales to China"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s154",
+   "at": "Chinese companies reportedly ordered",
+   "kind": "number",
+   "shows": "2M+ H200s ordered",
+   "props": {
+    "value": 2,
+    "suffix": "M+",
+    "kicker": "H200 chips reportedly ordered"
+   },
+   "in": "zoom",
+   "src": "China H200"
+  },
+  {
+   "id": "s155",
+   "at": "worth up to fifty four",
+   "kind": "number",
+   "shows": "up to $54B",
+   "props": {
+    "value": 54,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Up to · orders, not sales",
+    "tone": "red"
+   },
+   "src": "China H200"
+  },
+  {
+   "id": "s156",
+   "at": "And Congress is now investigating",
+   "kind": "photo",
+   "shows": "US Capitol at dusk",
+   "props": {
+    "img": "@capitol-dusk",
+    "style": "full",
+    "kicker": "Congress",
+    "title": "Probing the China chip deals"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s157",
+   "at": "in the middle of a scandal",
+   "kind": "clip",
+   "shows": "newspaper press rolling",
+   "props": {
+    "video": "@press-rolls"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s158",
+   "at": "The second is the biggest deal",
+   "kind": "clip",
+   "shows": "money falling",
+   "props": {
+    "video": "@cash-rain"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s159",
+   "at": "In September, it agreed",
+   "kind": "logo",
+   "shows": "Nvidia vs MediaTek",
+   "props": {
+    "logo": "@nvidia-logo",
+    "label": "Nvidia",
+    "sub": "buyer",
+    "right": {
+     "logo": "@mediatek-logo",
+     "label": "MediaTek",
+     "sub": "Sept 2026"
+    }
+   },
+   "match": "exact",
+   "in": "push",
+   "src": "MediaTek"
+  },
+  {
+   "id": "s160",
+   "at": "one hundred ten billion",
+   "kind": "number",
+   "shows": "$110B deal",
+   "props": {
+    "value": 110,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "MediaTek deal · pending approval"
+   },
+   "in": "zoom",
+   "src": "MediaTek"
+  },
+  {
+   "id": "s161",
+   "at": "Now that deal needs",
+   "kind": "photo",
+   "shows": "Taipei skyline",
+   "props": {
+    "img": "@taipei",
+    "style": "full",
+    "kicker": "Taiwan",
+    "title": "Needs a new leader to sell it"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s162",
+   "at": "The third is the customers",
+   "kind": "photo",
+   "shows": "data center aisle",
+   "props": {
+    "img": "@dc-aisle",
+    "style": "full",
+    "kicker": "Problem 3",
+    "title": "Customers"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s163",
+   "at": "are all designing their own",
+   "kind": "timeline",
+   "shows": "cloud giants' own chips",
+   "props": {
+    "title": "Their own AI chips",
+    "events": [
+     {
+      "year": "Google",
+      "label": "TPU",
+      "img": "@google-logo",
+      "fit": "contain"
+     },
+     {
+      "year": "Amazon",
+      "label": "Trainium",
+      "img": "@amazon-logo",
+      "fit": "contain"
+     },
+     {
+      "year": "Microsoft",
+      "label": "Maia",
+      "img": "@microsoft-logo",
+      "fit": "contain"
+     }
+    ]
+   },
+   "src": "Cloud companies' own chips"
+  },
+  {
+   "id": "s164",
+   "at": "For years, the one person",
+   "kind": "photo",
+   "shows": "Jensen Huang presenting",
+   "props": {
+    "img": "@jensen-ces",
+    "style": "full",
+    "kicker": "Jensen Huang"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s165",
+   "at": "The machine runs",
+   "kind": "clip",
+   "shows": "server LEDs blinking",
+   "props": {
+    "video": "@dc-leds"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s166",
+   "at": "But every one of those",
+   "kind": "clip",
+   "shows": "a chip, close up",
+   "props": {
+    "video": "@chip-closeup"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s167",
+   "at": "Remember the motto",
+   "kind": "quote",
+   "shows": "Huang's motto returns",
+   "props": {
+    "text": "Our company is thirty days from going out of business.",
+    "by": "Jensen Huang",
+    "role": "Nvidia's unofficial motto",
+    "img": "@jensen-2016"
+   },
+   "in": "dip",
+   "src": "Motto"
+  },
+  {
+   "id": "s168",
+   "at": "Jensen Huang built a company",
+   "kind": "photo",
+   "shows": "Jensen Huang",
+   "props": {
+    "img": "@jensen",
+    "style": "full",
+    "kicker": "Jensen Huang",
+    "title": "1993 – 2026"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s169",
+   "at": "That fear made it bet",
+   "kind": "number",
+   "shows": "$1B CUDA bet",
+   "props": {
+    "value": 1,
+    "prefix": "$",
+    "suffix": "B+",
+    "kicker": "The CUDA bet"
+   },
+   "in": "zoom",
+   "src": "CUDA"
+  },
+  {
+   "id": "s170",
+   "at": "And that bet is why",
+   "kind": "number",
+   "shows": "$65.3B profit without him",
+   "props": {
+    "value": 65.3,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "One quarter · without him",
+    "tone": "green"
+   },
+   "src": "Q3 FY27"
+  },
+  {
+   "id": "s171",
+   "at": "in a quarter without him",
+   "kind": "kinetic",
+   "shows": "key line: Without him.",
+   "props": {
+    "lines": [
+     "*Without*",
+     "him."
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s172",
+   "at": "The question for the next",
+   "kind": "clip",
+   "shows": "AI head of light",
+   "props": {
+    "video": "@ai-head"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s173",
+   "at": "The question is who makes",
+   "kind": "kinetic",
+   "shows": "key line: Who makes the next bet nobody wants?",
+   "props": {
+    "lines": [
+     "Who makes the next bet",
+     "*nobody wants?*"
+    ]
+   }
+  },
+  {
+   "id": "s174",
+   "at": "Because the market just told us",
+   "kind": "clip",
+   "shows": "market screens",
+   "props": {
+    "video": "@screens"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s175",
+   "at": "About two trillion of them",
+   "kind": "number",
+   "shows": "~$2T: one founder's price",
+   "props": {
+    "value": 2,
+    "prefix": "~$",
+    "suffix": "T",
+    "kicker": "One founder, priced in",
+    "land": 30
+   },
+   "in": "zoom",
+   "reveal": true,
+   "src": "About 24 billion shares"
+  }
+ ]
+}

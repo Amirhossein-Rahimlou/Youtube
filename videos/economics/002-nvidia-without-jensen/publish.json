@@ -1,0 +1,53 @@
+{
+ "topic": "nvidia-rise",
+ "title": "Nvidia Lost Jensen Huang. Then It Made $65 Billion.",
+ "title_tests": [
+  "What Is One Founder Worth? Nvidia Just Found Out",
+  "Nvidia Without Jensen Huang: The $1.8 Trillion Question"
+ ],
+ "intro": "On November 12, 2026, Jensen Huang resigned as Nvidia's CEO, effective immediately. The stock fell 14% in the first hours of trading, and Nvidia lost almost $500 billion of value in a week. Five days later, the same company reported the best quarter in its history: $115.8 billion in revenue and $65.3 billion in profit.\n\nHow did a company that was thirty days from going out of business in 1997 become the most valuable company on Earth, and what is one founder actually worth to the market? The story of the Denny's booth, the CUDA bet nobody wanted, and the math of losing a founder.\n\nAllegations in this video are reported, not proven.",
+ "cold_open": "Five days, two Nvidias",
+ "tags": [
+  "Nvidia",
+  "Jensen Huang",
+  "Jensen Huang resigns",
+  "Nvidia CEO",
+  "Colette Kress",
+  "Nvidia stock",
+  "NVDA",
+  "CUDA",
+  "Nvidia history",
+  "Nvidia earnings",
+  "business explained",
+  "economics explained"
+ ],
+ "category_id": "27",
+ "disclaimer": "This video is for education and entertainment. It is not financial advice. Allegations described are reported, not proven.",
+ "thumbnails": [
+  {
+   "id": "one-man",
+   "layout": "hero",
+   "bg": "navy",
+   "hero": {"img": "@nvidia-logo", "glow": "bad"},
+   "arrow": "down",
+   "lines": [{"t": "$1.8T", "c": "marker"}, {"t": "ONE MAN", "c": "text"}]
+  },
+  {
+   "id": "without-him",
+   "layout": "hero",
+   "bg": "purple",
+   "hero": {"img": "@nvidia-logo", "glow": "good"},
+   "arrow": "up",
+   "lines": [{"t": "$65B", "c": "marker"}, {"t": "WITHOUT", "c": "text"}, {"t": "HIM", "c": "red"}]
+  },
+  {
+   "id": "after-jobs",
+   "layout": "versus",
+   "bg": "orange",
+   "hero": {"img": "@nvidia-logo", "crack": true, "dim": true},
+   "rival": {"img": "@apple-logo", "glow": "good"},
+   "lines": [{"t": "SAME STORY?", "c": "text"}]
+  }
+ ],
+ "thumbnail_pick": "one-man"
+}
