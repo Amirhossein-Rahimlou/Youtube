@@ -19,7 +19,7 @@ This is the standard for every channel in this repo, not only Priced In. A new c
 |---|-------|-----------|--------|------|
 | 0 | Learn from our own published videos | Actions: **Channel review** (weekly + before each video) | `research/channel/learn.md`, `audit.md` | G0: lessons answered in `lessons.md` (docs/12) |
 | 1 | Competitor benchmark (monthly) | Actions: **Research** (`mode=competitors`) | `research/competitors/report.md` | - |
-| 2 | Topic validation | Actions: **Research** (`mode=topic`) | `research/topics/<slug>/report.md` | score >= 65/100 |
+| 2 | Topic validation | Actions: **Research** (`mode=topic`) | `research/topics/<slug>/report.md` | score >= 75/100 and high potential (G9) |
 | 3 | Script | writer session | `script.md`, `sources.md` | section 3 checklist |
 | 4 | **Owner gate:** topic + script approval | project chat | - | human |
 | 5 | Voice | Actions: **Produce video** | `build/timeline.json` | - |
@@ -49,7 +49,8 @@ self-hosted Windows runner (docs/14).
 | RPM fit | 0-10 | business / finance = 10 |
 | Asset availability | 0-20 | after scout: real licensed photo or logo for every named subject |
 
-Pass: 65. The report's table must also answer: which question the top videos leave open (our angle),
+Pass: 75 (65 until video 001), and the topic must have **high potential**: median top-10 views >= 300k and at
+least 3 small-channel wins (docs/15). Plan gate G9 blocks the edit otherwise. The report's table must also answer: which question the top videos leave open (our angle),
 and what their titles/thumbnails look like (ours must differ).
 
 ## 3. Script standards

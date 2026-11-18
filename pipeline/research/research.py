@@ -3,6 +3,7 @@
 Usage:
   python3 pipeline/research/research.py competitors              # refresh competitor benchmark
   python3 pipeline/research/research.py topic "<slug>" "<query>" ["<query>" ...]   # validate one topic
+  python3 pipeline/research/research.py niche <name> [<name> ...]   # channel launch gate, channels/candidates/<name>.yaml
 
 Writes research/competitors/{data.json,report.md} or research/topics/<slug>/{data.json,report.md}.
 Needs YOUTUBE_CLIENT_ID, YOUTUBE_CLIENT_SECRET, YOUTUBE_REFRESH_TOKEN. Quota: competitors ~60 units,
@@ -24,6 +25,11 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
+PASS = 75  # was 65 until video 001
+# RPM fit points per channel (channels/<channel>/channel.yaml rpm_points): 10 finance/business/tech,
+# 7 documentary/history/engineering, 6 true crime.
+_cy = ROOT / "channels" / os.environ.get("CHANNEL", "economics") / "channel.yaml"
+RPM_POINTS = int((re.search(r"^rpm_points:\s*(\d+)", _cy.read_text(), re.M) or [0, 10])[1]) if _cy.exists() else 10
 API = "https://www.googleapis.com/youtube/v3/"
 NOW = dt.datetime.now(dt.timezone.utc)
 
@@ -195,14 +201,18 @@ def topic(slug, queries):
     demand = 30 if med_top >= 1_000_000 else 22 if med_top >= 300_000 else 15 if med_top >= 100_000 else 8 if med_top >= 30_000 else 2
     proof = min(20, len(small_wins) * 5)
     gap = 20 if len(recent_big) <= 1 else 12 if len(recent_big) <= 3 else 5 if len(recent_big) <= 6 else 0
-    rpm = 10  # business/finance niche; adjust per channel
+    rpm = RPM_POINTS
     score = demand + proof + gap + rpm  # + asset availability (0-20) from the scout stage
+    # High-potential bar (docs/15, lesson from video 001: QVC passed at 65 with only 227k median views).
+    big = demand >= 22 and len(small_wins) >= 3
     out = ROOT / "research/topics" / slug
     out.mkdir(parents=True, exist_ok=True)
     (out / "data.json").write_text(json.dumps({"date": NOW.date().isoformat(), "queries": queries, "videos": list(vids),
-                                               "score": {"demand": demand, "proof": proof, "gap": gap, "rpm": rpm, "subtotal": score}}, indent=1))
+                                               "score": {"demand": demand, "proof": proof, "gap": gap, "rpm": rpm, "subtotal": score, "high_potential": big}}, indent=1))
     L = [f"# Topic research: {slug} ({NOW.date()})", "", f"Queries: {', '.join(queries)}", "",
-         "## Score (pass: 65 of 100 including asset availability)", "",
+         f"## Score (pass: {PASS} of 100 including asset availability, plus the high-potential bar)", "",
+         f"High potential: **{'yes' if big else 'NO'}** (needs median top-10 views >= 300,000 and >= 3 small-channel wins). "
+         "A topic without high potential is never produced, whatever the score.", "",
          f"| Demand | Small-channel proof | Gap / freshness | RPM fit | Subtotal (of 80) |", "|---|---|---|---|---|",
          f"| {demand}/30 (median top-10 views {med_top:,.0f}) | {proof}/20 ({len(small_wins)} wins) | {gap}/20 ({len(recent_big)} big videos in 60 days) | {rpm}/10 | **{score}** |",
          "", "Asset availability (0-20) is added after the scout stage: 20 if every named subject has a real, licensed photo or logo.",
@@ -217,8 +227,73 @@ def topic(slug, queries):
     print("\n".join(L[:12]))
 
 
+def niche(name):
+    """Channel launch gate N1-N3 (docs/15): is the niche big enough before we build a channel for it?
+
+    Reads channels/candidates/<name>.yaml (seed topics). Per seed: top long/medium videos of the last 2 years by
+    views (2 search calls, about 200 quota units). Writes research/niches/<name>/{data.json,report.md}.
+    """
+    import yaml
+    cfg = yaml.safe_load((ROOT / "channels/candidates" / f"{name}.yaml").read_text())
+    after = (NOW - dt.timedelta(days=730)).isoformat().replace("+00:00", "Z")
+    rows, allv = [], {}
+    for seed in cfg["seeds"]:
+        ids = []
+        for dur in ("long", "medium"):
+            r = yt("search", part="id", q=seed, type="video", order="viewCount", maxResults=25, publishedAfter=after, videoDuration=dur)
+            ids += [i["id"]["videoId"] for i in r.get("items", [])]
+        vids = sorted(videos(list(dict.fromkeys(ids))), key=lambda v: -v["views"])
+        for v in vids:
+            allv[v["id"]] = v
+        top = [v["views"] for v in vids[:10]]
+        rows.append({"seed": seed, "median_top10": st.median(top) if top else 0, "best": vids[0] if vids else None})
+    chans, cids = {}, list({v["channel_id"] for v in allv.values()})
+    for i in range(0, len(cids), 50):
+        for c in yt("channels", part="statistics", id=",".join(cids[i:i + 50])).get("items", []):
+            chans[c["id"]] = int(c["statistics"].get("subscriberCount", 0) or 0)
+    for v in allv.values():
+        v["subs"] = chans.get(v["channel_id"], 0)
+    small = {}
+    for v in allv.values():
+        if v["subs"] < 500_000 and v["views"] >= 500_000:
+            small.setdefault(v["channel_id"], v)
+    strong = [r for r in rows if r["median_top10"] >= 300_000]
+    n1 = len(strong) >= max(4, (len(rows) * 2 + 2) // 3)
+    n2 = len(small) >= 5
+    rpm = cfg.get("rpm_usd", [0, 0])
+    n3 = rpm[0] >= 5
+    ok = n1 and n2 and n3
+    med = st.median([r["median_top10"] for r in rows]) if rows else 0
+    out = ROOT / "research/niches" / name
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "data.json").write_text(json.dumps({"date": NOW.date().isoformat(), "name": name, "pass": ok, "median_of_medians": med,
+                                               "seeds": [{"seed": r["seed"], "median_top10": r["median_top10"], "best": r["best"]} for r in rows],
+                                               "small_channel_hits": list(small.values())}, indent=1))
+    L = [f"# Niche research: {cfg.get('title', name)} ({NOW.date()}): {'PASS' if ok else 'FAIL'}", "",
+         f"{cfg.get('pitch', '')}", "", "| Gate | Check | Value | Target | |", "|---|---|---|---|---|",
+         f"| N1 | Seed topics with high demand | {len(strong)}/{len(rows)} | >= 2/3 of seeds have median top-10 views >= 300k | {'pass' if n1 else 'FAIL'} |",
+         f"| N2 | Small channels break out | {len(small)} channels | >= 5 channels under 500k subs with a 500k+ video (2 years) | {'pass' if n2 else 'FAIL'} |",
+         f"| N3 | Pays enough | ${rpm[0]}-{rpm[1]} RPM | low end >= $5 | {'pass' if n3 else 'FAIL'} |",
+         "", f"Median of seed medians: {med:,.0f} views.", "", "## Seeds", "", "| Median top-10 views | Seed | Best video |", "|---|---|---|"]
+    for r in sorted(rows, key=lambda r: -r["median_top10"]):
+        b = r["best"]
+        L.append(f"| {r['median_top10']:,.0f} | {r['seed']} | " + (f"[{b['title'][:70]}](https://youtu.be/{b['id']}) ({b['views']:,}, {b['channel']})" if b else "-") + " |")
+    L += ["", "## Small channels that broke out (the proof a new channel can win)", "", "| Views | Subs | Title | Channel |", "|---|---|---|---|"]
+    for v in sorted(small.values(), key=lambda v: -v["views"])[:15]:
+        L.append(f"| {v['views']:,} | {v['subs']:,} | [{v['title'][:70]}](https://youtu.be/{v['id']}) | {v['channel']} |")
+    (out / "report.md").write_text("\n".join(L) + "\n")
+    print("\n".join(L[:12]))
+    return ok
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "competitors":
         competitors()
+    elif sys.argv[1] == "niche":
+        for n in sys.argv[2:]:
+            try:
+                niche(n)
+            except Exception as e:  # quota or network: keep the other niches
+                print(f"{n}: {e}")
     else:
         topic(sys.argv[2], sys.argv[3:])

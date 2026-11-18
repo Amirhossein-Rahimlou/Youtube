@@ -61,6 +61,16 @@ def plan_gates(vdir, pub):
     lens = [s["to"] - s["from"] for s in shots]
     runtime = sum(lens)
 
+    # G9 high potential (docs/15): the topic was researched and clears the high-potential bar. Topics researched
+    # before the bar existed (video 001) only warn.
+    pubj = json.loads((vdir / "publish.json").read_text())
+    tp = ROOT / "research/topics" / (pubj.get("topic") or re.sub(r"^\d+-", "", vdir.name)) / "data.json"
+    sc = json.loads(tp.read_text()).get("score", {}) if tp.exists() else {}
+    R.gate("G9", "Topic has high potential", sc.get("high_potential") is True,
+           f"demand {sc.get('demand', '-')}/30, subtotal {sc.get('subtotal', '-')}" if sc else "no topic research",
+           "high_potential in research/topics/<slug>/data.json (median top-10 >= 300k, >= 3 small-channel wins)",
+           ["Pick another topic or angle and run Research (mode topic) again"], blocker="high_potential" in sc or not sc)
+
     # G0 learning loop: the edit is planned with a fresh read of the channel's own analytics (docs/10 stage 0).
     lf = ROOT / "research/channel/learn.json"
     if lf.exists():

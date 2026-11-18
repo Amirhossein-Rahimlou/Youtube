@@ -5,13 +5,17 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "competitors or topic"
+        description: "competitors, topic or niche"
         required: true
         default: competitors
       slug:
-        description: "topic only: folder name, e.g. qvc-bankruptcy"
+        description: "topic: folder name, e.g. qvc-bankruptcy. niche: candidate names separated by spaces (channels/candidates/<name>.yaml)"
         required: false
         default: ""
+      channel:
+        description: "topic only: channel folder, sets the RPM points"
+        required: false
+        default: economics
       queries:
         description: "topic only: search queries separated by |"
         required: false
@@ -48,7 +52,7 @@ jobs:
           cygpath -w "$D/bin" >> "$GITHUB_PATH"
           "$D/bin/ffmpeg.exe" -version | head -1
       - uses: actions/checkout@v5
-      - run: python -m pip install -q --user yt-dlp
+      - run: python -m pip install -q --user yt-dlp pyyaml
       - name: Research
         env:
           YOUTUBE_CLIENT_ID: ${{ secrets.YOUTUBE_CLIENT_ID }}
@@ -57,8 +61,10 @@ jobs:
           MODE: ${{ inputs.mode }}
           SLUG: ${{ inputs.slug }}
           QUERIES: ${{ inputs.queries }}
+          CHANNEL: ${{ inputs.channel }}
         run: |
           if [ "$MODE" = "competitors" ]; then python pipeline/research/research.py competitors
+          elif [ "$MODE" = "niche" ]; then python pipeline/research/research.py niche $SLUG
           else IFS='|' read -ra Q <<< "$QUERIES"; python pipeline/research/research.py topic "$SLUG" "${Q[@]}"; fi
       - name: Commit
         run: |

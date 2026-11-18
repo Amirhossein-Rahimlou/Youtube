@@ -4,6 +4,7 @@ handle: "@pricedinecono"
 channel_id: UCL2V-K255AW46j8d44D4J3Q
 language: en
 niche: economics and business explained with real data
+rpm_points: 10
 audience: curious adults, US/UK/CA/AU
 format:
   long_form_minutes: [8, 12]
