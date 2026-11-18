@@ -1,0 +1,46 @@
+name: Runner disk
+
+# Reports what uses disk on the self-hosted runner and, with clean=true, removes what can be rebuilt:
+# full renders in C:\yt-out, pip caches, and the Kokoro virtualenv and model (rejected by the owner 2026-11-18).
+# Never touches the asset cache (C:\yt-cache), the Chatterbox virtualenv or its model.
+on:
+  workflow_dispatch:
+    inputs:
+      clean:
+        description: "Delete C:\\yt-out, pip caches and Kokoro (owner approved 2026-11-18)"
+        type: boolean
+        default: false
+
+jobs:
+  disk:
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 30
+    steps:
+      - name: Use Git Bash (self-hosted Windows runner)
+        shell: cmd
+        run: |
+          echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
+          echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - name: Report
+        run: |
+          H="$(cygpath "$USERPROFILE")"
+          df -h /c | tail -1
+          for d in /c/yt-out /c/yt-cache /c/yt-venv/* /c/ffmpeg "$H/.cache/huggingface/hub"/* "$H/AppData/Local/pip/cache" \
+                   "$H/AppData/Local/Temp" /c/actions-runner/actions-runner/_work /c/actions-runner/actions-runner/_diag; do
+            [ -e "$d" ] && du -sh "$d" 2>/dev/null
+          done
+          true
+      - name: Clean
+        if: ${{ inputs.clean }}
+        run: |
+          H="$(cygpath "$USERPROFILE")"
+          rm -rf /c/yt-out/*
+          rm -rf /c/yt-venv/kokoro "$H/.cache/huggingface/hub/models--hexgrad--Kokoro-82M"
+          rm -rf "$H/AppData/Local/pip/cache"
+          for py in /c/yt-venv/*/Scripts/python.exe; do "$py" -m pip cache purge >/dev/null 2>&1 || true; done
+          python -m pip cache purge >/dev/null 2>&1 || true
+          find "$H/.cache/huggingface/hub" -name "*.incomplete" -delete 2>/dev/null || true
+          echo "after:"; df -h /c | tail -1
