@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       engines:
-        description: "Engines separated by spaces: kokoro chatterbox"
+        description: "Engines separated by spaces: kokoro chatterbox chatterbox-clone gemini"
         default: "kokoro chatterbox"
       video:
         description: "Video whose first script section is read"
@@ -25,6 +25,7 @@ jobs:
     env:
       PYTHONUTF8: "1"
       HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
     steps:
       - name: Use Git Bash and real Python (self-hosted Windows runner)
         shell: cmd
@@ -40,6 +41,7 @@ jobs:
           out=research/voice-samples
           setup() {  # one persistent virtualenv per engine on the runner (C:\yt-venv), so later runs start fast
             local e=$1 venv=/c/yt-venv/$1
+            [ "$e" = gemini ] && return 0  # plain HTTPS, no packages
             [ -f "$venv/.ok" ] && return 0
             rm -rf "$venv"; python -m venv "$(cygpath -w $venv)" || return 1
             "$venv/Scripts/python.exe" -m pip install -q --upgrade pip
@@ -52,10 +54,13 @@ jobs:
             touch "$venv/.ok"
           }
           for e in ${{ inputs.engines }}; do
-            setup "$e" || { echo "::warning::$e install failed"; continue; }
+            v=$e; [ "$e" = chatterbox-clone ] && v=chatterbox
+            py=/c/yt-venv/$v/Scripts/python.exe; [ "$e" = gemini ] && py=python
+            if [ "$e" = gemini ] && [ -z "$GEMINI_API_KEY" ]; then echo "::warning::GEMINI_API_KEY secret missing"; continue; fi
+            setup "$v" || { echo "::warning::$e install failed"; continue; }
             # Chatterbox's Perth watermarker needs pkg_resources (setuptools < 81), or it loads as None.
-            [ "$e" = chatterbox ] && { /c/yt-venv/$e/Scripts/python.exe -m pip install -q "setuptools<81" || true; }
-            /c/yt-venv/$e/Scripts/python.exe pipeline/voice/samples.py "$e" "$out" "${{ inputs.video }}" || echo "::warning::$e failed"
+            [ "$v" = chatterbox ] && { $py -m pip install -q "setuptools<81" || true; }
+            $py pipeline/voice/samples.py "$e" "$out" "${{ inputs.video }}" || echo "::warning::$e failed"
             # Commit after each engine, so a slow or cancelled later engine never loses the earlier samples.
             git add -f "$out"; git diff --cached --quiet || { git -c user.name="Amirhossein Rahimlou" -c user.email="104312639+Amirhossein-Rahimlou@users.noreply.github.com" commit -q -m "research: voice samples ($e)"; git pull -q --rebase --autostash; git push -q; }
           done

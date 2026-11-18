@@ -3,6 +3,9 @@
 Usage: python pipeline/voice/samples.py <engine> <out dir> [<video dir>]
   engine kokoro      Kokoro-82M (Apache-2.0), several preset voices, CPU
   engine chatterbox  Chatterbox (MIT, Resemble AI), default voice at three expression levels, CPU (slow)
+  engine chatterbox-clone  Chatterbox voice cloning: one character per reference clip in REFERENCES. The clips are
+                     our own Kokoro-82M renders (Apache-2.0), so no real person's voice is copied
+  engine gemini      Gemini TTS (free tier, GEMINI_API_KEY), several prebuilt voices, with a narrator style prompt
 The text is the first section of the video's script.md (default: video 001, the cold open).
 Each sample is written as <out dir>/<engine>-<voice>.mp3.
 """
@@ -13,6 +16,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 from generate import parse_script  # noqa: E402
 
+REFERENCES = ["am_michael", "am_fenrir", "am_echo", "bm_george", "af_heart", "bf_emma"]
+GEMINI_MODEL = "gemini-2.5-pro-preview-tts"
+GEMINI_VOICES = ["Charon", "Orus", "Algenib", "Sadaltager", "Iapetus", "Fenrir", "Kore", "Gacrux"]
+GEMINI_STYLE = ("Read this as the narrator of a gripping documentary: calm, confident, low and clear, "
+                "with natural pauses and a hint of suspense. Do not read this instruction aloud.")
 KOKORO_VOICES = ["am_michael", "am_fenrir", "am_puck", "am_echo", "bm_george", "bm_fable", "af_heart", "bf_emma"]
 
 
@@ -57,9 +65,67 @@ def chatterbox(text, out):
         to_mp3(wav, out / f"chatterbox-{name}.mp3")
 
 
+def chatterbox_clone(text, out):
+    import re
+    import torch
+    import torchaudio as ta
+    from chatterbox.tts import ChatterboxTTS
+    model = ChatterboxTTS.from_pretrained(device="cuda" if torch.cuda.is_available() else "cpu")
+    sents = [s for s in re.split(r"(?<=[.?!])\s+", text) if s]
+    for v in REFERENCES:
+        src = out / f"kokoro-{v}.mp3"
+        if not src.exists():
+            print("skip, no reference", src, flush=True)
+            continue
+        ref = out / f"ref-{v}.wav"  # first 12 s of the Kokoro clip, mono 24 kHz
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-t", "12", "-ar", "24000", "-ac", "1", str(ref)], check=True)
+        parts = []
+        for s in sents:
+            wav = model.generate(s, audio_prompt_path=str(ref), exaggeration=0.5, cfg_weight=0.4)
+            parts += [wav, torch.zeros(1, int(model.sr * 0.25))]
+        ref.unlink()
+        wav = out / f"chatterbox-as-{v}.wav"
+        ta.save(str(wav), torch.cat(parts, dim=1), model.sr)
+        to_mp3(wav, out / f"chatterbox-as-{v}.mp3")
+
+
+def gemini(text, out):
+    import base64
+    import json
+    import os
+    import time
+    import urllib.error
+    import urllib.request
+    key = os.environ["GEMINI_API_KEY"]
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    for v in GEMINI_VOICES:
+        body = {"contents": [{"parts": [{"text": GEMINI_STYLE + "\n\n" + text}]}],
+                "generationConfig": {"responseModalities": ["AUDIO"],
+                                     "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}}}
+        req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key})
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=300) as r:
+                    data = json.load(r)
+                break
+            except urllib.error.HTTPError as e:
+                print(v, "HTTP", e.code, e.read()[:300], flush=True)
+                if e.code not in (429, 500, 503) or attempt == 3:
+                    raise
+                time.sleep(30 * (attempt + 1))
+        pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        raw = out / f"gemini-{v}.pcm"
+        raw.write_bytes(pcm)
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", str(raw),
+                        "-ar", "44100", "-b:a", "128k", str(out / f"gemini-{v}.mp3")], check=True)
+        raw.unlink()
+        print("wrote", out / f"gemini-{v}.mp3", flush=True)
+        time.sleep(10)  # free tier rate limit
+
+
 if __name__ == "__main__":
     engine, out = sys.argv[1], Path(sys.argv[2])
     out.mkdir(parents=True, exist_ok=True)
     text = text_of(sys.argv[3] if len(sys.argv) > 3 else "videos/economics/001-qvc-bankruptcy")
     (out / "text.txt").write_text(text, encoding="utf-8")
-    {"kokoro": kokoro, "chatterbox": chatterbox}[engine](text, out)
+    {"kokoro": kokoro, "chatterbox": chatterbox, "chatterbox-clone": chatterbox_clone, "gemini": gemini}[engine](text, out)
