@@ -53,7 +53,19 @@ jobs:
         if: ${{ inputs.regenerate_voice || hashFiles(format('{0}/build/timeline.json', inputs.video)) == '' }}
         env:
           ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-        run: python pipeline/voice/generate.py "$V"
+        run: |
+          # Kokoro runs in its own virtualenv on the runner (C:\yt-venv\kokoro, made by the Voice samples workflow).
+          py=python
+          if grep -qE "^\s*provider:\s*kokoro" "channels/$(basename "$(dirname "$V")")/channel.yaml"; then
+            venv=/c/yt-venv/kokoro
+            if [ ! -f "$venv/.ok" ]; then
+              rm -rf "$venv"; python -m venv "$(cygpath -w $venv)"
+              "$venv/Scripts/python.exe" -m pip install -q torch --index-url https://download.pytorch.org/whl/cpu || "$venv/Scripts/python.exe" -m pip install -q torch
+              "$venv/Scripts/python.exe" -m pip install -q kokoro soundfile pyyaml && touch "$venv/.ok"
+            fi
+            py="$venv/Scripts/python.exe"
+          fi
+          "$py" pipeline/voice/generate.py "$V"
 
       - name: Sounds, textures, assets (find before generate; license check)
         env:
