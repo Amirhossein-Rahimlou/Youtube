@@ -96,7 +96,7 @@ def gemini(text, out):
     import time
     import urllib.error
     import urllib.request
-    key = os.environ["GEMINI_API_KEY"]
+    key = os.environ["GEMINI_API_KEY"].strip()  # a pasted secret often ends with a newline
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     for v in GEMINI_VOICES:
         body = {"contents": [{"parts": [{"text": GEMINI_STYLE + "\n\n" + text}]}],
