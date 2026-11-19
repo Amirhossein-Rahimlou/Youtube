@@ -1,11 +1,11 @@
-# Review gates: plan - REJECTED
+# Review gates: plan - PASS
 
 | Gate | Check | Value | Target | Result |
 |---|---|---|---|---|
 | G9 | Topic has high potential | demand 30/30, subtotal 60 | high_potential in research/topics/<slug>/data.json (median top-10 >= 300k, >= 3 small-channel wins) | pass |
 | G0 | Lessons from published videos applied | report 0 d old, 0 lessons, 0 unanswered | learn.json <= 14 days old; every lesson id answered in lessons.md | pass |
-| G1a | Median shot length | 3.58 s | <= 4.0 s | pass |
-| G1b | No over-long shot | 1 too long | photo/clip <= 6.5 s, data <= 9 s | FAIL |
+| G1a | Median shot length | 3.56 s | <= 4.0 s | pass |
+| G1b | No over-long shot | 0 too long | photo/clip <= 6.5 s, data <= 9 s | pass |
 | G1c | No flash-frame shots | 0 under 0.9 s | >= 0.9 s | pass |
 | G1d | Hook density (first 30 s) | 10 shots | >= 9 shots in 0:00-0:30 | pass |
 | G1e | First visual change | 3.0 s | <= 3.0 s | pass |
@@ -30,7 +30,3 @@
 | G6d | Chapter breaks | 8 | >= 3 | pass |
 | G8 | Target length 10-16 min | 11.0 min | 10-16 min (script 1,500-2,400 words) | pass |
 | G7 | Design system lint | 0 issues | 0 | pass |
-
-## Forced revisions (all must be fixed, then re-run)
-
-- [G1b] s153 (photo) holds 6.7 s: split it or add a second visual

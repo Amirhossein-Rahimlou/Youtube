@@ -1,6 +1,6 @@
 {
  "stage": "plan",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "G9",
@@ -22,15 +22,15 @@
    "id": "G1a",
    "name": "Median shot length",
    "ok": true,
-   "value": "3.58 s",
+   "value": "3.56 s",
    "target": "<= 4.0 s",
    "blocker": true
   },
   {
    "id": "G1b",
    "name": "No over-long shot",
-   "ok": false,
-   "value": "1 too long",
+   "ok": true,
+   "value": "0 too long",
    "target": "photo/clip <= 6.5 s, data <= 9 s",
    "blocker": true
   },
@@ -227,7 +227,5 @@
    "blocker": true
   }
  ],
- "fixes": [
-  "[G1b] s153 (photo) holds 6.7 s: split it or add a second visual"
- ]
+ "fixes": []
 }
