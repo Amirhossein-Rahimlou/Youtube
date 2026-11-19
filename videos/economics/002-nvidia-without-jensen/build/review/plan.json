@@ -1,0 +1,239 @@
+{
+ "stage": "plan",
+ "pass": false,
+ "gates": [
+  {
+   "id": "G9",
+   "name": "Topic has high potential",
+   "ok": true,
+   "value": "demand 30/30, subtotal 60",
+   "target": "high_potential in research/topics/<slug>/data.json (median top-10 >= 300k, >= 3 small-channel wins)",
+   "blocker": true
+  },
+  {
+   "id": "G0",
+   "name": "Lessons from published videos applied",
+   "ok": true,
+   "value": "report 0 d old, 0 lessons, 0 unanswered",
+   "target": "learn.json <= 14 days old; every lesson id answered in lessons.md",
+   "blocker": true
+  },
+  {
+   "id": "G1a",
+   "name": "Median shot length",
+   "ok": true,
+   "value": "3.48 s",
+   "target": "<= 4.0 s",
+   "blocker": true
+  },
+  {
+   "id": "G1b",
+   "name": "No over-long shot",
+   "ok": false,
+   "value": "5 too long",
+   "target": "photo/clip <= 6.5 s, data <= 9 s",
+   "blocker": true
+  },
+  {
+   "id": "G1c",
+   "name": "No flash-frame shots",
+   "ok": false,
+   "value": "2 under 0.9 s",
+   "target": ">= 0.9 s",
+   "blocker": true
+  },
+  {
+   "id": "G1d",
+   "name": "Hook density (first 30 s)",
+   "ok": true,
+   "value": "10 shots",
+   "target": ">= 9 shots in 0:00-0:30",
+   "blocker": true
+  },
+  {
+   "id": "G1e",
+   "name": "First visual change",
+   "ok": true,
+   "value": "2.9 s",
+   "target": "<= 3.0 s",
+   "blocker": true
+  },
+  {
+   "id": "G2a",
+   "name": "Distinct shot types",
+   "ok": true,
+   "value": "13",
+   "target": ">= 9",
+   "blocker": true
+  },
+  {
+   "id": "G2b",
+   "name": "No graphic type 3x in a row",
+   "ok": true,
+   "value": "0 runs",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G2c",
+   "name": "No type dominates",
+   "ok": true,
+   "value": "clip 25%",
+   "target": "<= 35% of runtime",
+   "blocker": true
+  },
+  {
+   "id": "G2d",
+   "name": "Transition mix",
+   "ok": true,
+   "value": "74% hard cuts",
+   "target": "50-88% cuts, rest motivated transitions",
+   "blocker": true
+  },
+  {
+   "id": "G3a",
+   "name": "Every shot states what it shows",
+   "ok": true,
+   "value": "0 missing",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G3b",
+   "name": "Every photo/clip/logo has a match level",
+   "ok": true,
+   "value": "0 missing",
+   "target": "exact|related|generic",
+   "blocker": true
+  },
+  {
+   "id": "G3c",
+   "name": "Generic stock share",
+   "ok": true,
+   "value": "1%",
+   "target": "<= 15% of runtime",
+   "blocker": true
+  },
+  {
+   "id": "G3d",
+   "name": "Subject-specific visuals",
+   "ok": true,
+   "value": "70%",
+   "target": ">= 65% (real subject or our sourced data)",
+   "blocker": true
+  },
+  {
+   "id": "G3e",
+   "name": "Generic only for footage",
+   "ok": true,
+   "value": "0",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G4a",
+   "name": "Every asset licensed for commercial use",
+   "ok": true,
+   "value": "0 problems",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G4b",
+   "name": "Sound licenses",
+   "ok": true,
+   "value": "0 problems",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G4c",
+   "name": "Credits file for the description",
+   "ok": true,
+   "value": "present",
+   "target": "build/credits.md",
+   "blocker": true
+  },
+  {
+   "id": "G4d",
+   "name": "Voice licensed for monetization",
+   "ok": true,
+   "value": "gemini gemini-2.5-flash-preview-tts: commercial",
+   "target": "commercial (Kokoro, or a paid ElevenLabs plan)",
+   "blocker": false
+  },
+  {
+   "id": "G5",
+   "name": "Every on-screen fact is sourced",
+   "ok": true,
+   "value": "0 unsourced",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G6a",
+   "name": "SFX density",
+   "ok": true,
+   "value": "11.6/min",
+   "target": "8-32 per minute",
+   "blocker": true
+  },
+  {
+   "id": "G6e",
+   "name": "SFX are short, never looped or stacked",
+   "ok": true,
+   "value": "0 too long, 0 stacked",
+   "target": "<= 1.5 s each (risers 2.5 s), no repeats within 0.3 s",
+   "blocker": true
+  },
+  {
+   "id": "G6b",
+   "name": "Music changes with the story",
+   "ok": true,
+   "value": "10 cues",
+   "target": ">= 4 cues (> 6 min)",
+   "blocker": true
+  },
+  {
+   "id": "G6c",
+   "name": "Music drops before reveals",
+   "ok": true,
+   "value": "6",
+   "target": ">= 3",
+   "blocker": true
+  },
+  {
+   "id": "G6d",
+   "name": "Chapter breaks",
+   "ok": true,
+   "value": "8",
+   "target": ">= 3",
+   "blocker": true
+  },
+  {
+   "id": "G8",
+   "name": "Target length 10-16 min",
+   "ok": true,
+   "value": "11.0 min",
+   "target": "10-16 min (script 1,500-2,400 words)",
+   "blocker": false
+  },
+  {
+   "id": "G7",
+   "name": "Design system lint",
+   "ok": true,
+   "value": "0 issues",
+   "target": "0",
+   "blocker": true
+  }
+ ],
+ "fixes": [
+  "[G1b] s045 (clip) holds 8.5 s: split it or add a second visual",
+  "[G1b] s117 (number) holds 10.0 s: split it or add a second visual",
+  "[G1b] s138 (logo) holds 8.1 s: split it or add a second visual",
+  "[G1b] s153 (photo) holds 6.7 s: split it or add a second visual",
+  "[G1b] s169 (number) holds 11.3 s: split it or add a second visual",
+  "[G1c] s007 is 0.72 s",
+  "[G1c] s165 is 0.86 s"
+ ]
+}

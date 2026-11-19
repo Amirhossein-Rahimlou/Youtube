@@ -1,0 +1,1103 @@
+1
+00:00:00,000 --> 00:00:03,020
+Early on the morning of November twelfth, before
+
+2
+00:00:03,020 --> 00:00:05,740
+the stock market opened, Nvidia put out a
+
+3
+00:00:05,740 --> 00:00:07,880
+press release with one line that mattered.
+
+4
+00:00:08,680 --> 00:00:11,080
+Jensen Huang, the man who started the company
+
+5
+00:00:11,080 --> 00:00:13,460
+at a diner booth thirty three years ago,
+
+6
+00:00:13,860 --> 00:00:14,440
+was gone.
+
+7
+00:00:15,460 --> 00:00:16,000
+Effective immediately.
+
+8
+00:00:17,000 --> 00:00:19,340
+The stock fell fourteen percent in the first
+
+9
+00:00:19,340 --> 00:00:20,120
+hours of trading.
+
+10
+00:00:20,920 --> 00:00:24,080
+In one week, Nvidia lost almost five hundred
+
+11
+00:00:24,080 --> 00:00:25,580
+billion dollars of value.
+
+12
+00:00:26,380 --> 00:00:29,200
+Five days later, the same company reported the
+
+13
+00:00:29,200 --> 00:00:30,760
+best quarter in its history.
+
+14
+00:00:31,460 --> 00:00:34,420
+One hundred fifteen point eight billion dollars in
+
+15
+00:00:34,420 --> 00:00:34,840
+sales.
+
+16
+00:00:35,520 --> 00:00:37,240
+Sixty five billion dollars in profit.
+
+17
+00:00:37,740 --> 00:00:38,440
+In three months.
+
+18
+00:00:39,360 --> 00:00:41,340
+So which one is the real Nvidia?
+
+19
+00:00:42,120 --> 00:00:44,400
+The company that lost half a trillion dollars
+
+20
+00:00:44,400 --> 00:00:45,620
+because one man left?
+
+21
+00:00:46,160 --> 00:00:48,700
+Or the machine that printed sixty five billion
+
+22
+00:00:48,700 --> 00:00:49,700
+dollars without him?
+
+23
+00:00:50,531 --> 00:00:54,611
+The story starts in late 1992, in a
+
+24
+00:00:54,611 --> 00:00:57,411
+Denny's on Berryessa Road in East San Jose.
+
+25
+00:00:58,131 --> 00:01:00,471
+Three engineers sit in a booth with cheap
+
+26
+00:01:00,471 --> 00:01:00,971
+coffee.
+
+27
+00:01:01,711 --> 00:01:04,631
+Jensen Huang, Chris Malachowsky and Curtis Priem.
+
+28
+00:01:05,271 --> 00:01:07,511
+They want to build chips for 3D graphics.
+
+29
+00:01:08,331 --> 00:01:12,391
+On April fifth, 1993, they incorporate Nvidia with
+
+30
+00:01:12,606 --> 00:01:14,091
+forty thousand dollars in the bank.
+
+31
+00:01:14,851 --> 00:01:17,751
+Later, Sequoia and other investors add twenty million.
+
+32
+00:01:18,571 --> 00:01:21,371
+Their first chip, the NV1, is a bet
+
+33
+00:01:21,371 --> 00:01:22,371
+on the wrong shape.
+
+34
+00:01:22,931 --> 00:01:23,951
+It draws with squares.
+
+35
+00:01:25,151 --> 00:01:28,291
+Microsoft's new standard, Direct3D, draws with triangles.
+
+36
+00:01:28,991 --> 00:01:30,711
+The whole industry follows Microsoft.
+
+37
+00:01:31,531 --> 00:01:33,971
+By 1996, Nvidia is dying.
+
+38
+00:01:34,811 --> 00:01:36,671
+Huang cuts the company from one hundred people
+
+39
+00:01:36,671 --> 00:01:38,031
+to forty.
+
+40
+00:01:38,031 --> 00:01:40,491
+Sega, a customer that just dropped Nvidia's chip,
+
+41
+00:01:40,911 --> 00:01:42,671
+invests five million dollars anyway.
+
+42
+00:01:43,431 --> 00:01:45,511
+Huang later said that money gave them six
+
+43
+00:01:45,511 --> 00:01:46,271
+months to live.
+
+44
+00:01:46,271 --> 00:01:49,891
+In August 1997, they ship a new chip,
+
+45
+00:01:50,251 --> 00:01:51,151
+the RIVA 128.
+
+46
+00:01:51,991 --> 00:01:54,631
+On launch day, Nvidia has enough cash for
+
+47
+00:01:54,631 --> 00:01:55,951
+about one month of payroll.
+
+48
+00:01:56,531 --> 00:01:58,611
+It sells a million units in four months.
+
+49
+00:01:59,151 --> 00:01:59,871
+The company lives.
+
+50
+00:02:00,571 --> 00:02:03,171
+And Huang turns that near-death into the company's
+
+51
+00:02:03,171 --> 00:02:04,031
+unofficial motto.
+
+52
+00:02:04,771 --> 00:02:06,951
+Our company is thirty days from going out
+
+53
+00:02:06,951 --> 00:02:07,331
+of business.
+
+54
+00:02:08,131 --> 00:02:08,991
+Hold on to that line.
+
+55
+00:02:09,451 --> 00:02:11,791
+It explains everything Nvidia did for the next
+
+56
+00:02:11,951 --> 00:02:12,531
+thirty years.
+
+57
+00:02:12,971 --> 00:02:14,931
+And it explains why the stock fell so
+
+58
+00:02:14,931 --> 00:02:15,711
+hard when he left.
+
+59
+00:02:16,822 --> 00:02:18,372
+Nvidia goes public in January 1999.
+
+60
+00:02:18,422 --> 00:02:21,572
+The same year, it sells the GeForce 256
+
+61
+00:02:21,622 --> 00:02:24,772
+and calls it a new kind of chip:
+
+62
+00:02:24,822 --> 00:02:25,572
+a GPU.
+
+63
+00:02:25,622 --> 00:02:28,772
+Microsoft picks Nvidia for the first Xbox, with
+
+64
+00:02:28,822 --> 00:02:31,172
+a two hundred million dollar advance.
+
+65
+00:02:31,222 --> 00:02:37,482
+For a while, Nvidia is a video game
+
+66
+00:02:37,482 --> 00:02:37,882
+company.
+
+67
+00:02:38,322 --> 00:02:38,842
+A good one.
+
+68
+00:02:39,702 --> 00:02:42,102
+But a graphics chip has a strange design.
+
+69
+00:02:42,762 --> 00:02:45,482
+A normal processor does a few things very
+
+70
+00:02:45,482 --> 00:02:47,682
+fast, one after another.
+
+71
+00:02:47,682 --> 00:02:50,802
+A GPU does thousands of small things at
+
+72
+00:02:50,802 --> 00:02:51,602
+the same time.
+
+73
+00:02:52,082 --> 00:02:53,862
+That is what you need to color millions
+
+74
+00:02:53,862 --> 00:02:54,502
+of pixels.
+
+75
+00:02:55,442 --> 00:02:57,962
+In the mid two thousands, Huang decides that
+
+76
+00:02:57,962 --> 00:02:59,582
+this is not just for games.
+
+77
+00:03:00,842 --> 00:03:03,242
+Scientists, banks and labs have the same kind
+
+78
+00:03:03,242 --> 00:03:06,022
+of problem: huge piles of simple math.
+
+79
+00:03:06,782 --> 00:03:09,982
+So Nvidia builds CUDA, software that lets any
+
+80
+00:03:09,982 --> 00:03:12,582
+programmer use the GPU for any kind of
+
+81
+00:03:12,582 --> 00:03:12,842
+math.
+
+82
+00:03:13,342 --> 00:03:15,842
+It costs more than one billion dollars to
+
+83
+00:03:15,842 --> 00:03:16,122
+develop.
+
+84
+00:03:16,822 --> 00:03:19,142
+For years, almost nobody needs it.
+
+85
+00:03:19,582 --> 00:03:21,642
+The money goes out, and very little comes
+
+86
+00:03:21,642 --> 00:03:22,022
+back.
+
+87
+00:03:22,622 --> 00:03:24,722
+This is the decision that carries the whole
+
+88
+00:03:24,722 --> 00:03:25,162
+story.
+
+89
+00:03:25,722 --> 00:03:27,782
+A founder who owns the company, and who
+
+90
+00:03:27,782 --> 00:03:30,302
+survived on thirty days of cash, can make
+
+91
+00:03:30,302 --> 00:03:31,082
+a bet like that.
+
+92
+00:03:31,622 --> 00:03:34,102
+A hired manager with a quarterly target usually
+
+93
+00:03:34,102 --> 00:03:34,802
+can't.
+
+94
+00:03:35,322 --> 00:03:38,022
+Then, in 2012, a team at the University
+
+95
+00:03:38,022 --> 00:03:41,042
+of Toronto trains a neural network called AlexNet
+
+96
+00:03:41,042 --> 00:03:43,102
+on two Nvidia gaming cards.
+
+97
+00:03:43,102 --> 00:03:46,242
+It crushes the best image recognition systems in
+
+98
+00:03:46,242 --> 00:03:46,622
+the world.
+
+99
+00:03:47,382 --> 00:03:49,482
+Every AI lab that follows does the same
+
+100
+00:03:49,482 --> 00:03:49,842
+thing.
+
+101
+00:03:50,402 --> 00:03:51,762
+They write their code on CUDA.
+
+102
+00:03:52,182 --> 00:03:54,022
+And CUDA only runs on Nvidia.
+
+103
+00:03:55,113 --> 00:03:58,593
+When ChatGPT arrives at the end of 2022,
+
+104
+00:03:59,333 --> 00:04:01,873
+every tech giant needs the same chips at
+
+105
+00:04:01,873 --> 00:04:02,313
+once.
+
+106
+00:04:02,953 --> 00:04:06,513
+Nvidia passes one trillion dollars in May 2023.
+
+107
+00:04:07,113 --> 00:04:09,153
+Two trillion in March 2024.
+
+108
+00:04:09,993 --> 00:04:13,013
+In June 2024, it becomes the most valuable
+
+109
+00:04:13,013 --> 00:04:14,313
+company in the world.
+
+110
+00:04:14,973 --> 00:04:18,353
+In October 2025, it becomes the first company
+
+111
+00:04:18,353 --> 00:04:20,673
+ever worth five trillion dollars.
+
+112
+00:04:21,313 --> 00:04:22,253
+Look at the revenue.
+
+113
+00:04:22,993 --> 00:04:26,413
+In fiscal 2014, Nvidia sold four point one
+
+114
+00:04:26,413 --> 00:04:28,113
+billion dollars of chips in a year.
+
+115
+00:04:28,593 --> 00:04:32,100
+In fiscal 2026, it sold two hundred fifteen
+
+116
+00:04:32,100 --> 00:04:32,953
+point nine billion.
+
+117
+00:04:33,553 --> 00:04:35,333
+More than fifty times as much.
+
+118
+00:04:36,013 --> 00:04:39,073
+By most estimates, it controls around ninety percent
+
+119
+00:04:39,073 --> 00:04:41,113
+of the market for advanced AI chips.
+
+120
+00:04:41,833 --> 00:04:45,173
+On October sixth, 2026, the stock closes at
+
+121
+00:04:45,173 --> 00:04:45,573
+a record.
+
+122
+00:04:45,573 --> 00:04:48,673
+Nvidia is worth about five point seven eight
+
+123
+00:04:48,673 --> 00:04:49,973
+trillion dollars.
+
+124
+00:04:49,973 --> 00:04:51,173
+Remember that number.
+
+125
+00:04:51,673 --> 00:04:53,933
+Because the slide had already started.
+
+126
+00:04:55,204 --> 00:04:57,954
+Here is the part most people miss.
+
+127
+00:04:58,004 --> 00:05:01,154
+Nvidia was not built like a normal company.
+
+128
+00:05:01,204 --> 00:05:04,354
+Most CEOs have eight or ten people reporting
+
+129
+00:05:04,404 --> 00:05:05,154
+to them.
+
+130
+00:05:05,204 --> 00:05:07,154
+Jensen Huang had about sixty.
+
+131
+00:05:07,204 --> 00:05:09,154
+He kept no fixed office.
+
+132
+00:05:09,204 --> 00:05:12,544
+He moved from meeting room to meeting room.
+
+133
+00:05:13,104 --> 00:05:15,744
+He set the roadmap, ran the keynotes, and
+
+134
+00:05:15,744 --> 00:05:18,304
+sold the chips to presidents and prime ministers
+
+135
+00:05:18,304 --> 00:05:19,064
+in person.
+
+136
+00:05:19,744 --> 00:05:21,084
+That design is fast.
+
+137
+00:05:21,744 --> 00:05:24,884
+One person sees everything and decides fast.
+
+138
+00:05:24,964 --> 00:05:26,704
+But it has a price.
+
+139
+00:05:27,504 --> 00:05:30,084
+When one person is the company, the company
+
+140
+00:05:30,084 --> 00:05:31,944
+has a single point of failure.
+
+141
+00:05:32,664 --> 00:05:33,584
+Wall Street knew it.
+
+142
+00:05:34,224 --> 00:05:36,104
+Analysts even put a number on it.
+
+143
+00:05:36,784 --> 00:05:38,944
+Dan Ives at Wedbush said the stock was
+
+144
+00:05:38,944 --> 00:05:41,324
+worth three hundred dollars a share with Huang,
+
+145
+00:05:41,324 --> 00:05:43,884
+and two hundred twenty five without him.
+
+146
+00:05:43,884 --> 00:05:46,784
+That is a seventy five dollar per share
+
+147
+00:05:46,784 --> 00:05:48,684
+price on one human being.
+
+148
+00:05:49,104 --> 00:05:52,024
+Across about twenty four billion shares, that is
+
+149
+00:05:52,024 --> 00:05:54,344
+about one point eight trillion dollars.
+
+150
+00:05:55,415 --> 00:05:55,765
+Then come fourteen days.
+
+151
+00:05:55,415 --> 00:05:56,445
+On October twenty ninth, The New York Times
+
+152
+00:05:56,495 --> 00:05:59,645
+reports a close relationship between Huang and an
+
+153
+00:05:59,695 --> 00:06:02,445
+executive at a chip reseller in Singapore.
+
+154
+00:06:02,495 --> 00:06:05,245
+Nvidia says the contact was normal business.
+
+155
+00:06:05,295 --> 00:06:11,775
+A week later, the Times reports a secret
+
+156
+00:06:12,045 --> 00:06:13,015
+US government memo.
+
+157
+00:06:13,595 --> 00:06:15,935
+It reportedly warned that this executive worked for
+
+158
+00:06:15,935 --> 00:06:16,875
+Chinese intelligence.
+
+159
+00:06:17,595 --> 00:06:20,295
+Those claims have not been proven, and Nvidia's
+
+160
+00:06:20,295 --> 00:06:22,115
+board says it has no reason to believe
+
+161
+00:06:22,115 --> 00:06:24,795
+any secrets or national security were compromised.
+
+162
+00:06:24,795 --> 00:06:27,935
+On November eighth, Huang admits to his staff
+
+163
+00:06:27,935 --> 00:06:29,635
+that he was unfaithful to his wife.
+
+164
+00:06:30,515 --> 00:06:33,475
+The board opens an independent investigation, and says
+
+165
+00:06:33,475 --> 00:06:35,015
+it still has confidence in him.
+
+166
+00:06:35,895 --> 00:06:37,215
+Huang cancels his public events.
+
+167
+00:06:37,855 --> 00:06:40,315
+In two trading days, the stock falls nine
+
+168
+00:06:40,315 --> 00:06:41,235
+point six percent.
+
+169
+00:06:41,855 --> 00:06:44,595
+On November eleventh, new reports say he also
+
+170
+00:06:44,595 --> 00:06:47,195
+had a relationship with a senior executive who
+
+171
+00:06:47,195 --> 00:06:48,615
+reported directly to him.
+
+172
+00:06:49,075 --> 00:06:51,135
+That is the line no board can ignore.
+
+173
+00:06:51,695 --> 00:06:53,655
+That night, the board meets on his future.
+
+174
+00:06:53,655 --> 00:06:56,815
+The next morning, before the opening bell, he
+
+175
+00:06:56,815 --> 00:06:57,175
+is out.
+
+176
+00:06:58,226 --> 00:06:58,576
+Now put the numbers together.
+
+177
+00:06:58,226 --> 00:06:58,576
+From the October record to the week he
+
+178
+00:06:58,226 --> 00:07:01,276
+left, Nvidia lost around one point seven trillion
+
+179
+00:07:01,326 --> 00:07:02,876
+dollars of market value.
+
+180
+00:07:02,926 --> 00:07:09,426
+It fell for six weeks in a row,
+
+181
+00:07:09,886 --> 00:07:12,146
+its longest losing streak since 2012.
+
+182
+00:07:12,926 --> 00:07:14,466
+And here is the strange part.
+
+183
+00:07:15,066 --> 00:07:16,206
+The business did not shrink.
+
+184
+00:07:16,726 --> 00:07:17,426
+The price did.
+
+185
+00:07:18,186 --> 00:07:20,866
+Investors now pay about twelve dollars for every
+
+186
+00:07:20,866 --> 00:07:22,806
+dollar of profit they expect next year.
+
+187
+00:07:23,286 --> 00:07:24,886
+At the end of September, they paid about
+
+188
+00:07:25,386 --> 00:07:25,886
+seventeen.
+
+189
+00:07:25,886 --> 00:07:28,006
+That is the cheapest Nvidia has been since
+
+190
+00:07:28,006 --> 00:07:28,206
+2012.
+
+191
+00:07:28,226 --> 00:07:31,466
+So the market was not saying Nvidia sells
+
+192
+00:07:31,466 --> 00:07:32,106
+fewer chips.
+
+193
+00:07:32,686 --> 00:07:34,846
+It was saying: we are less sure about
+
+194
+00:07:34,846 --> 00:07:36,766
+the next ten years without the man who
+
+195
+00:07:36,766 --> 00:07:38,446
+made the last thirty.
+
+196
+00:07:38,446 --> 00:07:40,766
+The board named Colette Kress interim CEO.
+
+197
+00:07:41,426 --> 00:07:43,746
+She has been Nvidia's chief financial officer since
+
+198
+00:07:43,746 --> 00:07:46,866
+2013, after twenty five years at Cisco and
+
+199
+00:07:46,866 --> 00:07:47,286
+Microsoft.
+
+200
+00:07:47,286 --> 00:07:51,086
+Harvey Jones, on the board since 1993, became
+
+201
+00:07:51,086 --> 00:07:52,826
+Nvidia's first ever board chair.
+
+202
+00:07:53,546 --> 00:07:55,966
+Then, on November seventeenth, Kress reports the quarter.
+
+203
+00:07:56,926 --> 00:07:58,486
+Revenue up one hundred three percent from a
+
+204
+00:07:58,486 --> 00:07:59,046
+year earlier.
+
+205
+00:07:59,373 --> 00:08:01,206
+Sixty five billion dollars of profit.
+
+206
+00:08:01,646 --> 00:08:03,446
+And a forecast of about one hundred thirty
+
+207
+00:08:03,446 --> 00:08:05,126
+billion dollars for the next three months.
+
+208
+00:08:05,786 --> 00:08:07,886
+The stock rose about four percent after hours.
+
+209
+00:08:08,326 --> 00:08:08,906
+A good day.
+
+210
+00:08:09,346 --> 00:08:09,986
+Not a recovery.
+
+211
+00:08:11,077 --> 00:08:11,427
+Wall Street has seen this movie before.
+
+212
+00:08:11,077 --> 00:08:13,467
+In August 2011, Steve Jobs stepped down as
+
+213
+00:08:13,517 --> 00:08:14,667
+CEO of Apple.
+
+214
+00:08:14,717 --> 00:08:17,867
+Apple was worth about three hundred forty nine
+
+215
+00:08:17,917 --> 00:08:18,667
+billion dollars.
+
+216
+00:08:18,717 --> 00:08:22,177
+Many people said Apple without Jobs was finished.
+
+217
+00:08:26,797 --> 00:08:29,537
+Tim Cook, the operations chief who took over,
+
+218
+00:08:30,077 --> 00:08:31,937
+never invented a product like the iPhone.
+
+219
+00:08:32,597 --> 00:08:36,077
+But in January 2022, Apple became the first
+
+220
+00:08:36,077 --> 00:08:38,377
+company worth three trillion dollars.
+
+221
+00:08:38,937 --> 00:08:41,297
+The lesson from Apple is not that founders
+
+222
+00:08:41,297 --> 00:08:41,837
+don't matter.
+
+223
+00:08:42,417 --> 00:08:44,597
+It is that a great founder builds something
+
+224
+00:08:44,597 --> 00:08:46,517
+that keeps working after they leave.
+
+225
+00:08:47,217 --> 00:08:49,277
+For Apple, it was the iPhone and the
+
+226
+00:08:49,277 --> 00:08:50,477
+customers locked into it.
+
+227
+00:08:50,997 --> 00:08:52,477
+For Nvidia, it is CUDA.
+
+228
+00:08:52,907 --> 00:08:55,597
+Twenty years of code that millions of developers
+
+229
+00:08:55,597 --> 00:08:56,457
+already wrote.
+
+230
+00:08:57,097 --> 00:08:59,337
+You can replace a CEO in one morning.
+
+231
+00:08:59,897 --> 00:09:01,917
+You can't rewrite twenty years of software in
+
+232
+00:09:01,917 --> 00:09:02,357
+one morning.
+
+233
+00:09:03,288 --> 00:09:06,228
+So whoever gets the job walks into three
+
+234
+00:09:06,228 --> 00:09:07,268
+hard problems.
+
+235
+00:09:07,768 --> 00:09:08,888
+The first is China.
+
+236
+00:09:09,588 --> 00:09:13,348
+In December 2025, the US government allowed Nvidia
+
+237
+00:09:13,348 --> 00:09:15,608
+to sell its H200 chips there.
+
+238
+00:09:16,288 --> 00:09:19,088
+Chinese companies reportedly ordered more than two million
+
+239
+00:09:19,088 --> 00:09:21,488
+of them, worth up to fifty four billion
+
+240
+00:09:21,968 --> 00:09:22,448
+dollars.
+
+241
+00:09:22,448 --> 00:09:24,128
+Those are orders, not sales.
+
+242
+00:09:24,688 --> 00:09:27,128
+And Congress is now investigating those chip deals,
+
+243
+00:09:27,128 --> 00:09:29,328
+in the middle of a scandal about China.
+
+244
+00:09:29,328 --> 00:09:32,608
+The second is the biggest deal in Nvidia's
+
+245
+00:09:32,608 --> 00:09:32,928
+history.
+
+246
+00:09:33,548 --> 00:09:35,508
+In September, it agreed to buy the chip
+
+247
+00:09:35,508 --> 00:09:38,348
+designer MediaTek for about one hundred ten billion
+
+248
+00:09:38,878 --> 00:09:39,408
+dollars.
+
+249
+00:09:39,408 --> 00:09:41,128
+Regulators still have to approve it.
+
+250
+00:09:41,688 --> 00:09:43,668
+Now that deal needs a new leader to
+
+251
+00:09:43,668 --> 00:09:44,148
+sell it.
+
+252
+00:09:44,808 --> 00:09:46,148
+The third is the customers.
+
+253
+00:09:46,788 --> 00:09:49,168
+The biggest buyers of Nvidia chips, the cloud
+
+254
+00:09:49,168 --> 00:09:51,908
+giants, are all designing their own AI chips.
+
+255
+00:09:52,548 --> 00:09:54,708
+For years, the one person who held those
+
+256
+00:09:54,708 --> 00:09:56,708
+relationships together was Jensen Huang.
+
+257
+00:09:57,228 --> 00:09:58,088
+The machine runs.
+
+258
+00:09:58,088 --> 00:10:00,888
+But every one of those problems needs the
+
+259
+00:10:00,888 --> 00:10:02,348
+kind of bet a founder makes.
+
+260
+00:10:03,299 --> 00:10:03,649
+Remember the motto.
+
+261
+00:10:03,299 --> 00:10:03,649
+Thirty days from going out of business.
+
+262
+00:10:03,299 --> 00:10:03,649
+Jensen Huang built a company that always acted
+
+263
+00:10:03,299 --> 00:10:03,649
+like it was about to die.
+
+264
+00:10:03,299 --> 00:10:05,849
+That fear made it bet a billion dollars
+
+265
+00:10:05,899 --> 00:10:08,579
+on CUDA when nobody wanted it.
+
+266
+00:10:16,639 --> 00:10:20,619
+And that bet is why Nvidia just made
+
+267
+00:10:20,906 --> 00:10:23,579
+sixty five billion dollars in a quarter without
+
+268
+00:10:23,579 --> 00:10:23,839
+him.
+
+269
+00:10:24,499 --> 00:10:27,119
+The question for the next ten years is
+
+270
+00:10:27,119 --> 00:10:28,679
+not whether the machine works.
+
+271
+00:10:29,279 --> 00:10:29,779
+It does.
+
+272
+00:10:30,539 --> 00:10:33,159
+The question is who makes the next bet
+
+273
+00:10:33,279 --> 00:10:34,119
+nobody wants.
+
+274
+00:10:34,839 --> 00:10:37,399
+Because the market just told us, in dollars,
+
+275
+00:10:37,399 --> 00:10:39,999
+what it thinks one founder was worth.
+
+276
+00:10:40,639 --> 00:10:42,099
+About two trillion of them.
