@@ -62,7 +62,7 @@
    "id": "R7",
    "name": "Measured visual change rate",
    "ok": true,
-   "value": "16.5/min",
+   "value": "16.4/min",
    "target": ">= 12 per minute",
    "blocker": true
   }

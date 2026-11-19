@@ -10,7 +10,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1043 KB",
+     "value": "1280x720, 1197 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -59,21 +59,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.19",
+     "value": "RMS contrast 0.30",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 65",
+     "value": "colourfulness 61",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "15% of pixels",
+     "value": "16% of pixels",
      "target": "<= 35%"
     },
     {
@@ -100,7 +100,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1022 KB",
+     "value": "1280x720, 1099 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -149,21 +149,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.22",
+     "value": "RMS contrast 0.31",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 71",
+     "value": "colourfulness 63",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "21% of pixels",
+     "value": "22% of pixels",
      "target": "<= 35%"
     },
     {
@@ -190,7 +190,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1038 KB",
+     "value": "1280x720, 1225 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -239,21 +239,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.23",
+     "value": "RMS contrast 0.31",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 71",
+     "value": "colourfulness 60",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "21% of pixels",
+     "value": "19% of pixels",
      "target": "<= 35%"
     },
     {

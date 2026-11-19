@@ -9,4 +9,4 @@
 | R5a | Loudness | -14.4 LUFS | -14 +/- 1 LUFS | pass |
 | R5b | True peak | -1.1 dBTP | <= -1 dBTP | pass |
 | R6 | No dead air | 0 gaps | none >= 1.2 s (except planned drops) | pass |
-| R7 | Measured visual change rate | 16.5/min | >= 12 per minute | pass |
+| R7 | Measured visual change rate | 16.4/min | >= 12 per minute | pass |
