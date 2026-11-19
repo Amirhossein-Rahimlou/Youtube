@@ -1,0 +1,65 @@
+name: Review sheets
+
+# Rebuild the visual-review sheets (docs/10 section 6) from a rendered candidate kept on the runner
+# (C:\yt-out\<tag>) and push them one file at a time. Used when the sheets push of Produce video failed
+# on the slow home uplink.
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder, e.g. videos/economics/002-nvidia-without-jensen"
+        required: true
+      tag:
+        description: "Candidate tag, e.g. render-002-nvidia-without-jensen-25 (empty = newest for this video)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  sheets:
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 90
+    env:
+      PYTHONUTF8: "1"
+      V: ${{ inputs.video }}
+    steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: cmd
+        run: |
+          echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
+          echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+          echo C:\ffmpeg\bin>>"%GITHUB_PATH%"
+      - uses: actions/checkout@v5
+      - name: Build the sheets
+        run: |
+          name=$(basename "$V")
+          tag="${{ inputs.tag }}"
+          [ -n "$tag" ] || tag=$(ls -dt /c/yt-out/render-${name}-* | head -1 | xargs basename)
+          mp4="/c/yt-out/$tag/${name}.mp4"
+          [ -e "$mp4" ] || { echo "::error::no $mp4 on the runner"; exit 1; }
+          echo "candidate $tag"
+          python -m pip install -q --user pillow pyyaml
+          cd pipeline/render && npm install --no-audit --no-fund >/dev/null && node prepare_film.mjs "../../$V" --fake && cd ../..
+          python pipeline/review/gates.py sheets "$V" pipeline/render/public "$mp4"
+          # Thumbnail variants as small JPEGs for the thumbnail review.
+          for f in /c/yt-out/$tag/thumb-*.png; do
+            [ -e "$f" ] && ffmpeg -loglevel error -y -i "$f" -q:v 4 "$V/build/review/$(basename "${f%.png}").jpg"
+          done
+          ls -la "$V/build/review"
+      - name: Push one file at a time
+        run: |
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          push() { for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 20)); done; return 1; }
+          for f in "$V"/build/review/sheet-*.jpg "$V"/build/review/thumb-*.jpg; do
+            [ -e "$f" ] || continue
+            git add -f "$f"
+            git diff --cached --quiet && continue
+            git commit -q -m "build: review sheet $(basename "$f") for $(basename $V)"
+            push || { echo "::error::push of $f failed"; exit 1; }
+          done

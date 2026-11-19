@@ -3,6 +3,7 @@
 Usage:
   python3 pipeline/review/gates.py plan   <videoDir> <publicDir>              # before render (seconds)
   python3 pipeline/review/gates.py render <videoDir> <publicDir> <video.mp4>  # after render (+ review sheets)
+  python3 pipeline/review/gates.py sheets <videoDir> <publicDir> <video.mp4>  # review sheets only
   python3 pipeline/review/gates.py final  <videoDir>                          # before showing the owner
 
 Standards and the reason for every threshold: docs/10-production-system.md.
@@ -309,6 +310,9 @@ if __name__ == "__main__":
     stage, vdir = sys.argv[1], Path(sys.argv[2])
     if stage == "plan":
         rep = plan_gates(vdir, Path(sys.argv[3]))
+    elif stage == "sheets":  # rebuild only the review sheets: gates.py sheets <videoDir> <publicDir> <video.mp4>
+        sheets(vdir, json.loads((Path(sys.argv[3]) / "plan.json").read_text()), Path(sys.argv[4]))
+        sys.exit(0)
     elif stage == "render":
         rep = render_gates(vdir, Path(sys.argv[3]), Path(sys.argv[4]))
     else:
