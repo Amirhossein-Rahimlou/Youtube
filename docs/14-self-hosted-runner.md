@@ -51,6 +51,8 @@ GitHub-hosted minutes were blocked by billing. This page is the runbook to rebui
 | Save reports: `RPC failed; HTTP 408` | narration.mp3 pushed with the reports over the slow uplink | reports pushed first, narration in its own push with retries (a failed narration push only warns) |
 | Many shots start at the same second; first sentences of a section have no real timing | whisper with the section text as `initial_prompt` skipped the opening sentences | no `initial_prompt`; unheard leading words spread by length; the log prints "heard N of M script words" per section |
 | Plan step: `ENOENT ... narration.mp3` | voice skipped (timeline.json in the repo) but the narration push had failed | voice step copies the narration to `C:\yt-cache\narration\<video>.mp3`; a new step restores it; if it is in neither place, run with `regenerate_voice` |
+| Render gate R5b true peak -0.8 dBTP | one-pass loudnorm overshoots the TP target after AAC | `alimiter=limit=0.79` after loudnorm in the mix |
+| Render gate R4 black gap at a clip start | some stock clips fade in from black | set `start` past the fade in assets.json (002: watch start 4) |
 
 ## Rebuild from scratch
 

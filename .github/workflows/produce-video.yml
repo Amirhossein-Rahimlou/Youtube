@@ -122,7 +122,7 @@ jobs:
             [ $n = 3 ] && exit 1
             echo "render attempt $n failed; retrying"
           done
-          ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11" -ar 48000 -c:a aac -b:a 256k out/video.mp4
+          ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.79:level=false" -ar 48000 -c:a aac -b:a 256k out/video.mp4
           bash thumbs.sh "$V"
           python ../publish/describe.py "../../$V" public/plan.json
 

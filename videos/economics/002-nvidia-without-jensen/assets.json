@@ -447,7 +447,7 @@
   "watch": {
    "need": "v-countdown",
    "pick": "pixabay:15615",
-   "start": 0,
+   "start": 4,
    "seconds": 8
   }
  }
