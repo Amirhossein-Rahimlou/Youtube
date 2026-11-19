@@ -152,7 +152,17 @@ def tts_gemini(cfg, text, part):
         cache.mkdir(parents=True, exist_ok=True)
         shutil.copy(wav, hit)
     model = WHISPER.get("m") or WHISPER.setdefault("m", WhisperModel("small.en", device="cpu", compute_type="int8"))
-    segs, _ = model.transcribe(str(wav), word_timestamps=True, language="en", initial_prompt=text[:200])
+    # Pass samples, not the file: faster-whisper's own decoder breaks on newer PyAV ("metadata_errors").
+    import numpy as np
+    import wave as wavemod
+    with wavemod.open(str(wav), "rb") as wf:
+        sr, ch = wf.getframerate(), wf.getnchannels()
+        pcm = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype(np.float32) / 32768.0
+    if ch > 1:
+        pcm = pcm.reshape(-1, ch).mean(axis=1)
+    if sr != 16000:
+        pcm = np.interp(np.arange(0, len(pcm), sr / 16000), np.arange(len(pcm)), pcm).astype(np.float32)
+    segs, _ = model.transcribe(pcm, word_timestamps=True, language="en", initial_prompt=text[:200])
     heard = [{"w": w.word.strip(), "s": w.start, "e": w.end} for sg in segs for w in (sg.words or [])]
     words = align(text.split(), heard)
     # Cut anything spoken before the first script word (the model sometimes reads the instruction).

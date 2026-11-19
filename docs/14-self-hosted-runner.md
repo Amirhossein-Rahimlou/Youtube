@@ -46,6 +46,7 @@ GitHub-hosted minutes were blocked by billing. This page is the runbook to rebui
 | Upload killed at the timeout, empty video in Studio | single-request upload | resumable upload; **Publish video** lists leftovers, **Clean up uploads** (`delete: true`) removes them |
 | "cannot pull with rebase: You have unstaged changes" | generated files in the work tree | `--autostash` |
 | Push of scout sheets fails with HTTP 408 | 20 MB in one push over the 0.2 Mbit/s uplink | sheets saved at JPEG quality 62, pushed in batches of 6 with retries; results kept in `C:\yt-cache\scout\<video>` and restored by the next run |
+| Voice step: `TypeError: open() got an unexpected keyword argument 'metadata_errors'` | faster-whisper decodes files with PyAV, and newer PyAV dropped that argument | generate.py reads the WAV itself and passes samples to whisper; the Gemini audio was already cached, so no quota is lost |
 
 ## Rebuild from scratch
 
