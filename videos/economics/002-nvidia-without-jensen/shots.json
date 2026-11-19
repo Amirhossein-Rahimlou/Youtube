@@ -2172,6 +2172,16 @@
   },
   {
    "id": "s154",
+   "at": "allowed Nvidia to sell",
+   "kind": "clip",
+   "shows": "a chip on a board, close up",
+   "props": {
+    "video": "@chip-board"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s155",
    "at": "Chinese companies reportedly ordered",
    "kind": "number",
    "shows": "2M+ H200s ordered",
@@ -2184,7 +2194,7 @@
    "src": "China H200"
   },
   {
-   "id": "s155",
+   "id": "s156",
    "at": "worth up to fifty four",
    "kind": "number",
    "shows": "up to $54B",
@@ -2198,7 +2208,7 @@
    "src": "China H200"
   },
   {
-   "id": "s156",
+   "id": "s157",
    "at": "And Congress is now investigating",
    "kind": "photo",
    "shows": "US Capitol at dusk",
@@ -2211,7 +2221,7 @@
    "match": "related"
   },
   {
-   "id": "s157",
+   "id": "s158",
    "at": "in the middle of a scandal",
    "kind": "clip",
    "shows": "newspaper press rolling",
@@ -2221,7 +2231,7 @@
    "match": "related"
   },
   {
-   "id": "s158",
+   "id": "s159",
    "at": "The second is the biggest deal",
    "kind": "clip",
    "shows": "money falling",
@@ -2231,7 +2241,7 @@
    "match": "related"
   },
   {
-   "id": "s159",
+   "id": "s160",
    "at": "In September, it agreed",
    "kind": "logo",
    "shows": "Nvidia vs MediaTek",
@@ -2250,7 +2260,7 @@
    "src": "MediaTek"
   },
   {
-   "id": "s160",
+   "id": "s161",
    "at": "one hundred ten billion",
    "kind": "number",
    "shows": "$110B deal",
@@ -2264,7 +2274,7 @@
    "src": "MediaTek"
   },
   {
-   "id": "s161",
+   "id": "s162",
    "at": "Now that deal needs",
    "kind": "photo",
    "shows": "Taipei skyline",
@@ -2277,7 +2287,7 @@
    "match": "related"
   },
   {
-   "id": "s162",
+   "id": "s163",
    "at": "The third is the customers",
    "kind": "photo",
    "shows": "data center aisle",
@@ -2290,7 +2300,7 @@
    "match": "related"
   },
   {
-   "id": "s163",
+   "id": "s164",
    "at": "are all designing their own",
    "kind": "timeline",
    "shows": "cloud giants' own chips",
@@ -2320,7 +2330,7 @@
    "src": "Cloud companies' own chips"
   },
   {
-   "id": "s164",
+   "id": "s165",
    "at": "For years, the one person",
    "kind": "photo",
    "shows": "Jensen Huang presenting",
@@ -2332,7 +2342,7 @@
    "match": "exact"
   },
   {
-   "id": "s165",
+   "id": "s166",
    "at": "The machine runs",
    "kind": "clip",
    "shows": "server LEDs blinking",
@@ -2342,7 +2352,7 @@
    "match": "related"
   },
   {
-   "id": "s166",
+   "id": "s167",
    "at": "But every one of those",
    "kind": "clip",
    "shows": "a chip, close up",
@@ -2352,7 +2362,7 @@
    "match": "related"
   },
   {
-   "id": "s167",
+   "id": "s168",
    "at": "Remember the motto",
    "kind": "quote",
    "shows": "Huang's motto returns",
@@ -2366,7 +2376,7 @@
    "src": "Motto"
   },
   {
-   "id": "s168",
+   "id": "s169",
    "at": "Jensen Huang built a company",
    "kind": "photo",
    "shows": "Jensen Huang",
@@ -2379,7 +2389,7 @@
    "match": "exact"
   },
   {
-   "id": "s169",
+   "id": "s170",
    "at": "That fear made it bet",
    "kind": "number",
    "shows": "$1B CUDA bet",
@@ -2393,7 +2403,7 @@
    "src": "CUDA"
   },
   {
-   "id": "s170",
+   "id": "s171",
    "at": "And that bet is why",
    "kind": "number",
    "shows": "$65.3B profit without him",
@@ -2408,7 +2418,7 @@
    "src": "Q3 FY27"
   },
   {
-   "id": "s171",
+   "id": "s172",
    "at": "in a quarter without him",
    "kind": "kinetic",
    "shows": "key line: Without him.",
@@ -2421,7 +2431,7 @@
    "in": "whip"
   },
   {
-   "id": "s172",
+   "id": "s173",
    "at": "The question for the next",
    "kind": "clip",
    "shows": "AI head of light",
@@ -2431,7 +2441,7 @@
    "match": "related"
   },
   {
-   "id": "s173",
+   "id": "s174",
    "at": "The question is who makes",
    "kind": "kinetic",
    "shows": "key line: Who makes the next bet nobody wants?",
@@ -2443,7 +2453,7 @@
    }
   },
   {
-   "id": "s174",
+   "id": "s175",
    "at": "Because the market just told us",
    "kind": "clip",
    "shows": "market screens",
@@ -2453,7 +2463,7 @@
    "match": "related"
   },
   {
-   "id": "s175",
+   "id": "s176",
    "at": "About two trillion of them",
    "kind": "number",
    "shows": "~$2T: one founder's price",
