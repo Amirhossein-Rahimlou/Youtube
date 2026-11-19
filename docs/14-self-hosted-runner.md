@@ -47,6 +47,8 @@ GitHub-hosted minutes were blocked by billing. This page is the runbook to rebui
 | "cannot pull with rebase: You have unstaged changes" | generated files in the work tree | `--autostash` |
 | Push of scout sheets fails with HTTP 408 | 20 MB in one push over the 0.2 Mbit/s uplink | sheets saved at JPEG quality 62, pushed in batches of 6 with retries; results kept in `C:\yt-cache\scout\<video>` and restored by the next run |
 | Voice step: `TypeError: open() got an unexpected keyword argument 'metadata_errors'` | faster-whisper decodes files with PyAV, and newer PyAV dropped that argument | generate.py reads the WAV itself and passes samples to whisper; the Gemini audio was already cached, so no quota is lost |
+| Plan step: `Shot s098 starts before or with s097` | two anchors got the same time where the aligner guessed unheard words | prepare_film.mjs moves the later shot 1 s on and warns; plan gates still catch a too-short shot |
+| Save reports: `RPC failed; HTTP 408` | narration.mp3 pushed with the reports over the slow uplink | reports pushed first, narration in its own push with retries (a failed narration push only warns) |
 
 ## Rebuild from scratch
 

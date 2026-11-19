@@ -124,10 +124,16 @@ jobs:
         run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          for f in research/channel "$V/build/description.txt" "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/narration.mp3" "$V/build/captions.srt"; do
+          # Small text files first, the narration in its own push: the home uplink (0.2 Mbit/s) times out (HTTP 408) on big pushes.
+          push() { for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 15)); done; return 1; }
+          for f in research/channel "$V/build/description.txt" "$V/build/review" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/captions.srt"; do
             if [ -e "$f" ]; then git add -f "$f"; fi
           done
-          git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; git pull -q --rebase --autostash; git push -q; }
+          git diff --cached --quiet || { git commit -q -m "build: review reports for $(basename $V) (run ${{ github.run_number }})"; push; }
+          if [ -e "$V/build/narration.mp3" ]; then
+            git add -f "$V/build/narration.mp3"
+            git diff --cached --quiet || { git commit -q -m "build: narration for $(basename $V) (run ${{ github.run_number }})"; push || echo "::warning::narration push failed; it stays on the runner"; }
+          fi
 
       - name: Stage candidate files
         id: cand

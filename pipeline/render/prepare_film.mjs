@@ -67,7 +67,13 @@ const theme = applyTheme(videoDir); // channels/<channel>/channel.yaml theme -> 
 const narrationEnd = timeline.duration;
 const raw = edit.shots.map((s, i) => ({ ...s, start: i === 0 && !s.at ? 0 : anchor(s.at, s.id || `shot ${i}`) }));
 for (let i = 1; i < raw.length; i++) {
-  if (raw[i].start <= raw[i - 1].start) throw new Error(`Shot ${raw[i].id} starts before or with ${raw[i - 1].id}`);
+  // Two anchors can land on the same time when the voice aligner had to guess word times (unheard words).
+  // Nudge the later shot instead of failing the run; the plan gates still report any shot that ends up too short.
+  if (raw[i].start <= raw[i - 1].start) {
+    const to = raw[i - 1].start + 1.0;
+    console.warn(`warning: ${raw[i].id} starts at or before ${raw[i - 1].id} (${raw[i].start.toFixed(2)} s); moved to ${to.toFixed(2)} s`);
+    raw[i].start = to;
+  }
 }
 const shots = raw.map((s, i) => {
   const credits = [];
