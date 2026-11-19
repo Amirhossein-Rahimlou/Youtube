@@ -122,9 +122,13 @@ def align(script_words, heard):
             continue
         lo = max([k for k in known if k < i], default=None)
         hi = min([k for k in known if k > i], default=None)
-        if lo is None:  # unheard words before the first match: about 0.4 s each, ending at that match
-            s0 = max(0.0, times[hi][0] - 0.4 * (hi - i))
-            times[i] = (s0, s0 + 0.35)
+        if lo is None:  # unheard words before the first match: spread by length between the start and that match
+            t1 = times[hi][0]
+            t0 = max(0.0, t1 - 0.4 * hi)
+            lens = [len(w) + 2 for w in a[:hi]]
+            c0 = sum(lens[:i]) / sum(lens)
+            s0 = t0 + (t1 - t0) * c0
+            times[i] = (s0, s0 + (t1 - t0) * lens[i] / sum(lens))
             continue
         s = times[lo][1] if lo is not None else times[hi][0]
         e = times[hi][0] if hi is not None else times[lo][1]
@@ -162,9 +166,13 @@ def tts_gemini(cfg, text, part):
         pcm = pcm.reshape(-1, ch).mean(axis=1)
     if sr != 16000:
         pcm = np.interp(np.arange(0, len(pcm), sr / 16000), np.arange(len(pcm)), pcm).astype(np.float32)
-    segs, _ = model.transcribe(pcm, word_timestamps=True, language="en", initial_prompt=text[:200])
+    # No initial_prompt: with the section text as the prompt, whisper skipped the opening sentences (video 002).
+    segs, _ = model.transcribe(pcm, word_timestamps=True, language="en", condition_on_previous_text=False, vad_filter=False)
     heard = [{"w": w.word.strip(), "s": w.start, "e": w.end} for sg in segs for w in (sg.words or [])]
     words = align(text.split(), heard)
+    import difflib
+    hit = sum(b.size for b in difflib.SequenceMatcher(None, [norm(w) for w in text.split()], [norm(h["w"]) for h in heard], autojunk=False).get_matching_blocks())
+    print(f"  heard {hit} of {len(text.split())} script words", flush=True)
     # Cut anything spoken before the first script word (the model sometimes reads the instruction).
     cut = max(0.0, words[0]["s"] - 0.15) if words[0]["s"] > 1.5 else 0.0
     if cut:

@@ -49,6 +49,7 @@ GitHub-hosted minutes were blocked by billing. This page is the runbook to rebui
 | Voice step: `TypeError: open() got an unexpected keyword argument 'metadata_errors'` | faster-whisper decodes files with PyAV, and newer PyAV dropped that argument | generate.py reads the WAV itself and passes samples to whisper; the Gemini audio was already cached, so no quota is lost |
 | Plan step: `Shot s098 starts before or with s097` | two anchors got the same time where the aligner guessed unheard words | prepare_film.mjs moves the later shot 1 s on and warns; plan gates still catch a too-short shot |
 | Save reports: `RPC failed; HTTP 408` | narration.mp3 pushed with the reports over the slow uplink | reports pushed first, narration in its own push with retries (a failed narration push only warns) |
+| Many shots start at the same second; first sentences of a section have no real timing | whisper with the section text as `initial_prompt` skipped the opening sentences | no `initial_prompt`; unheard leading words spread by length; the log prints "heard N of M script words" per section |
 
 ## Rebuild from scratch
 
