@@ -75,6 +75,16 @@ jobs:
             py="$venv/Scripts/python.exe"
           fi
           "$py" pipeline/voice/generate.py "$V"
+          # Keep the narration on the runner: the slow uplink often fails to push it, and the next run needs it.
+          mkdir -p /c/yt-cache/narration && cp "$V/build/narration.mp3" "/c/yt-cache/narration/$(basename $V).mp3"
+
+      - name: Narration from the runner cache
+        run: |
+          N="/c/yt-cache/narration/$(basename $V).mp3"
+          if [ ! -e "$V/build/narration.mp3" ]; then
+            if [ -e "$N" ]; then cp "$N" "$V/build/narration.mp3"; echo "narration restored from $N"
+            else echo "::error::no narration.mp3 in the repo or in C:\yt-cache\narration; run again with regenerate_voice (the Gemini audio is cached, no quota is spent)"; exit 1; fi
+          fi
 
       - name: Sounds, textures, assets (find before generate; license check)
         env:
