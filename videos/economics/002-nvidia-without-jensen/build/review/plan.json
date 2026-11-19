@@ -22,7 +22,7 @@
    "id": "G1a",
    "name": "Median shot length",
    "ok": true,
-   "value": "3.48 s",
+   "value": "3.58 s",
    "target": "<= 4.0 s",
    "blocker": true
   },
@@ -30,15 +30,15 @@
    "id": "G1b",
    "name": "No over-long shot",
    "ok": false,
-   "value": "5 too long",
+   "value": "1 too long",
    "target": "photo/clip <= 6.5 s, data <= 9 s",
    "blocker": true
   },
   {
    "id": "G1c",
    "name": "No flash-frame shots",
-   "ok": false,
-   "value": "2 under 0.9 s",
+   "ok": true,
+   "value": "0 under 0.9 s",
    "target": ">= 0.9 s",
    "blocker": true
   },
@@ -54,7 +54,7 @@
    "id": "G1e",
    "name": "First visual change",
    "ok": true,
-   "value": "2.9 s",
+   "value": "3.0 s",
    "target": "<= 3.0 s",
    "blocker": true
   },
@@ -118,7 +118,7 @@
    "id": "G3d",
    "name": "Subject-specific visuals",
    "ok": true,
-   "value": "70%",
+   "value": "71%",
    "target": ">= 65% (real subject or our sourced data)",
    "blocker": true
   },
@@ -228,12 +228,6 @@
   }
  ],
  "fixes": [
-  "[G1b] s045 (clip) holds 8.5 s: split it or add a second visual",
-  "[G1b] s117 (number) holds 10.0 s: split it or add a second visual",
-  "[G1b] s138 (logo) holds 8.1 s: split it or add a second visual",
-  "[G1b] s153 (photo) holds 6.7 s: split it or add a second visual",
-  "[G1b] s169 (number) holds 11.3 s: split it or add a second visual",
-  "[G1c] s007 is 0.72 s",
-  "[G1c] s165 is 0.86 s"
+  "[G1b] s153 (photo) holds 6.7 s: split it or add a second visual"
  ]
 }
