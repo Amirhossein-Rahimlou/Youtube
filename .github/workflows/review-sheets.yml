@@ -55,7 +55,16 @@ jobs:
         run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          # postBuffer: send each push as one sized request, not chunked; chunked pushes time out (HTTP 408) on the slow uplink.
+          git config http.postBuffer 157286400
+          git config http.lowSpeedLimit 1000
+          git config http.lowSpeedTime 300
           push() { for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 20)); done; return 1; }
+          # Smaller copies (1280 px wide) to cut the upload size about in half.
+          for f in "$V"/build/review/sheet-*.jpg; do
+            ffmpeg -loglevel error -y -i "$f" -vf scale=1280:-1 -q:v 5 "$f.tmp.jpg" && mv "$f.tmp.jpg" "$f"
+          done
+          ls -la "$V/build/review"
           for f in "$V"/build/review/sheet-*.jpg "$V"/build/review/thumb-*.jpg; do
             [ -e "$f" ] || continue
             git add -f "$f"
