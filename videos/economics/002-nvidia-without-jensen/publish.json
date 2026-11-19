@@ -28,25 +28,69 @@
    "id": "one-man",
    "layout": "hero",
    "bg": "navy",
-   "hero": {"img": "@nvidia-logo", "glow": "bad"},
+   "hero": {
+    "img": "@jensen",
+    "kind": "photo",
+    "pos": "50% 25%"
+   },
    "arrow": "down",
-   "lines": [{"t": "$1.8T", "c": "marker"}, {"t": "ONE MAN", "c": "text"}]
+   "lines": [
+    {
+     "t": "$1.8T",
+     "c": "marker"
+    },
+    {
+     "t": "ONE MAN",
+     "c": "text"
+    }
+   ]
   },
   {
    "id": "without-him",
    "layout": "hero",
    "bg": "purple",
-   "hero": {"img": "@nvidia-logo", "glow": "good"},
+   "hero": {
+    "img": "@jensen",
+    "kind": "photo",
+    "pos": "50% 25%",
+    "dim": true
+   },
    "arrow": "up",
-   "lines": [{"t": "$65B", "c": "marker"}, {"t": "WITHOUT", "c": "text"}, {"t": "HIM", "c": "red"}]
+   "lines": [
+    {
+     "t": "$65B",
+     "c": "marker"
+    },
+    {
+     "t": "WITHOUT",
+     "c": "text"
+    },
+    {
+     "t": "HIM",
+     "c": "red"
+    }
+   ]
   },
   {
    "id": "after-jobs",
    "layout": "versus",
    "bg": "orange",
-   "hero": {"img": "@nvidia-logo", "crack": true, "dim": true},
-   "rival": {"img": "@apple-logo", "glow": "good"},
-   "lines": [{"t": "SAME STORY?", "c": "text"}]
+   "hero": {
+    "img": "@jensen",
+    "kind": "photo",
+    "pos": "50% 25%"
+   },
+   "rival": {
+    "img": "@jobs",
+    "kind": "photo",
+    "pos": "50% 25%"
+   },
+   "lines": [
+    {
+     "t": "SAME STORY?",
+     "c": "text"
+    }
+   ]
   }
  ],
  "thumbnail_pick": "one-man"

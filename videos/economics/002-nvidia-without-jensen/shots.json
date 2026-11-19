@@ -318,7 +318,8 @@
    "props": {
     "img": "@jensen-old",
     "style": "print",
-    "tag": "Co-founder Jensen Huang"
+    "tag": "Co-founder Jensen Huang",
+    "pos": "50% 15%"
    },
    "match": "exact"
   },
@@ -1781,7 +1782,8 @@
    "props": {
     "img": "@kress",
     "style": "print",
-    "tag": "Colette Kress · interim CEO"
+    "tag": "Colette Kress · interim CEO",
+    "pos": "50% 15%"
    },
    "match": "exact"
   },
@@ -1974,7 +1976,8 @@
    "props": {
     "img": "@cook",
     "style": "print",
-    "tag": "Tim Cook · CEO since 2011"
+    "tag": "Tim Cook · CEO since 2011",
+    "pos": "50% 15%"
    },
    "match": "exact"
   },
@@ -1986,7 +1989,11 @@
    "props": {
     "img": "@jobs-wwdc",
     "style": "full",
-    "kicker": "WWDC 2007"
+    "kicker": "WWDC 2007",
+    "focus": [
+     0.5,
+     0.2
+    ]
    },
    "match": "exact"
   },
@@ -2383,8 +2390,8 @@
    "props": {
     "img": "@jensen",
     "style": "full",
-    "kicker": "Jensen Huang",
-    "title": "1993 – 2026"
+    "kicker": "Jensen Huang · CEO 1993–2026",
+    "title": "33 years in charge"
    },
    "match": "exact"
   },
