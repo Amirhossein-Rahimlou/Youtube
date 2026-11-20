@@ -7,6 +7,7 @@ The refresh token must include the youtube.force-ssl scope (see docs/02).
 import json
 import os
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -26,13 +27,22 @@ def http(method, url, body=None, headers=None, raw=None):
     if body is not None:
         data = json.dumps(body).encode()
         headers["Content-Type"] = "application/json"
-    req = urllib.request.Request(url, data=data, headers=headers, method=method)
-    try:
-        with urllib.request.urlopen(req, timeout=60) as resp:
-            text = resp.read()
-            return json.loads(text) if text else {}
-    except urllib.error.HTTPError as e:
-        sys.exit(f"{method} {url.split('?')[0]} failed: {e.code} {e.read().decode()[:500]}")
+    # Image uploads (banner, watermark) go over the runner's slow home uplink:
+    # give them a long timeout and retry dropped writes.
+    timeout = 600 if data and len(data) > 100_000 else 60
+    for attempt in range(4):
+        req = urllib.request.Request(url, data=data, headers=headers, method=method)
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                text = resp.read()
+                return json.loads(text) if text else {}
+        except urllib.error.HTTPError as e:
+            sys.exit(f"{method} {url.split('?')[0]} failed: {e.code} {e.read().decode()[:500]}")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as e:
+            if attempt == 3:
+                raise
+            print(f"{method} {url.split('?')[0]}: {e}; retry {attempt + 1}/3", flush=True)
+            time.sleep(30 * (attempt + 1))
 
 
 def access_token():
