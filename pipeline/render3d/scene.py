@@ -205,6 +205,8 @@ def build(setj, look):
     bg.inputs["Strength"].default_value = look.get("ambient", 0.9)
     root = collection("set")
     gnd = box("ground", (0, 0, -0.06), (setj.get("ground", {}).get("size", [900, 900]) + [0.1]), grid_mat(setj.get("ground", {}).get("grid", 5.0)), coll=root)
+    if any(lv.get("z", 0) < 0 for lv in setj.get("levels", []) if lv["id"] in (look.get("levels") or [])):
+        gnd.hide_render = True  # a basement is in the shot: the ground would hide it
     for s in setj.get("streets", []):
         pts = s["path"]
         for i in range(len(pts) - 1):
@@ -230,7 +232,7 @@ def build(setj, look):
         if e.get("skylight"):  # glass roof over a courtyard, faintly lit from inside
             poly_mesh(f"{e['id']}-skylight", e["skylight"], e["height"] + 0.35, mat("skylight", (0.5, 0.65, 0.8), 0.05, 0.25, 0.35), c, 0.05)
         lv = {"id": e["id"], "z": 0, "h": e["height"], "rooms": [{"id": e["id"], "poly": e["footprint"], "wall": 0.5}],
-              "windows": e.get("window_list", [])}
+              "windows": e.get("window_list", []), "doors": e.get("doors", [])}  # facade doors cut the outer wall
         build_walls(lv, c, bm, mat("ext-edge", "edge", 0.3, 0.6))
         w = e.get("windows")
         if w:  # lit window grid

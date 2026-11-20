@@ -228,6 +228,7 @@ setj = {
     "streets": [{"name": "Palace Road", "path": [[-70, -9], [90, -9]], "width": 10}],
     "streetlights": [[-30, -15, 90], [0, -15, 90], [30, -15, 90], [60, -15, 90]],
     "exterior": [{"id": "palace", "footprint": [[0, 0], [32.6, 0], [32.6, 46.2], [0, 46.2]], "height": 21.0, "color": "stucco",
+                  "doors": [{"at": [21.6, 0.0], "w": 1.4}],  # Palace Road side door
                   "skylight": [xy(808, 205, F1), xy(808, 462, F1), xy(1175, 462, F1), xy(1175, 205, F1)],
                   "windows": {"every": 4.6, "w": 1.2, "h": 2.2, "rows": [7.6, 12.6, 17.4], "lit": 3}}],
     "levels": [

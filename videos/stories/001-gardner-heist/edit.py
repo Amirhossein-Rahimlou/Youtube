@@ -105,7 +105,7 @@ cl("Through the intercom", "v-police-lights", "police lights, a claimed disturba
 kin("The rule was clear", ["Nobody gets in", "_at night._"], "the night rule")
 kin("Not even the police", ["Not even", "the *police.*"], "not even police")
 cl("Abath pressed the button", "v-intercom", "a finger presses the buzzer")
-s3d("The door opened", "3D from the desk: the side door opens", ["01:23:40", "01:24:20"], C([18.6, 8.6, 1.75], [21.6, 0.2, 1.2], [18.9, 7.8, 1.7], [21.6, 0.2, 1.2], lens=26, fstop=2.8), {"xray": False, "exterior": False, "levels": ["f1"]}, [], tin="flash", reveal=True)
+s3d("The door opened", "3D from the desk: the side door opens", ["01:23:40", "01:24:20"], C([22.9, 10.5, 1.75], [21.6, 0.2, 1.2], [22.8, 9.6, 1.7], [21.6, 0.2, 1.2], lens=30, fstop=2.8), {"xray": False, "exterior": False, "levels": ["f1"]}, [], tin="flash", reveal=True)
 # ---------------- Ch3 ----------------
 chap("The two officers walked", 3, "Gentlemen, this is a robbery")
 s3d("walked up to the", "3D cutaway: they walk in to the security desk", ["01:24:00", "01:25:30"], C([4, -14, 14], [20, 4, 0.5], [8, -12, 11], [20, 5, 0.5], lens=32), {"xray": True, "exterior": False, "levels": ["f1"], "cut": 2.6, "highlight": ["deskhall"]}, [{"text": "Guard at the desk", "actor": "abath"}])
@@ -170,8 +170,8 @@ s3d("At two forty, the", "3D: first trip out the side door, 2:40", ["02:38:30", 
 s3d("At two forty five", "3D: second trip, then the car leaves", ["02:43:00", "02:47:00"], C([60, -40, 30], [20, -6, 0], [40, -50, 22], [30, -8, 0], lens=26), {"xray": True, "ghost_exterior": True}, [{"text": "2:45 AM", "sub": "door opens again", "at": [21.6, 0, 2.6]}, {"text": "Hatchback", "at": [18.1, -7.5, 1.5]}])
 cl("Two trips to the", "v-car-night", "car at night")
 num("Eighty one minutes after", 81, "81 minutes", suffix=" min", label="inside the museum", tone="marker", reveal=True)
-s3d("the two men drove", "3D street level: the hatchback drives away", ["02:46:00", "02:47:10"], C([30, -17, 1.4], [18, -7.5, 1.0], [30, -17, 1.4], [72, -7.5, 1.0], lens=30, fstop=4), {"xray": False}, [])
-s3d("Behind them, two guards", "3D: car gone, the guards still chained in the basement", ["02:47:00", "02:58:00"], C([50, 50, 40], [22, 8, -3], [56, 30, 30], [22, 6, -3], lens=30), {"xray": True, "ghost_exterior": True, "levels": ["b", "f1"], "cut": 1.0, "highlight": ["bpipe", "bshop"]}, [{"text": "Guard 1", "actor": "abath"}, {"text": "Guard 2", "actor": "hestand"}])
+s3d("the two men drove", "3D street level: the hatchback drives away", ["02:46:00", "02:47:10"], C([44, -16, 1.3], [24, -7.5, 1.0], [44, -16, 1.3], [80, -7.5, 1.0], lens=35, fstop=4), {"xray": False}, [])
+s3d("Behind them, two guards", "3D: car gone, the guards still chained in the basement", ["02:47:00", "02:58:00"], C([50, 50, 40], [22, 8, -3], [56, 30, 30], [22, 6, -3], lens=30), {"xray": True, "exterior": False, "levels": ["b", "f1"], "cut": 1.0, "highlight": ["bpipe", "bshop"]}, [{"text": "Guard 1", "actor": "abath"}, {"text": "Guard 2", "actor": "hestand"}])
 # ---------------- Ch7 ----------------
 chap("The guards sat there", 7, "The morning")
 cl("In the morning, the", "v-morning-boston", "morning in the city")
