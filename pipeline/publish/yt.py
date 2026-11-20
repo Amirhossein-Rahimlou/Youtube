@@ -16,8 +16,8 @@ def token():
     # Access tokens live 1 hour; refresh 5 minutes early so long uploads keep working.
     if "t" not in _token or time.time() > _token.get("exp", 0):
         body = urllib.parse.urlencode({
-            "client_id": os.environ["YOUTUBE_CLIENT_ID"], "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
-            "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"], "grant_type": "refresh_token"}).encode()
+            "client_id": os.environ["YOUTUBE_CLIENT_ID"].strip(), "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"].strip(),
+            "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"].strip(), "grant_type": "refresh_token"}).encode()
         with urllib.request.urlopen("https://oauth2.googleapis.com/token", body, timeout=30) as r:
             tok = json.load(r)
         _token["t"], _token["scopes"] = tok["access_token"], set(tok.get("scope", "").split())

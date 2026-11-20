@@ -222,8 +222,8 @@ const alock = fs.existsSync(path.join(pub, "audio.lock.json")) ? JSON.parse(fs.r
 for (const x of sfx) x.len = alock.sfx?.[x.id]?.seconds ?? 1.0;
 const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops, clock };
 // Music stem (no voice, no effects): the render gates measure it against the narration (R8) after the render.
-fs.writeFileSync(path.join(pub, "props-music.json"), JSON.stringify({ ...props, voice: null, sfx: [] }));
 fs.mkdirSync(pub, { recursive: true });
+fs.writeFileSync(path.join(pub, "props-music.json"), JSON.stringify({ ...props, voice: null, sfx: [] }));
 fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));
 fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, firstWord, voiceLufs, theme, shots, sfx, music, drops, clock, assetsUsed: [...used] }, null, 1));
 if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(pub, "narration.mp3"));

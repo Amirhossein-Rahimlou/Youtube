@@ -37,9 +37,9 @@ def http(method, url, body=None, headers=None, raw=None):
 
 def access_token():
     body = urllib.parse.urlencode({
-        "client_id": os.environ["YOUTUBE_CLIENT_ID"],
-        "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
-        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"],
+        "client_id": os.environ["YOUTUBE_CLIENT_ID"].strip(),
+        "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"].strip(),
         "grant_type": "refresh_token",
     }).encode()
     tok = http("POST", "https://oauth2.googleapis.com/token", raw=body,
