@@ -91,8 +91,9 @@ def plan_gates(vdir, pub):
     # G1 cadence: visuals change every 2-5 s, like the benchmark channels; data shots may hold longer.
     med = st.median(lens)
     R.gate("G1a", "Median shot length", med <= 4.0, f"{med:.2f} s", "<= 4.0 s")
-    long_ = [s for s in shots if (s["to"] - s["from"]) > (9.0 if s["kind"] in DATA_KINDS else 6.5)]
-    R.gate("G1b", "No over-long shot", not long_, f"{len(long_)} too long", "photo/clip <= 6.5 s, data <= 9 s",
+    # 3D reconstructions move (camera, people, trails) and carry labels, so they may hold like data shots.
+    long_ = [s for s in shots if (s["to"] - s["from"]) > (9.0 if s["kind"] in DATA_KINDS | {"scene3d"} else 6.5)]
+    R.gate("G1b", "No over-long shot", not long_, f"{len(long_)} too long", "photo/clip <= 6.5 s, data and 3D <= 9 s",
            [f"{s['id']} ({s['kind']}) holds {s['to'] - s['from']:.1f} s: split it or add a second visual" for s in long_])
     short = [s for s in shots if (s["to"] - s["from"]) < 0.9]
     R.gate("G1c", "No flash-frame shots", not short, f"{len(short)} under 0.9 s", ">= 0.9 s", [f"{s['id']} is {s['to'] - s['from']:.2f} s" for s in short])

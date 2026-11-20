@@ -359,54 +359,48 @@
   {
    "id": "s017",
    "at": "This is the night",
-   "kind": "plan",
-   "shows": "reconstruction floor plan, ground floor",
+   "kind": "scene3d",
+   "shows": "3D establishing orbit of the palace at night",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
+    "set": "sets/gardner.json",
+    "story": [
+     "00:20:00",
+     "00:30:00"
     ],
-    "floor": "Ground floor",
-    "title": "The Gardner Museum"
-   }
+    "cam": {
+     "orbit": {
+      "center": [
+       16,
+       23,
+       4
+      ],
+      "radius": 70,
+      "height": 42,
+      "deg": [
+       -120,
+       -75
+      ]
+     },
+     "lens": 30,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "ghost_exterior": true
+    },
+    "labels": [
+     {
+      "text": "Isabella Stewart Gardner Museum",
+      "sub": "Boston \u00b7 March 18, 1990",
+      "at": [
+       16,
+       23,
+       23
+      ]
+     }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s018",
@@ -748,64 +742,66 @@
   {
    "id": "s044",
    "at": "There was one alarm",
-   "kind": "plan",
-   "shows": "security office, alarm button",
+   "kind": "scene3d",
+   "shows": "3D detail: the security desk and its alarm button",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "00:40:00",
+     "00:41:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       27,
+       -6,
+       7
+      ],
+      "at": [
+       20.5,
+       5.6,
+       1.0
+      ]
      },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
+     "to": {
+      "pos": [
+       25,
+       -3,
+       5.5
+      ],
+      "at": [
+       20.5,
+       5.4,
+       1.0
+      ]
      },
+     "lens": 55,
+     "fstop": 4
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 2.4,
+     "highlight": [
+      "deskhall"
+     ]
+    },
+    "labels": [
      {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "Alarm button",
+      "sub": "the only line to police",
+      "at": [
+       21.4,
+       6.0,
+       1.3
+      ]
      }
-    ],
-    "active": [
-     "office"
-    ],
-    "marks": [
-     {
-      "x": 1250,
-      "y": 440,
-      "label": "ALARM BUTTON"
-     }
-    ],
-    "floor": "Ground floor",
-    "sensor": "ALARM"
-   }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s045",
@@ -832,74 +828,114 @@
   {
    "id": "s047",
    "at": "Around twelve thirty",
-   "kind": "clip",
-   "shows": "a parked car at night",
+   "kind": "scene3d",
+   "shows": "3D high wide: the hatchback rolls up Palace Road and stops",
    "props": {
-    "video": "@v-car-night-1"
+    "set": "sets/gardner.json",
+    "story": [
+     "00:24:30",
+     "00:30:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -60,
+       -45,
+       34
+      ],
+      "at": [
+       -20,
+       -8,
+       0
+      ]
+     },
+     "to": {
+      "pos": [
+       -48,
+       -50,
+       30
+      ],
+      "at": [
+       -12,
+       -8,
+       0
+      ]
+     },
+     "lens": 35,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": [
+     {
+      "text": "Palace Road",
+      "sub": "12:30 AM",
+      "at": [
+       -30,
+       -9,
+       0.2
+      ]
+     }
+    ]
    },
-   "match": "related"
+   "match": "own"
   },
   {
    "id": "s048",
    "at": "noticed a hatchback parked",
-   "kind": "plan",
-   "shows": "Palace Road beside the museum",
+   "kind": "scene3d",
+   "shows": "3D street level: hatchback parked on Palace Road",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "00:29:00",
+     "00:33:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -26,
+       -22,
+       2.2
+      ],
+      "at": [
+       -9,
+       -7.5,
+       1.0
+      ]
      },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
+     "to": {
+      "pos": [
+       -20,
+       -22,
+       2.0
+      ],
+      "at": [
+       -9,
+       -7.5,
+       1.0
+      ]
      },
+     "lens": 40,
+     "fstop": 4
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": [
      {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "Hatchback",
+      "sub": "about 100 ft from the side door",
+      "at": [
+       -8.9,
+       -7.5,
+       1.6
+      ]
      }
-    ],
-    "active": [
-     "side"
-    ],
-    "marks": [
-     {
-      "x": 1600,
-      "y": 640,
-      "label": "HATCHBACK"
-     }
-    ],
-    "floor": "Outside",
-    "title": "Palace Road"
-   }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s049",
@@ -916,73 +952,118 @@
   {
    "id": "s050",
    "at": "Inside, Abath made",
-   "kind": "clip",
-   "shows": "a guard's flashlight on rounds",
+   "kind": "scene3d",
+   "shows": "3D cutaway: a guard on rounds through the dark first floor",
    "props": {
-    "video": "@v-flashlight-2"
+    "set": "sets/gardner.json",
+    "story": [
+     "01:00:00",
+     "01:12:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -14,
+       58,
+       30
+      ],
+      "at": [
+       16,
+       30,
+       0
+      ]
+     },
+     "to": {
+      "pos": [
+       -8,
+       62,
+       26
+      ],
+      "at": [
+       18,
+       28,
+       0
+      ]
+     },
+     "lens": 30,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 2.8
+    },
+    "labels": [
+     {
+      "text": "Guard on patrol",
+      "actor": "hestand"
+     }
+    ]
    },
-   "match": "related"
+   "match": "own"
   },
   {
    "id": "s051",
    "at": "he opened the museum's",
-   "kind": "plan",
-   "shows": "the side door",
+   "kind": "scene3d",
+   "shows": "3D: the guard walks to the side door and back",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "00:54:30",
+     "00:56:30"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       14,
+       -9,
+       5
+      ],
+      "at": [
+       21.6,
+       1.5,
+       1.2
+      ]
      },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
+     "to": {
+      "pos": [
+       17,
+       -7,
+       4
+      ],
+      "at": [
+       21.6,
+       1.0,
+       1.2
+      ]
      },
+     "lens": 45,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "ghost_exterior": true,
+     "highlight": [
+      "deskhall"
+     ]
+    },
+    "labels": [
      {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "Side door",
+      "sub": "opened, then shut",
+      "at": [
+       21.6,
+       0,
+       2.4
+      ]
      }
-    ],
-    "active": [
-     "side"
-    ],
-    "marks": [
-     {
-      "x": 1240,
-      "y": 650,
-      "label": "SIDE DOOR"
-     }
-    ],
-    "floor": "Ground floor"
+    ]
    },
+   "match": "own",
    "in": "whip"
   },
   {
@@ -1021,64 +1102,53 @@
   {
    "id": "s055",
    "at": "Two men in police",
-   "kind": "plan",
-   "shows": "the side entrance",
+   "kind": "scene3d",
+   "shows": "3D: two men at the side entrance, 1:24 AM",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "01:21:00",
+     "01:24:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       30,
+       -16,
+       3.0
+      ],
+      "at": [
+       21.6,
+       -1.5,
+       1.4
+      ]
      },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
+     "to": {
+      "pos": [
+       27,
+       -11,
+       2.4
+      ],
+      "at": [
+       21.6,
+       -1,
+       1.4
+      ]
      },
+     "lens": 35,
+     "fstop": 4
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": [
      {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "Two \"officers\"",
+      "actor": "thiefA"
      }
-    ],
-    "active": [
-     "side"
-    ],
-    "marks": [
-     {
-      "x": 1240,
-      "y": 650,
-      "label": "2 MEN"
-     }
-    ],
-    "floor": "Ground floor",
-    "title": "1:24 AM"
-   }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s056",
@@ -1128,12 +1198,52 @@
   {
    "id": "s060",
    "at": "The door opened",
-   "kind": "clip",
-   "shows": "the door opens",
+   "kind": "scene3d",
+   "shows": "3D from the desk: the side door opens",
    "props": {
-    "video": "@v-door-night-2"
+    "set": "sets/gardner.json",
+    "story": [
+     "01:23:40",
+     "01:24:20"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       20.6,
+       7.5,
+       1.7
+      ],
+      "at": [
+       21.6,
+       0.2,
+       1.2
+      ]
+     },
+     "to": {
+      "pos": [
+       20.9,
+       6.5,
+       1.65
+      ],
+      "at": [
+       21.6,
+       0.2,
+       1.2
+      ]
+     },
+     "lens": 24,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ]
+    },
+    "labels": []
    },
-   "match": "related",
+   "match": "own",
    "in": "flash",
    "reveal": true
   },
@@ -1151,71 +1261,61 @@
   {
    "id": "s062",
    "at": "walked up to the",
-   "kind": "plan",
-   "shows": "the security desk",
+   "kind": "scene3d",
+   "shows": "3D cutaway: they walk in to the security desk",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
+    "set": "sets/gardner.json",
+    "story": [
+     "01:24:00",
+     "01:25:30"
     ],
-    "active": [
-     "office"
-    ],
-    "path": [
-     [
-      1340,
-      640
+    "cam": {
+     "from": {
+      "pos": [
+       4,
+       -14,
+       14
+      ],
+      "at": [
+       20,
+       4,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       8,
+       -12,
+       11
+      ],
+      "at": [
+       20,
+       5,
+       0.5
+      ]
+     },
+     "lens": 32,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
      ],
-     [
-      1340,
-      520
-     ],
-     [
-      1300,
-      440
+     "cut": 2.6,
+     "highlight": [
+      "deskhall"
      ]
-    ],
-    "floor": "Ground floor",
-    "title": "1:25 AM"
-   }
+    },
+    "labels": [
+     {
+      "text": "Guard at the desk",
+      "actor": "abath"
+     }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s063",
@@ -1244,73 +1344,61 @@
   {
    "id": "s065",
    "at": "Could he step out",
-   "kind": "plan",
-   "shows": "away from the alarm",
+   "kind": "scene3d",
+   "shows": "3D top-down: the guard steps away from the alarm",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
+    "set": "sets/gardner.json",
+    "story": [
+     "01:25:30",
+     "01:28:00"
     ],
-    "active": [
-     "office"
-    ],
-    "marks": [
-     {
-      "x": 1250,
-      "y": 440,
-      "label": "ALARM BUTTON"
-     }
-    ],
-    "path": [
-     [
-      1300,
-      440
+    "cam": {
+     "from": {
+      "pos": [
+       20.5,
+       2,
+       16
+      ],
+      "at": [
+       20.5,
+       5.5,
+       0
+      ]
+     },
+     "to": {
+      "pos": [
+       20.5,
+       3,
+       13
+      ],
+      "at": [
+       20.5,
+       5.5,
+       0
+      ]
+     },
+     "lens": 35,
+     "fstop": 8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
      ],
-     [
-      1450,
-      480
+     "cut": 2.2,
+     "highlight": [
+      "deskhall"
      ]
-    ],
-    "floor": "Ground floor"
-   }
+    },
+    "labels": [
+     {
+      "text": "Away from the button",
+      "actor": "abath"
+     }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s066",
@@ -1329,12 +1417,58 @@
   {
    "id": "s067",
    "at": "They pushed him against",
-   "kind": "clip",
-   "shows": "handcuffs",
+   "kind": "scene3d",
+   "shows": "3D close: the guard pushed to the wall beside the desk",
    "props": {
-    "video": "@v-handcuffs-1"
+    "set": "sets/gardner.json",
+    "story": [
+     "01:25:50",
+     "01:27:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       17.5,
+       9.5,
+       2.4
+      ],
+      "at": [
+       19.6,
+       6.6,
+       1.1
+      ]
+     },
+     "to": {
+      "pos": [
+       18.2,
+       9.8,
+       2.2
+      ],
+      "at": [
+       19.6,
+       6.6,
+       1.1
+      ]
+     },
+     "lens": 35,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Rick Abath",
+      "sub": "guard, 23",
+      "actor": "abath"
+     }
+    ]
    },
-   "match": "related"
+   "match": "own"
   },
   {
    "id": "s068",
@@ -1342,22 +1476,82 @@
    "kind": "clip",
    "shows": "the second guard is called",
    "props": {
-    "video": "@v-flashlight-3"
+    "video": "@v-flashlight-2"
    },
    "match": "related"
   },
   {
    "id": "s069",
    "at": "When Randy Hestand walked",
+   "kind": "scene3d",
+   "shows": "3D cutaway: the second guard walks to the desk",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "01:20:00",
+     "01:28:30"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       44,
+       16,
+       18
+      ],
+      "at": [
+       18,
+       8,
+       0
+      ]
+     },
+     "to": {
+      "pos": [
+       40,
+       6,
+       15
+      ],
+      "at": [
+       19,
+       6,
+       0
+      ]
+     },
+     "lens": 32,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 2.4,
+     "highlight": [
+      "eastcloister",
+      "deskhall"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Second guard",
+      "actor": "hestand"
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s070",
+   "at": "they handcuffed him too",
    "kind": "clip",
    "shows": "the second guard cuffed",
    "props": {
-    "video": "@v-handcuffs-2"
+    "video": "@v-handcuffs-1"
    },
    "match": "related"
   },
   {
-   "id": "s070",
+   "id": "s071",
    "at": "Gentlemen, this is a",
    "kind": "kinetic",
    "shows": "the line, as the guards recalled it",
@@ -1369,103 +1563,149 @@
     ],
     "every": 6
    },
-   "reveal": true
+   "reveal": true,
+   "in": "zoom"
   },
   {
-   "id": "s071",
+   "id": "s072",
    "at": "They wrapped duct tape",
    "kind": "clip",
    "shows": "duct tape",
    "props": {
     "video": "@v-duct-tape-1"
    },
-   "match": "related",
-   "in": "zoom"
-  },
-  {
-   "id": "s072",
-   "at": "They walked them down",
-   "kind": "plan",
-   "shows": "to the basement",
-   "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
-    ],
-    "path": [
-     [
-      1300,
-      440
-     ],
-     [
-      900,
-      680
-     ],
-     [
-      700,
-      700
-     ]
-    ],
-    "marks": [
-     {
-      "x": 700,
-      "y": 700,
-      "label": "BASEMENT STAIRS"
-     }
-    ],
-    "floor": "Ground floor"
-   }
-  },
-  {
-   "id": "s073",
-   "at": "chained them to pipes",
-   "kind": "clip",
-   "shows": "basement pipes",
-   "props": {
-    "video": "@v-basement-1"
-   },
    "match": "related"
   },
   {
+   "id": "s073",
+   "at": "They walked them down",
+   "kind": "scene3d",
+   "shows": "3D: guards taken to two places in the basement",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "01:28:00",
+     "01:36:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       40,
+       -14,
+       6
+      ],
+      "at": [
+       22,
+       6,
+       -3.0
+      ]
+     },
+     "to": {
+      "pos": [
+       36,
+       -6,
+       3
+      ],
+      "at": [
+       22,
+       7,
+       -3.0
+      ]
+     },
+     "lens": 30,
+     "fstop": 8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "b",
+      "f1"
+     ],
+     "cut": 1.2,
+     "highlight": [
+      "bpipe",
+      "bshop"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Steam pipe",
+      "room": "bpipe"
+     },
+     {
+      "text": "Workbench",
+      "room": "bshop"
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
    "id": "s074",
+   "at": "chained them to pipes",
+   "kind": "scene3d",
+   "shows": "3D detail: the steam pipe in the basement",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "01:33:00",
+     "01:34:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       26.5,
+       1.0,
+       -2.2
+      ],
+      "at": [
+       22,
+       3.4,
+       -2.7
+      ]
+     },
+     "to": {
+      "pos": [
+       25.5,
+       0.8,
+       -2.3
+      ],
+      "at": [
+       22,
+       3.4,
+       -2.7
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "exterior": false,
+     "levels": [
+      "b"
+     ],
+     "highlight": [
+      "bpipe"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Steam pipe",
+      "sub": "first guard",
+      "at": [
+       22,
+       3.0,
+       -2.6
+      ]
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s075",
    "at": "Now the thieves had",
    "kind": "number",
    "shows": "zero alarms",
@@ -1477,7 +1717,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s075",
+   "id": "s076",
    "at": "Nobody outside knew",
    "kind": "kinetic",
    "shows": "no one knew",
@@ -1486,10 +1726,11 @@
      "Nobody outside",
      "_knew._"
     ]
-   }
+   },
+   "in": "whip"
   },
   {
-   "id": "s076",
+   "id": "s077",
    "at": "The museum did have",
    "kind": "plan",
    "shows": "motion sensors in every gallery",
@@ -1555,11 +1796,10 @@
     ],
     "floor": "2nd floor",
     "sensor": "SENSORS"
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s077",
+   "id": "s078",
    "at": "But they did record",
    "kind": "kinetic",
    "shows": "the log",
@@ -1571,7 +1811,7 @@
    }
   },
   {
-   "id": "s078",
+   "id": "s079",
    "at": "At one forty eight",
    "kind": "chapter",
    "shows": "chapter 4: The Dutch Room",
@@ -1582,76 +1822,67 @@
    "in": "dip"
   },
   {
-   "id": "s079",
+   "id": "s080",
    "at": "a sensor on the",
-   "kind": "plan",
-   "shows": "Dutch Room motion at 1:48",
+   "kind": "scene3d",
+   "shows": "3D cutaway: motion in the Dutch Room at 1:48",
    "props": {
-    "rooms": [
-     {
-      "id": "dutch",
-      "label": "Dutch Room",
-      "x": 60,
-      "y": 40,
-      "w": 400,
-      "h": 350
-     },
-     {
-      "id": "short",
-      "label": "Short Gallery",
-      "x": 60,
-      "y": 430,
-      "w": 400,
-      "h": 200
-     },
-     {
-      "id": "court",
-      "label": "Courtyard (open)",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "tapestry",
-      "label": "Tapestry Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 590
-     },
-     {
-      "id": "stairs",
-      "label": "Stairs",
-      "x": 520,
-      "y": 40,
-      "w": 220,
-      "h": 90
-     }
+    "set": "sets/gardner.json",
+    "story": [
+     "01:45:00",
+     "01:49:00"
     ],
-    "active": [
-     "dutch"
-    ],
-    "path": [
-     [
-      630,
-      90
+    "cam": {
+     "from": {
+      "pos": [
+       38,
+       -14,
+       36
+      ],
+      "at": [
+       11,
+       10,
+       5
+      ]
+     },
+     "to": {
+      "pos": [
+       30,
+       -18,
+       30
+      ],
+      "at": [
+       9,
+       8,
+       5
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f2"
      ],
-     [
-      460,
-      90
-     ],
-     [
-      260,
-      220
+     "cut": 2.6,
+     "highlight": [
+      "dutchroom"
      ]
-    ],
-    "floor": "2nd floor",
-    "title": "Dutch Room"
-   }
+    },
+    "labels": [
+     {
+      "text": "Dutch Room",
+      "sub": "motion 1:48 AM",
+      "room": "dutchroom"
+     }
+    ]
+   },
+   "match": "own"
   },
   {
-   "id": "s080",
+   "id": "s081",
    "at": "On the wall hung",
    "kind": "photo",
    "shows": "The Storm on the Sea of Galilee",
@@ -1660,10 +1891,11 @@
     "style": "full",
     "tag": "Rembrandt, 1633"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "push"
   },
   {
-   "id": "s081",
+   "id": "s082",
    "at": "It is the only",
    "kind": "photo",
    "shows": "the wave and the boat",
@@ -1676,11 +1908,10 @@
     ],
     "move": "in"
    },
-   "match": "exact",
-   "in": "push"
+   "match": "exact"
   },
   {
-   "id": "s082",
+   "id": "s083",
    "at": "A tiny boat, a",
    "kind": "photo",
    "shows": "Rembrandt's self-portrait in the boat",
@@ -1696,18 +1927,71 @@
    "match": "exact"
   },
   {
-   "id": "s083",
+   "id": "s084",
    "at": "The thieves pulled it",
-   "kind": "clip",
-   "shows": "glass breaking",
+   "kind": "scene3d",
+   "shows": "3D detail: the Rembrandt frame on the Dutch Room wall",
    "props": {
-    "video": "@v-broken-glass-1"
+    "set": "sets/gardner.json",
+    "story": [
+     "01:52:00",
+     "01:58:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       6,
+       5,
+       7.4
+      ],
+      "at": [
+       0.2,
+       6.8,
+       7.3
+      ]
+     },
+     "to": {
+      "pos": [
+       5,
+       6.2,
+       7.3
+      ],
+      "at": [
+       0.2,
+       6.8,
+       7.3
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "exterior": false,
+     "levels": [
+      "f2"
+     ],
+     "highlight": [
+      "dutchroom"
+     ]
+    },
+    "labels": [
+     {
+      "text": "The Storm on the Sea of Galilee",
+      "sub": "cut from its frame",
+      "at": [
+       0.2,
+       6.8,
+       8.3
+      ]
+     }
+    ]
    },
-   "match": "related",
+   "match": "own",
    "reveal": true
   },
   {
-   "id": "s084",
+   "id": "s085",
    "at": "instead of carrying the",
    "kind": "clip",
    "shows": "a blade cutting",
@@ -1717,7 +2001,7 @@
    "match": "related"
   },
   {
-   "id": "s085",
+   "id": "s086",
    "at": "Next to it, they",
    "kind": "photo",
    "shows": "A Lady and Gentleman in Black",
@@ -1726,10 +2010,11 @@
     "style": "full",
     "tag": "Rembrandt, 1633"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "whipL"
   },
   {
-   "id": "s086",
+   "id": "s087",
    "at": "Then they took The",
    "kind": "photo",
    "shows": "The Concert, Vermeer",
@@ -1738,11 +2023,10 @@
     "style": "full",
     "tag": "Vermeer"
    },
-   "match": "exact",
-   "in": "whipL"
+   "match": "exact"
   },
   {
-   "id": "s087",
+   "id": "s088",
    "at": "The Vermeer that Isabella",
    "kind": "photo",
    "shows": "The Concert detail",
@@ -1758,7 +2042,7 @@
    "match": "exact"
   },
   {
-   "id": "s088",
+   "id": "s089",
    "at": "There are fewer than",
    "kind": "photo",
    "shows": "another Vermeer, for scale of rarity",
@@ -1769,7 +2053,7 @@
    "match": "related"
   },
   {
-   "id": "s089",
+   "id": "s090",
    "at": "This one alone may",
    "kind": "number",
    "shows": "most valuable stolen painting",
@@ -1784,7 +2068,7 @@
    "in": "zoom"
   },
   {
-   "id": "s090",
+   "id": "s091",
    "at": "They also took a",
    "kind": "photo",
    "shows": "Flinck, Landscape with an Obelisk",
@@ -1792,10 +2076,11 @@
     "img": "@flinck",
     "style": "print"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "zoom"
   },
   {
-   "id": "s091",
+   "id": "s092",
    "at": "A Rembrandt self portrait",
    "kind": "photo",
    "shows": "the stamp-sized Rembrandt etching",
@@ -1804,11 +2089,10 @@
     "style": "print",
     "rot": 2
    },
-   "match": "exact",
-   "in": "zoom"
+   "match": "exact"
   },
   {
-   "id": "s092",
+   "id": "s093",
    "at": "And a bronze Chinese",
    "kind": "photo",
    "shows": "Shang bronze gu",
@@ -1819,7 +2103,7 @@
    "match": "exact"
   },
   {
-   "id": "s093",
+   "id": "s094",
    "at": "Then the sensors tracked",
    "kind": "chapter",
    "shows": "chapter 5: The Short Gallery",
@@ -1830,76 +2114,72 @@
    "in": "dip"
   },
   {
-   "id": "s094",
+   "id": "s095",
    "at": "down the hall to",
-   "kind": "plan",
-   "shows": "Short Gallery motion",
+   "kind": "scene3d",
+   "shows": "3D: one man crosses to the Short Gallery at 1:51",
    "props": {
-    "rooms": [
-     {
-      "id": "dutch",
-      "label": "Dutch Room",
-      "x": 60,
-      "y": 40,
-      "w": 400,
-      "h": 350
-     },
-     {
-      "id": "short",
-      "label": "Short Gallery",
-      "x": 60,
-      "y": 430,
-      "w": 400,
-      "h": 200
-     },
-     {
-      "id": "court",
-      "label": "Courtyard (open)",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "tapestry",
-      "label": "Tapestry Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 590
-     },
-     {
-      "id": "stairs",
-      "label": "Stairs",
-      "x": 520,
-      "y": 40,
-      "w": 220,
-      "h": 90
-     }
+    "set": "sets/gardner.json",
+    "story": [
+     "01:49:30",
+     "01:51:30"
     ],
-    "active": [
-     "short"
-    ],
-    "path": [
-     [
-      260,
-      220
+    "cam": {
+     "from": {
+      "pos": [
+       -12,
+       30,
+       26
+      ],
+      "at": [
+       18,
+       34,
+       5
+      ]
+     },
+     "to": {
+      "pos": [
+       -10,
+       38,
+       22
+      ],
+      "at": [
+       20,
+       38,
+       5
+      ]
+     },
+     "lens": 30,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f2"
      ],
-     [
-      260,
-      410
-     ],
-     [
-      260,
-      530
+     "cut": 2.4,
+     "highlight": [
+      "shortgallery",
+      "dutchroom"
      ]
-    ],
-    "floor": "2nd floor",
-    "title": "Short Gallery"
-   }
+    },
+    "labels": [
+     {
+      "text": "Short Gallery",
+      "sub": "motion 1:51 AM",
+      "room": "shortgallery"
+     },
+     {
+      "text": "Thief 2",
+      "actor": "thiefB"
+     }
+    ]
+   },
+   "match": "own"
   },
   {
-   "id": "s095",
+   "id": "s096",
    "at": "Here, they took five",
    "kind": "photo",
    "shows": "Degas works on paper",
@@ -1908,10 +2188,11 @@
     "style": "full",
     "tag": "Edgar Degas"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "whip"
   },
   {
-   "id": "s096",
+   "id": "s097",
    "at": "Pencil and ink",
    "kind": "kinetic",
    "shows": "small works on paper",
@@ -1922,11 +2203,10 @@
      "Wash."
     ],
     "every": 6
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s097",
+   "id": "s098",
    "at": "Worth far less",
    "kind": "kinetic",
    "shows": "lesser value",
@@ -1938,7 +2218,7 @@
    }
   },
   {
-   "id": "s098",
+   "id": "s099",
    "at": "And then they tried",
    "kind": "photo",
    "shows": "Napoleonic flag eagle finial",
@@ -1950,19 +2230,70 @@
    "in": "whip"
   },
   {
-   "id": "s099",
+   "id": "s100",
    "at": "They worked at the",
-   "kind": "kinetic",
-   "shows": "the flag case screws",
+   "kind": "scene3d",
+   "shows": "3D detail: the flag case in the Short Gallery",
    "props": {
-    "lines": [
-     "They gave up",
-     "on the _flag._"
+    "set": "sets/gardner.json",
+    "story": [
+     "01:58:00",
+     "02:04:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       27,
+       39,
+       7.6
+      ],
+      "at": [
+       19.6,
+       35.6,
+       7.0
+      ]
+     },
+     "to": {
+      "pos": [
+       26,
+       41,
+       7.4
+      ],
+      "at": [
+       19.6,
+       35.6,
+       7.0
+      ]
+     },
+     "lens": 60,
+     "fstop": 3.5
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f2"
+     ],
+     "highlight": [
+      "shortgallery"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Flag case",
+      "sub": "screws left in a sand bucket",
+      "at": [
+       19.6,
+       35.6,
+       7.6
+      ]
+     }
     ]
-   }
+   },
+   "match": "own"
   },
   {
-   "id": "s100",
+   "id": "s101",
    "at": "So they took the",
    "kind": "photo",
    "shows": "the bronze eagle finial",
@@ -1970,10 +2301,11 @@
     "img": "@eagle-finial",
     "style": "print"
    },
-   "match": "related"
+   "match": "related",
+   "in": "push"
   },
   {
-   "id": "s101",
+   "id": "s102",
    "at": "Think about that",
    "kind": "kinetic",
    "shows": "the odd choice",
@@ -1983,11 +2315,10 @@
      "Time for a _flagpole?_"
     ]
    },
-   "reveal": true,
-   "in": "push"
+   "reveal": true
   },
   {
-   "id": "s102",
+   "id": "s103",
    "at": "Upstairs, on the third",
    "kind": "plan",
    "shows": "third floor, Titian Room",
@@ -2027,7 +2358,7 @@
    }
   },
   {
-   "id": "s103",
+   "id": "s104",
    "at": "Many experts call it",
    "kind": "photo",
    "shows": "Titian, The Rape of Europa",
@@ -2039,7 +2370,7 @@
    "match": "exact"
   },
   {
-   "id": "s104",
+   "id": "s105",
    "at": "The thieves never went",
    "kind": "kinetic",
    "shows": "never went upstairs",
@@ -2051,7 +2382,7 @@
    }
   },
   {
-   "id": "s105",
+   "id": "s106",
    "at": "There is one more",
    "kind": "chapter",
    "shows": "chapter 6: Two trips to the car",
@@ -2062,63 +2393,67 @@
    "in": "dip"
   },
   {
-   "id": "s106",
+   "id": "s107",
    "at": "Downstairs in the Blue",
-   "kind": "plan",
-   "shows": "the Blue Room",
+   "kind": "scene3d",
+   "shows": "3D: the Blue Room on the first floor",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "02:20:00",
+     "02:21:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       44,
+       30,
+       10
+      ],
+      "at": [
+       18,
+       42,
+       1.5
+      ]
      },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
+     "to": {
+      "pos": [
+       42,
+       34,
+       8
+      ],
+      "at": [
+       18,
+       42,
+       1.5
+      ]
      },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 3.0,
+     "highlight": [
+      "blueroom"
+     ]
+    },
+    "labels": [
      {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "Blue Room",
+      "sub": "Manet, Chez Tortoni",
+      "room": "blueroom"
      }
-    ],
-    "active": [
-     "blue"
-    ],
-    "floor": "Ground floor",
-    "title": "Blue Room"
+    ]
    },
-   "in": "whipL"
+   "match": "own"
   },
   {
-   "id": "s107",
+   "id": "s108",
    "at": "A man in a",
    "kind": "photo",
    "shows": "Manet, Chez Tortoni",
@@ -2130,17 +2465,70 @@
    "match": "exact"
   },
   {
-   "id": "s108",
+   "id": "s109",
    "at": "It was taken that",
-   "kind": "clip",
-   "shows": "dark gallery",
+   "kind": "scene3d",
+   "shows": "3D detail: the Manet's empty place on the Blue Room wall",
    "props": {
-    "video": "@v-museum-dark-2"
+    "set": "sets/gardner.json",
+    "story": [
+     "02:30:00",
+     "02:31:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       16.4,
+       41,
+       2.0
+      ],
+      "at": [
+       18.9,
+       46.0,
+       1.55
+      ]
+     },
+     "to": {
+      "pos": [
+       17.8,
+       41.6,
+       1.9
+      ],
+      "at": [
+       18.9,
+       46.0,
+       1.55
+      ]
+     },
+     "lens": 60,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "highlight": [
+      "blueroom"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Chez Tortoni",
+      "sub": "Manet \u00b7 taken",
+      "at": [
+       18.9,
+       46.0,
+       1.9
+      ]
+     }
+    ]
    },
-   "match": "related"
+   "match": "own"
   },
   {
-   "id": "s109",
+   "id": "s110",
    "at": "But the motion sensor",
    "kind": "plan",
    "shows": "Blue Room, no motion logged",
@@ -2200,7 +2588,7 @@
    }
   },
   {
-   "id": "s110",
+   "id": "s111",
    "at": "The only footsteps it",
    "kind": "kinetic",
    "shows": "only the guard's rounds",
@@ -2210,73 +2598,76 @@
      "_guard's_ footsteps."
     ]
    },
-   "reveal": true
-  },
-  {
-   "id": "s111",
-   "at": "And Manet's empty frame",
-   "kind": "plan",
-   "shows": "the frame found in the security office",
-   "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
-    ],
-    "active": [
-     "office"
-    ],
-    "marks": [
-     {
-      "x": 1340,
-      "y": 430,
-      "label": "EMPTY FRAME, ON A CHAIR"
-     }
-    ],
-    "floor": "Ground floor"
-   },
-   "in": "zoom"
+   "reveal": true,
+   "in": "whipL"
   },
   {
    "id": "s112",
-   "at": "It was found on",
+   "at": "And Manet's empty frame",
+   "kind": "scene3d",
+   "shows": "3D detail: the empty Manet frame in the security director's office",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "02:38:00",
+     "02:41:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       35.5,
+       9.5,
+       3.6
+      ],
+      "at": [
+       30.3,
+       5.6,
+       0.6
+      ]
+     },
+     "to": {
+      "pos": [
+       34.5,
+       10.5,
+       3.2
+      ],
+      "at": [
+       30.3,
+       5.6,
+       0.6
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 2.4,
+     "highlight": [
+      "secoffice"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Empty frame",
+      "sub": "Manet's, far from its room",
+      "at": [
+       30.3,
+       5.6,
+       0.9
+      ]
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s113",
+   "at": "It turned up in",
    "kind": "photo",
    "shows": "an empty frame",
    "props": {
@@ -2286,17 +2677,75 @@
    "match": "related"
   },
   {
-   "id": "s113",
+   "id": "s114",
    "at": "The thieves also went",
-   "kind": "clip",
-   "shows": "a VHS tape pulled from the recorder",
+   "kind": "scene3d",
+   "shows": "3D: the security office, tape recorder and printer",
    "props": {
-    "video": "@v-vhs-1"
+    "set": "sets/gardner.json",
+    "story": [
+     "02:37:00",
+     "02:40:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       36,
+       10,
+       12
+      ],
+      "at": [
+       27.9,
+       2,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       34,
+       4,
+       10
+      ],
+      "at": [
+       27.9,
+       2,
+       0.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 2.4,
+     "highlight": [
+      "secoffice"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Tape recorder",
+      "sub": "tape taken",
+      "at": [
+       27.9,
+       2.0,
+       1.4
+      ]
+     },
+     {
+      "text": "Thief 2",
+      "actor": "thiefB"
+     }
+    ]
    },
-   "match": "related"
+   "match": "own"
   },
   {
-   "id": "s114",
+   "id": "s115",
    "at": "They took the printouts",
    "kind": "kinetic",
    "shows": "motion log printouts",
@@ -2308,7 +2757,7 @@
    }
   },
   {
-   "id": "s115",
+   "id": "s116",
    "at": "They did not know",
    "kind": "kinetic",
    "shows": "the log survived",
@@ -2318,151 +2767,143 @@
      "still on the *computer.*"
     ]
    },
-   "reveal": true
-  },
-  {
-   "id": "s116",
-   "at": "At two forty, the",
-   "kind": "plan",
-   "shows": "side door opens at 2:40",
-   "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
-    ],
-    "active": [
-     "side"
-    ],
-    "path": [
-     [
-      1340,
-      440
-     ],
-     [
-      1340,
-      640
-     ]
-    ],
-    "floor": "Ground floor",
-    "title": "2:40 AM"
-   },
-   "in": "whip"
+   "reveal": true,
+   "in": "zoom"
   },
   {
    "id": "s117",
-   "at": "At two forty five",
-   "kind": "plan",
-   "shows": "side door opens again at 2:45",
+   "at": "At two forty, the",
+   "kind": "scene3d",
+   "shows": "3D: first trip out the side door, 2:40",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "02:38:30",
+     "02:41:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       6,
+       -30,
+       12
+      ],
+      "at": [
+       21.6,
+       -2,
+       1
+      ]
      },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
+     "to": {
+      "pos": [
+       10,
+       -28,
+       9
+      ],
+      "at": [
+       19,
+       -5,
+       1
+      ]
      },
+     "lens": 35,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "ghost_exterior": true
+    },
+    "labels": [
      {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "2:40 AM",
+      "sub": "door opens",
+      "at": [
+       21.6,
+       0,
+       2.6
+      ]
      }
-    ],
-    "active": [
-     "side"
-    ],
-    "path": [
-     [
-      1340,
-      440
-     ],
-     [
-      1340,
-      640
-     ]
-    ],
-    "floor": "Ground floor",
-    "title": "2:45 AM"
-   }
+    ]
+   },
+   "match": "own"
   },
   {
    "id": "s118",
+   "at": "At two forty five",
+   "kind": "scene3d",
+   "shows": "3D: second trip, then the car leaves",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "02:43:00",
+     "02:47:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       60,
+       -40,
+       30
+      ],
+      "at": [
+       20,
+       -6,
+       0
+      ]
+     },
+     "to": {
+      "pos": [
+       40,
+       -50,
+       22
+      ],
+      "at": [
+       30,
+       -8,
+       0
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "ghost_exterior": true
+    },
+    "labels": [
+     {
+      "text": "2:45 AM",
+      "sub": "door opens again",
+      "at": [
+       21.6,
+       0,
+       2.6
+      ]
+     },
+     {
+      "text": "Hatchback",
+      "at": [
+       18.1,
+       -7.5,
+       1.5
+      ]
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s119",
    "at": "Two trips to the",
    "kind": "clip",
    "shows": "car at night",
    "props": {
-    "video": "@v-car-night-2"
+    "video": "@v-car-night-1"
    },
    "match": "related"
   },
   {
-   "id": "s119",
+   "id": "s120",
    "at": "Eighty one minutes after",
    "kind": "number",
    "shows": "81 minutes",
@@ -2477,28 +2918,119 @@
    "in": "zoom"
   },
   {
-   "id": "s120",
-   "at": "the two men drove",
-   "kind": "clip",
-   "shows": "car drives away, tail lights",
-   "props": {
-    "video": "@v-car-night-3"
-   },
-   "match": "related"
-  },
-  {
    "id": "s121",
-   "at": "Behind them, two guards",
-   "kind": "clip",
-   "shows": "the basement",
+   "at": "the two men drove",
+   "kind": "scene3d",
+   "shows": "3D street level: the hatchback drives away",
    "props": {
-    "video": "@v-basement-2"
+    "set": "sets/gardner.json",
+    "story": [
+     "02:46:00",
+     "02:47:10"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       40,
+       -12,
+       1.4
+      ],
+      "at": [
+       20,
+       -7.5,
+       1.0
+      ]
+     },
+     "to": {
+      "pos": [
+       40,
+       -12,
+       1.4
+      ],
+      "at": [
+       60,
+       -7.5,
+       1.0
+      ]
+     },
+     "lens": 45,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
    },
-   "match": "related",
-   "in": "push"
+   "match": "own",
+   "in": "whip"
   },
   {
    "id": "s122",
+   "at": "Behind them, two guards",
+   "kind": "scene3d",
+   "shows": "3D: car gone, the guards still chained in the basement",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "02:47:00",
+     "02:58:00"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       50,
+       50,
+       40
+      ],
+      "at": [
+       22,
+       8,
+       -3
+      ]
+     },
+     "to": {
+      "pos": [
+       56,
+       30,
+       30
+      ],
+      "at": [
+       22,
+       6,
+       -3
+      ]
+     },
+     "lens": 30,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "ghost_exterior": true,
+     "levels": [
+      "b",
+      "f1"
+     ],
+     "cut": 1.0,
+     "highlight": [
+      "bpipe",
+      "bshop"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Guard 1",
+      "actor": "abath"
+     },
+     {
+      "text": "Guard 2",
+      "actor": "hestand"
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s123",
    "at": "The guards sat there",
    "kind": "chapter",
    "shows": "chapter 7: The morning",
@@ -2509,7 +3041,7 @@
    "in": "dip"
   },
   {
-   "id": "s123",
+   "id": "s124",
    "at": "In the morning, the",
    "kind": "clip",
    "shows": "morning in the city",
@@ -2519,7 +3051,7 @@
    "match": "related"
   },
   {
-   "id": "s124",
+   "id": "s125",
    "at": "Nobody answered the door",
    "kind": "photo",
    "shows": "the Palace Road entrance",
@@ -2530,17 +3062,18 @@
    "match": "exact"
   },
   {
-   "id": "s125",
+   "id": "s126",
    "at": "When police finally went",
    "kind": "clip",
    "shows": "police arrive",
    "props": {
     "video": "@v-police-lights-3"
    },
-   "match": "related"
+   "match": "related",
+   "in": "push"
   },
   {
-   "id": "s126",
+   "id": "s127",
    "at": "Then they found the",
    "kind": "photo",
    "shows": "the empty frames",
@@ -2553,7 +3086,7 @@
    "reveal": true
   },
   {
-   "id": "s127",
+   "id": "s128",
    "at": "Thirteen works were gone",
    "kind": "number",
    "shows": "13 works",
@@ -2565,7 +3098,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s128",
+   "id": "s129",
    "at": "The value was put",
    "kind": "number",
    "shows": "$500 million",
@@ -2579,7 +3112,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s129",
+   "id": "s130",
    "at": "It is still called",
    "kind": "kinetic",
    "shows": "largest property theft",
@@ -2591,7 +3124,7 @@
    }
   },
   {
-   "id": "s130",
+   "id": "s131",
    "at": "The FBI took the",
    "kind": "photo",
    "shows": "FBI seal",
@@ -2599,10 +3132,11 @@
     "img": "@fbi-seal",
     "style": "full"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "whipL"
   },
   {
-   "id": "s131",
+   "id": "s132",
    "at": "Agents chased tips across",
    "kind": "map",
    "shows": "tips across the US",
@@ -2622,21 +3156,20 @@
      }
     ]
    },
-   "src": "sources.md (FBI 2013)",
-   "in": "whipL"
+   "src": "sources.md (FBI 2013)"
   },
   {
-   "id": "s132",
+   "id": "s133",
    "at": "They looked at Boston",
    "kind": "clip",
    "shows": "searching",
    "props": {
-    "video": "@v-flashlight-4"
+    "video": "@v-flashlight-3"
    },
    "match": "related"
   },
   {
-   "id": "s133",
+   "id": "s134",
    "at": "and at the guard",
    "kind": "photo",
    "shows": "the door the guard opened",
@@ -2647,7 +3180,7 @@
    "match": "exact"
   },
   {
-   "id": "s134",
+   "id": "s135",
    "at": "Abath was questioned for",
    "kind": "kinetic",
    "shows": "Abath's position",
@@ -2659,7 +3192,7 @@
    }
   },
   {
-   "id": "s135",
+   "id": "s136",
    "at": "He was never charged",
    "kind": "kinetic",
    "shows": "never charged",
@@ -2668,10 +3201,11 @@
      "Never",
      "_charged._"
     ]
-   }
+   },
+   "in": "zoom"
   },
   {
-   "id": "s136",
+   "id": "s137",
    "at": "In nineteen ninety four",
    "kind": "docket",
    "shows": "the 1994 anonymous letter (our summary)",
@@ -2685,11 +3219,10 @@
     ],
     "stamp": "ANONYMOUS"
    },
-   "src": "sources.md",
-   "in": "zoom"
+   "src": "sources.md"
   },
   {
-   "id": "s137",
+   "id": "s138",
    "at": "The writer offered to",
    "kind": "clip",
    "shows": "an anonymous letter",
@@ -2699,7 +3232,7 @@
    "match": "related"
   },
   {
-   "id": "s138",
+   "id": "s139",
    "at": "asked the Boston Globe",
    "kind": "clip",
    "shows": "newspaper presses",
@@ -2709,7 +3242,7 @@
    "match": "related"
   },
   {
-   "id": "s139",
+   "id": "s140",
    "at": "The Globe printed it",
    "kind": "kinetic",
    "shows": "the code was printed",
@@ -2721,17 +3254,18 @@
    }
   },
   {
-   "id": "s140",
+   "id": "s141",
    "at": "Then a second letter",
    "kind": "clip",
    "shows": "a second letter: the writer backs out",
    "props": {
     "video": "@v-letter-2"
    },
-   "match": "related"
+   "match": "related",
+   "in": "whip"
   },
   {
-   "id": "s141",
+   "id": "s142",
    "at": "He was never heard",
    "kind": "kinetic",
    "shows": "silence",
@@ -2740,11 +3274,10 @@
      "Never heard",
      "from _again._"
     ]
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s142",
+   "id": "s143",
    "at": "In nineteen ninety seven",
    "kind": "clip",
    "shows": "warehouse at night",
@@ -2754,17 +3287,17 @@
    "match": "related"
   },
   {
-   "id": "s143",
+   "id": "s144",
    "at": "Someone showed him a",
    "kind": "clip",
    "shows": "a canvas by flashlight",
    "props": {
-    "video": "@v-flashlight-5"
+    "video": "@v-flashlight-4"
    },
    "match": "related"
   },
   {
-   "id": "s144",
+   "id": "s145",
    "at": "said it was the",
    "kind": "photo",
    "shows": "the Storm, as claimed",
@@ -2775,7 +3308,7 @@
    "match": "exact"
   },
   {
-   "id": "s145",
+   "id": "s146",
    "at": "Paint chips were tested",
    "kind": "kinetic",
    "shows": "the test",
@@ -2784,10 +3317,11 @@
      "Paint chips:",
      "_not_ Rembrandt."
     ]
-   }
+   },
+   "in": "push"
   },
   {
-   "id": "s146",
+   "id": "s147",
    "at": "In twenty seventeen, the",
    "kind": "number",
    "shows": "reward doubled to $10M",
@@ -2799,11 +3333,10 @@
     "tone": "marker",
     "from": 5
    },
-   "src": "sources.md",
-   "in": "push"
+   "src": "sources.md"
   },
   {
-   "id": "s147",
+   "id": "s148",
    "at": "The phones rang",
    "kind": "clip",
    "shows": "a phone ringing",
@@ -2813,7 +3346,7 @@
    "match": "related"
   },
   {
-   "id": "s148",
+   "id": "s149",
    "at": "The paintings did not",
    "kind": "kinetic",
    "shows": "nothing returned",
@@ -2825,7 +3358,7 @@
    }
   },
   {
-   "id": "s149",
+   "id": "s150",
    "at": "On the twenty third",
    "kind": "chapter",
    "shows": "chapter 8: What the FBI says now",
@@ -2836,7 +3369,7 @@
    "in": "dip"
   },
   {
-   "id": "s150",
+   "id": "s151",
    "at": "the FBI made a",
    "kind": "photo",
    "shows": "FBI",
@@ -2844,10 +3377,11 @@
     "img": "@fbi-seal",
     "style": "full"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "whipL"
   },
   {
-   "id": "s151",
+   "id": "s152",
    "at": "It said it believed",
    "kind": "kinetic",
    "shows": "FBI 2013 statement",
@@ -2856,11 +3390,10 @@
      "\"A high degree",
      "of _confidence.\"_"
     ]
-   },
-   "in": "whipL"
+   }
   },
   {
-   "id": "s152",
+   "id": "s153",
    "at": "It said the thieves",
    "kind": "map",
    "shows": "New England and Mid-Atlantic",
@@ -2878,7 +3411,7 @@
    "src": "sources.md (FBI 2013)"
   },
   {
-   "id": "s153",
+   "id": "s154",
    "at": "It said the art",
    "kind": "map",
    "shows": "Connecticut to Philadelphia",
@@ -2919,7 +3452,7 @@
    "src": "sources.md (FBI 2013)"
   },
   {
-   "id": "s154",
+   "id": "s155",
    "at": "But the FBI named",
    "kind": "kinetic",
    "shows": "no names",
@@ -2932,7 +3465,7 @@
    "reveal": true
   },
   {
-   "id": "s155",
+   "id": "s156",
    "at": "And it said the",
    "kind": "kinetic",
    "shows": "suspects dead",
@@ -2941,10 +3474,11 @@
      "The suspects?",
      "*Dead.*"
     ]
-   }
+   },
+   "in": "zoom"
   },
   {
-   "id": "s156",
+   "id": "s157",
    "at": "One name did come",
    "kind": "docket",
    "shows": "court-record summary",
@@ -2958,11 +3492,10 @@
     ],
     "stamp": "NO ART FOUND"
    },
-   "src": "sources.md",
-   "in": "zoom"
+   "src": "sources.md"
   },
   {
-   "id": "s157",
+   "id": "s158",
    "at": "He denied knowing anything",
    "kind": "kinetic",
    "shows": "denial",
@@ -2974,7 +3507,7 @@
    }
   },
   {
-   "id": "s158",
+   "id": "s159",
    "at": "He died in twenty",
    "kind": "number",
    "shows": "Gentile died 2021",
@@ -2987,7 +3520,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s159",
+   "id": "s160",
    "at": "That is a lead",
    "kind": "kinetic",
    "shows": "lead not answer",
@@ -2999,7 +3532,7 @@
    }
   },
   {
-   "id": "s160",
+   "id": "s161",
    "at": "So where does",
    "kind": "chapter",
    "shows": "chapter 9: The empty frames",
@@ -3010,7 +3543,7 @@
    "in": "dip"
   },
   {
-   "id": "s161",
+   "id": "s162",
    "at": "leave us",
    "kind": "photo",
    "shows": "the Dutch Room today",
@@ -3018,11 +3551,10 @@
     "img": "@dutch-room",
     "style": "full"
    },
-   "match": "exact",
-   "in": "whip"
+   "match": "exact"
   },
   {
-   "id": "s162",
+   "id": "s163",
    "at": "Three questions from that",
    "kind": "kinetic",
    "shows": "the three questions",
@@ -3034,7 +3566,7 @@
    }
   },
   {
-   "id": "s163",
+   "id": "s164",
    "at": "One. Why did professional",
    "kind": "kinetic",
    "shows": "question one",
@@ -3048,7 +3580,7 @@
    }
   },
   {
-   "id": "s164",
+   "id": "s165",
    "at": "walk past a Titian",
    "kind": "photo",
    "shows": "the Titian they skipped",
@@ -3059,7 +3591,7 @@
    "match": "exact"
   },
   {
-   "id": "s165",
+   "id": "s166",
    "at": "Two. How did a",
    "kind": "kinetic",
    "shows": "question two",
@@ -3070,67 +3602,66 @@
      "*nobody entered.*"
     ],
     "every": 5
-   }
-  },
-  {
-   "id": "s166",
-   "at": "how did its frame",
-   "kind": "plan",
-   "shows": "the frame in the security office",
-   "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
-     },
-     {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
-     }
-    ],
-    "active": [
-     "office",
-     "blue"
-    ],
-    "floor": "Ground floor",
-    "title": "Blue Room \u2192 office"
    },
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s167",
+   "at": "how did its frame",
+   "kind": "scene3d",
+   "shows": "3D: from the Blue Room to the security office, the open question",
+   "props": {
+    "set": "sets/gardner.json",
+    "story": [
+     "02:20:00",
+     "02:40:00"
+    ],
+    "cam": {
+     "orbit": {
+      "center": [
+       20,
+       24,
+       0
+      ],
+      "radius": 34,
+      "height": 26,
+      "deg": [
+       20,
+       70
+      ]
+     },
+     "lens": 30,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "f1"
+     ],
+     "cut": 2.6,
+     "highlight": [
+      "blueroom",
+      "secoffice"
+     ]
+    },
+    "labels": [
+     {
+      "text": "Blue Room",
+      "sub": "no motion logged",
+      "room": "blueroom"
+     },
+     {
+      "text": "Security office",
+      "sub": "the empty frame",
+      "room": "secoffice"
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s168",
    "at": "Three. Why did the",
    "kind": "kinetic",
    "shows": "question three",
@@ -3144,62 +3675,55 @@
    }
   },
   {
-   "id": "s168",
+   "id": "s169",
    "at": "earlier that same night",
-   "kind": "plan",
-   "shows": "the side door",
+   "kind": "scene3d",
+   "shows": "3D low orbit: the side door before 1:24 AM",
    "props": {
-    "rooms": [
-     {
-      "id": "spanish",
-      "label": "Spanish Cloister",
-      "x": 60,
-      "y": 160,
-      "w": 400,
-      "h": 470
+    "set": "sets/gardner.json",
+    "story": [
+     "00:54:00",
+     "00:57:00"
+    ],
+    "cam": {
+     "orbit": {
+      "center": [
+       21.6,
+       0,
+       1.2
+      ],
+      "radius": 11,
+      "height": 2.4,
+      "deg": [
+       -150,
+       -100
+      ]
      },
+     "lens": 28,
+     "fstop": 4
+    },
+    "look": {
+     "xray": false,
+     "highlight": [
+      "deskhall"
+     ]
+    },
+    "labels": [
      {
-      "id": "court",
-      "label": "Courtyard",
-      "x": 520,
-      "y": 160,
-      "w": 560,
-      "h": 470
-     },
-     {
-      "id": "blue",
-      "label": "Blue Room",
-      "x": 1140,
-      "y": 40,
-      "w": 400,
-      "h": 260
-     },
-     {
-      "id": "office",
-      "label": "Security office",
-      "x": 1140,
-      "y": 340,
-      "w": 400,
-      "h": 180
-     },
-     {
-      "id": "side",
-      "label": "Palace Rd entrance",
-      "x": 1140,
-      "y": 560,
-      "w": 400,
-      "h": 150
+      "text": "Side door",
+      "sub": "about 1:00 AM",
+      "at": [
+       21.6,
+       0,
+       2.5
+      ]
      }
-    ],
-    "active": [
-     "side"
-    ],
-    "floor": "Ground floor",
-    "title": "Before 1:24 AM"
-   }
+    ]
+   },
+   "match": "own"
   },
   {
-   "id": "s169",
+   "id": "s170",
    "at": "The museum's reward is",
    "kind": "number",
    "shows": "$10 million reward",
@@ -3213,7 +3737,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s170",
+   "id": "s171",
    "at": "for information that leads",
    "kind": "photo",
    "shows": "the museum courtyard",
@@ -3221,10 +3745,11 @@
     "img": "@gardner-courtyard",
     "style": "full"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "push"
   },
   {
-   "id": "s171",
+   "id": "s172",
    "at": "And because of Isabella's",
    "kind": "photo",
    "shows": "Isabella",
@@ -3232,11 +3757,10 @@
     "img": "@isabella-portrait",
     "style": "print"
    },
-   "match": "exact",
-   "in": "whipL"
+   "match": "exact"
   },
   {
-   "id": "s172",
+   "id": "s173",
    "at": "Her collection still stands",
    "kind": "photo",
    "shows": "the arranged Dutch Room",
@@ -3252,7 +3776,7 @@
    "match": "exact"
   },
   {
-   "id": "s173",
+   "id": "s174",
    "at": "Only now, in the",
    "kind": "photo",
    "shows": "empty frames in the middle of it",
@@ -3268,7 +3792,7 @@
    "match": "exact"
   },
   {
-   "id": "s174",
+   "id": "s175",
    "at": "They are not a",
    "kind": "kinetic",
    "shows": "not a memorial",
@@ -3280,7 +3804,7 @@
    }
   },
   {
-   "id": "s175",
+   "id": "s176",
    "at": "They are waiting",
    "kind": "kinetic",
    "shows": "they are waiting",
@@ -3290,7 +3814,8 @@
      "*waiting.*"
     ]
    },
-   "reveal": true
+   "reveal": true,
+   "in": "whipL"
   }
  ]
 }
