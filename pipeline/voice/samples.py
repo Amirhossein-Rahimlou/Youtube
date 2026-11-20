@@ -21,6 +21,12 @@ GEMINI_MODEL = "gemini-2.5-flash-preview-tts"  # the pro TTS model has no free-t
 GEMINI_VOICES = ["Charon", "Orus", "Algenib", "Sadaltager", "Iapetus", "Fenrir", "Kore", "Gacrux"]
 GEMINI_STYLE = ("Read this as the narrator of a gripping documentary: calm, confident, low and clear, "
                 "with natural pauses and a hint of suspense. Do not read this instruction aloud.")
+# A run can audition other voices or another delivery (Voice samples inputs `voices`, `style`).
+import os as _os  # noqa: E402
+if _os.environ.get("GEMINI_VOICES", "").strip():
+    GEMINI_VOICES = _os.environ["GEMINI_VOICES"].split()
+if _os.environ.get("GEMINI_STYLE", "").strip():
+    GEMINI_STYLE = _os.environ["GEMINI_STYLE"].strip() + " Do not read this instruction aloud."
 KOKORO_VOICES = ["am_michael", "am_fenrir", "am_puck", "am_echo", "bm_george", "bm_fable", "af_heart", "bf_emma"]
 
 

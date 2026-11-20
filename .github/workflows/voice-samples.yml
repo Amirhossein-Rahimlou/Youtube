@@ -11,6 +11,15 @@ on:
       video:
         description: "Video whose first script section is read"
         default: videos/economics/001-qvc-bankruptcy
+      voices:
+        description: "Gemini only: voice names separated by spaces (default: the built-in list)"
+        default: ""
+      style:
+        description: "Gemini only: delivery instruction (default: documentary narrator)"
+        default: ""
+      out:
+        description: "Folder for the MP3s"
+        default: research/voice-samples
 
 permissions:
   contents: write
@@ -26,6 +35,8 @@ jobs:
       PYTHONUTF8: "1"
       HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
       GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_VOICES: ${{ inputs.voices }}
+      GEMINI_STYLE: ${{ inputs.style }}
     steps:
       - name: Use Git Bash and real Python (self-hosted Windows runner)
         shell: cmd
@@ -38,7 +49,7 @@ jobs:
       - name: Voices
         run: |
           python --version
-          out=research/voice-samples
+          out="${{ inputs.out }}"
           setup() {  # one persistent virtualenv per engine on the runner (C:\yt-venv), so later runs start fast
             local e=$1 venv=/c/yt-venv/$1
             [ "$e" = gemini ] && return 0  # plain HTTPS, no packages
@@ -69,5 +80,5 @@ jobs:
         run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add research/voice-samples
+          git add "${{ inputs.out }}"
           git diff --cached --quiet || { git commit -q -m "research: voice samples (${{ inputs.engines }})"; git pull -q --rebase --autostash; git push -q; }

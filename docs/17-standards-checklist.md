@@ -1,0 +1,58 @@
+# 17. Standards checklist (read at the start of every task, every channel)
+
+Owner rule (2026-11-20): every request, whatever it is about, re-applies **all** standards set so far. A new channel
+starts at the bar of the best channel, never lower. Nothing may feel repeated from one video to the next. If a rule
+is missing, add it here and to the gates; never skip one. When delivering, say which of these ran.
+
+## A. Before work starts
+
+- [ ] Read docs/10 (production system), docs/13 (thumbnails), docs/15 (portfolio), the channel doc (docs/16 for
+      Minute Zero) and this file. Pull main: other threads change shared code daily.
+- [ ] Channel files exist: `channels/<ch>/` channel.yaml (theme, voice, rpm_points), seo.yaml, competitors.yaml,
+      manual-checks.yaml, upload-description.md, brand/.
+- [ ] Niche gate N1-N3 passed (`research/niches/<name>/report.md`).
+
+## B. Topic and script
+
+- [ ] Topic research: score >= 75 and high potential (median top-10 >= 300k, >= 3 small-channel wins). G9 blocks otherwise.
+- [ ] Angle: the question the top videos leave open; title and thumbnail differ from the top 10 (T12).
+- [ ] Script: 10-16 min (G8), six beats, result in the first 5 s, >= 2 open loops paid off, re-hook every 2-3 min,
+      sentences < 15 words, every line can be shown, every fact in sources.md.
+- [ ] Owner gates: topic + script approval, then the video, then the thumbnail (F-owner). "Good" on one part is not
+      approval of the whole.
+
+## C. Visuals
+
+- [ ] Find before generate (docs/10 section 4). Every pick chosen on a scout sheet. No AI images of real people or events.
+- [ ] Plan gates G1-G7: shot length, >= 9 shot types, no type 3x in a row, <= 35% per type, 50-88% hard cuts,
+      footage matches the words, <= 15% generic, licenses and credits, every fact shot has `src`, design lint.
+- [ ] Channel theme (docs/15 section 3) plus a per-video `look` that changes >= 50% of slots from the previous video (G12).
+- [ ] Minute Zero: story clock (G10) and 3D reconstructions (docs/18, G13).
+- [ ] Render gates R1-R7 (format, >= 8:00, no freezes, no black, -14 LUFS, true peak <= -1 dBTP, no dead air, >= 12 changes/min).
+- [ ] Visual review loop: every shot pass, every axis >= 8 against the benchmark channels; log each round.
+
+## D. Sound
+
+- [ ] Voice: the channel's own Gemini voice (docs/15 2a); never two voices in one video; commercial license (G4d).
+- [ ] Music via `pipeline/audio/music.py pick` (G11a-f): serious songs only, an opening song no video has opened
+      with (all channels), <= 50% shared with the channel's previous video, cues <= 150 s, no repeat back to back.
+- [ ] SFX: 8-32 per minute, each <= 1.5 s, one hit per number, no ticking under numbers (G6).
+
+## E. Thumbnail and publish
+
+- [ ] 3 variants, thumbnail gate T1-T12, sheet ticks, owner pick.
+- [ ] Upload private first from the channel's own account (`YOUTUBE_*_<CHANNEL>` secrets; upload.py checks the
+      account), captions SRT, credits and sources in the description, altered-content disclosure when 3D could look real.
+
+## F. No repetition across videos (all channels)
+
+- [ ] Music: G11b-d. Look: G12. 3D: no set, building or vehicle model reused whole between videos (G13c); shared
+      parts (props, materials, human figures, camera rigs) are fine.
+- [ ] Thumbnails: layout + background colour not the same pair as the channel's previous video.
+- [ ] Shot order: the cold open does not reuse the previous video's shot-type sequence.
+
+## G. Process
+
+- [ ] Git per amir-git-rules: main only, author and committer Amir, no AI trace, check before push.
+- [ ] Every system change documented (docs/, setup-log) and pushed; runner jobs short when the PC may shut down
+      (docs/14); Gemini quota coordinated between threads.
