@@ -47,6 +47,10 @@ is missing, add it here and to the gates; never skip one. When delivering, say w
 - [ ] 3 variants, thumbnail gate T1-T12, sheet ticks, owner pick.
 - [ ] Upload private first from the channel's own account (`YOUTUBE_*_<CHANNEL>` secrets; upload.py checks the
       account), captions SRT, credits and sources in the description, altered-content disclosure when 3D could look real.
+- [ ] Upload standard docs/21: publish.json has keyword, hashtags, playlist, next_video, altered_content,
+      pinned_question; upload gates U1-U22 pass (title, description, chapters, tags, settings, files).
+- [ ] Release through **Go live** only: Studio checklist ticked (checks clear, end screen, cards, Test & Compare),
+      scheduled at the channel slot, pinned comment posted and pinned, 48 h / 7 d packaging checks (docs/21 section 7).
 
 ## F. No repetition across videos (all channels)
 

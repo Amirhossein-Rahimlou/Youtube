@@ -32,6 +32,9 @@ Checks the API cannot read are "manual": the owner ticks them in `channels/<chan
 | V7 | Long-form >= 8:00 (mid-roll ads) |
 | V8 | Default language set |
 | V9 | In a playlist (once playlists exist) |
+| V10 | Upload gates U1-U22 passed (docs/21): keyword early in title and description, 2-3 hashtags, sources, credits |
+| V11 | Released at the channel slot through Go live; end screen, cards and Test & Compare set |
+| V12 | Pinned comment posted and pinned |
 
 ## 3. Performance targets (from analytics, `pipeline/learn/learn.py`)
 

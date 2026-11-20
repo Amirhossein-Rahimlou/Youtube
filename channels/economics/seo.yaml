@@ -70,3 +70,18 @@ playlists:
     description: >-
       One chart, one idea, one minute. Short economics and business facts
       from the Priced In long videos.
+
+# Video upload settings (docs/21). Read by pipeline/publish/describe.py, metadata.py, upload.py and golive.py.
+upload:
+  category_id: "27"          # Education: business/economics explainers; highest-RPM category match
+  license: youtube           # Standard YouTube License (creativeCommon would let others reuse our edits)
+  hashtags: ["#economics", "#business"]   # channel tags; publish.json adds one topic tag (max 3 shown above the title)
+  subscribe: |-
+    🔔 Subscribe for the economics behind the headlines, with real data:
+    https://www.youtube.com/@pricedinecono?sub_confirmation=1
+  # Publish slots in UTC. US viewers peak 18:00-21:00 ET; publishing 2-3 h before the peak gives the video time to
+  # collect first clicks. 18:00 UTC = 13:00 ET = 21:30 Tehran. Replace with the channel's own "When your viewers
+  # are on YouTube" data once Analytics shows it (docs/21 section 7).
+  slots_utc: ["Tue 18:00", "Fri 18:00"]
+  default_playlist: "Business Breakdowns: Why Companies Rise and Fall"
+  disclaimer_must_contain: "not financial advice"

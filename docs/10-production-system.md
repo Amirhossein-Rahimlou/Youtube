@@ -30,7 +30,7 @@ This is the standard for every channel in this repo, not only Priced In. A new c
 | 10 | Visual review (forced revision loop) | reviewer session | `review/visual.json` | every shot pass, every axis >= 8 |
 | 11 | **Owner gate:** watch the 720p preview from the release | project chat | `review/visual.json` `owner.video` | human |
 | 11b | Thumbnails: 3 variants per docs/13 | Produce video (or **Thumbnail** workflow) | `build/review/thumbs.md`, `thumbs-sheet.jpg` | thumbnail gate T1-T12, sheet ticks, `owner.thumbnail` |
-| 12 | Upload (private first) + thumbnail + captions | Actions: **Publish video** (full file from the runner, resumable) | `published.json` | final gates F-* + G4d voice license |
+| 12 | Upload (private first) + thumbnail + captions + playlist, then release at the channel slot | Actions: **Publish video**, then **Go live** (docs/21) | `published.json` | final gates F-* + G4d voice license + upload gates U1-U22 |
 | 13 | Owner makes it public, then starts **Test & Compare** with the 3 thumbnails (Studio, desktop only) | owner | - | human |
 | 14 | Post-publish review (48 h, 7 d, 28 d) | Actions: **Channel review** | lessons for the next video | docs/12 targets |
 

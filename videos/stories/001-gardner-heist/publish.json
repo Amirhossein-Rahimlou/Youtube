@@ -5,13 +5,13 @@
     "$500 Million Stolen in 81 Minutes. Never Found.",
     "The Museum Heist the FBI Still Can't Close"
   ],
-  "intro": "At 1:24 a.m. on March 18, 1990, a guard at the Isabella Stewart Gardner Museum in Boston let two men dressed as police officers through the side door. 81 minutes later they left with 13 works of art worth about $500 million: Rembrandt, Vermeer, Manet and Degas. 35 years later, none of it has been found, the reward is $10 million, and the empty frames still hang on the walls.\n\nThis is the night, minute by minute, from the museum's own motion-sensor log to the FBI's 2013 announcement, and the three things about it that still make no sense.",
+  "intro": "The biggest art heist in history took 81 minutes. At 1:24 a.m. on March 18, 1990, a guard at the Isabella Stewart Gardner Museum in Boston let two men dressed as police officers through the side door. 81 minutes later they left with 13 works of art worth about $500 million: Rembrandt, Vermeer, Manet and Degas. 35 years later, none of it has been found, the reward is $10 million, and the empty frames still hang on the walls.\n\nThis is the night, minute by minute, from the museum's own motion-sensor log to the FBI's 2013 announcement, and the three things about it that still make no sense.",
   "cold_open": "81 minutes, $500 million, never found",
   "tags": [
+    "biggest art heist in history",
     "Gardner museum heist",
     "Isabella Stewart Gardner",
     "art heist",
-    "biggest art heist in history",
     "Rembrandt stolen",
     "Vermeer The Concert",
     "unsolved heist",
@@ -84,5 +84,15 @@
       ]
     }
   ],
-  "thumbnail_pick": "still-missing"
+  "thumbnail_pick": "still-missing",
+  "keyword": "biggest art heist in history",
+  "hashtags": [
+    "#artheist"
+  ],
+  "playlist": "Heists, Minute by Minute",
+  "altered_content": {
+    "value": true,
+    "reason": "Detailed 3D reconstructions of the real museum on the night of the theft could be taken for real footage; YouTube asks for disclosure of realistic altered scenes of real events. Only a label under the video; no reach penalty."
+  },
+  "pinned_question": "Which theory do you find most convincing: the Boston mob, an inside job, or something else? Tell me below."
 }

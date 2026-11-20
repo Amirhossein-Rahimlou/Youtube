@@ -60,3 +60,16 @@ playlists:
     description: >-
       How famous cons and Ponzi schemes worked, who fell for them and how they
       were finally caught.
+
+# Video upload settings (docs/21). Read by pipeline/publish/describe.py, metadata.py, upload.py and golive.py.
+upload:
+  category_id: "27"          # Education: documented, sourced true stories (keeps the channel out of shock/"true crime entertainment")
+  license: youtube
+  hashtags: ["#truestory", "#documentary"]
+  subscribe: |-
+    🔔 Subscribe for one true story a week, told minute by minute:
+    https://www.youtube.com/@Minute-Zero-Files?sub_confirmation=1
+  # Story/documentary viewing peaks in the evening and at the weekend (US). 20:00 UTC = 15:00 ET.
+  slots_utc: ["Thu 20:00", "Sat 17:00"]
+  default_playlist: "Heists, Minute by Minute"
+  disclaimer_must_contain: "theories"

@@ -4,3 +4,4 @@ C11: false  # channel links (website / socials)
 C12: false  # subscribe watermark set (channel-setup workflow sets it; confirm in Studio)
 C13: true   # phone verified: custom thumbnails and > 15 min uploads
 C14: false  # AdSense linked; apply to YPP at 1,000 subs + 4,000 watch hours
+C15: false  # Studio upload defaults set and end-screen template saved (docs/21 section 9)

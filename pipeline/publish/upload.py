@@ -2,7 +2,8 @@
 
 Usage: python3 pipeline/publish/upload.py <videoDir> <video.mp4> [--thumb thumb.png] [--srt captions.srt]
                                           [--privacy private|unlisted|public] [--render <release tag>]
-Refuses to run unless the final gate passed (review/visual.json all pass, every axis >= 8).
+Refuses to run unless the final gate passed (review/visual.json all pass, every axis >= 8) and the upload gates
+U1-U22 passed (docs/21, metadata.py). --publish-at auto schedules the release at the channel's next slot.
 Public needs a commercial narration licence in build/timeline.json (gate G4d). Writes <videoDir>/published.json.
 """
 import argparse
@@ -14,12 +15,13 @@ import subprocess
 import sys
 import time
 import urllib.parse
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
+import metadata  # noqa: E402
 import yt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -42,6 +44,7 @@ def put_chunk(url, data, rng):
 
 
 def resumable_upload(mp4, meta):
+    parts = ",".join(k for k in ("snippet", "status", "recordingDetails", "localizations") if k in meta)
     """Chunked resumable upload. The session URL is saved next to the file, so a run that times out on a slow
     home connection continues from the last byte YouTube confirmed instead of starting again."""
     size = os.path.getsize(mp4)
@@ -59,7 +62,7 @@ def resumable_upload(mp4, meta):
                 start = int(h.get("Range", h.get("range", "bytes=0--1")).split("-")[-1]) + 1
                 print(f"resuming upload at {start / 1e6:.0f} of {size / 1e6:.0f} MB")
     if not url:
-        _, h = yt.call("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=snippet,status",
+        _, h = yt.call("POST", "https://www.googleapis.com/upload/youtube/v3/videos?uploadType=resumable&part=" + parts + "&notifySubscribers=true",
                        body=meta, headers={"X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(size)})
         url = h["Location"]
         sess_file.write_text(json.dumps({"url": url, "size": size, "created": time.time()}))
@@ -105,11 +108,29 @@ def resumable_upload(mp4, meta):
             print(f"  {start / 1e6:.1f}/{size / 1e6:.0f} MB, {mbps:.2f} Mbit/s, about {left:.0f} min left", flush=True)
 
 
+def add_to_playlist(vid, title):
+    """Every video goes into one channel playlist (docs/21 section 5): binge path, playlist search ranking."""
+    page, pl = "", None
+    while pl is None:
+        res = yt.get("playlists", part="snippet", mine="true", maxResults=50, **({"pageToken": page} if page else {}))
+        pl = next((p["id"] for p in res.get("items", []) if p["snippet"]["title"] == title), None)
+        page = res.get("nextPageToken")
+        if not page:
+            break
+    if not pl:
+        return f"playlist '{title}' not found: run the Channel setup workflow, then add the video by hand"
+    r, _ = yt.call("POST", f"{yt.DATA}/playlistItems?part=snippet", ok404=True,
+                   body={"snippet": {"playlistId": pl, "resourceId": {"kind": "youtube#video", "videoId": vid}}})
+    return f"added to playlist '{title}'" if "error" not in r else f"playlist add failed ({r['error']})"
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("video_dir"), ap.add_argument("mp4")
     ap.add_argument("--thumb"), ap.add_argument("--srt"), ap.add_argument("--render", default="")
     ap.add_argument("--privacy", default="private", choices=["private", "unlisted", "public"])
+    ap.add_argument("--publish-at", default="", help="'auto' = next channel slot (seo.yaml upload.slots_utc), or an ISO time in UTC")
+    ap.add_argument("--min-hours", type=float, default=20, help="with --publish-at auto: earliest slot this many hours away")
     a = ap.parse_args()
     vdir = Path(a.video_dir)
     # One Google account per channel (docs/15 2b): the token must belong to this video's channel, so a missing
@@ -124,20 +145,30 @@ def main():
     if r.returncode:
         sys.exit("Final gate failed: fix the review before uploading.")
     tl = json.loads((vdir / "build/timeline.json").read_text())
-    if a.privacy == "public" and tl.get("voice_license") != "commercial":
+    if (a.privacy == "public" or a.publish_at) and tl.get("voice_license") != "commercial":
         sys.exit("G4d: this narration is not licensed for commercial use. Upload private, or voice it again with Kokoro.")
-    pub = json.loads((vdir / "publish.json").read_text())
-    desc = (vdir / "build/description.txt").read_text()
-    meta = {"snippet": {"title": pub["title"][:100], "description": desc[:5000], "tags": pub.get("tags", []),
-                        "categoryId": pub.get("category_id", "27"), "defaultLanguage": "en", "defaultAudioLanguage": "en"},
-            "status": {"privacyStatus": a.privacy, "selfDeclaredMadeForKids": False, "embeddable": True}}
+    # Upload gates U1-U22 (docs/21): title, description, tags, settings, files. The metadata sent is the one checked.
+    R, meta, pub, up = metadata.check(vdir, a.thumb, a.srt, a.mp4)
+    R.write(vdir)
+    if not R.passed:
+        sys.exit("Upload gates failed (build/review/upload.md): fix the metadata before uploading.")
+    meta["status"]["privacyStatus"] = a.privacy
+    if a.publish_at:
+        # Scheduled release: YouTube needs privacy private plus publishAt; it goes public by itself at that time.
+        when = metadata.next_slot(up["slots_utc"], datetime.now(timezone.utc) + timedelta(hours=a.min_hours)) \
+            if a.publish_at == "auto" else datetime.fromisoformat(a.publish_at.replace("Z", "+00:00"))
+        if when - datetime.now(timezone.utc) < timedelta(hours=2):
+            sys.exit("publishAt must be >= 2 h away: HD processing and the copyright check need the time (docs/21 section 6).")
+        meta["status"].update(privacyStatus="private", publishAt=when.strftime("%Y-%m-%dT%H:%M:%SZ"))
+        print(f"scheduled for {meta['status']['publishAt']} (UTC)")
     res = resumable_upload(a.mp4, meta)
     vid = res["id"]
     print(f"Uploaded https://youtu.be/{vid} ({a.privacy})")
     notes = []
     if a.thumb:
         t, _ = yt.call("POST", f"https://www.googleapis.com/upload/youtube/v3/thumbnails/set?videoId={vid}",
-                       raw=Path(a.thumb).read_bytes(), headers={"Content-Type": "image/png"}, ok404=True)
+                       raw=Path(a.thumb).read_bytes(), ok404=True,
+                       headers={"Content-Type": "image/jpeg" if a.thumb.lower().endswith((".jpg", ".jpeg")) else "image/png"})
         notes.append("thumbnail set" if "error" not in t else f"thumbnail failed ({t['error']}): verify the channel phone number (docs/03 step 7)")
     if a.srt:
         boundary = "pricedin-srt"
@@ -148,8 +179,13 @@ def main():
         c, _ = yt.call("POST", "https://www.googleapis.com/upload/youtube/v3/captions?uploadType=multipart&part=snippet",
                        raw=body, headers={"Content-Type": f"multipart/related; boundary={boundary}"}, ok404=True)
         notes.append("captions uploaded" if "error" not in c else f"captions failed ({c['error']})")
+    pl_title = pub.get("playlist") or up.get("default_playlist")
+    if pl_title:
+        notes.append(add_to_playlist(vid, pl_title))
     rec = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": a.privacy, "render": a.render,
-           "title": pub["title"], "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "notes": notes}
+           "title": pub["title"], "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "notes": notes,
+           "publish_at": meta["status"].get("publishAt", ""), "playlist": pl_title or "",
+           "manual": {k: False for k in ("checks_clear", "end_screen", "cards", "test_compare", "pinned_comment")}}
     (vdir / "published.json").write_text(json.dumps(rec, indent=1) + "\n")
     print("\n".join(notes))
 

@@ -1,0 +1,217 @@
+{
+ "stage": "upload",
+ "pass": true,
+ "gates": [
+  {
+   "id": "U1",
+   "name": "Title length",
+   "ok": true,
+   "value": "51 chars",
+   "target": "30-70 (best 45-60: not cut on mobile or in search)",
+   "blocker": true
+  },
+  {
+   "id": "U1b",
+   "name": "Title words",
+   "ok": true,
+   "value": "9 words",
+   "target": "<= 10 (V2)",
+   "blocker": true
+  },
+  {
+   "id": "U2",
+   "name": "Main keyword set",
+   "ok": true,
+   "value": "Jensen Huang resigns",
+   "target": "publish.json keyword: the exact phrase people search",
+   "blocker": true
+  },
+  {
+   "id": "U2b",
+   "name": "Keyword's main word early in the title",
+   "ok": true,
+   "value": "'jensen' in the first 45 chars",
+   "target": "the topic word (company, person, event) leads the title",
+   "blocker": true
+  },
+  {
+   "id": "U3",
+   "name": "Title is clean",
+   "ok": true,
+   "value": "clean",
+   "target": "no < > # |, emoji, '!', clickbait phrases or shouting words (acronyms <= 5 letters are fine)",
+   "blocker": true
+  },
+  {
+   "id": "U4",
+   "name": "Title is our own (not a top-10 copy)",
+   "ok": true,
+   "value": "29% shared with 'Nvidia CEO Jensen Huang Resigned | Dharmendra Sir'",
+   "target": "<= 60% of title words shared with any top-10 title",
+   "blocker": true
+  },
+  {
+   "id": "U5",
+   "name": "Two alternative titles for Test & Compare",
+   "ok": true,
+   "value": "2 alternatives",
+   "target": "2 distinct, 30-70 chars",
+   "blocker": true
+  },
+  {
+   "id": "U6",
+   "name": "Description size",
+   "ok": true,
+   "value": "4291 bytes",
+   "target": "1-5000 bytes, no < >",
+   "blocker": true
+  },
+  {
+   "id": "U7",
+   "name": "Keyword in the first 150 characters",
+   "ok": true,
+   "value": "on november 12, 2026, jensen huang resigned as nvidia's ceo, effective immediate...",
+   "target": "every word of 'Jensen Huang resigns' (word stems)",
+   "blocker": true
+  },
+  {
+   "id": "U7b",
+   "name": "Opening is a hook, not filler or a link",
+   "ok": true,
+   "value": "ok",
+   "target": "no 'in this video', greetings or links in the first 150 chars",
+   "blocker": true
+  },
+  {
+   "id": "U8",
+   "name": "Chapters valid",
+   "ok": true,
+   "value": "9 chapters, first 0 s",
+   "target": ">= 3, first 0:00, ascending, each >= 10 s, labels <= 50 chars",
+   "blocker": true
+  },
+  {
+   "id": "U9",
+   "name": "Sources linked in the description",
+   "ok": true,
+   "value": "17 links after 'Sources'",
+   "target": ">= 3 (rest in the pinned comment)",
+   "blocker": true
+  },
+  {
+   "id": "U10",
+   "name": "Every licensed asset credited in the description",
+   "ok": true,
+   "value": "33/33 authors",
+   "target": "all (CC BY needs attribution)",
+   "blocker": true
+  },
+  {
+   "id": "U10b",
+   "name": "Music credited",
+   "ok": true,
+   "value": "ok",
+   "target": "music licence line in the description",
+   "blocker": true
+  },
+  {
+   "id": "U11",
+   "name": "Subscribe link",
+   "ok": true,
+   "value": "present",
+   "target": "seo.yaml upload.subscribe in the description",
+   "blocker": true
+  },
+  {
+   "id": "U11b",
+   "name": "Watch-next link",
+   "ok": false,
+   "value": "missing",
+   "target": "publish.json next_video or playlist_url (session time)",
+   "blocker": false
+  },
+  {
+   "id": "U12",
+   "name": "Hashtags",
+   "ok": true,
+   "value": "3: #nvidia #economics #business",
+   "target": "2-3, relevant, none in the title (more than 3 dilutes; > 60 voids all)",
+   "blocker": true
+  },
+  {
+   "id": "U13",
+   "name": "Disclaimer",
+   "ok": true,
+   "value": "present",
+   "target": "contains 'not financial advice'",
+   "blocker": true
+  },
+  {
+   "id": "U14",
+   "name": "Tags",
+   "ok": true,
+   "value": "12 tags, 176/500",
+   "target": "8-15, unique, <= 450 of 500 (YouTube counts quotes and commas)",
+   "blocker": true
+  },
+  {
+   "id": "U14b",
+   "name": "First tag is the main keyword",
+   "ok": true,
+   "value": "jensen huang resigns",
+   "target": "Jensen Huang resigns",
+   "blocker": true
+  },
+  {
+   "id": "U14c",
+   "name": "No other channel's name as a tag",
+   "ok": true,
+   "value": "none",
+   "target": "misleading metadata breaks the spam policy",
+   "blocker": true
+  },
+  {
+   "id": "U15",
+   "name": "Category set for the channel",
+   "ok": true,
+   "value": "27",
+   "target": "seo.yaml upload.category_id",
+   "blocker": true
+  },
+  {
+   "id": "U16",
+   "name": "Altered or synthetic content decided",
+   "ok": true,
+   "value": "{\"value\": false, \"reason\": \"Real licensed photos, charts, maps and kinetic text; no realistic AI or 3D scene of a real person or event.\"}",
+   "target": "publish.json altered_content {value, reason}: true when a realistic scene could be taken for real footage",
+   "blocker": true
+  },
+  {
+   "id": "U17",
+   "name": "Playlist chosen",
+   "ok": true,
+   "value": "Business Breakdowns: Why Companies Rise and Fall",
+   "target": "a playlist title from seo.yaml",
+   "blocker": true
+  },
+  {
+   "id": "U18",
+   "name": "Pinned-comment question",
+   "ok": true,
+   "value": "Is a company worth more with its founder, or was Jensen Huan",
+   "target": "publish.json pinned_question: one open question that viewers can answer (starts the comments)",
+   "blocker": false
+  },
+  {
+   "id": "U19",
+   "name": "Publish slots set",
+   "ok": true,
+   "value": "Tue 18:00, Fri 18:00",
+   "target": "seo.yaml upload.slots_utc",
+   "blocker": true
+  }
+ ],
+ "fixes": [
+  "[U11b] Set publish.json next_video to the channel's best related video (or playlist_url for the first videos)"
+ ]
+}

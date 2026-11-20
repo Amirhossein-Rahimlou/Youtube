@@ -34,6 +34,8 @@ Tick **dry_run** to validate the config only. The refresh token needs the
 
 ## Video-level SEO rules (applied by the upload stage)
 
+The full standard, with gates U1-U22 and the release routine, is docs/21. Summary:
+
 - Title: main keyword first, 50 to 60 characters, no clickbait.
 - Description: first 2 lines repeat the title keyword; chapters; sources; disclaimer.
 - Tags: 5 to 10, exact search phrases. Tags matter little; title and description matter most.

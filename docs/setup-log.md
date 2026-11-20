@@ -60,6 +60,13 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
     Per-channel YouTube secrets `YOUTUBE_*_STORIES`; `upload.py` checks the account before upload. Owner must create
     the Google account, channel, Cloud project and secrets (docs/16 "Launch status") before any upload.
 
+29. **Upload standard** (2026-11-20, docs/21): every field and setting of an upload is set by code and checked by
+    gates U1-U22 (`pipeline/publish/metadata.py`); description rebuilt by `describe.py` (keyword hook, chapters,
+    watch-next, subscribe, sources, credits that always fit 5,000 bytes, 2-3 hashtags, overflow to the pinned
+    comment). `upload.py` adds licence, altered-content flag, playlist, notify, optional schedule. New workflow
+    **Go live** releases at the channel slot (`seo.yaml upload.slots_utc`) after the Studio checklist
+    (`build/upload-checklist.md`) is ticked. Owner one-time step: Studio upload defaults (C15).
+
 ## Next
 
 - Video 002 (Priced In): topic research (Costco, Nvidia, Intel, Boeing, Temu), owner picks a topic, then docs/10.

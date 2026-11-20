@@ -8,9 +8,9 @@
  "intro": "On November 12, 2026, Jensen Huang resigned as Nvidia's CEO, effective immediately. The stock fell 14% in the first hours of trading, and Nvidia lost almost $500 billion of value in a week. Five days later, the same company reported the best quarter in its history: $115.8 billion in revenue and $65.3 billion in profit.\n\nHow did a company that was thirty days from going out of business in 1997 become the most valuable company on Earth, and what is one founder actually worth to the market? The story of the Denny's booth, the CUDA bet nobody wanted, and the math of losing a founder.\n\nAllegations in this video are reported, not proven.",
  "cold_open": "Five days, two Nvidias",
  "tags": [
+  "Jensen Huang resigns",
   "Nvidia",
   "Jensen Huang",
-  "Jensen Huang resigns",
   "Nvidia CEO",
   "Colette Kress",
   "Nvidia stock",
@@ -93,5 +93,15 @@
    ]
   }
  ],
- "thumbnail_pick": "after-jobs"
+ "thumbnail_pick": "after-jobs",
+ "keyword": "Jensen Huang resigns",
+ "hashtags": [
+  "#nvidia"
+ ],
+ "playlist": "Business Breakdowns: Why Companies Rise and Fall",
+ "altered_content": {
+  "value": false,
+  "reason": "Real licensed photos, charts, maps and kinetic text; no realistic AI or 3D scene of a real person or event."
+ },
+ "pinned_question": "Is a company worth more with its founder, or was Jensen Huang already priced in? Tell me below."
 }

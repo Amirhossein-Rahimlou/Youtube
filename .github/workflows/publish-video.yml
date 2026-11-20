@@ -14,6 +14,9 @@ on:
       privacy:
         description: "private, unlisted or public"
         default: private
+      schedule:
+        description: "Release time: empty = stay private (release later with Go live), auto = channel's next slot, or ISO UTC time"
+        default: ""
 
 permissions:
   contents: write
@@ -69,6 +72,7 @@ jobs:
           rm -f dl/*.zip dl/*.tar.gz dl/*-preview-720p.mp4
           ls -la dl
           cp dl/description.txt "$V/build/description.txt"
+          if [ -f dl/pinned-comment.txt ]; then cp dl/pinned-comment.txt "$V/build/pinned-comment.txt"; fi
       - name: Upload to YouTube
         env:
           YOUTUBE_CLIENT_ID: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_CLIENT_ID || secrets[format('YOUTUBE_CLIENT_ID_{0}', steps.ch.outputs.up)] }}
@@ -86,7 +90,7 @@ jobs:
           fi
           ls -la "$mp4"
           python pipeline/publish/upload.py "$V" "$mp4" --thumb dl/thumbnail.png --srt dl/captions.srt \
-            --privacy "${{ inputs.privacy }}" --render "${{ inputs.tag }}"
+            --privacy "${{ inputs.privacy }}" --render "${{ inputs.tag }}" ${{ inputs.schedule && format('--publish-at {0}', inputs.schedule) || '' }}
       - name: Report empty entries left by interrupted uploads (deletes nothing; run Clean up uploads to delete)
         if: always()
         continue-on-error: true
@@ -99,7 +103,8 @@ jobs:
         run: |
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
-          git add "$V/published.json"
+          git add "$V/published.json" "$V/publish.json"
+          git add -f "$V/build/upload-meta.json" "$V/build/upload-checklist.md" "$V/build/review/upload.md" "$V/build/review/upload.json" 2>/dev/null || true
           git commit -q -m "publish: $(basename $V) uploaded (${{ inputs.privacy }})"
           git pull -q --rebase --autostash; git push -q
       - name: Free disk space on the runner
