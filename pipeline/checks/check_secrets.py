@@ -51,8 +51,28 @@ def check_youtube():
         print(f"YouTube channel: {s['title']} ({s.get('customUrl')}) id={item['id']} "
               f"subscribers={item['statistics'].get('subscriberCount')}")
     if not ch.get("items"):
-        return "token works but no channel found; re-authorize and pick the Priced In channel"
+        return "token works but no channel found; re-authorize and pick the channel's own account"
+    want = os.environ.get("EXPECT_CHANNEL_ID")
+    if want and ch["items"][0]["id"] != want:
+        return f"token belongs to {ch['items'][0]['id']}, channel.yaml says {want}: re-authorize with the right account"
+    scopes = token.get("scope", "")
+    lack = [s for s in ("youtube.upload", "youtube.force-ssl", "yt-analytics.readonly") if s not in scopes]
+    if lack:
+        return "token is missing scopes: " + ", ".join(lack)
     return None
+
+
+def check_gemini():
+    key = os.environ.get("GEMINI_API_KEY")
+    if not key:
+        return "GEMINI_API_KEY missing"
+    req = urllib.request.Request("https://generativelanguage.googleapis.com/v1beta/models?pageSize=200",
+                                 headers={"x-goog-api-key": key.strip()})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        names = [m["name"] for m in json.load(r).get("models", [])]
+    tts = [n for n in names if "tts" in n]
+    print(f"Gemini OK. TTS models: {', '.join(tts) or 'none'}")
+    return None if tts else "key works but no TTS model is listed"
 
 
 def check_unsplash():
@@ -82,9 +102,19 @@ def check_pexels():
     return None
 
 
+CHECKS = [("ElevenLabs", check_elevenlabs), ("YouTube", check_youtube), ("Unsplash", check_unsplash),
+          ("Pixabay", check_pixabay), ("Pexels", check_pexels)]
+if "--channel" in sys.argv:
+    # One channel's own secrets (docs/15 2b): its YouTube token must open the channel_id in channel.yaml.
+    import re
+    ch_name = sys.argv[sys.argv.index("--channel") + 1].lower()
+    cfg = open(f"channels/{ch_name}/channel.yaml", encoding="utf-8").read()
+    m = re.search(r'^channel_id:\s*"?([A-Za-z0-9_-]*)"?', cfg, re.M)
+    os.environ["EXPECT_CHANNEL_ID"] = m.group(1) if m else ""
+    print(f"Channel {ch_name}: expecting id {os.environ['EXPECT_CHANNEL_ID'] or '(not set)'}")
+    CHECKS = [("YouTube", check_youtube), ("Gemini", check_gemini)]
 failed = False
-for name, fn in [("ElevenLabs", check_elevenlabs), ("YouTube", check_youtube), ("Unsplash", check_unsplash),
-                 ("Pixabay", check_pixabay), ("Pexels", check_pexels)]:
+for name, fn in CHECKS:
     try:
         err = fn()
     except Exception as e:  # report and continue with the next service

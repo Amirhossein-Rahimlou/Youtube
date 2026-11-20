@@ -2,7 +2,7 @@
 # after the niche gate passed (research/niches/stories/report.md, N1-N3, median of seed medians 3.78M).
 name: Minute Zero Files
 handle: "@Minute-Zero-Files"  # channel created by the owner 2026-11-20 (first handle @MinuteZeroM0 dropped)
-channel_id: ""              # filled after the owner creates the channel (docs/15 2b, separate Google account)
+channel_id: "UC7U8jVUr2KwgsQoxv4gVC1g"   # Minute Zero Files, own Google account (docs/15 2b)
 language: en
 niche: heists, unsolved cases, disasters and frauds reconstructed minute by minute
 rpm_points: 7               # research.py topic RPM fit: disasters/engineering 7, true crime 6
