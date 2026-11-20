@@ -1291,17 +1291,12 @@
   {
    "id": "s090a",
    "at": "By the end of 2025, QVC",
-   "kind": "photo",
-   "shows": "QVC headquarters building",
+   "kind": "clip",
+   "shows": "cash being counted: the money QVC owed",
    "props": {
-    "img": "@qvc-building",
-    "style": "full",
-    "focus": [
-     0.5,
-     0.4
-    ]
+    "video": "@cash-count"
    },
-   "match": "exact"
+   "match": "related"
   },
   {
    "id": "s090",
@@ -1366,7 +1361,7 @@
    "kind": "clip",
    "shows": "a falling red chart: the write-down",
    "props": {
-    "video": "@chart-red2"
+    "video": "@chart-red"
    },
    "match": "related"
   },
