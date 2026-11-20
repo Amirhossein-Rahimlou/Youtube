@@ -2,6 +2,7 @@
 import json
 import os
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -37,12 +38,17 @@ def check_youtube():
     if missing:
         return "missing: " + ", ".join(missing)
     body = urllib.parse.urlencode({
-        "client_id": os.environ["YOUTUBE_CLIENT_ID"],
-        "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"],
-        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"],
+        "client_id": os.environ["YOUTUBE_CLIENT_ID"].strip(),
+        "client_secret": os.environ["YOUTUBE_CLIENT_SECRET"].strip(),
+        "refresh_token": os.environ["YOUTUBE_REFRESH_TOKEN"].strip(),
         "grant_type": "refresh_token",
     }).encode()
-    token = http("https://oauth2.googleapis.com/token", data=body)
+    try:
+        token = http("https://oauth2.googleapis.com/token", data=body)
+    except urllib.error.HTTPError as e:
+        # Google's error JSON names the cause (invalid_client = wrong client id/secret pair,
+        # invalid_grant = refresh token revoked or made with another client); it never contains the secret.
+        return f"token exchange HTTP {e.code}: {e.read()[:300].decode('utf-8', 'replace')}"
     print(f"Google OAuth OK. Scopes: {token.get('scope')}")
     h = {"Authorization": f"Bearer {token['access_token']}"}
     ch = http("https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true", headers=h)
