@@ -123,7 +123,14 @@ jobs:
             [ $n = 3 ] && exit 1
             echo "render attempt $n failed; retrying"
           done
-          ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-1.5:LRA=11,alimiter=limit=0.79:level=false" -ar 48000 -c:a aac -b:a 256k out/video.mp4
+          # Loud, dense music (epic songs) makes AAC overshoot the true-peak target after loudnorm. Limit after the
+          # resample to 48 kHz, measure the encoded file, and tighten the ceiling until true peak <= -1.2 dBTP (R5b).
+          for lim in 0.71 0.6 0.5 0.42; do
+            ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=$lim:level=false" -ar 48000 -c:a aac -b:a 256k out/video.mp4
+            tp=$(ffmpeg -nostats -i out/video.mp4 -map 0:a -af ebur128=peak=true -f null - 2>&1 | awk '/True peak:/{f=1} f&&/Peak:/{print $2; exit}')
+            echo "limiter $lim: true peak $tp dBTP"
+            awk -v p="$tp" 'BEGIN{exit !(p != "" && p <= -1.2)}' && break
+          done
           bash thumbs.sh "$V"
           python ../publish/describe.py "../../$V" public/plan.json
 
