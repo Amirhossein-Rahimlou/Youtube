@@ -74,7 +74,7 @@ WHISPER = {}
 
 
 def gemini_audio(cfg, text, wav):
-    """One Gemini TTS request; writes 24 kHz mono WAV. Retries on rate limits (free tier)."""
+    """One Gemini TTS request; writes 24 kHz mono WAV. Retries on rate limits (free tier) and dropped connections."""
     import time
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{cfg['model']}:generateContent"
     body = {"contents": [{"parts": [{"text": f"{cfg['style']}:\n\n{text}"}]}],
@@ -93,6 +93,12 @@ def gemini_audio(cfg, text, wav):
             if e.code not in (429, 500, 503) or attempt == 4 or b"PerDay" in msg:
                 raise
             time.sleep(65)
+        except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as e:
+            # Long sections sometimes end with "Remote end closed connection" (RemoteDisconnected); retry.
+            print("  Gemini network error:", repr(e)[:200], flush=True)
+            if attempt == 4:
+                raise
+            time.sleep(30 * (attempt + 1))
     pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
     raw = wav.with_suffix(".pcm")
     raw.write_bytes(pcm)
