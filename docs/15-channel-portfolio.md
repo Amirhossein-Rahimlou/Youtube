@@ -37,6 +37,8 @@ on-camera travel vloggers win that search; a faceless stock-footage city guide h
 Rejected: espionage (owner safety), news (low RPM, fast decay), kids, gaming, AI-generated fiction.
 
 Status: channel 2 launched 2026-11-18 as **Minute Zero** (`channels/stories/`, docs/16).
+Revised 2026-11-20: channel 3 is History and maps, channel 4 is a two-host tech podcast (replaces "Tech and AI
+stories"), channel 5 is Space and physics. Build path and voices in docs/19.
 
 Each candidate lives in `channels/candidates/<name>.yaml` until it passes, then becomes `channels/<name>/` with
 channel.yaml, seo.yaml, competitors.yaml and manual-checks.yaml, and runs the docs/10 system.
