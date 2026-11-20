@@ -39,6 +39,7 @@ const LEDGER = {
     mutedInk: "#6d665a",
     marker: "#ffd43b",     // signature highlighter
     red: "#e2412b",        // loss, debt, alerts
+    police: "#3f7fe0",     // guards and police in reconstructions
     green: "#2e9e62",      // gains (sparingly)
     shadow: "rgba(0,0,0,0.55)",
     print: "#fbfaf6",       // photo print border
@@ -84,6 +85,7 @@ const CASEFILE: typeof LEDGER = {
     mutedInk: "#6a5e48",
     marker: "#ffab1f",     // evidence-tape amber (signature)
     red: "#d42a3c",        // police red: deaths, alarms, the moment it goes wrong
+    police: "#4f8dff",     // guards and police in 3D reconstructions
     green: "#3fbf86",
     shadow: "rgba(0,0,0,0.6)",
     print: "#f3efe4",

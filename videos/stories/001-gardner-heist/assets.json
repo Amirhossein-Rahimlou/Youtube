@@ -1,0 +1,232 @@
+{
+ "assets": {
+  "storm-galilee": {
+   "need": "storm-galilee",
+   "pick": "commons:6812612"
+  },
+  "isabella-portrait": {
+   "need": "isabella-portrait",
+   "pick": "commons:97387242"
+  },
+  "berenson": {
+   "need": "berenson",
+   "pick": "commons:141523976"
+  },
+  "gardner-courtyard": {
+   "need": "gardner-courtyard",
+   "pick": "commons:94849355"
+  },
+  "gardner-exterior": {
+   "need": "gardner-exterior",
+   "pick": "commons:91468318"
+  },
+  "gardner-palace-road": {
+   "need": "gardner-exterior",
+   "pick": "commons:77173820"
+  },
+  "dutch-room": {
+   "need": "dutch-room",
+   "pick": "commons:114144657"
+  },
+  "lady-gentleman": {
+   "need": "lady-gentleman",
+   "pick": "commons:32780436"
+  },
+  "concert": {
+   "need": "concert",
+   "pick": "commons:1743955"
+  },
+  "chez-tortoni": {
+   "need": "chez-tortoni",
+   "pick": "commons:87964671"
+  },
+  "flinck": {
+   "need": "flinck",
+   "pick": "commons:80783115"
+  },
+  "rembrandt-etching": {
+   "need": "rembrandt-etching",
+   "pick": "commons:82050874"
+  },
+  "degas": {
+   "need": "degas",
+   "pick": "commons:9783883"
+  },
+  "gu": {
+   "need": "gu",
+   "pick": "commons:100343125"
+  },
+  "eagle-finial": {
+   "need": "eagle-finial",
+   "pick": "commons:8797185"
+  },
+  "titian-europa": {
+   "need": "titian-europa",
+   "pick": "commons:159563"
+  },
+  "fbi-seal": {
+   "need": "fbi-seal",
+   "pick": "commons:53901317"
+  },
+  "vermeer-other": {
+   "need": "vermeer-other",
+   "pick": "openverse:3f2c31fe-d7da-4524-9024-bea830dd54ca"
+  },
+  "v-night-street-1": {
+   "need": "v-night-street",
+   "pick": "pixabay:41028",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-night-street-2": {
+   "need": "v-night-street",
+   "pick": "pixabay:41028",
+   "start": 18,
+   "seconds": 10
+  },
+  "v-intercom-1": {
+   "need": "v-intercom",
+   "pick": "pixabay:28237",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-intercom-2": {
+   "need": "v-intercom",
+   "pick": "pixabay:28237",
+   "start": 30,
+   "seconds": 10
+  },
+  "v-intercom-3": {
+   "need": "v-intercom",
+   "pick": "pixabay:203363",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-police-lights-1": {
+   "need": "v-police-lights",
+   "pick": "pixabay:343227",
+   "start": 0,
+   "seconds": 9.8
+  },
+  "v-police-lights-2": {
+   "need": "v-police-lights",
+   "pick": "pixabay:340967",
+   "start": 0,
+   "seconds": 9.8
+  },
+  "v-police-lights-3": {
+   "need": "v-police-lights",
+   "pick": "pixabay:139449",
+   "start": 20,
+   "seconds": 10
+  },
+  "v-paint-detail-1": {
+   "need": "v-paint-detail",
+   "pick": "pixabay:63979",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-newspaper-1": {
+   "need": "v-newspaper",
+   "pick": "pixabay:5398",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-newspaper-2": {
+   "need": "v-newspaper",
+   "pick": "pixabay:152728",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-museum-dark-1": {
+   "need": "v-museum-dark",
+   "pick": "pixabay:26788",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-flashlight-1": {
+   "need": "v-flashlight",
+   "pick": "pixabay:200941",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-flashlight-2": {
+   "need": "v-flashlight",
+   "pick": "pixabay:192484",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-flashlight-3": {
+   "need": "v-flashlight",
+   "pick": "pixabay:136334",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-flashlight-4": {
+   "need": "v-flashlight",
+   "pick": "pixabay:106622",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-door-night-1": {
+   "need": "v-door-night",
+   "pick": "pixabay:6714",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-basement-1": {
+   "need": "v-basement",
+   "pick": "pixabay:144296",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-basement-2": {
+   "need": "v-basement",
+   "pick": "pixabay:73977",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-knife-cut-1": {
+   "need": "v-knife-cut",
+   "pick": "pixabay:75267",
+   "start": 0,
+   "seconds": 6.8
+  },
+  "v-car-night-1": {
+   "need": "v-car-night",
+   "pick": "pixabay:35277",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-morning-boston-1": {
+   "need": "v-morning-boston",
+   "pick": "pixabay:2337",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-letter-1": {
+   "need": "v-letter",
+   "pick": "pixabay:26771",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-letter-2": {
+   "need": "v-letter",
+   "pick": "pixabay:1335",
+   "start": 0,
+   "seconds": 10
+  },
+  "v-warehouse-1": {
+   "need": "v-warehouse",
+   "pick": "pixabay:43658",
+   "start": 0,
+   "seconds": 9.8
+  },
+  "v-phone-ring-1": {
+   "need": "v-phone-ring",
+   "pick": "pixabay:34767",
+   "start": 0,
+   "seconds": 10
+  }
+ }
+}

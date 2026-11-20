@@ -1548,9 +1548,9 @@
    "id": "s070",
    "at": "they handcuffed him too",
    "kind": "clip",
-   "shows": "the second guard cuffed",
+   "shows": "the basement where both guards were cuffed",
    "props": {
-    "video": "@v-handcuffs-1"
+    "video": "@v-basement-1"
    },
    "match": "related"
   },
@@ -1574,9 +1574,9 @@
    "id": "s072",
    "at": "They wrapped duct tape",
    "kind": "clip",
-   "shows": "duct tape",
+   "shows": "basement pipes the guards were cuffed to",
    "props": {
-    "video": "@v-duct-tape-1"
+    "video": "@v-basement-2"
    },
    "match": "related"
   },

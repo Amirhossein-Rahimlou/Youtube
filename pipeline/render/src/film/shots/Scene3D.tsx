@@ -7,7 +7,7 @@ import { clamp, Credit, Kicker, src, Tag, useP } from "../lib";
 // drawn here so the text stays sharp and on-brand. anchors.labels[i].pts[frame] = [x, y, visible] in 1920x1080
 // pixels, one per rendered frame, so a label follows its actor or room exactly. Every 3D shot carries the
 // "Reconstruction" tag: the model is our reading of published plans and reports, not footage.
-const ROLE: Record<string, string> = { thief: COLOR.red, guard: "#4f8dff", police: "#4f8dff" };
+const ROLE: Record<string, string> = { thief: COLOR.red, guard: COLOR.police, police: COLOR.police };
 
 export const Scene3D: React.FC<any> = ({ dur, video, anchors, tag = "Reconstruction · based on published plans", kicker, title, credit, pending }) => {
   const f = useCurrentFrame();
