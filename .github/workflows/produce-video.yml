@@ -142,12 +142,18 @@ jobs:
       - name: Render and mix
         working-directory: pipeline/render
         run: |
+          # Remotion downloads its headless Chrome into node_modules/.remotion, which checkout wipes every run, and
+          # Google's download host answers 403 "not available in your location" when the home VPN is off. Keep a copy
+          # on the runner and restore it before rendering.
+          B=/c/yt-cache/remotion-browser
+          if [ -d "$B/chrome-headless-shell" ]; then mkdir -p node_modules/.remotion && cp -r "$B/chrome-headless-shell" node_modules/.remotion/; fi
           # Chrome aborts localhost loads with net::ERR_NETWORK_CHANGED when the home VPN reconnects; try again.
           for n in 1 2 3; do
             npx remotion render src/index.ts Film out/raw.mp4 --props=public/props.json --codec=h264 --crf=18 --audio-bitrate=320k --concurrency=100% --log=warn && break
             [ $n = 3 ] && exit 1
             echo "render attempt $n failed; retrying"
           done
+          if [ ! -d "$B/chrome-headless-shell" ] && [ -d node_modules/.remotion/chrome-headless-shell ]; then mkdir -p "$B" && cp -r node_modules/.remotion/chrome-headless-shell "$B/"; fi
           # Loud, dense music (epic songs) makes AAC overshoot the true-peak target after loudnorm. Limit after the
           # resample to 48 kHz, measure the encoded file, and tighten the ceiling until true peak <= -1.2 dBTP (R5b).
           meas() { ffmpeg -nostats -i out/video.mp4 -map 0:a -af ebur128=peak=true -f null - 2>&1 | awk '/Integrated loudness:/{g=1} g&&/ I:/{i=$2; g=0} /True peak:/{f=1} f&&/Peak:/{p=$2; f=0} END{print i, p}'; }
