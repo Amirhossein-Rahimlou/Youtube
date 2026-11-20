@@ -125,6 +125,19 @@ def plan_gates(vdir, pub):
     R.gate("G3d", "Subject-specific visuals", specific / runtime >= 0.65, f"{specific / runtime * 100:.0f}%", ">= 65% (real subject or our sourced data)")
     gen_named = [s["id"] for s in media if s.get("match") == "generic" and s["kind"] != "clip"]
     R.gate("G3e", "Generic only for footage", not gen_named, f"{len(gen_named)}", "0", [f"{i}: a photo/logo must be the exact subject" for i in gen_named])
+    # G3f no repeated footage: the same photo or clip twice within 3 minutes reads as filler (owner, 2026-11-20:
+    # nothing may feel repeated). Logos and "@" assets inside data graphics are exempt.
+    seen, rep = {}, []
+    for s in plan["shots"]:
+        if s["kind"] not in ("photo", "clip"):
+            continue
+        a = src_by_id.get(s["id"], {}).get("props", {})
+        key = a.get("img") or a.get("video")
+        if isinstance(key, str) and key.startswith("@"):
+            if key in seen and s["from"] - seen[key][1] < 180:
+                rep.append(f"{s['id']} repeats {key} from {seen[key][0]} ({s['from'] - seen[key][1]:.0f} s apart)")
+            seen[key] = (s["id"], s["from"])
+    R.gate("G3f", "No footage repeated within 3 minutes", not rep, f"{len(rep)} repeats", "0", rep)
 
     # G4 legal.
     lock = json.loads((pub / "assets.lock.json").read_text()) if (pub / "assets.lock.json").exists() else {}

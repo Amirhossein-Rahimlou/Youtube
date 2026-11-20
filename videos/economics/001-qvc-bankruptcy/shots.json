@@ -1017,12 +1017,15 @@
   {
    "id": "s073a",
    "at": "close to eighty percent",
-   "kind": "clip",
-   "shows": "a cable being cut: homes dropping pay TV",
+   "kind": "number",
+   "shows": "80% of US homes paid for TV in 2018",
    "props": {
-    "video": "@cables"
+    "value": 80,
+    "suffix": "%",
+    "kicker": "US homes paying for TV · 2018",
+    "land": 22
    },
-   "match": "related"
+   "src": "Pay TV penetration"
   },
   {
    "id": "s073",
@@ -1291,12 +1294,13 @@
   {
    "id": "s090a",
    "at": "By the end of 2025, QVC",
-   "kind": "clip",
-   "shows": "cash being counted: the money QVC owed",
+   "kind": "logo",
+   "shows": "QVC Group logo",
    "props": {
-    "video": "@cash-count"
+    "logo": "@qvc-group-logo",
+    "sub": "end of 2025"
    },
-   "match": "related"
+   "match": "exact"
   },
   {
    "id": "s090",
@@ -1358,12 +1362,14 @@
   {
    "id": "s094a",
    "at": "That's accountant language",
-   "kind": "clip",
-   "shows": "a falling red chart: the write-down",
+   "kind": "kinetic",
+   "shows": "key line: the accountant word",
    "props": {
-    "video": "@chart-red"
-   },
-   "match": "related"
+    "lines": [
+     "One word:",
+     "*impairment.*"
+    ]
+   }
   },
   {
    "id": "s094",

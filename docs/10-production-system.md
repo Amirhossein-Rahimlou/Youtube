@@ -121,6 +121,7 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G2c | no type over 35% of runtime | |
 | G2d | 50-88% hard cuts, rest motivated transitions (whip, zoom, push, flash, dip) | cuts on beats, effects only on scene changes and reveals |
 | G3a-e | every shot says what it `shows`; photo/clip/logo carry `match`; generic <= 15%; >= 65% subject-specific | footage matches the words |
+| G3f | the same photo or clip never shows twice within 3 minutes | repeated footage reads as filler (owner, 2026-11-20) |
 | G4a-d | licenses, credits, voice | section 4 |
 | G5 | every fact shot has `src` | trust, demonetization risk |
 | G6a | 8-32 SFX per minute | sound design as punctuation, not noise |
