@@ -8,8 +8,8 @@ Folder: `channels/stories/` (channel.yaml, seo.yaml, competitors.yaml, manual-ch
 
 | Item | Value | Why |
 |---|---|---|
-| Name | **Minute Zero** | says the format (the clock starts at zero), short, not a person's name, works for heists, cases, disasters and frauds |
-| Handle | `@MinuteZeroM0` (created 2026-11-18) | the first choices were taken |
+| Name | **Minute Zero Files** (YouTube refused "Minute Zero"; created 2026-11-20) | says the format (the clock starts at zero), short, not a person's name, works for heists, cases, disasters and frauds |
+| Handle | `@Minute-Zero-Files` (2026-11-20) | matches the channel name |
 | Promise | one true story a week, told minute by minute | the clock is the hook and the retention device |
 | Voice | Gemini TTS **Charon** (docs/15 2a) | low, steady investigative tone |
 | RPM points (topic score) | 7 | disasters/engineering 7, true crime 6 |

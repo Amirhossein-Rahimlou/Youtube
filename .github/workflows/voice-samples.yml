@@ -17,6 +17,9 @@ on:
       style:
         description: "Gemini only: delivery instruction (default: documentary narrator)"
         default: ""
+      channel:
+        description: "Channel whose own Gemini key to use (GEMINI_API_KEY_<CHANNEL>), e.g. stories; empty = shared key"
+        default: ""
       out:
         description: "Folder for the MP3s"
         default: research/voice-samples
@@ -34,7 +37,7 @@ jobs:
     env:
       PYTHONUTF8: "1"
       HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
-      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      GEMINI_API_KEY: ${{ inputs.channel != '' && secrets[format('GEMINI_API_KEY_{0}', inputs.channel)] || secrets.GEMINI_API_KEY }}
       GEMINI_VOICES: ${{ inputs.voices }}
       GEMINI_STYLE: ${{ inputs.style }}
     steps:

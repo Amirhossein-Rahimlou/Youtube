@@ -8,8 +8,8 @@
 📊 Sources
 {{SOURCES}}
 
-🔔 Subscribe to Minute Zero for one true story a week, told minute by minute:
-https://www.youtube.com/@MinuteZeroM0?sub_confirmation=1
+🔔 Subscribe to Minute Zero Files for one true story a week, told minute by minute:
+https://www.youtube.com/@Minute-Zero-Files?sub_confirmation=1
 
 Reconstructions are labelled. Theories are presented as theories, not facts.
 
