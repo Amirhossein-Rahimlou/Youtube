@@ -10,6 +10,7 @@ is missing, add it here and to the gates; never skip one. When delivering, say w
       Minute Zero) and this file. Pull main: other threads change shared code daily.
 - [ ] Channel files exist: `channels/<ch>/` channel.yaml (theme, voice, rpm_points), seo.yaml, competitors.yaml,
       manual-checks.yaml, upload-description.md, brand/.
+- [ ] New channel: name and handle pass gate N4 (docs/20, `pipeline/channel/name_check.py` + judged scores).
 - [ ] Niche gate N1-N3 passed (`research/niches/<name>/report.md`).
 
 ## B. Topic and script

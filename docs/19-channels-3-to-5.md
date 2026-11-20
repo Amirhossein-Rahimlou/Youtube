@@ -2,6 +2,9 @@
 
 Decided with the owner on 2026-11-20. Run all five channels, then judge by results.
 
+Status 2026-11-20: paused by the owner, who may create the channels in about a week. Names and handles are not
+chosen yet; choose them then with the naming standard (docs/20, gate N4).
+
 | # | Channel | Format | Voice (Gemini TTS) | Status |
 |---|---|---|---|---|
 | 1 | Priced In | economics and business, one narrator, real data | Kore | live |
