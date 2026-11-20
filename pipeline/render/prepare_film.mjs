@@ -124,14 +124,15 @@ for (const s of shots) {
     case "ledger": (p.rows || []).forEach((r, i) => add("hit", fr((r.at ?? 20 + i * 30) - 1), 0.45)); break;
     case "headline": add("paper", fr(0), 0.55); break;
     case "chapter": add("boom", fr(0), 0.5); break;
-    case "map": add("whoosh2", fr(6), 0.35); (p.pins || []).forEach((_, i) => add("pop", fr(42 + i * 8), 0.4)); break;
+    // Pins and marks land 0.2-0.27 s apart: alternate pop/tick so the same effect never stacks within 0.3 s (G6e).
+    case "map": add("whoosh2", fr(6), 0.35); (p.pins || []).forEach((_, i) => add(i % 2 ? "tick" : "pop", fr(42 + i * 8), 0.4)); break;
     case "logo": if (p.right) add("hit", fr(9), 0.5); break;
     case "timeline": (p.events || []).forEach((_, i) => add("tick", fr(5 + i * (p.every || Math.max(18, Math.floor(((s.to - s.from) * FPS - 20) / p.events.length)))), 0.35)); break;
     case "photo": if (p.style === "print" || p.style === "pair") add("paper", fr(0), 0.3); break;
     case "bars": add("whoosh2", fr(16), 0.25); break;
     case "line": add("whoosh2", fr(8), 0.2); break;
     case "scene3d": add("whoosh2", fr(1), 0.25); break;
-    case "plan": add("whoosh2", fr(2), 0.3); if ((p.active || []).length) add("tick", fr(15), 0.4); (p.marks || []).forEach((_, i) => add("pop", fr(24 + i * 6), 0.3)); break;
+    case "plan": add("whoosh2", fr(2), 0.3); if ((p.active || []).length) add("tick", fr(15), 0.4); (p.marks || []).forEach((_, i) => add(i % 2 ? "tick" : "pop", fr(24 + i * 6), 0.3)); break;
   }
   if (s.reveal) { add("riser", t - 1.6, 0.4); drops.push(t); }
 }

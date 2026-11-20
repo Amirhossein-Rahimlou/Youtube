@@ -358,6 +358,22 @@
   },
   {
    "id": "s017",
+   "at": "exactly where the paintings",
+   "kind": "photo",
+   "shows": "an empty frame, close",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full",
+    "focus": [
+     0.32,
+     0.4
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s018",
    "at": "This is the night",
    "kind": "scene3d",
    "shows": "3D establishing orbit of the palace at night",
@@ -403,7 +419,7 @@
    "match": "own"
   },
   {
-   "id": "s018",
+   "id": "s019",
    "at": "minute by minute",
    "kind": "kinetic",
    "shows": "minute by minute",
@@ -416,7 +432,7 @@
    "in": "push"
   },
   {
-   "id": "s019",
+   "id": "s020",
    "at": "three things about that",
    "kind": "kinetic",
    "shows": "three open questions",
@@ -429,7 +445,7 @@
    }
   },
   {
-   "id": "s020",
+   "id": "s021",
    "at": "To understand why",
    "kind": "chapter",
    "shows": "chapter 1: The museum that could not change",
@@ -440,7 +456,7 @@
    "in": "dip"
   },
   {
-   "id": "s021",
+   "id": "s022",
    "at": "meet the woman who",
    "kind": "photo",
    "shows": "Isabella Stewart Gardner",
@@ -449,11 +465,10 @@
     "style": "full",
     "tag": "Isabella Stewart Gardner"
    },
-   "match": "exact",
-   "in": "whipL"
+   "match": "exact"
   },
   {
-   "id": "s022",
+   "id": "s023",
    "at": "Isabella Stewart Gardner was",
    "kind": "photo",
    "shows": "Isabella Stewart Gardner, closer",
@@ -468,7 +483,7 @@
    "match": "exact"
   },
   {
-   "id": "s023",
+   "id": "s024",
    "at": "lot of money",
    "kind": "clip",
    "shows": "old master painting detail",
@@ -478,7 +493,7 @@
    "match": "generic"
   },
   {
-   "id": "s024",
+   "id": "s025",
    "at": "In eighteen ninety two",
    "kind": "timeline",
    "shows": "1892 Paris auction to 1903 opening",
@@ -502,7 +517,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s025",
+   "id": "s026",
    "at": "bought a small Vermeer",
    "kind": "photo",
    "shows": "The Concert, Vermeer",
@@ -514,21 +529,21 @@
      0.5
     ]
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "whipL"
   },
   {
-   "id": "s026",
+   "id": "s027",
    "at": "Boston's gossip pages",
    "kind": "clip",
    "shows": "newspaper printing",
    "props": {
     "video": "@v-newspaper-1"
    },
-   "match": "generic",
-   "in": "zoom"
+   "match": "generic"
   },
   {
-   "id": "s027",
+   "id": "s028",
    "at": "walked a lion cub",
    "kind": "kinetic",
    "shows": "the lion cub story (anecdote)",
@@ -540,7 +555,7 @@
    }
   },
   {
-   "id": "s028",
+   "id": "s029",
    "at": "She spent most",
    "kind": "photo",
    "shows": "a Rembrandt she bought",
@@ -555,7 +570,7 @@
    "match": "exact"
   },
   {
-   "id": "s029",
+   "id": "s030",
    "at": "Her agent in Europe",
    "kind": "photo",
    "shows": "Bernard Berenson",
@@ -567,7 +582,7 @@
    "match": "exact"
   },
   {
-   "id": "s030",
+   "id": "s031",
    "at": "Together they bought",
    "kind": "photo",
    "shows": "Titian, The Rape of Europa",
@@ -575,10 +590,11 @@
     "img": "@titian-europa",
     "style": "print"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "zoom"
   },
   {
-   "id": "s031",
+   "id": "s032",
    "at": "works almost nobody",
    "kind": "photo",
    "shows": "Rembrandt, A Lady and Gentleman in Black",
@@ -587,11 +603,10 @@
     "style": "print",
     "rot": 2
    },
-   "match": "exact",
-   "in": "whip"
+   "match": "exact"
   },
   {
-   "id": "s032",
+   "id": "s033",
    "at": "She built a Venetian",
    "kind": "photo",
    "shows": "the museum courtyard",
@@ -603,7 +618,7 @@
    "match": "exact"
   },
   {
-   "id": "s033",
+   "id": "s034",
    "at": "It opened in nineteen",
    "kind": "photo",
    "shows": "the museum building",
@@ -614,7 +629,7 @@
    "match": "exact"
   },
   {
-   "id": "s034",
+   "id": "s035",
    "at": "She arranged every painting",
    "kind": "photo",
    "shows": "the Dutch Room arrangement",
@@ -629,7 +644,7 @@
    "match": "exact"
   },
   {
-   "id": "s035",
+   "id": "s036",
    "at": "When she died in",
    "kind": "docket",
    "shows": "the will's rule (paraphrased)",
@@ -643,10 +658,11 @@
     ],
     "stamp": "NOTHING CHANGES"
    },
-   "src": "sources.md"
+   "src": "sources.md",
+   "in": "whip"
   },
   {
-   "id": "s036",
+   "id": "s037",
    "at": "If the trustees changed",
    "kind": "kinetic",
    "shows": "the Harvard clause",
@@ -655,11 +671,10 @@
      "Change it,",
      "and *Harvard* gets it all."
     ]
-   },
-   "in": "push"
+   }
   },
   {
-   "id": "s037",
+   "id": "s038",
    "at": "Hold on to that",
    "kind": "kinetic",
    "shows": "open loop",
@@ -671,7 +686,7 @@
    }
   },
   {
-   "id": "s038",
+   "id": "s039",
    "at": "It is why, today",
    "kind": "photo",
    "shows": "an empty frame today",
@@ -683,7 +698,7 @@
    "in": "whip"
   },
   {
-   "id": "s039",
+   "id": "s040",
    "at": "By nineteen ninety",
    "kind": "kinetic",
    "shows": "1990 night security",
@@ -695,17 +710,18 @@
    }
   },
   {
-   "id": "s040",
+   "id": "s041",
    "at": "young part time staff",
    "kind": "clip",
    "shows": "a dark museum gallery at night",
    "props": {
     "video": "@v-museum-dark-1"
    },
-   "match": "related"
+   "match": "related",
+   "in": "push"
   },
   {
-   "id": "s041",
+   "id": "s042",
    "at": "the overnight shift had",
    "kind": "number",
    "shows": "two guards",
@@ -714,11 +730,10 @@
     "label": "guards on the night shift",
     "tone": "text"
    },
-   "src": "sources.md",
-   "in": "whipL"
+   "src": "sources.md"
   },
   {
-   "id": "s042",
+   "id": "s043",
    "at": "One of them was",
    "kind": "kinetic",
    "shows": "the guard, Rick Abath",
@@ -730,7 +745,7 @@
    }
   },
   {
-   "id": "s043",
+   "id": "s044",
    "at": "a musician working nights",
    "kind": "clip",
    "shows": "a flashlight in a dark corridor",
@@ -740,7 +755,7 @@
    "match": "related"
   },
   {
-   "id": "s044",
+   "id": "s045",
    "at": "There was one alarm",
    "kind": "scene3d",
    "shows": "3D detail: the security desk and its alarm button",
@@ -804,7 +819,7 @@
    "match": "own"
   },
   {
-   "id": "s045",
+   "id": "s046",
    "at": "It was Saint Patrick's",
    "kind": "chapter",
    "shows": "chapter 2: The night",
@@ -815,18 +830,17 @@
    "in": "dip"
   },
   {
-   "id": "s046",
+   "id": "s047",
    "at": "The streets were full",
    "kind": "clip",
    "shows": "Boston streets at night",
    "props": {
     "video": "@v-night-street-2"
    },
-   "match": "related",
-   "in": "zoom"
+   "match": "related"
   },
   {
-   "id": "s047",
+   "id": "s048",
    "at": "Around twelve thirty",
    "kind": "scene3d",
    "shows": "3D high wide: the hatchback rolls up Palace Road and stops",
@@ -882,7 +896,7 @@
    "match": "own"
   },
   {
-   "id": "s048",
+   "id": "s049",
    "at": "noticed a hatchback parked",
    "kind": "scene3d",
    "shows": "3D street level: hatchback parked on Palace Road",
@@ -938,7 +952,7 @@
    "match": "own"
   },
   {
-   "id": "s049",
+   "id": "s050",
    "at": "Two men sat inside",
    "kind": "kinetic",
    "shows": "two men in uniform",
@@ -950,7 +964,7 @@
    }
   },
   {
-   "id": "s050",
+   "id": "s051",
    "at": "Inside, Abath made",
    "kind": "scene3d",
    "shows": "3D cutaway: a guard on rounds through the dark first floor",
@@ -1003,10 +1017,11 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "whipL"
   },
   {
-   "id": "s051",
+   "id": "s052",
    "at": "he opened the museum's",
    "kind": "scene3d",
    "shows": "3D: the guard walks to the side door and back",
@@ -1063,11 +1078,10 @@
      }
     ]
    },
-   "match": "own",
-   "in": "whip"
+   "match": "own"
   },
   {
-   "id": "s052",
+   "id": "s053",
    "at": "He later said",
    "kind": "clip",
    "shows": "a door opening at night",
@@ -1077,7 +1091,7 @@
    "match": "related"
   },
   {
-   "id": "s053",
+   "id": "s054",
    "at": "Remember that door",
    "kind": "kinetic",
    "shows": "open loop two",
@@ -1089,7 +1103,7 @@
    }
   },
   {
-   "id": "s054",
+   "id": "s055",
    "at": "At one twenty four",
    "kind": "clip",
    "shows": "the buzzer at 1:24 AM",
@@ -1100,7 +1114,7 @@
    "reveal": true
   },
   {
-   "id": "s055",
+   "id": "s056",
    "at": "Two men in police",
    "kind": "scene3d",
    "shows": "3D: two men at the side entrance, 1:24 AM",
@@ -1148,21 +1162,21 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "zoom"
   },
   {
-   "id": "s056",
+   "id": "s057",
    "at": "Through the intercom",
    "kind": "clip",
    "shows": "police lights, a claimed disturbance",
    "props": {
     "video": "@v-police-lights-2"
    },
-   "match": "related",
-   "in": "push"
+   "match": "related"
   },
   {
-   "id": "s057",
+   "id": "s058",
    "at": "The rule was clear",
    "kind": "kinetic",
    "shows": "the night rule",
@@ -1174,7 +1188,7 @@
    }
   },
   {
-   "id": "s058",
+   "id": "s059",
    "at": "Not even the police",
    "kind": "kinetic",
    "shows": "not even police",
@@ -1186,7 +1200,7 @@
    }
   },
   {
-   "id": "s059",
+   "id": "s060",
    "at": "Abath pressed the button",
    "kind": "clip",
    "shows": "a finger presses the buzzer",
@@ -1196,7 +1210,7 @@
    "match": "related"
   },
   {
-   "id": "s060",
+   "id": "s061",
    "at": "The door opened",
    "kind": "scene3d",
    "shows": "3D from the desk: the side door opens",
@@ -1248,7 +1262,7 @@
    "reveal": true
   },
   {
-   "id": "s061",
+   "id": "s062",
    "at": "The two officers walked",
    "kind": "chapter",
    "shows": "chapter 3: Gentlemen, this is a robbery",
@@ -1259,7 +1273,7 @@
    "in": "dip"
   },
   {
-   "id": "s062",
+   "id": "s063",
    "at": "walked up to the",
    "kind": "scene3d",
    "shows": "3D cutaway: they walk in to the security desk",
@@ -1318,7 +1332,7 @@
    "match": "own"
   },
   {
-   "id": "s063",
+   "id": "s064",
    "at": "he seemed familiar",
    "kind": "kinetic",
    "shows": "the warrant pretext",
@@ -1330,7 +1344,7 @@
    }
   },
   {
-   "id": "s064",
+   "id": "s065",
    "at": "There might be a",
    "kind": "kinetic",
    "shows": "the warrant line",
@@ -1342,7 +1356,7 @@
    }
   },
   {
-   "id": "s065",
+   "id": "s066",
    "at": "Could he step out",
    "kind": "scene3d",
    "shows": "3D top-down: the guard steps away from the alarm",
@@ -1398,10 +1412,11 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "whip"
   },
   {
-   "id": "s066",
+   "id": "s067",
    "at": "Away from the only",
    "kind": "kinetic",
    "shows": "away from the alarm",
@@ -1411,11 +1426,10 @@
      "_only_ alarm."
     ]
    },
-   "reveal": true,
-   "in": "whipL"
+   "reveal": true
   },
   {
-   "id": "s067",
+   "id": "s068",
    "at": "They pushed him against",
    "kind": "scene3d",
    "shows": "3D close: the guard pushed to the wall beside the desk",
@@ -1475,7 +1489,7 @@
    "match": "own"
   },
   {
-   "id": "s068",
+   "id": "s069",
    "at": "Then they asked him",
    "kind": "clip",
    "shows": "the second guard is called",
@@ -1485,7 +1499,7 @@
    "match": "related"
   },
   {
-   "id": "s069",
+   "id": "s070",
    "at": "When Randy Hestand walked",
    "kind": "scene3d",
    "shows": "3D cutaway: the second guard walks to the desk",
@@ -1545,17 +1559,30 @@
    "match": "own"
   },
   {
-   "id": "s070",
+   "id": "s071",
    "at": "they handcuffed him too",
    "kind": "clip",
    "shows": "the basement where both guards were cuffed",
    "props": {
     "video": "@v-basement-1"
    },
-   "match": "related"
+   "match": "related",
+   "in": "push"
   },
   {
-   "id": "s071",
+   "id": "s072",
+   "at": "According to the guards",
+   "kind": "kinetic",
+   "shows": "the line is coming",
+   "props": {
+    "lines": [
+     "One of them",
+     "said a _line._"
+    ]
+   }
+  },
+  {
+   "id": "s073",
    "at": "Gentlemen, this is a",
    "kind": "kinetic",
    "shows": "the line, as the guards recalled it",
@@ -1567,11 +1594,10 @@
     ],
     "every": 6
    },
-   "reveal": true,
-   "in": "zoom"
+   "reveal": true
   },
   {
-   "id": "s072",
+   "id": "s074",
    "at": "They wrapped duct tape",
    "kind": "clip",
    "shows": "basement pipes the guards were cuffed to",
@@ -1581,7 +1607,7 @@
    "match": "related"
   },
   {
-   "id": "s073",
+   "id": "s075",
    "at": "They walked them down",
    "kind": "scene3d",
    "shows": "3D: guards taken to two places in the basement",
@@ -1646,7 +1672,7 @@
    "match": "own"
   },
   {
-   "id": "s074",
+   "id": "s076",
    "at": "chained them to pipes",
    "kind": "scene3d",
    "shows": "3D detail: the steam pipe in the basement",
@@ -1707,10 +1733,11 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "whipL"
   },
   {
-   "id": "s075",
+   "id": "s077",
    "at": "Now the thieves had",
    "kind": "number",
    "shows": "zero alarms",
@@ -1722,7 +1749,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s076",
+   "id": "s078",
    "at": "Nobody outside knew",
    "kind": "kinetic",
    "shows": "no one knew",
@@ -1731,11 +1758,10 @@
      "Nobody outside",
      "_knew._"
     ]
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s077",
+   "id": "s079",
    "at": "The museum did have",
    "kind": "plan",
    "shows": "motion sensors in every gallery",
@@ -1804,7 +1830,7 @@
    }
   },
   {
-   "id": "s078",
+   "id": "s080",
    "at": "But they did record",
    "kind": "kinetic",
    "shows": "the log",
@@ -1816,7 +1842,20 @@
    }
   },
   {
-   "id": "s079",
+   "id": "s081",
+   "at": "Every room the thieves",
+   "kind": "number",
+   "shows": "every room, every minute",
+   "props": {
+    "value": 1990,
+    "label": "motion log, March 18",
+    "tone": "text"
+   },
+   "src": "sources.md",
+   "in": "zoom"
+  },
+  {
+   "id": "s082",
    "at": "At one forty eight",
    "kind": "chapter",
    "shows": "chapter 4: The Dutch Room",
@@ -1827,7 +1866,7 @@
    "in": "dip"
   },
   {
-   "id": "s080",
+   "id": "s083",
    "at": "a sensor on the",
    "kind": "scene3d",
    "shows": "3D cutaway: motion in the Dutch Room at 1:48",
@@ -1887,7 +1926,7 @@
    "match": "own"
   },
   {
-   "id": "s081",
+   "id": "s084",
    "at": "On the wall hung",
    "kind": "photo",
    "shows": "The Storm on the Sea of Galilee",
@@ -1896,11 +1935,21 @@
     "style": "full",
     "tag": "Rembrandt, 1633"
    },
-   "match": "exact",
-   "in": "push"
+   "match": "exact"
   },
   {
-   "id": "s082",
+   "id": "s085",
+   "at": "painted by Rembrandt in",
+   "kind": "photo",
+   "shows": "Rembrandt, the painter",
+   "props": {
+    "img": "@rembrandt-etching",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s086",
    "at": "It is the only",
    "kind": "photo",
    "shows": "the wave and the boat",
@@ -1913,11 +1962,28 @@
     ],
     "move": "in"
    },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s087",
+   "at": "A tiny boat, a",
+   "kind": "photo",
+   "shows": "the boat and the wave",
+   "props": {
+    "img": "@storm-galilee",
+    "style": "full",
+    "focus": [
+     0.4,
+     0.35
+    ],
+    "move": "out"
+   },
    "match": "exact"
   },
   {
-   "id": "s083",
-   "at": "A tiny boat, a",
+   "id": "s088",
+   "at": "and Rembrandt himself looking",
    "kind": "photo",
    "shows": "Rembrandt's self-portrait in the boat",
    "props": {
@@ -1932,7 +1998,7 @@
    "match": "exact"
   },
   {
-   "id": "s084",
+   "id": "s089",
    "at": "The thieves pulled it",
    "kind": "scene3d",
    "shows": "3D detail: the Rembrandt frame on the Dutch Room wall",
@@ -1996,7 +2062,7 @@
    "reveal": true
   },
   {
-   "id": "s085",
+   "id": "s090",
    "at": "instead of carrying the",
    "kind": "clip",
    "shows": "a blade cutting",
@@ -2006,8 +2072,25 @@
    "match": "related"
   },
   {
-   "id": "s086",
+   "id": "s091",
    "at": "Next to it, they",
+   "kind": "photo",
+   "shows": "the second Rembrandt's frame",
+   "props": {
+    "img": "@dutch-room",
+    "style": "full",
+    "focus": [
+     0.7,
+     0.45
+    ],
+    "move": "in"
+   },
+   "match": "exact",
+   "in": "push"
+  },
+  {
+   "id": "s092",
+   "at": "A Lady and Gentleman in",
    "kind": "photo",
    "shows": "A Lady and Gentleman in Black",
    "props": {
@@ -2015,11 +2098,10 @@
     "style": "full",
     "tag": "Rembrandt, 1633"
    },
-   "match": "exact",
-   "in": "whipL"
+   "match": "exact"
   },
   {
-   "id": "s087",
+   "id": "s093",
    "at": "Then they took The",
    "kind": "photo",
    "shows": "The Concert, Vermeer",
@@ -2031,7 +2113,7 @@
    "match": "exact"
   },
   {
-   "id": "s088",
+   "id": "s094",
    "at": "The Vermeer that Isabella",
    "kind": "photo",
    "shows": "The Concert detail",
@@ -2047,7 +2129,7 @@
    "match": "exact"
   },
   {
-   "id": "s089",
+   "id": "s095",
    "at": "There are fewer than",
    "kind": "photo",
    "shows": "another Vermeer, for scale of rarity",
@@ -2058,7 +2140,7 @@
    "match": "related"
   },
   {
-   "id": "s090",
+   "id": "s096",
    "at": "This one alone may",
    "kind": "number",
    "shows": "most valuable stolen painting",
@@ -2073,7 +2155,7 @@
    "in": "zoom"
   },
   {
-   "id": "s091",
+   "id": "s097",
    "at": "They also took a",
    "kind": "photo",
    "shows": "Flinck, Landscape with an Obelisk",
@@ -2081,11 +2163,10 @@
     "img": "@flinck",
     "style": "print"
    },
-   "match": "exact",
-   "in": "zoom"
+   "match": "exact"
   },
   {
-   "id": "s092",
+   "id": "s098",
    "at": "A Rembrandt self portrait",
    "kind": "photo",
    "shows": "the stamp-sized Rembrandt etching",
@@ -2097,7 +2178,7 @@
    "match": "exact"
   },
   {
-   "id": "s093",
+   "id": "s099",
    "at": "And a bronze Chinese",
    "kind": "photo",
    "shows": "Shang bronze gu",
@@ -2108,7 +2189,7 @@
    "match": "exact"
   },
   {
-   "id": "s094",
+   "id": "s100",
    "at": "Then the sensors tracked",
    "kind": "chapter",
    "shows": "chapter 5: The Short Gallery",
@@ -2119,7 +2200,7 @@
    "in": "dip"
   },
   {
-   "id": "s095",
+   "id": "s101",
    "at": "down the hall to",
    "kind": "scene3d",
    "shows": "3D: one man crosses to the Short Gallery at 1:51",
@@ -2181,10 +2262,11 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "whipL"
   },
   {
-   "id": "s096",
+   "id": "s102",
    "at": "Here, they took five",
    "kind": "photo",
    "shows": "Degas works on paper",
@@ -2193,11 +2275,10 @@
     "style": "full",
     "tag": "Edgar Degas"
    },
-   "match": "exact",
-   "in": "whip"
+   "match": "exact"
   },
   {
-   "id": "s097",
+   "id": "s103",
    "at": "Pencil and ink",
    "kind": "kinetic",
    "shows": "small works on paper",
@@ -2211,7 +2292,7 @@
    }
   },
   {
-   "id": "s098",
+   "id": "s104",
    "at": "Worth far less",
    "kind": "kinetic",
    "shows": "lesser value",
@@ -2223,7 +2304,7 @@
    }
   },
   {
-   "id": "s099",
+   "id": "s105",
    "at": "And then they tried",
    "kind": "photo",
    "shows": "Napoleonic flag eagle finial",
@@ -2235,7 +2316,7 @@
    "in": "whip"
   },
   {
-   "id": "s100",
+   "id": "s106",
    "at": "They worked at the",
    "kind": "scene3d",
    "shows": "3D detail: the flag case in the Short Gallery",
@@ -2295,10 +2376,11 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "zoom"
   },
   {
-   "id": "s101",
+   "id": "s107",
    "at": "So they took the",
    "kind": "photo",
    "shows": "the bronze eagle finial",
@@ -2306,12 +2388,22 @@
     "img": "@eagle-finial",
     "style": "print"
    },
-   "match": "related",
-   "in": "push"
+   "match": "related"
   },
   {
-   "id": "s102",
+   "id": "s108",
    "at": "Think about that",
+   "kind": "kinetic",
+   "shows": "pause",
+   "props": {
+    "lines": [
+     "Think about _that._"
+    ]
+   }
+  },
+  {
+   "id": "s109",
+   "at": "They had already cut",
    "kind": "kinetic",
    "shows": "the odd choice",
    "props": {
@@ -2323,7 +2415,18 @@
    "reveal": true
   },
   {
-   "id": "s103",
+   "id": "s110",
+   "at": "And they spent their",
+   "kind": "photo",
+   "shows": "the bronze eagle finial",
+   "props": {
+    "img": "@eagle-finial",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s111",
    "at": "Upstairs, on the third",
    "kind": "plan",
    "shows": "third floor, Titian Room",
@@ -2360,10 +2463,11 @@
     "floor": "3rd floor",
     "title": "Titian Room",
     "sensor": "NO MOTION"
-   }
+   },
+   "in": "whip"
   },
   {
-   "id": "s104",
+   "id": "s112",
    "at": "Many experts call it",
    "kind": "photo",
    "shows": "Titian, The Rape of Europa",
@@ -2375,7 +2479,7 @@
    "match": "exact"
   },
   {
-   "id": "s105",
+   "id": "s113",
    "at": "The thieves never went",
    "kind": "kinetic",
    "shows": "never went upstairs",
@@ -2387,7 +2491,7 @@
    }
   },
   {
-   "id": "s106",
+   "id": "s114",
    "at": "There is one more",
    "kind": "chapter",
    "shows": "chapter 6: Two trips to the car",
@@ -2398,7 +2502,7 @@
    "in": "dip"
   },
   {
-   "id": "s107",
+   "id": "s115",
    "at": "Downstairs in the Blue",
    "kind": "scene3d",
    "shows": "3D: the Blue Room on the first floor",
@@ -2458,7 +2562,7 @@
    "match": "own"
   },
   {
-   "id": "s108",
+   "id": "s116",
    "at": "A man in a",
    "kind": "photo",
    "shows": "Manet, Chez Tortoni",
@@ -2467,10 +2571,11 @@
     "style": "full",
     "tag": "Manet"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "push"
   },
   {
-   "id": "s109",
+   "id": "s117",
    "at": "It was taken that",
    "kind": "scene3d",
    "shows": "3D detail: the Manet's empty place on the Blue Room wall",
@@ -2533,7 +2638,7 @@
    "match": "own"
   },
   {
-   "id": "s110",
+   "id": "s118",
    "at": "But the motion sensor",
    "kind": "plan",
    "shows": "Blue Room, no motion logged",
@@ -2593,7 +2698,7 @@
    }
   },
   {
-   "id": "s111",
+   "id": "s119",
    "at": "The only footsteps it",
    "kind": "kinetic",
    "shows": "only the guard's rounds",
@@ -2603,11 +2708,10 @@
      "_guard's_ footsteps."
     ]
    },
-   "reveal": true,
-   "in": "whipL"
+   "reveal": true
   },
   {
-   "id": "s112",
+   "id": "s120",
    "at": "And Manet's empty frame",
    "kind": "scene3d",
    "shows": "3D detail: the empty Manet frame in the security director's office",
@@ -2671,7 +2775,7 @@
    "match": "own"
   },
   {
-   "id": "s113",
+   "id": "s121",
    "at": "It turned up in",
    "kind": "photo",
    "shows": "an empty frame",
@@ -2679,10 +2783,11 @@
     "img": "@dutch-room",
     "style": "full"
    },
-   "match": "related"
+   "match": "related",
+   "in": "whipL"
   },
   {
-   "id": "s114",
+   "id": "s122",
    "at": "The thieves also went",
    "kind": "scene3d",
    "shows": "3D: the security office, tape recorder and printer",
@@ -2750,7 +2855,7 @@
    "match": "own"
   },
   {
-   "id": "s115",
+   "id": "s123",
    "at": "They took the printouts",
    "kind": "kinetic",
    "shows": "motion log printouts",
@@ -2762,7 +2867,7 @@
    }
   },
   {
-   "id": "s116",
+   "id": "s124",
    "at": "They did not know",
    "kind": "kinetic",
    "shows": "the log survived",
@@ -2772,11 +2877,10 @@
      "still on the *computer.*"
     ]
    },
-   "reveal": true,
-   "in": "zoom"
+   "reveal": true
   },
   {
-   "id": "s117",
+   "id": "s125",
    "at": "At two forty, the",
    "kind": "scene3d",
    "shows": "3D: first trip out the side door, 2:40",
@@ -2833,7 +2937,7 @@
    "match": "own"
   },
   {
-   "id": "s118",
+   "id": "s126",
    "at": "At two forty five",
    "kind": "scene3d",
    "shows": "3D: second trip, then the car leaves",
@@ -2895,10 +2999,11 @@
      }
     ]
    },
-   "match": "own"
+   "match": "own",
+   "in": "zoom"
   },
   {
-   "id": "s119",
+   "id": "s127",
    "at": "Two trips to the",
    "kind": "clip",
    "shows": "car at night",
@@ -2908,7 +3013,7 @@
    "match": "related"
   },
   {
-   "id": "s120",
+   "id": "s128",
    "at": "Eighty one minutes after",
    "kind": "number",
    "shows": "81 minutes",
@@ -2923,7 +3028,7 @@
    "in": "zoom"
   },
   {
-   "id": "s121",
+   "id": "s129",
    "at": "the two men drove",
    "kind": "scene3d",
    "shows": "3D street level: the hatchback drives away",
@@ -2966,11 +3071,10 @@
     },
     "labels": []
    },
-   "match": "own",
-   "in": "whip"
+   "match": "own"
   },
   {
-   "id": "s122",
+   "id": "s130",
    "at": "Behind them, two guards",
    "kind": "scene3d",
    "shows": "3D: car gone, the guards still chained in the basement",
@@ -3035,7 +3139,7 @@
    "match": "own"
   },
   {
-   "id": "s123",
+   "id": "s131",
    "at": "The guards sat there",
    "kind": "chapter",
    "shows": "chapter 7: The morning",
@@ -3046,7 +3150,7 @@
    "in": "dip"
   },
   {
-   "id": "s124",
+   "id": "s132",
    "at": "In the morning, the",
    "kind": "clip",
    "shows": "morning in the city",
@@ -3056,7 +3160,7 @@
    "match": "related"
   },
   {
-   "id": "s125",
+   "id": "s133",
    "at": "Nobody answered the door",
    "kind": "photo",
    "shows": "the Palace Road entrance",
@@ -3067,18 +3171,17 @@
    "match": "exact"
   },
   {
-   "id": "s126",
+   "id": "s134",
    "at": "When police finally went",
    "kind": "clip",
    "shows": "police arrive",
    "props": {
     "video": "@v-police-lights-3"
    },
-   "match": "related",
-   "in": "push"
+   "match": "related"
   },
   {
-   "id": "s127",
+   "id": "s135",
    "at": "Then they found the",
    "kind": "photo",
    "shows": "the empty frames",
@@ -3091,7 +3194,7 @@
    "reveal": true
   },
   {
-   "id": "s128",
+   "id": "s136",
    "at": "Thirteen works were gone",
    "kind": "number",
    "shows": "13 works",
@@ -3100,10 +3203,11 @@
     "label": "works gone",
     "tone": "red"
    },
-   "src": "sources.md"
+   "src": "sources.md",
+   "in": "whip"
   },
   {
-   "id": "s129",
+   "id": "s137",
    "at": "The value was put",
    "kind": "number",
    "shows": "$500 million",
@@ -3117,7 +3221,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s130",
+   "id": "s138",
    "at": "It is still called",
    "kind": "kinetic",
    "shows": "largest property theft",
@@ -3129,7 +3233,7 @@
    }
   },
   {
-   "id": "s131",
+   "id": "s139",
    "at": "The FBI took the",
    "kind": "photo",
    "shows": "FBI seal",
@@ -3137,11 +3241,10 @@
     "img": "@fbi-seal",
     "style": "full"
    },
-   "match": "exact",
-   "in": "whipL"
+   "match": "exact"
   },
   {
-   "id": "s132",
+   "id": "s140",
    "at": "Agents chased tips across",
    "kind": "map",
    "shows": "tips across the US",
@@ -3164,17 +3267,18 @@
    "src": "sources.md (FBI 2013)"
   },
   {
-   "id": "s133",
+   "id": "s141",
    "at": "They looked at Boston",
    "kind": "clip",
    "shows": "searching",
    "props": {
     "video": "@v-flashlight-3"
    },
-   "match": "related"
+   "match": "related",
+   "in": "push"
   },
   {
-   "id": "s134",
+   "id": "s142",
    "at": "and at the guard",
    "kind": "photo",
    "shows": "the door the guard opened",
@@ -3185,7 +3289,7 @@
    "match": "exact"
   },
   {
-   "id": "s135",
+   "id": "s143",
    "at": "Abath was questioned for",
    "kind": "kinetic",
    "shows": "Abath's position",
@@ -3197,7 +3301,7 @@
    }
   },
   {
-   "id": "s136",
+   "id": "s144",
    "at": "He was never charged",
    "kind": "kinetic",
    "shows": "never charged",
@@ -3206,11 +3310,10 @@
      "Never",
      "_charged._"
     ]
-   },
-   "in": "zoom"
+   }
   },
   {
-   "id": "s137",
+   "id": "s145",
    "at": "In nineteen ninety four",
    "kind": "docket",
    "shows": "the 1994 anonymous letter (our summary)",
@@ -3227,17 +3330,18 @@
    "src": "sources.md"
   },
   {
-   "id": "s138",
+   "id": "s146",
    "at": "The writer offered to",
    "kind": "clip",
    "shows": "an anonymous letter",
    "props": {
     "video": "@v-letter-1"
    },
-   "match": "related"
+   "match": "related",
+   "in": "whipL"
   },
   {
-   "id": "s139",
+   "id": "s147",
    "at": "asked the Boston Globe",
    "kind": "clip",
    "shows": "newspaper presses",
@@ -3247,7 +3351,7 @@
    "match": "related"
   },
   {
-   "id": "s140",
+   "id": "s148",
    "at": "The Globe printed it",
    "kind": "kinetic",
    "shows": "the code was printed",
@@ -3259,18 +3363,17 @@
    }
   },
   {
-   "id": "s141",
+   "id": "s149",
    "at": "Then a second letter",
    "kind": "clip",
    "shows": "a second letter: the writer backs out",
    "props": {
     "video": "@v-letter-2"
    },
-   "match": "related",
-   "in": "whip"
+   "match": "related"
   },
   {
-   "id": "s142",
+   "id": "s150",
    "at": "He was never heard",
    "kind": "kinetic",
    "shows": "silence",
@@ -3282,17 +3385,18 @@
    }
   },
   {
-   "id": "s143",
+   "id": "s151",
    "at": "In nineteen ninety seven",
    "kind": "clip",
    "shows": "warehouse at night",
    "props": {
     "video": "@v-warehouse-1"
    },
-   "match": "related"
+   "match": "related",
+   "in": "zoom"
   },
   {
-   "id": "s144",
+   "id": "s152",
    "at": "Someone showed him a",
    "kind": "clip",
    "shows": "a canvas by flashlight",
@@ -3302,7 +3406,7 @@
    "match": "related"
   },
   {
-   "id": "s145",
+   "id": "s153",
    "at": "said it was the",
    "kind": "photo",
    "shows": "the Storm, as claimed",
@@ -3313,7 +3417,7 @@
    "match": "exact"
   },
   {
-   "id": "s146",
+   "id": "s154",
    "at": "Paint chips were tested",
    "kind": "kinetic",
    "shows": "the test",
@@ -3322,11 +3426,10 @@
      "Paint chips:",
      "_not_ Rembrandt."
     ]
-   },
-   "in": "push"
+   }
   },
   {
-   "id": "s147",
+   "id": "s155",
    "at": "In twenty seventeen, the",
    "kind": "number",
    "shows": "reward doubled to $10M",
@@ -3341,17 +3444,18 @@
    "src": "sources.md"
   },
   {
-   "id": "s148",
+   "id": "s156",
    "at": "The phones rang",
    "kind": "clip",
    "shows": "a phone ringing",
    "props": {
     "video": "@v-phone-ring-1"
    },
-   "match": "related"
+   "match": "related",
+   "in": "whip"
   },
   {
-   "id": "s149",
+   "id": "s157",
    "at": "The paintings did not",
    "kind": "kinetic",
    "shows": "nothing returned",
@@ -3363,7 +3467,7 @@
    }
   },
   {
-   "id": "s150",
+   "id": "s158",
    "at": "On the twenty third",
    "kind": "chapter",
    "shows": "chapter 8: What the FBI says now",
@@ -3374,7 +3478,7 @@
    "in": "dip"
   },
   {
-   "id": "s151",
+   "id": "s159",
    "at": "the FBI made a",
    "kind": "photo",
    "shows": "FBI",
@@ -3382,11 +3486,10 @@
     "img": "@fbi-seal",
     "style": "full"
    },
-   "match": "exact",
-   "in": "whipL"
+   "match": "exact"
   },
   {
-   "id": "s152",
+   "id": "s160",
    "at": "It said it believed",
    "kind": "kinetic",
    "shows": "FBI 2013 statement",
@@ -3398,7 +3501,7 @@
    }
   },
   {
-   "id": "s153",
+   "id": "s161",
    "at": "It said the thieves",
    "kind": "map",
    "shows": "New England and Mid-Atlantic",
@@ -3413,10 +3516,11 @@
     ],
     "label": "New England / Mid-Atlantic"
    },
-   "src": "sources.md (FBI 2013)"
+   "src": "sources.md (FBI 2013)",
+   "in": "push"
   },
   {
-   "id": "s154",
+   "id": "s162",
    "at": "It said the art",
    "kind": "map",
    "shows": "Connecticut to Philadelphia",
@@ -3457,7 +3561,7 @@
    "src": "sources.md (FBI 2013)"
   },
   {
-   "id": "s155",
+   "id": "s163",
    "at": "But the FBI named",
    "kind": "kinetic",
    "shows": "no names",
@@ -3470,7 +3574,7 @@
    "reveal": true
   },
   {
-   "id": "s156",
+   "id": "s164",
    "at": "And it said the",
    "kind": "kinetic",
    "shows": "suspects dead",
@@ -3479,11 +3583,10 @@
      "The suspects?",
      "*Dead.*"
     ]
-   },
-   "in": "zoom"
+   }
   },
   {
-   "id": "s157",
+   "id": "s165",
    "at": "One name did come",
    "kind": "docket",
    "shows": "court-record summary",
@@ -3500,7 +3603,19 @@
    "src": "sources.md"
   },
   {
-   "id": "s158",
+   "id": "s166",
+   "at": "Agents searched his house",
+   "kind": "photo",
+   "shows": "FBI search of the house",
+   "props": {
+    "img": "@fbi-seal",
+    "style": "print"
+   },
+   "match": "exact",
+   "in": "whipL"
+  },
+  {
+   "id": "s167",
    "at": "He denied knowing anything",
    "kind": "kinetic",
    "shows": "denial",
@@ -3512,7 +3627,7 @@
    }
   },
   {
-   "id": "s159",
+   "id": "s168",
    "at": "He died in twenty",
    "kind": "number",
    "shows": "Gentile died 2021",
@@ -3525,7 +3640,7 @@
    "src": "sources.md"
   },
   {
-   "id": "s160",
+   "id": "s169",
    "at": "That is a lead",
    "kind": "kinetic",
    "shows": "lead not answer",
@@ -3537,7 +3652,21 @@
    }
   },
   {
-   "id": "s161",
+   "id": "s170",
+   "at": "Nobody has ever been",
+   "kind": "number",
+   "shows": "zero charged",
+   "props": {
+    "value": 0,
+    "label": "people charged with the theft",
+    "tone": "text"
+   },
+   "reveal": true,
+   "src": "sources.md",
+   "in": "zoom"
+  },
+  {
+   "id": "s171",
    "at": "So where does",
    "kind": "chapter",
    "shows": "chapter 9: The empty frames",
@@ -3548,7 +3677,7 @@
    "in": "dip"
   },
   {
-   "id": "s162",
+   "id": "s172",
    "at": "leave us",
    "kind": "photo",
    "shows": "the Dutch Room today",
@@ -3559,7 +3688,7 @@
    "match": "exact"
   },
   {
-   "id": "s163",
+   "id": "s173",
    "at": "Three questions from that",
    "kind": "kinetic",
    "shows": "the three questions",
@@ -3571,7 +3700,7 @@
    }
   },
   {
-   "id": "s164",
+   "id": "s174",
    "at": "One. Why did professional",
    "kind": "kinetic",
    "shows": "question one",
@@ -3585,7 +3714,18 @@
    }
   },
   {
-   "id": "s165",
+   "id": "s175",
+   "at": "spend their time on Degas",
+   "kind": "photo",
+   "shows": "the Degas sketches",
+   "props": {
+    "img": "@degas",
+    "style": "print"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s176",
    "at": "walk past a Titian",
    "kind": "photo",
    "shows": "the Titian they skipped",
@@ -3593,10 +3733,11 @@
     "img": "@titian-europa",
     "style": "full"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "zoom"
   },
   {
-   "id": "s166",
+   "id": "s177",
    "at": "Two. How did a",
    "kind": "kinetic",
    "shows": "question two",
@@ -3607,11 +3748,10 @@
      "*nobody entered.*"
     ],
     "every": 5
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s167",
+   "id": "s178",
    "at": "how did its frame",
    "kind": "scene3d",
    "shows": "3D: from the Blue Room to the security office, the open question",
@@ -3666,7 +3806,7 @@
    "match": "own"
   },
   {
-   "id": "s168",
+   "id": "s179",
    "at": "Three. Why did the",
    "kind": "kinetic",
    "shows": "question three",
@@ -3680,7 +3820,7 @@
    }
   },
   {
-   "id": "s169",
+   "id": "s180",
    "at": "earlier that same night",
    "kind": "scene3d",
    "shows": "3D low orbit: the side door before 1:24 AM",
@@ -3728,7 +3868,7 @@
    "match": "own"
   },
   {
-   "id": "s170",
+   "id": "s181",
    "at": "The museum's reward is",
    "kind": "number",
    "shows": "$10 million reward",
@@ -3739,10 +3879,11 @@
     "label": "reward, still open",
     "tone": "marker"
    },
-   "src": "sources.md"
+   "src": "sources.md",
+   "in": "whip"
   },
   {
-   "id": "s171",
+   "id": "s182",
    "at": "for information that leads",
    "kind": "photo",
    "shows": "the museum courtyard",
@@ -3750,11 +3891,10 @@
     "img": "@gardner-courtyard",
     "style": "full"
    },
-   "match": "exact",
-   "in": "push"
+   "match": "exact"
   },
   {
-   "id": "s172",
+   "id": "s183",
    "at": "And because of Isabella's",
    "kind": "photo",
    "shows": "Isabella",
@@ -3765,7 +3905,7 @@
    "match": "exact"
   },
   {
-   "id": "s173",
+   "id": "s184",
    "at": "Her collection still stands",
    "kind": "photo",
    "shows": "the arranged Dutch Room",
@@ -3781,7 +3921,23 @@
    "match": "exact"
   },
   {
-   "id": "s174",
+   "id": "s185",
+   "at": "exactly as she arranged",
+   "kind": "photo",
+   "shows": "Isabella Stewart Gardner",
+   "props": {
+    "img": "@isabella-portrait",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.3
+    ],
+    "move": "in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s186",
    "at": "Only now, in the",
    "kind": "photo",
    "shows": "empty frames in the middle of it",
@@ -3794,10 +3950,11 @@
     ],
     "move": "in"
    },
-   "match": "exact"
+   "match": "exact",
+   "in": "push"
   },
   {
-   "id": "s175",
+   "id": "s187",
    "at": "They are not a",
    "kind": "kinetic",
    "shows": "not a memorial",
@@ -3809,7 +3966,7 @@
    }
   },
   {
-   "id": "s176",
+   "id": "s188",
    "at": "They are waiting",
    "kind": "kinetic",
    "shows": "they are waiting",
@@ -3819,8 +3976,7 @@
      "*waiting.*"
     ]
    },
-   "reveal": true,
-   "in": "whipL"
+   "reveal": true
   }
  ]
 }
