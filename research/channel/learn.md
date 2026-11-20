@@ -1,4 +1,4 @@
-# What the last 5 videos teach (2026-11-19)
+# What the last 5 videos teach (2026-11-20)
 
 Targets: CTR >= 4%, 30-s hold >= 70%, average view >= 40%, >= 3 subs per 1,000 views.
 

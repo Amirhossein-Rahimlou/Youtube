@@ -1,4 +1,4 @@
-# Review gates: render - PASS
+# Review gates: render - REJECTED
 
 | Gate | Check | Value | Target | Result |
 |---|---|---|---|---|
@@ -7,6 +7,10 @@
 | R3 | No frozen picture | 0 freezes | none >= 1.6 s | pass |
 | R4 | No black gaps | 0 | 0 | pass |
 | R5a | Loudness | -14.4 LUFS | -14 +/- 1 LUFS | pass |
-| R5b | True peak | -1.1 dBTP | <= -1 dBTP | pass |
+| R5b | True peak | 0.6 dBTP | <= -1 dBTP | FAIL |
 | R6 | No dead air | 0 gaps | none >= 1.2 s (except planned drops) | pass |
-| R7 | Measured visual change rate | 16.4/min | >= 12 per minute | pass |
+| R7 | Measured visual change rate | 16.2/min | >= 12 per minute | pass |
+
+## Forced revisions (all must be fixed, then re-run)
+
+- [R5b] True peak: 0.6 dBTP (target <= -1 dBTP)

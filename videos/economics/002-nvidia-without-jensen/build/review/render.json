@@ -1,6 +1,6 @@
 {
  "stage": "render",
- "pass": true,
+ "pass": false,
  "gates": [
   {
    "id": "R1",
@@ -45,8 +45,8 @@
   {
    "id": "R5b",
    "name": "True peak",
-   "ok": true,
-   "value": "-1.1 dBTP",
+   "ok": false,
+   "value": "0.6 dBTP",
    "target": "<= -1 dBTP",
    "blocker": true
   },
@@ -62,10 +62,12 @@
    "id": "R7",
    "name": "Measured visual change rate",
    "ok": true,
-   "value": "16.4/min",
+   "value": "16.2/min",
    "target": ">= 12 per minute",
    "blocker": true
   }
  ],
- "fixes": []
+ "fixes": [
+  "[R5b] True peak: 0.6 dBTP (target <= -1 dBTP)"
+ ]
 }

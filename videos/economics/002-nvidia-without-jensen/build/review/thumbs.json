@@ -1,5 +1,5 @@
 {
- "pick": "one-man",
+ "pick": "after-jobs",
  "pass": true,
  "variants": [
   {
@@ -59,14 +59,14 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.30",
+     "value": "RMS contrast 0.29",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 61",
+     "value": "colourfulness 60",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
@@ -156,7 +156,7 @@
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 63",
+     "value": "colourfulness 61",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
@@ -239,14 +239,14 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.31",
+     "value": "RMS contrast 0.30",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 60",
+     "value": "colourfulness 61",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
