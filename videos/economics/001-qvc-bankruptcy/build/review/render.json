@@ -14,7 +14,7 @@
    "id": "R2",
    "name": "Length (mid-roll ads)",
    "ok": true,
-   "value": "8.5 min",
+   "value": "8.9 min",
    "target": ">= 8:00",
    "blocker": true
   },
@@ -38,7 +38,7 @@
    "id": "R5a",
    "name": "Loudness",
    "ok": true,
-   "value": "-14.6 LUFS",
+   "value": "-14.0 LUFS",
    "target": "-14 +/- 1 LUFS",
    "blocker": true
   },
@@ -46,7 +46,7 @@
    "id": "R5b",
    "name": "True peak",
    "ok": true,
-   "value": "-0.9 dBTP",
+   "value": "-1.5 dBTP",
    "target": "<= -1 dBTP",
    "blocker": true
   },
@@ -62,7 +62,7 @@
    "id": "R7",
    "name": "Measured visual change rate",
    "ok": true,
-   "value": "16.8/min",
+   "value": "16.9/min",
    "target": ">= 12 per minute",
    "blocker": true
   }
