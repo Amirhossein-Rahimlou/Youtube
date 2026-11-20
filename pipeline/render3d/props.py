@@ -75,7 +75,7 @@ def painting(p, coll, par, mat):
         _box(coll, par, torn, (-w / 2 + 0.02, 0.0, zc), (0.035, 0.025, h * 0.9))
     else:
         tone = p.get("tone", (0.25, 0.17, 0.08))
-        _box(coll, par, mat(f"canvas-{tone}", tone, 0.7, p.get("glow", 0.15)), (0, 0.0, zc), (w, 0.03, h))
+        _box(coll, par, mat(f"canvas-{tuple(tone)}", tone, 0.7, p.get("glow", 0.15)), (0, 0.0, zc), (w, 0.03, h))
     if p.get("lean"):
         par.rotation_euler[0] = math.radians(-12)
 

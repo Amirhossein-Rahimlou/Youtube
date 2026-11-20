@@ -40,6 +40,8 @@ _mats = {}
 
 
 def mat(name, color, rough=0.6, emit=0.0, alpha=1.0, metal=0.0):
+    if isinstance(color, list):  # colours from set JSON arrive as lists
+        color = tuple(color)
     key = (name, color, rough, emit, alpha, metal)
     if key in _mats:
         return _mats[key]
@@ -237,7 +239,7 @@ def build(setj, look):
                 for k in range(1, int(L // w["every"])):
                     d = k * w["every"]
                     for zz in w["rows"]:
-                        lit = (hash((i, k, zz)) % 7) == 0
+                        lit = (i * 31 + k * 17 + int(zz * 10)) % 100 < w.get("lit", 4)  # % of windows lit (deterministic)
                         box(f"win-{i}-{k}-{zz}", (ax + math.cos(ang) * d + nx * 0.27, ay + math.sin(ang) * d + ny * 0.27, zz),
                             (w["w"], 0.05, w["h"]), mat("winlit" if lit else "win", "amber" if lit else "glass", 0.2, 3.0 if lit else 0.05), ang, c)
     for lv in setj.get("levels", []):
@@ -245,8 +247,11 @@ def build(setj, look):
             continue
         c = collection(f"lvl-{lv['id']}", root)
         for r in lv.get("rooms", []):
+            if r.get("nofloor"):  # open to the floor below (a courtyard seen from upstairs)
+                continue
             on = r["id"] in hl
-            fm = mat(f"fl-{r.get('floor', 'marble')}-{on}", "amber" if on else f"floor_{r.get('floor', 'marble')}", 0.35, 1.2 if on else 0.0)
+            # a room where the story is: its floor glows softly (motion-sensor amber), the walls stay readable
+            fm = mat(f"fl-{r.get('floor', 'marble')}-{on}", (0.42, 0.2, 0.05) if on else f"floor_{r.get('floor', 'marble')}", 0.35, 0.12 if on else 0.0)
             poly_mesh(f"{lv['id']}-{r['id']}-floor", r["poly"], lv["z"], fm, c, lv.get("slab", 0.25))
         build_walls(lv, c, wall_m, edge_m, look.get("cut"))
     for p in setj.get("props", []):
@@ -278,7 +283,7 @@ def lights(setj, hl, coll):
             if r["id"] in hl:
                 xs, ys = [p[0] for p in r["poly"]], [p[1] for p in r["poly"]]
                 l = bpy.data.lights.new(f"hl-{r['id']}", "POINT")
-                l.energy = 900
+                l.energy = 500
                 l.color = PAL["amber"]
                 l.shadow_soft_size = 1.5
                 o = bpy.data.objects.new(l.name, l)
