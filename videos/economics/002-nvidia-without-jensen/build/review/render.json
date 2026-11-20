@@ -1,6 +1,6 @@
 {
  "stage": "render",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "R1",
@@ -37,8 +37,8 @@
   {
    "id": "R5a",
    "name": "Loudness",
-   "ok": false,
-   "value": "-15.5 LUFS",
+   "ok": true,
+   "value": "-14.1 LUFS",
    "target": "-14 +/- 1 LUFS",
    "blocker": true
   },
@@ -46,7 +46,7 @@
    "id": "R5b",
    "name": "True peak",
    "ok": true,
-   "value": "-2.7 dBTP",
+   "value": "-1.6 dBTP",
    "target": "<= -1 dBTP",
    "blocker": true
   },
@@ -62,12 +62,10 @@
    "id": "R7",
    "name": "Measured visual change rate",
    "ok": true,
-   "value": "16.3/min",
+   "value": "16.2/min",
    "target": ">= 12 per minute",
    "blocker": true
   }
  ],
- "fixes": [
-  "[R5a] Loudness: -15.5 LUFS (target -14 +/- 1 LUFS)"
- ]
+ "fixes": []
 }
