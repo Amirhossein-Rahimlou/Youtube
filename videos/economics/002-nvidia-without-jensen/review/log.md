@@ -16,3 +16,8 @@ The 720p preview release upload failed (home uplink); the owner watches the full
 Opening song playful and identical to 001 (song, length, feel); the whole look a copy of 001. System changes:
 music pools + music.py + G11, look slots + G12. 002 re-cut with a new soundtrack (music.json) and look
 (cyan, slate chapters, tally ledgers, split numbers, plate photos, cool grade). Thumbnail pick: after-jobs.
+
+## Round 3 - render 31 (run 44682191488)
+All plan and render gates pass (G11 music, G12 look 6/8, R5a -14.1 LUFS, R5b -1.6 dBTP after the new limiter loop).
+Sheets checked: slate chapters, tally ledgers, split numbers, plate photos and the cool grade all render cleanly.
+Owner approved render 31 and the after-jobs thumbnail on 2026-11-20.

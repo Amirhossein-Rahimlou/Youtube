@@ -1,6 +1,6 @@
 {
- "render": "render-002-nvidia-without-jensen-28 (Actions 44600165390, self-hosted Windows runner)",
- "round": 2,
+ "render": "render-002-nvidia-without-jensen-31 (Actions 44682191488, self-hosted Windows runner)",
+ "round": 3,
  "scores": {
   "relevance": 9,
   "variety": 9,
@@ -14,7 +14,8 @@
  "notes": {
   "sound": "scored from R5/R6/G6 measurements; the reviewer cannot listen",
   "round1": "render 25: s020 and s126 print crops cut faces, s139/s140 heads cropped, s169 label '1993 - 2026' under a close-up read like an obituary; thumbnails used a black wordmark on a dark background with no face.",
-  "round2": "render 28: crops moved up (pos 50% 15%, focus 0.2), s169 now 'CEO 1993-2026 / 33 years in charge', thumbnails use the Jensen Huang photo (Jobs on the versus variant). All checked on the run 28 sheets."
+  "round2": "render 28: crops moved up (pos 50% 15%, focus 0.2), s169 now 'CEO 1993-2026 / 33 years in charge', thumbnails use the Jensen Huang photo (Jobs on the versus variant). All checked on the run 28 sheets.",
+  "round3": "Owner rejected render 28 (playful opening song repeated from 001, look copied 001). Render 31: new soundtrack from music.json (10 songs, none from 001, G11 pass), look cyan/slate chapters/tally ledgers/split numbers/plate photos/cool grade (6/8 slots differ, G12 pass), mix -14.1 LUFS / -1.6 dBTP. Sheets checked 2026-11-20: new variants render cleanly, text readable, faces framed; bars and paper key lines keep the default look by design."
  },
  "shots": [
   {
@@ -723,7 +724,7 @@
   }
  ],
  "thumbs": {
-  "sheet": "build/review/thumb-*.jpg (render 28, variants one-man, without-him, after-jobs)",
+  "sheet": "build/review/thumb-*.jpg (render 31); owner picked after-jobs",
   "checks": {
    "readable_168": true,
    "no_collision": true,
@@ -731,7 +732,10 @@
    "one_idea_each": true,
    "paid_off_60s": true
   },
-  "note": "Checked 2026-11-19: face and words readable small; arrow crosses the photo's lower half but not the eyes or text; navy/purple/orange, not Nvidia green; one idea each (one man worth $1.8T, $65B without him, same story as Jobs); $1.8T and $65B are both said in the intro."
+  "note": "Checked 2026-11-20 on render 31: after-jobs (Jensen vs Jobs, SAME STORY?) readable small, VS in the cyan accent, orange background, corner free."
  },
- "owner": {}
+ "owner": {
+  "video": "approved 2026-11-20 (render 31, owner's message: record round 3 and my approval in review/visual.json)",
+  "thumbnail": "approved 2026-11-20 (after-jobs, owner's pick)"
+ }
 }
