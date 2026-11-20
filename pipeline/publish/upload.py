@@ -25,13 +25,15 @@ import yt  # noqa: E402
 ROOT = Path(__file__).resolve().parents[2]
 
 
-CHUNK = 32 * 256 * 1024  # 8 MB; YouTube wants multiples of 256 KB
+# YouTube wants multiples of 256 KB. At the home link's 0.2 Mbit/s an 8 MB chunk takes over 5 minutes and the write
+# timed out on every try (002, 2026-11-20). Start at 2 MB, halve after a failure (floor 256 KB), grow back slowly.
+CHUNK_MIN, CHUNK_START, CHUNK_MAX = 256 * 1024, 8 * 256 * 1024, 16 * 256 * 1024
 
 
 def put_chunk(url, data, rng):
     """PUT one chunk with http.client (urllib treats YouTube's 308 'Resume Incomplete' as a redirect)."""
     u = urllib.parse.urlparse(url)
-    c = http.client.HTTPSConnection(u.netloc, timeout=300)
+    c = http.client.HTTPSConnection(u.netloc, timeout=600)
     c.request("PUT", u.path + "?" + u.query, body=data,
               headers={"Authorization": f"Bearer {yt.token()}", "Content-Range": rng, "Content-Length": str(len(data))})
     r = c.getresponse()
@@ -62,29 +64,45 @@ def resumable_upload(mp4, meta):
         url = h["Location"]
         sess_file.write_text(json.dumps({"url": url, "size": size, "created": time.time()}))
     t0, sent0 = time.time(), start
+    chunk, fails = CHUNK_START, 0
     with open(mp4, "rb") as f:
         while True:
             f.seek(start)
-            data = f.read(CHUNK)
+            data = f.read(chunk)
             end = start + len(data) - 1
-            for k in range(6):
+            try:
+                st, h, body = put_chunk(url, data, f"bytes {start}-{end}/{size}")
+            except (OSError, http.client.HTTPException) as e:
+                fails += 1
+                chunk = max(CHUNK_MIN, chunk // 2)
+                print(f"  chunk at {start / 1e6:.1f} MB failed ({e}); try {fails}, next chunk {chunk // 1024} KB", flush=True)
+                if fails >= 40:
+                    sys.exit("upload interrupted; run the workflow again to resume")
+                time.sleep(min(120, 10 * fails))
+                # Part of the failed chunk may have landed: ask YouTube where to continue.
                 try:
-                    st, h, body = put_chunk(url, data, f"bytes {start}-{end}/{size}")
-                    break
-                except (OSError, http.client.HTTPException) as e:
-                    print(f"  chunk at {start / 1e6:.0f} MB failed ({e}); retry {k + 1}")
-                    time.sleep(5 * (k + 1))
-            else:
-                sys.exit("upload interrupted; run the workflow again to resume")
+                    st, h, body = put_chunk(url, b"", f"bytes */{size}")
+                    if st in (200, 201):
+                        sess_file.unlink(missing_ok=True)
+                        return json.loads(body)
+                    if st == 308:
+                        rg = h.get("Range", h.get("range"))
+                        start = int(rg.split("-")[-1]) + 1 if rg else 0
+                except (OSError, http.client.HTTPException):
+                    pass
+                continue
             if st in (200, 201):
                 sess_file.unlink(missing_ok=True)
                 return json.loads(body)
             if st != 308:
                 sys.exit(f"upload failed: {st} {body[:300]}")
-            start = int(h.get("Range", h.get("range")).split("-")[-1]) + 1
+            fails = max(0, fails - 1)
+            chunk = min(CHUNK_MAX, chunk * 2) if fails == 0 else chunk
+            rg = h.get("Range", h.get("range"))
+            start = int(rg.split("-")[-1]) + 1 if rg else 0
             mbps = (start - sent0) * 8 / 1e6 / max(1, time.time() - t0)
             left = (size - start) * 8 / 1e6 / max(mbps, 0.01) / 60
-            print(f"  {start / 1e6:.0f}/{size / 1e6:.0f} MB, {mbps:.1f} Mbit/s, about {left:.0f} min left", flush=True)
+            print(f"  {start / 1e6:.1f}/{size / 1e6:.0f} MB, {mbps:.2f} Mbit/s, about {left:.0f} min left", flush=True)
 
 
 def main():
