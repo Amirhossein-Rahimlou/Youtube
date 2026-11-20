@@ -128,11 +128,16 @@ jobs:
           done
           # Loud, dense music (epic songs) makes AAC overshoot the true-peak target after loudnorm. Limit after the
           # resample to 48 kHz, measure the encoded file, and tighten the ceiling until true peak <= -1.2 dBTP (R5b).
+          meas() { ffmpeg -nostats -i out/video.mp4 -map 0:a -af ebur128=peak=true -f null - 2>&1 | awk '/Integrated loudness:/{g=1} g&&/ I:/{i=$2; g=0} /True peak:/{f=1} f&&/Peak:/{p=$2; f=0} END{print i, p}'; }
+          mix() { ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=$1:level=false,volume=${2}dB" -ar 48000 -c:a aac -b:a 256k out/video.mp4; }
           for lim in 0.71 0.6 0.5 0.42; do
-            ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-2:LRA=11,aresample=48000,alimiter=limit=$lim:level=false" -ar 48000 -c:a aac -b:a 256k out/video.mp4
-            tp=$(ffmpeg -nostats -i out/video.mp4 -map 0:a -af ebur128=peak=true -f null - 2>&1 | awk '/True peak:/{f=1} f&&/Peak:/{print $2; exit}')
-            echo "limiter $lim: true peak $tp dBTP"
-            awk -v p="$tp" 'BEGIN{exit !(p != "" && p <= -1.2)}' && break
+            mix $lim 0; read I TP <<< "$(meas)"; echo "limiter $lim: $I LUFS, true peak $TP dBTP"
+            if awk -v p="$TP" 'BEGIN{exit !(p <= -1.2)}'; then
+              # A tight ceiling can pull loudness under -14 (R5a); win it back with make-up gain inside the peak headroom.
+              g=$(awk -v i="$I" -v p="$TP" 'BEGIN{a=-14-i; b=-1.3-p; g=(a<b?a:b); printf "%.2f", (g>0.2?g:0)}')
+              if [ "$g" != "0.00" ]; then mix $lim $g; read I TP <<< "$(meas)"; echo "make-up $g dB: $I LUFS, true peak $TP dBTP"; fi
+              break
+            fi
           done
           bash thumbs.sh "$V"
           python ../publish/describe.py "../../$V" public/plan.json
