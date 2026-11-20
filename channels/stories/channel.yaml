@@ -14,10 +14,10 @@ schedule:
   long_per_week: 1
 theme: casefile             # render visual system (pipeline/render/src/film/tokens.ts THEMES), never "ledger"
 voice:
-  provider: gemini          # docs/15 2a; shares the free-tier key with Priced In (about 15 requests a day)
+  provider: gemini          # docs/15 2a; own key GEMINI_API_KEY_STORIES (free tier, about 15 requests a day)
   model: gemini-2.5-flash-preview-tts
-  voice_name: Charon
-  style: Say in a low, steady investigative documentary narrator voice, calm and tense, never theatrical, with natural pauses before reveals
+  voice_name: Iapetus  # owner pick 2026-11-20 from 8 male auditions (research/voice-samples/stories)
+  style: Read this as the lead narrator of a premium true-crime documentary, a deep, warm, magnetic male voice, low and intimate, tense but controlled, slow deliberate pacing with dramatic pauses before reveals, never theatrical
   accent: american
 voice_license: commercial   # Gemini TTS output may be used commercially (docs/15 2a)
 style:
