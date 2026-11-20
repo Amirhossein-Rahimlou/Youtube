@@ -1,6 +1,6 @@
 # Credits (paste into the video description)
 
-Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ : "Hitman", "Impact Lento", "Impact Prelude", "Investigations", "Ossuary 6 - Air", "Wholesome"
+Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/ : "Aggressor", "Decisions", "Healing", "Impact Moderato", "Movement Proposition", "Ossuary 5 - Rest", "Stay the Course", "Unanswered Questions"
 
 Sound effects: Mixkit (Mixkit Sound Effects Free License).
 
