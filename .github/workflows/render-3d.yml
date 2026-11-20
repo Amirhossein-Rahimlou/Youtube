@@ -43,7 +43,8 @@ jobs:
         run: cygpath -w /c/ffmpeg/bin >> "$GITHUB_PATH"
       - uses: actions/checkout@v5
       - name: Voice timing
-        run: test -f "$V/build/timeline.json" || { echo "::error::no voice timing yet: run Produce video first (it makes the voice-over)"; exit 1; }
+        run: |
+          test -f "$V/build/timeline.json" || { echo "::error::no voice timing yet: run Produce video first (it makes the voice-over)"; exit 1; }
       - name: Shot lengths
         working-directory: pipeline/render
         run: |
