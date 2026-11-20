@@ -1,0 +1,53 @@
+{
+ "previous": null,
+ "cues": [
+  {
+   "at": "",
+   "mood": "tension",
+   "song": "unanswered-questions",
+   "title": "Unanswered Questions"
+  },
+  {
+   "at": "QVC was founded in June",
+   "mood": "rise",
+   "song": "impact-moderato",
+   "title": "Impact Moderato"
+  },
+  {
+   "at": "By the early nineties",
+   "mood": "pulse",
+   "song": "movement-proposition",
+   "title": "Movement Proposition"
+  },
+  {
+   "at": "Here's the floor",
+   "mood": "dark",
+   "song": "ossuary-5-rest",
+   "title": "Ossuary 5 - Rest"
+  },
+  {
+   "at": "Falling sales alone",
+   "mood": "tension",
+   "song": "decisions",
+   "title": "Decisions"
+  },
+  {
+   "at": "On April sixteenth",
+   "mood": "pulse",
+   "song": "aggressor",
+   "title": "Aggressor"
+  },
+  {
+   "at": "Now back to that app",
+   "mood": "rise",
+   "song": "stay-the-course",
+   "title": "Stay the Course"
+  },
+  {
+   "at": "QVC didn't go bankrupt",
+   "mood": "resolve",
+   "song": "healing",
+   "title": "Healing"
+  }
+ ]
+}
