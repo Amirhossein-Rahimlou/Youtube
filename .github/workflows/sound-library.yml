@@ -48,4 +48,7 @@ jobs:
           git config user.name "Amirhossein Rahimlou"
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
           git add pipeline/audio/library.lock.json
-          git diff --cached --quiet || { git commit -q -m "build: sound library lock"; git pull -q --rebase --autostash; git push -q; }
+          # The home uplink is slow and drops big pushes (curl 52, 2026-11-20): retry with backoff.
+          git config http.postBuffer 524288000
+          push() { for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 20)); done; return 1; }
+          git diff --cached --quiet || { git commit -q -m "build: sound library lock"; push; }

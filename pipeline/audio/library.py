@@ -98,6 +98,13 @@ HOOK_FEEL = {"suspenseful", "mysterious", "driving", "grooving", "intense", "unn
 DISCOVER_FEEL = {"calming", "mysterious", "somber", "suspenseful", "dark", "eerie", "mystical", "relaxed", "unnerving",
                  "grooving", "intense", "driving"}
 DISCOVER_MAX = 70
+# Catalog pieces that pass the feel filter but are genre pieces, not documentary score (first discovery run, 2026-11-20,
+# picked "Zombie Chase", "Fairytale Waltz", "Club Diver", "Tenebrous Brothers Carnival"): skip by genre or title word.
+DISCOVER_BAN_GENRE = {"horror", "holiday", "rock", "funk", "dub", "pop", "polka", "silent film score", "world",
+                      "jazz", "blues", "children's", "comedy", "electronic dance", "disco", "reggae", "country"}
+DISCOVER_BAN_WORD = {"zombie", "carnival", "waltz", "club", "dub", "polka", "fairytale", "horror", "dragon", "wizard",
+                     "wizards", "toast", "hoodoo", "chase", "battle", "spooky", "halloween", "christmas", "party", "dance",
+                     "funk", "disco", "chill", "bar", "game", "fight", "monster", "ghost", "mermaid", "bark"}
 
 
 def feel_tags(feel):
@@ -204,13 +211,14 @@ def scout():
         else:
             lock["sfx"][sid] = {"source": "synth", "license": "own", "title": f"synthesized {sid}"}
         print(f"sfx {sid}: {lock['sfx'][sid].get('title')}")
-    feels = {}
+    feels, genres = {}, {}
     try:  # incompetech catalog: title -> "feel" tags (Dark, Suspenseful, Bright, Humorous, ...)
         for p in json.loads(get("https://incompetech.com/music/royalty-free/pieces.json", timeout=60)):
             low = {k.lower(): v for k, v in p.items()}
             if low.get("title"):
                 feels[low["title"].strip().lower()] = str(low.get("feel") or "")
                 _TITLES.append(low["title"].strip())
+                genres[low["title"].strip().lower()] = str(low.get("genre") or "").lower()
         print(f"incompetech catalog: {len(feels)} pieces")
     except Exception as e:
         print(f"incompetech catalog not available ({e}); keeping the curated list without feel tags")
@@ -219,7 +227,9 @@ def scout():
     found = []
     for low_title, feel in feels.items():
         tags = feel_tags(feel)
-        if low_title in known or not tags or tags & BANNED_FEEL or not tags <= DISCOVER_FEEL | {"epic", "action", "aggressive"}:
+        genre = genres.get(low_title, "")
+        if (low_title in known or not tags or tags & BANNED_FEEL or not tags <= DISCOVER_FEEL | {"epic", "action", "aggressive"}
+                or any(g in genre for g in DISCOVER_BAN_GENRE) or set(re.findall(r"[a-z']+", low_title)) & DISCOVER_BAN_WORD):
             continue
         if energy_of({"feel": feel}) > MAX_ENERGY or not moods_from_feel(tags):
             continue
