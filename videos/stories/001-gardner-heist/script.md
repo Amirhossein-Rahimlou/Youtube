@@ -158,9 +158,9 @@ There is one more painting. Downstairs in the Blue Room hung Chez Tortoni by Edo
 
 It was taken that night. [pause] But the motion sensor in the Blue Room recorded nobody entering that room during the robbery. The only footsteps it logged in there all night were from the guard on his rounds.
 
-[Photo: empty frame on a chair.]
+[Photo: the security director's office, empty frame.]
 
-And Manet's empty frame was not left on the Blue Room wall. It was found on a chair in the security director's office.
+And Manet's empty frame was not left on the Blue Room wall. It turned up in the security director's office.
 
 [Clock: 2:40 AM. Side door.]
 

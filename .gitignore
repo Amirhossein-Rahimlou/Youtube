@@ -9,3 +9,6 @@ __pycache__/
 
 # Voice auditions are small and meant to be heard
 !research/voice-samples/*.mp3
+
+# 3D render frame cache when not on the runner (docs/18)
+build/3d-cache/

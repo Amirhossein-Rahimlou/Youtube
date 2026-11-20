@@ -1,5 +1,5 @@
 // Build Remotion props for the Film composition from a video's edit decision list.
-// Usage: node prepare_film.mjs <videoDir> [--fake]
+// Usage: node prepare_film.mjs <videoDir> [--fake] [--allow-pending-3d]
 //   <videoDir>/build/timeline.json  voice timings (words with start/end seconds)
 //   <videoDir>/shots.json           the edit: shots anchored to narration words, music cues
 //   public/assets.lock.json         fetched assets (pipeline/assets/fetch.py), "@id" references resolve here
@@ -62,6 +62,8 @@ function resolve(v, credits) {
   return v;
 }
 
+const idx3d = fs.existsSync(path.join(pub, "3d/index.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "3d/index.json"), "utf8")) : {};
+const allow3d = process.argv.includes("--allow-pending-3d"); // first pass: plan timings so render.py knows each 3D shot's length
 const theme = applyTheme(videoDir); // channels/<channel>/channel.yaml theme -> src/film/theme.gen.ts
 
 const narrationEnd = timeline.duration;
@@ -83,6 +85,17 @@ const shots = raw.map((s, i) => {
     if (assets[id]?.bg) props.bg = assets[id].bg;
   }
   if (fake && s.kind === "clip" && !assets[String((s.props || {}).video || "").slice(1)]) props.video = "test.mp4";
+  if (s.kind === "scene3d") {
+    // 3D shots come from pipeline/render3d/render.py (public/3d/index.json). The set and camera stay out of the
+    // Remotion props; only the rendered video and its label anchors go in. A missing render is a hard stop.
+    const e = idx3d[s.id || `s${String(i + 1).padStart(3, "0")}`];
+    for (const k of ["set", "story", "look", "cam", "labels", "engine", "samples", "dur"]) delete props[k];
+    if (e && e.done && fs.existsSync(path.join(pub, e.anchors))) {
+      props.video = e.video;
+      props.anchors = JSON.parse(fs.readFileSync(path.join(pub, e.anchors), "utf8"));
+    } else if (fake || allow3d) props.pending = true;
+    else throw new Error(`3D shot not rendered: ${s.id || i + 1} (run python pipeline/render3d/render.py ${process.argv[2]})`);
+  }
   if (credits.length && props.credit === undefined) props.credit = [...new Set(credits)].join(" · ");
   return {
     id: s.id || `s${String(i + 1).padStart(3, "0")}`,
@@ -117,6 +130,7 @@ for (const s of shots) {
     case "photo": if (p.style === "print" || p.style === "pair") add("paper", fr(0), 0.3); break;
     case "bars": add("whoosh2", fr(16), 0.25); break;
     case "line": add("whoosh2", fr(8), 0.2); break;
+    case "scene3d": add("whoosh2", fr(1), 0.25); break;
     case "plan": add("whoosh2", fr(2), 0.3); if ((p.active || []).length) add("tick", fr(15), 0.4); (p.marks || []).forEach((_, i) => add("pop", fr(24 + i * 6), 0.3)); break;
   }
   if (s.reveal) { add("riser", t - 1.6, 0.4); drops.push(t); }

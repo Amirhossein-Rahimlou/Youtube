@@ -19,10 +19,11 @@ import { Timeline } from "./shots/Timeline";
 import { Quote } from "./shots/Quote";
 import { EndCard } from "./shots/EndCard";
 import { Plan } from "./shots/Plan";
+import { Scene3D } from "./shots/Scene3D";
 
 export const KINDS: Record<string, React.FC<any>> = {
   photo: Photo, clip: Clip, number: Number, kinetic: Kinetic, headline: Headline, docket: Docket, ledger: Ledger,
-  chapter: Chapter, line: Line, bars: Bars, map: UsMap, logo: Logo, timeline: Timeline, quote: Quote, endcard: EndCard, plan: Plan,
+  chapter: Chapter, line: Line, bars: Bars, map: UsMap, logo: Logo, timeline: Timeline, quote: Quote, endcard: EndCard, plan: Plan, scene3d: Scene3D,
 };
 
 export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };

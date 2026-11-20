@@ -24,7 +24,7 @@ Recheck any line marked "check" before the voice is generated.
 | Dutch Room motion at 1:48 a.m. | check | Boser, The Gardner Heist; Gardner Museum theft timeline |
 | Short Gallery: Degas works, tried to take Napoleonic flag, took eagle finial | yes | Gardner Museum |
 | Titian on the third floor not taken | yes | Gardner Museum |
-| Blue Room: no motion recorded except the guard's rounds; Manet frame found on a chair in the security director's office | yes | Gardner Museum; FBI; Boston Globe |
+| Blue Room: no motion recorded except the guard's rounds; Manet frame found in the security director's office (accounts differ: chair or desk, so the script says only "office") | yes | Gardner Museum; FBI; Boston Globe |
 | Video tape and motion-detector printouts taken; data stayed on the hard drive | yes | Gardner Museum; Boser |
 | Exits 2:40 and 2:45 a.m. | check | Boser; Kurkjian |
 | Storm on the Sea of Galilee | 1633, Rembrandt's only seascape, includes a self-portrait | Gardner Museum collection page |

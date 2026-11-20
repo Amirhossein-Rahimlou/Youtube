@@ -109,6 +109,7 @@ def gemini(text, out):
                 "generationConfig": {"responseModalities": ["AUDIO"],
                                      "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": v}}}}}
         req = urllib.request.Request(url, json.dumps(body).encode(), {"Content-Type": "application/json", "x-goog-api-key": key})
+        data = None
         for attempt in range(4):
             try:
                 with urllib.request.urlopen(req, timeout=300) as r:
@@ -116,9 +117,16 @@ def gemini(text, out):
                 break
             except urllib.error.HTTPError as e:
                 print(v, "HTTP", e.code, e.read()[:300], flush=True)
-                if e.code not in (429, 500, 503) or attempt == 3:
-                    raise
+                if e.code not in (429, 500, 503):
+                    break
                 time.sleep(60)
+            except (urllib.error.URLError, ConnectionError, TimeoutError, OSError) as e:
+                # The runner's VPN drops connections now and then (RemoteDisconnected): wait and try again.
+                print(v, "network", repr(e)[:200], flush=True)
+                time.sleep(30)
+        if data is None:
+            print("skip", v, flush=True)  # one voice failing never costs the others
+            continue
         pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
         raw = out / f"gemini-{v}.pcm"
         raw.write_bytes(pcm)

@@ -1,0 +1,65 @@
+name: Render 3D
+
+# Long 3D reconstruction renders ahead of Produce video (docs/18). Run as many times as needed, over days if
+# the sets are heavy: frames are cached on the runner (C:\yt-cache\3d) and each run continues where the last
+# stopped. Shot lengths come from the real voice timing, so the voice-over must exist (build/timeline.json).
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Video folder, e.g. videos/stories/001-gardner-heist"
+        required: true
+      budget:
+        description: "Minutes to render in this run"
+        default: "600"
+      only:
+        description: "Shot ids separated by commas (empty = all 3D shots)"
+        default: ""
+      still:
+        description: "Only the middle frame of each shot (look check), committed to <video>/build/3d-stills"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 720
+    env:
+      PYTHONUTF8: "1"
+      V: ${{ inputs.video }}
+    steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: cmd
+        run: |
+          echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
+          echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - name: ffmpeg (kept in C:\ffmpeg)
+        run: cygpath -w /c/ffmpeg/bin >> "$GITHUB_PATH"
+      - uses: actions/checkout@v5
+      - name: Voice timing
+        run: test -f "$V/build/timeline.json" || { echo "::error::no voice timing yet: run Produce video first (it makes the voice-over)"; exit 1; }
+      - name: Shot lengths
+        working-directory: pipeline/render
+        run: |
+          npm install --no-audit --no-fund
+          node prepare_film.mjs "../../$V" --allow-pending-3d --fake
+      - name: Render
+        run: |
+          args=()
+          [ -n "${{ inputs.only }}" ] && args+=(--only "${{ inputs.only }}")
+          [ "${{ inputs.still }}" = true ] && args+=(--still)
+          bash pipeline/render3d/runner.sh "$V" "${{ inputs.budget }}" "${args[@]}"
+      - name: Commit look stills
+        if: ${{ inputs.still }}
+        run: |
+          mkdir -p "$V/build/3d-stills"; cp pipeline/render/public/3d/*-still.png "$V/build/3d-stills/"
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          git add -f "$V/build/3d-stills"
+          git diff --cached --quiet || { git commit -q -m "build: 3D look stills for $(basename $V)"; git pull -q --rebase --autostash; git push -q; }

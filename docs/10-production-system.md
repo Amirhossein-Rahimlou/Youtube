@@ -138,6 +138,7 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G11e | no music cue over 150 s | a long loop tires the ear |
 | G11f | back-to-back cues never repeat a song | |
 | G12 | >= 50% of the look slots differ from the previous video of the channel | 002 looked like 001 with another topic (owner, 2026-11-20) |
+| G13a-c | Minute Zero: >= 8 scene3d shots and >= 15% of runtime; every set lists real sources; no set geometry or camera move reused whole from any video (docs/18) | owner, 2026-11-20: detailed 3D from real plans, nothing repeated |
 
 No burned-in subtitles (they read as Shorts/TikTok); the SRT is uploaded as closed captions instead.
 On-screen text is reserved for numbers, names, dates and the one key line per beat (`kinetic`).

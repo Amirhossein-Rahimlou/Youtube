@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "pipeline/assets"))
 import licenses  # noqa: E402
 
-OWN = {"number", "kinetic", "headline", "docket", "ledger", "chapter", "line", "bars", "map", "timeline", "quote", "endcard", "plan"}
+OWN = {"number", "kinetic", "headline", "docket", "ledger", "chapter", "line", "bars", "map", "timeline", "quote", "endcard", "plan", "scene3d"}
 DATA_KINDS = {"line", "bars", "timeline", "docket", "ledger", "map", "quote", "headline", "plan"}
 FACT_KINDS = {"number", "line", "bars", "ledger", "docket", "headline", "quote", "timeline"}
 
@@ -193,6 +193,7 @@ def plan_gates(vdir, pub):
 
     music_gates(R, vdir, plan)
     look_gates(R, vdir, edit)
+    gates_3d(R, vdir, plan, edit)
 
     # G10 story clock (Minute Zero, theme casefile): the channel promises "minute by minute", so the story clock
     # must move through the video: at least one stamp per 2 minutes of narration and one in the first 30 s.
@@ -277,6 +278,70 @@ def look_gates(R, vdir, edit):
     R.gate("G12", "Look differs from the previous video", diff * 2 >= len(LOOK_DEFAULT),
            f"{diff}/{len(LOOK_DEFAULT)} slots differ from {prev.name}" + (f" (same: {', '.join(same)})" if same else ""),
            ">= 50% of look slots", [f"Set shots.json look.{k} to another variant (docs/10 section 5c)" for k in same])
+
+def set_print(setj):
+    """Fingerprint of a reconstruction set's built geometry (rooms, walls, exterior), rounded to 10 cm."""
+    import hashlib
+    r = lambda v: [round(float(x), 1) for x in v]
+    geo = {"levels": [[lv.get("z"), [[r(p) for p in rm["poly"]] for rm in lv.get("rooms", [])], [r(w[:4]) for w in lv.get("walls", [])]]
+                      for lv in setj.get("levels", [])],
+           "exterior": [[r(p) for p in e.get("footprint", [])] for e in setj.get("exterior", [])]}
+    return hashlib.sha1(json.dumps(geo, sort_keys=True).encode()).hexdigest()
+
+
+def gates_3d(R, vdir, plan, edit):
+    """G13 3D reconstructions (owner feedback 2026-11-20, docs/18): Minute Zero shows each case as a detailed 3D model
+    built from real, published plans. Enough of the film is 3D, every set names its sources, and no set or camera
+    move is reused whole from another video (props are elements and may repeat; buildings and moves may not)."""
+    s3 = [(i, s) for i, s in enumerate(edit["shots"]) if s.get("kind") == "scene3d"]
+    if plan.get("theme") != "casefile" and not s3:
+        return
+    by = {s["id"]: s for s in plan["shots"]}
+    ids = [s.get("id") or f"s{i + 1:03d}" for i, s in s3]
+    secs3 = sum(by[x]["to"] - by[x]["from"] for x in ids if x in by)
+    share = secs3 / max(1.0, plan["narrationEnd"])
+    if plan.get("theme") == "casefile":
+        R.gate("G13a", "Enough 3D reconstruction", share >= 0.15 and len(s3) >= 8,
+               f"{len(s3)} shots, {share:.0%} of runtime", ">= 8 shots and >= 15%",
+               ["Turn plan/map beats inside the building into scene3d shots (docs/18)"])
+    sets = sorted({s["props"]["set"] for _, s in s3 if s.get("props", {}).get("set")})
+    nosrc = []
+    mine = {}
+    for sp in sets:
+        f = vdir / sp
+        if not f.exists():
+            nosrc.append(f"{sp}: missing")
+            continue
+        j = json.loads(f.read_text())
+        if not [x for x in j.get("sources", []) if x.get("url") or x.get("ref")]:
+            nosrc.append(f"{sp}: no sources")
+        mine[set_print(j)] = sp
+    R.gate("G13b", "Every 3D set is built from named real sources", not nosrc, f"{len(sets)} sets, {len(nosrc)} without sources",
+           "0", nosrc + ["Add \"sources\": [{url | ref, what}] naming the plans, reports and photos each set follows"])
+    reused = []
+    cams = {}
+    for _, s in s3:
+        cams.setdefault(json.dumps(s["props"].get("cam"), sort_keys=True), []).append(s.get("id"))
+    dup_in = [v for v in cams.values() if len(v) > 1]
+    for other in (ROOT / "videos").glob("*/*/sets/*.json"):
+        if other.parent.parent.resolve() == vdir.resolve():
+            continue
+        try:
+            fp = set_print(json.loads(other.read_text()))
+        except Exception:
+            continue
+        if fp in mine:
+            reused.append(f"{mine[fp]} = {other.relative_to(ROOT)}")
+    for other in (ROOT / "videos").glob("*/*/shots.json"):
+        if other.parent.resolve() == vdir.resolve():
+            continue
+        for s in json.loads(other.read_text()).get("shots", []):
+            if s.get("kind") == "scene3d" and json.dumps(s["props"].get("cam"), sort_keys=True) in cams:
+                reused.append(f"camera move of {s.get('id')} in {other.parent.name}")
+    R.gate("G13c", "No 3D set or camera move reused whole", not reused and not dup_in,
+           f"{len(reused)} reused, {len(dup_in)} repeated inside this video", "0",
+           reused + [f"same camera: {', '.join(v)}" for v in dup_in] + ["Build this case's own set; vary camera paths"])
+
 
 def ff(args):
     return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *args, "-f", "null", "-"], capture_output=True, text=True).stderr

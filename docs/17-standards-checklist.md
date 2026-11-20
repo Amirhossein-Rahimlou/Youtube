@@ -27,7 +27,9 @@ is missing, add it here and to the gates; never skip one. When delivering, say w
 - [ ] Plan gates G1-G7: shot length, >= 9 shot types, no type 3x in a row, <= 35% per type, 50-88% hard cuts,
       footage matches the words, <= 15% generic, licenses and credits, every fact shot has `src`, design lint.
 - [ ] Channel theme (docs/15 section 3) plus a per-video `look` that changes >= 50% of slots from the previous video (G12).
-- [ ] Minute Zero: story clock (G10) and 3D reconstructions (docs/18, G13).
+- [ ] Minute Zero: story clock (G10) and 3D reconstructions (docs/18, G13a-c): >= 8 scene3d shots and >= 15% of
+      runtime, each set traced from named real plans and sources, no set or camera move reused whole, `--still`
+      look check before every full render.
 - [ ] Render gates R1-R7 (format, >= 8:00, no freezes, no black, -14 LUFS, true peak <= -1 dBTP, no dead air, >= 12 changes/min).
 - [ ] Visual review loop: every shot pass, every axis >= 8 against the benchmark channels; log each round.
 
