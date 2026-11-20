@@ -78,7 +78,7 @@
    "id": "G2c",
    "name": "No type dominates",
    "ok": true,
-   "value": "clip 27%",
+   "value": "clip 25%",
    "target": "<= 35% of runtime",
    "blocker": true
   },
@@ -118,7 +118,7 @@
    "id": "G3d",
    "name": "Subject-specific visuals",
    "ok": true,
-   "value": "70%",
+   "value": "71%",
    "target": ">= 65% (real subject or our sourced data)",
    "blocker": true
   },
@@ -127,6 +127,14 @@
    "name": "Generic only for footage",
    "ok": true,
    "value": "0",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G3f",
+   "name": "No footage repeated within 3 minutes",
+   "ok": true,
+   "value": "0 repeats",
    "target": "0",
    "blocker": true
   },
@@ -174,7 +182,7 @@
    "id": "G6a",
    "name": "SFX density",
    "ok": true,
-   "value": "12.3/min",
+   "value": "12.4/min",
    "target": "8-32 per minute",
    "blocker": true
   },

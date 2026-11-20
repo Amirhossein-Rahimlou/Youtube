@@ -11,19 +11,20 @@
 | G1e | First visual change | 2.6 s | <= 3.0 s | pass |
 | G2a | Distinct shot types | 13 | >= 9 | pass |
 | G2b | No graphic type 3x in a row | 0 runs | 0 | pass |
-| G2c | No type dominates | clip 27% | <= 35% of runtime | pass |
+| G2c | No type dominates | clip 25% | <= 35% of runtime | pass |
 | G2d | Transition mix | 73% hard cuts | 50-88% cuts, rest motivated transitions | pass |
 | G3a | Every shot states what it shows | 0 missing | 0 | pass |
 | G3b | Every photo/clip/logo has a match level | 0 missing | exact|related|generic | pass |
 | G3c | Generic stock share | 1% | <= 15% of runtime | pass |
-| G3d | Subject-specific visuals | 70% | >= 65% (real subject or our sourced data) | pass |
+| G3d | Subject-specific visuals | 71% | >= 65% (real subject or our sourced data) | pass |
 | G3e | Generic only for footage | 0 | 0 | pass |
+| G3f | No footage repeated within 3 minutes | 0 repeats | 0 | pass |
 | G4a | Every asset licensed for commercial use | 0 problems | 0 | pass |
 | G4b | Sound licenses | 0 problems | 0 | pass |
 | G4c | Credits file for the description | present | build/credits.md | pass |
 | G4d | Voice licensed for monetization | gemini gemini-2.5-flash-preview-tts: commercial | commercial (Kokoro, or a paid ElevenLabs plan) | pass |
 | G5 | Every on-screen fact is sourced | 0 unsourced | 0 | pass |
-| G6a | SFX density | 12.3/min | 8-32 per minute | pass |
+| G6a | SFX density | 12.4/min | 8-32 per minute | pass |
 | G6e | SFX are short, never looped or stacked | 0 too long, 0 stacked | <= 1.5 s each (risers 2.5 s), no repeats within 0.3 s | pass |
 | G6b | Music changes with the story | 8 cues | >= 4 cues (> 6 min) | pass |
 | G6c | Music drops before reveals | 8 | >= 3 | pass |
