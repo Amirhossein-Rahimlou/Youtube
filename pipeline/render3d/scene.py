@@ -6,7 +6,8 @@ A set is JSON in metres (+x east, +y north, z up) built from real plans and repo
   exterior[] {id, footprint[[x,y]], height, windows{every, w, h, rows[z...]}} building massing seen from outside
   streets[]  {name, path[[x,y]], width}
   props[]    {type, level, at[x,y], rot, ...} from props.py (frame, painting, desk, cabinet, chair, car, ...)
-  actors[]   {id, role: thief|guard|witness|police, label, keys[{t: "HH:MM[:SS]", level, at[x,y]}]}
+  actors[]   {id, role: thief|guard|witness|police, label, keys[{t: "HH:MM[:SS]", level, at[x,y], hide}]}
+             hide: true keeps the person invisible while that key holds (sitting in a car, out of sight)
   vehicles[] {id, type, keys[{t, at[x,y], rot}]}
 Rooms without explicit walls get walls along their outline; shared edges are built once. Doors cut gaps.
 """
@@ -21,7 +22,7 @@ PAL = {  # casefile theme (pipeline/render/src/film/tokens.ts), linear-ish value
     "slab": (0.09, 0.1, 0.12), "floor_marble": (0.42, 0.4, 0.36), "floor_wood": (0.16, 0.09, 0.05),
     "floor_tile": (0.3, 0.2, 0.13), "wall": (0.55, 0.58, 0.62), "edge": (0.53, 0.59, 0.65),
     "amber": (1.0, 0.42, 0.012), "red": (0.83, 0.025, 0.045), "blue": (0.06, 0.38, 1.0),
-    "white": (0.9, 0.9, 0.88), "brick": (0.25, 0.11, 0.07), "glass": (0.35, 0.5, 0.65), "manila": (0.78, 0.68, 0.48),
+    "white": (0.9, 0.9, 0.88), "brick": (0.25, 0.11, 0.07), "stucco": (0.5, 0.36, 0.3), "glass": (0.35, 0.5, 0.65), "manila": (0.78, 0.68, 0.48),
 }
 ROLE = {"thief": "red", "guard": "blue", "police": "blue", "witness": "white", "victim": "white"}
 
@@ -224,7 +225,10 @@ def build(setj, look):
             continue
         c = collection(f"ext-{e['id']}", root)
         bm = mat("ext", e.get("color", "brick"), 0.85, 0.0, 0.35 if look.get("ghost_exterior") else 1.0)
-        poly_mesh(f"{e['id']}-roof", e["footprint"], e["height"], mat("roof", "slab", 0.7), c, 0.3)
+        ghost = look.get("ghost_exterior")
+        poly_mesh(f"{e['id']}-roof", e["footprint"], e["height"], mat("roof", "slab", 0.7, 0.0, 0.25 if ghost else 1.0), c, 0.3)
+        if e.get("skylight"):  # glass roof over a courtyard, faintly lit from inside
+            poly_mesh(f"{e['id']}-skylight", e["skylight"], e["height"] + 0.35, mat("skylight", (0.5, 0.65, 0.8), 0.05, 0.25, 0.35), c, 0.05)
         lv = {"id": e["id"], "z": 0, "h": e["height"], "rooms": [{"id": e["id"], "poly": e["footprint"], "wall": 0.5}],
               "windows": e.get("window_list", [])}
         build_walls(lv, c, bm, mat("ext-edge", "edge", 0.3, 0.6))
@@ -365,13 +369,17 @@ def animate_actors(setj, coll, story0, story1, frames, fps=30):
         pts = []
         for f in range(frames):
             t = story0 + (story1 - story0) * f / max(1, frames - 1)
-            p, heading, _ = place_at(a["keys"], levels, t)
+            p, heading, k = place_at(a["keys"], levels, t)
             o.location = p
             if heading is not None:
                 o.rotation_euler[2] = heading
+            s = 0.0 if k.get("hide") else 1.0  # "hide": inside a car or out of sight at this time
+            o.scale = (s, s, s)
             o.keyframe_insert("location", frame=f + 1)
             o.keyframe_insert("rotation_euler", frame=f + 1)
-            pts.append(p.copy())
+            o.keyframe_insert("scale", frame=f + 1)
+            if s:  # no trail while hidden (driving in the car)
+                pts.append(p.copy())
         trails.append((a, pts))
     for a, pts in trails:  # glowing trail of where they walked during this shot
         if len(pts) < 2 or (pts[-1] - pts[0]).length < 0.2:
@@ -432,8 +440,9 @@ def camera(cam, frames):
     cd.dof.use_dof = cam.get("dof", True)
     cd.dof.focus_object = tgt
     cd.dof.aperture_fstop = cam.get("fstop", 5.6)
-    a, b = cam["from"], cam.get("to", cam["from"])
     orbit = cam.get("orbit")
+    a = cam.get("from")
+    b = cam.get("to", a)
     for f in range(frames):
         u = ease(f / max(1, frames - 1))
         if orbit:
