@@ -193,7 +193,7 @@
    "kind": "photo",
    "shows": "the Isabella Stewart Gardner Museum",
    "props": {
-    "img": "@gardner-exterior",
+    "img": "@gardner-palace-road",
     "style": "full"
    },
    "match": "exact"
@@ -345,7 +345,7 @@
    "kind": "photo",
    "shows": "empty frames still on the walls",
    "props": {
-    "img": "@dutch-room",
+    "img": "@frames-empty",
     "style": "full",
     "focus": [
      0.5,
@@ -360,9 +360,9 @@
    "id": "s017",
    "at": "exactly where the paintings",
    "kind": "photo",
-   "shows": "an empty frame, close",
+   "shows": "the Dutch Room when the paintings still hung",
    "props": {
-    "img": "@dutch-room",
+    "img": "@dutch-hist",
     "style": "full",
     "focus": [
      0.32,
@@ -471,9 +471,9 @@
    "id": "s023",
    "at": "Isabella Stewart Gardner was",
    "kind": "photo",
-   "shows": "Isabella Stewart Gardner, closer",
+   "shows": "Isabella Stewart Gardner, photographed",
    "props": {
-    "img": "@isabella-portrait",
+    "img": "@isabella-photo",
     "style": "print",
     "focus": [
      0.5,
@@ -520,9 +520,9 @@
    "id": "s026",
    "at": "bought a small Vermeer",
    "kind": "photo",
-   "shows": "The Concert, Vermeer",
+   "shows": "The Concert, detail",
    "props": {
-    "img": "@concert",
+    "img": "@concert-detail",
     "style": "full",
     "focus": [
      0.5,
@@ -558,9 +558,9 @@
    "id": "s029",
    "at": "She spent most",
    "kind": "photo",
-   "shows": "a Rembrandt she bought",
+   "shows": "a Rembrandt she bought, detail",
    "props": {
-    "img": "@storm-galilee",
+    "img": "@storm-detail",
     "style": "full",
     "focus": [
      0.4,
@@ -632,9 +632,9 @@
    "id": "s035",
    "at": "She arranged every painting",
    "kind": "photo",
-   "shows": "the Dutch Room arrangement",
+   "shows": "the Dutch Room as she arranged it",
    "props": {
-    "img": "@dutch-room",
+    "img": "@dutch-1900",
     "style": "full",
     "focus": [
      0.3,
@@ -689,9 +689,9 @@
    "id": "s039",
    "at": "It is why, today",
    "kind": "photo",
-   "shows": "an empty frame today",
+   "shows": "the Dutch Room today",
    "props": {
-    "img": "@dutch-room",
+    "img": "@dutch-today",
     "style": "full"
    },
    "match": "exact",
@@ -1941,9 +1941,9 @@
    "id": "s085",
    "at": "painted by Rembrandt in",
    "kind": "photo",
-   "shows": "Rembrandt, the painter",
+   "shows": "Rembrandt, self-portrait",
    "props": {
-    "img": "@rembrandt-etching",
+    "img": "@rembrandt-face",
     "style": "print"
    },
    "match": "exact"
@@ -1952,9 +1952,9 @@
    "id": "s086",
    "at": "It is the only",
    "kind": "photo",
-   "shows": "the wave and the boat",
+   "shows": "the wave, detail",
    "props": {
-    "img": "@storm-galilee",
+    "img": "@storm-wave",
     "style": "full",
     "focus": [
      0.35,
@@ -1969,9 +1969,9 @@
    "id": "s087",
    "at": "A tiny boat, a",
    "kind": "photo",
-   "shows": "the boat and the wave",
+   "shows": "the boat and the crew, detail",
    "props": {
-    "img": "@storm-galilee",
+    "img": "@storm-detail",
     "style": "full",
     "focus": [
      0.4,
@@ -1984,18 +1984,14 @@
   {
    "id": "s088",
    "at": "and Rembrandt himself looking",
-   "kind": "photo",
+   "kind": "kinetic",
    "shows": "Rembrandt's self-portrait in the boat",
    "props": {
-    "img": "@storm-galilee",
-    "style": "full",
-    "focus": [
-     0.55,
-     0.6
-    ],
-    "move": "in"
-   },
-   "match": "exact"
+    "lines": [
+     "Rembrandt painted",
+     "_himself_ into the boat."
+    ]
+   }
   },
   {
    "id": "s089",
@@ -2116,9 +2112,9 @@
    "id": "s094",
    "at": "The Vermeer that Isabella",
    "kind": "photo",
-   "shows": "The Concert detail",
+   "shows": "the empty frame of The Concert",
    "props": {
-    "img": "@concert",
+    "img": "@concert-frame",
     "style": "full",
     "focus": [
      0.5,
@@ -2383,9 +2379,9 @@
    "id": "s107",
    "at": "So they took the",
    "kind": "photo",
-   "shows": "the bronze eagle finial",
+   "shows": "a Napoleonic flag eagle",
    "props": {
-    "img": "@eagle-finial",
+    "img": "@eagle-2",
     "style": "print"
    },
    "match": "related"
@@ -2418,9 +2414,9 @@
    "id": "s110",
    "at": "And they spent their",
    "kind": "photo",
-   "shows": "the bronze eagle finial",
+   "shows": "the bronze eagle finial, close",
    "props": {
-    "img": "@eagle-finial",
+    "img": "@eagle-3",
     "style": "print"
    },
    "match": "exact"
@@ -2780,7 +2776,7 @@
    "kind": "photo",
    "shows": "an empty frame",
    "props": {
-    "img": "@dutch-room",
+    "img": "@frames-empty",
     "style": "full"
    },
    "match": "related",
@@ -3186,7 +3182,7 @@
    "kind": "photo",
    "shows": "the empty frames",
    "props": {
-    "img": "@dutch-room",
+    "img": "@dutch-today",
     "style": "full"
    },
    "match": "exact",
@@ -3281,9 +3277,9 @@
    "id": "s142",
    "at": "and at the guard",
    "kind": "photo",
-   "shows": "the door the guard opened",
+   "shows": "the museum door",
    "props": {
-    "img": "@gardner-palace-road",
+    "img": "@gardner-door",
     "style": "full"
    },
    "match": "exact"
@@ -3481,9 +3477,9 @@
    "id": "s159",
    "at": "the FBI made a",
    "kind": "photo",
-   "shows": "FBI",
+   "shows": "the FBI reward poster",
    "props": {
-    "img": "@fbi-seal",
+    "img": "@fbi-poster",
     "style": "full"
    },
    "match": "exact"
@@ -3606,9 +3602,9 @@
    "id": "s166",
    "at": "Agents searched his house",
    "kind": "photo",
-   "shows": "FBI search of the house",
+   "shows": "FBI poster of the stolen works",
    "props": {
-    "img": "@fbi-seal",
+    "img": "@fbi-poster2",
     "style": "print"
    },
    "match": "exact",
@@ -3910,7 +3906,7 @@
    "kind": "photo",
    "shows": "the arranged Dutch Room",
    "props": {
-    "img": "@dutch-room",
+    "img": "@dutch-1900",
     "style": "full",
     "focus": [
      0.5,
@@ -3926,7 +3922,7 @@
    "kind": "photo",
    "shows": "Isabella Stewart Gardner",
    "props": {
-    "img": "@isabella-portrait",
+    "img": "@isabella-photo",
     "style": "full",
     "focus": [
      0.5,
@@ -3942,7 +3938,7 @@
    "kind": "photo",
    "shows": "empty frames in the middle of it",
    "props": {
-    "img": "@dutch-room",
+    "img": "@frames-empty",
     "style": "full",
     "focus": [
      0.5,

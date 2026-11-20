@@ -227,6 +227,66 @@
    "pick": "pixabay:34767",
    "start": 0,
    "seconds": 10
+  },
+  "frames-empty": {
+   "need": "dutch-room",
+   "pick": "commons:43485034"
+  },
+  "dutch-hist": {
+   "need": "dutch-room",
+   "pick": "commons:158602190"
+  },
+  "isabella-photo": {
+   "need": "isabella-portrait",
+   "pick": "commons:83573669"
+  },
+  "concert-detail": {
+   "need": "concert",
+   "pick": "commons:15466140"
+  },
+  "storm-detail": {
+   "need": "storm-galilee",
+   "pick": "commons:119113501"
+  },
+  "dutch-1900": {
+   "need": "dutch-room",
+   "pick": "commons:158550903"
+  },
+  "dutch-today": {
+   "need": "dutch-room",
+   "pick": "commons:82265263"
+  },
+  "storm-wave": {
+   "need": "storm-galilee",
+   "pick": "commons:119113239"
+  },
+  "rembrandt-face": {
+   "need": "dutch-room",
+   "pick": "commons:24383843"
+  },
+  "concert-frame": {
+   "need": "concert",
+   "pick": "openverse:42009b26-0db9-4d4a-8a2a-d38b2ee005f0"
+  },
+  "eagle-2": {
+   "need": "eagle-finial",
+   "pick": "commons:8797176"
+  },
+  "eagle-3": {
+   "need": "eagle-finial",
+   "pick": "commons:49480428"
+  },
+  "gardner-door": {
+   "need": "gardner-exterior",
+   "pick": "openverse:92181c41-391e-4deb-929b-8bfa935f2588"
+  },
+  "fbi-poster": {
+   "need": "boston-1990",
+   "pick": "commons:87966624"
+  },
+  "fbi-poster2": {
+   "need": "boston-1990",
+   "pick": "commons:87966621"
   }
  }
 }
