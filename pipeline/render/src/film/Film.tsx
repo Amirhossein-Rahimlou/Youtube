@@ -28,7 +28,9 @@ export const KINDS: Record<string, React.FC<any>> = {
 
 export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };
 export type Sfx = { id: string; at: number; vol: number; len?: number };
-export type Cue = { track: string; from: number; to: number; gain: number };
+// Music cue (prepare_film.mjs): gain = level under speech, cap = loudest allowed (voice - 6 LU), fin/fout = crossfade
+// seconds in and out, offset = where in the song to start (music.py picks the calm part, the peak, or back-times the end).
+export type Cue = { track: string; from: number; to: number; gain: number; cap?: number; fin?: number; fout?: number; offset?: number; role?: string };
 export type Stamp = { from: number; to: number; label: string; sub?: string };
 export type FilmProps = { duration: number; voice: string | null; shots: Shot[]; sfx: Sfx[]; music: Cue[]; duck: number[]; drops: number[]; clock?: Stamp[] };
 
@@ -126,10 +128,10 @@ export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, cloc
         const len = Math.max(1, Math.round(c.to * fps) - from);
         return (
           <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`music ${c.track}`}>
-            <Audio src={staticFile(`music/${c.track}.mp3`)} loop volume={(f) => {
+            <Audio src={staticFile(`music/${c.track}.mp3`)} loop trimBefore={Math.round((c.offset ?? 0) * fps)} volume={(f) => {
               const g = from + f < duck.length ? duck[from + f] : 1;
-              const fade = Math.min(1, f / (fps * 1.2), (len - f) / (fps * 1.2));
-              return Math.max(0, c.gain * g * fade);
+              const fade = Math.min(1, f / (fps * (c.fin ?? 1.2)), (len - f) / (fps * (c.fout ?? 1.2)));
+              return Math.max(0, Math.min(c.cap ?? 1, c.gain * g) * fade);
             }} />
           </Sequence>
         );

@@ -143,36 +143,89 @@ cursor = 0;
 const stamps = (edit.clock || []).map((c) => ({ from: anchor(c.at, `clock ${c.label}`), label: c.label, sub: c.sub || "" }));
 const clock = stamps.map((c, i) => ({ ...c, from: +c.from.toFixed(3), to: +(i + 1 < stamps.length ? stamps[i + 1].from : narrationEnd).toFixed(3) }));
 
-// ---------- music: cues, ducking under the voice, drops before reveals ----------
+// ---------- music: story roles, levels relative to the voice, ducking, drops before reveals ----------
+// docs/10 section 5d. Songs come from <videoDir>/music.json (pipeline/audio/music.py pick): song, story role, start
+// offset in the song, and the loudness of the part that plays. Every song file is normalized to -16 LUFS with a cut
+// in the voice band (pipeline/audio/library.py fetch). Levels below are in LU relative to the narration, measured,
+// so "bed at -24" means the same for a piano piece and an orchestra (owner feedback 2026-11-20: 002's music was too
+// epic and too loud under the explanation).
+const LEVEL = { hook: -18, bed: -25, build: -22, peak: -19, outro: -21 }; // under speech
+const GAP_LIFT = 7;     // dB the music comes up in pauses >= 0.6 s, and in the planned breaths after reveals
+const SOLO_LIFT = 13;   // dB before the first word and over the end card (music alone)
+const CEIL = -6;        // music never goes above voice - 6 LU, even alone
+const FADE = { hook: 0.6, bed: 2.0, build: 1.5, peak: 0.35, outro: 2.5 }; // crossfade into a cue (s); a peak hits
 cursor = 0;
-// Songs per cue come from <videoDir>/music.json (pipeline/audio/music.py pick); the file is music/<song id>.mp3.
 const mj = path.join(videoDir, "music.json");
 const picks = fs.existsSync(mj) ? JSON.parse(fs.readFileSync(mj, "utf8")).cues : [];
 if (!fake && picks.length !== (edit.music || []).length) throw new Error("music.json missing or stale: run python pipeline/audio/music.py pick <videoDir>");
-const cues = (edit.music || []).map((c, i) => ({ track: picks[i]?.song || c.track, mood: c.track, from: anchor(c.at, `music ${c.track}`), gain: c.gain ?? 0.5 }));
-cues.sort((a, b) => a.from - b.from);
-const music = cues.map((c, i) => ({ ...c, to: i + 1 < cues.length ? cues[i + 1].from + 1.2 : duration }));
+let voiceLufs = -16;
+if (!fake) {
+  // The narration's integrated loudness: the reference for every music level.
+  const { spawnSync } = await import("node:child_process");
+  const r = spawnSync("ffmpeg", ["-hide_banner", "-nostats", "-i", path.join(videoDir, "build/narration.mp3"), "-af", "ebur128", "-f", "null", "-"], { encoding: "utf8" });
+  const m = [...String(r.stderr || "").matchAll(/I:\s+(-?[\d.]+) LUFS/g)].pop();
+  if (m) voiceLufs = parseFloat(m[1]); else console.warn("warning: could not measure the narration loudness; assuming -16 LUFS");
+}
+// Speech map: a frame is speech from 0.12 s before a word to 0.2 s after it; gaps shorter than 0.6 s stay speech.
 const N = Math.ceil(duration * FPS);
-const speech = new Float32Array(N);
+const speech = new Uint8Array(N);
 for (const w of words) for (let f = Math.floor((w.s - 0.12) * FPS); f <= Math.ceil((w.e + 0.2) * FPS); f++) if (f >= 0 && f < N) speech[f] = 1;
+const rawSpeech = speech.slice();
+for (let f = 0, g0 = -1; f <= N; f++) {
+  if (f < N && !speech[f]) { if (g0 < 0) g0 = f; continue; }
+  if (g0 > 0 && f < N && f - g0 < 0.6 * FPS) speech.fill(1, g0, f);
+  g0 = -1;
+}
+const firstWord = words.length ? words[0].s : 0;
+// A cue change lands in a pause, never mid-word: the nearest non-speech frame up to 2.5 s before (or 0.5 s after).
+function snap(t) {
+  const f0 = Math.round(t * FPS);
+  for (let d = 0; d <= 2.5 * FPS; d++) {
+    if (f0 - d > 0 && f0 - d < N && !rawSpeech[f0 - d]) return (f0 - d) / FPS;
+    if (d <= 0.5 * FPS && f0 + d < N && !rawSpeech[f0 + d]) return (f0 + d) / FPS;
+  }
+  return t;
+}
+const cues = (edit.music || []).map((c, i) => {
+  const p = picks[i] || {};
+  const role = p.role || (i === 0 ? "hook" : "bed");
+  const at = anchor(c.at, `music ${c.track}`);
+  const segLufs = p.seg_lufs ?? -16;
+  const base = voiceLufs + (LEVEL[role] ?? -24) - segLufs;
+  return {
+    track: p.song || c.track, mood: c.track, role, offset: p.offset || 0,
+    from: i === 0 ? at : snap(at), anchor: at,
+    gain: +Math.min(1, Math.pow(10, base / 20)).toFixed(4),
+    cap: +Math.min(1, Math.pow(10, (voiceLufs + CEIL - segLufs) / 20)).toFixed(4),
+    fin: FADE[role] ?? 1.2,
+  };
+});
+cues.sort((a, b) => a.from - b.from);
+const music = cues.map((c, i) => ({ ...c, fout: i + 1 < cues.length ? cues[i + 1].fin : 3, to: i + 1 < cues.length ? cues[i + 1].from + cues[i + 1].fin : duration }));
+// duck[f]: multiplier on every cue's speech level. 1 under speech, GAP_LIFT in pauses, SOLO_LIFT alone; fast attack
+// (music gets out of the way of a word in ~0.1 s), slow release (~0.6 s back up); silence 0.75 s before a reveal.
 const duck = new Array(N);
-let level = 1;
+const lin = (db) => Math.pow(10, db / 20);
+let level = lin(SOLO_LIFT);
 for (let f = 0; f < N; f++) {
-  const target = speech[f] ? 0.3 : 1;
-  level += (target - level) * (target < level ? 0.35 : 0.08); // fast attack, slow release
+  const t = f / FPS;
+  const solo = t < firstWord - 0.15 || t >= narrationEnd + 0.3;
+  const target = speech[f] ? 1 : lin(solo ? SOLO_LIFT : GAP_LIFT);
+  level += (target - level) * (target < level ? 0.45 : 0.06);
   let g = level;
-  for (const d of drops) { const t = f / FPS; if (t > d - 0.75 && t < d + 0.05) g = 0; else if (t >= d + 0.05 && t < d + 0.6) g *= (t - d) / 0.6; }
-  if (f / FPS >= narrationEnd) g = 1;
-  duck[f] = Math.round(g * 100) / 100;
+  for (const d of drops) { if (t > d - 0.75 && t < d + 0.05) g = 0; else if (t >= d + 0.05 && t < d + 0.6) g *= (t - d) / 0.6; }
+  duck[f] = Math.round(g * 1000) / 1000;
 }
 
 // Play length of each effect = its trimmed file length (pipeline/audio/library.py PLAY caps).
 const alock = fs.existsSync(path.join(pub, "audio.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "audio.lock.json"), "utf8")) : { sfx: {} };
 for (const x of sfx) x.len = alock.sfx?.[x.id]?.seconds ?? 1.0;
 const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops, clock };
+// Music stem (no voice, no effects): the render gates measure it against the narration (R8) after the render.
+fs.writeFileSync(path.join(pub, "props-music.json"), JSON.stringify({ ...props, voice: null, sfx: [] }));
 fs.mkdirSync(pub, { recursive: true });
 fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));
-fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, theme, shots, sfx, music, drops, clock, assetsUsed: [...used] }, null, 1));
+fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, firstWord, voiceLufs, theme, shots, sfx, music, drops, clock, assetsUsed: [...used] }, null, 1));
 if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(pub, "narration.mp3"));
 const lens = shots.slice(0, -1).map((s) => s.to - s.from).sort((a, b) => a - b);
 console.log(`theme ${theme}, ${clock.length} clock stamps, ${shots.length} shots, ${duration.toFixed(1)} s, median shot ${lens[Math.floor(lens.length / 2)].toFixed(2)} s, max ${lens[lens.length - 1].toFixed(2)} s, ${sfx.length} sfx, ${music.length} music cues, ${drops.length} drops`);

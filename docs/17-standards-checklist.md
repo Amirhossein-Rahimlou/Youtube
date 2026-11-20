@@ -37,6 +37,7 @@ is missing, add it here and to the gates; never skip one. When delivering, say w
 
 - [ ] Voice: the channel's own Gemini voice (docs/15 2a); never two voices in one video; commercial license (G4d).
 - [ ] Music via `pipeline/audio/music.py pick` (G11a-f): serious songs only, an opening song no video has opened
+- [ ] Score follows the story (docs/10 5d): roles hook/bed/build/peak/outro, energy fits role, never energy 5 (G14a-d); measured mix: music >= 18 LU under the voice, peak/hook lift over bed (R8a-d); Gemini listening review >= 8 on every axis (R9)
       with (all channels), <= 50% shared with the channel's previous video, cues <= 150 s, no repeat back to back.
 - [ ] SFX: 8-32 per minute, each <= 1.5 s, one hit per number, no ticking under numbers (G6).
 

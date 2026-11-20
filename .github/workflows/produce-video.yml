@@ -109,6 +109,9 @@ jobs:
           ASSET_CACHE: C:\yt-cache
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
+          # Measure any song not measured yet (loudness shape, attacks; cached in C:\yt-cache\music), then score the
+          # video: song per story role and where in each song to start (docs/10 section 5d).
+          python pipeline/audio/library.py analyze
           python pipeline/audio/music.py pick "$V"
           python pipeline/audio/library.py fetch pipeline/render/public "$V/music.json"
           python pipeline/render/make_textures.py pipeline/render/public/tex
@@ -167,10 +170,14 @@ jobs:
               break
             fi
           done
+          # Music stem (no voice, no effects) for the measured music-under-voice gates (R8).
+          npx remotion render src/index.ts Film out/music.wav --props=public/props-music.json --codec=wav --log=warn || echo "::warning::music stem render failed; R8 will block"
           bash thumbs.sh "$V"
           python ../publish/describe.py "../../$V" public/plan.json
 
       - name: Render gates and review sheets
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python pipeline/review/gates.py render "$V" pipeline/render/public pipeline/render/out/video.mp4
 
       - name: Save reports
@@ -180,7 +187,7 @@ jobs:
           git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
           # Small text files first, the narration in its own push: the home uplink (0.2 Mbit/s) times out (HTTP 408) on big pushes.
           push() { for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 15)); done; return 1; }
-          for f in research/channel "$V/build/description.txt" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/captions.srt" "$V/music.json"; do
+          for f in research/channel "$V/build/description.txt" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/captions.srt" "$V/music.json" pipeline/audio/library.lock.json; do
             if [ -e "$f" ]; then git add -f "$f"; fi
           done
           if [ -d "$V/build/review" ]; then find "$V/build/review" -maxdepth 1 -type f \( -name '*.md' -o -name '*.json' \) -exec git add -f {} +; fi

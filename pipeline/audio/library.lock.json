@@ -198,7 +198,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "darkling": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkling.mp3",
@@ -212,7 +219,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "interloper": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3",
@@ -225,7 +237,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "static-motion": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Static%20Motion.mp3",
@@ -239,7 +253,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "clenched-teeth": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clenched%20Teeth.mp3",
@@ -253,7 +274,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "decisions": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Decisions.mp3",
@@ -266,7 +289,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "unanswered-questions": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unanswered%20Questions.mp3",
@@ -281,7 +311,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "the-descent": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Descent.mp3",
@@ -295,7 +332,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "gathering-darkness": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
@@ -309,7 +348,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "oppressive-gloom": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3",
@@ -323,7 +369,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "hitman": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3",
@@ -336,7 +389,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "volatile-reaction": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
@@ -349,7 +404,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "crypto": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
@@ -363,7 +420,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "stay-the-course": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Stay%20the%20Course.mp3",
@@ -377,7 +441,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "movement-proposition": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Movement%20Proposition.mp3",
@@ -390,7 +461,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "aggressor": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aggressor.mp3",
@@ -403,7 +476,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "exit-the-premises": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exit%20the%20Premises.mp3",
@@ -416,7 +494,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "ether-vox": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ether%20Vox.mp3",
@@ -430,7 +515,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "night-on-the-docks-sax": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Sax.mp3",
@@ -444,7 +534,13 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-prelude": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
@@ -457,7 +553,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-moderato": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3",
@@ -470,7 +573,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-andante": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Andante.mp3",
@@ -484,7 +594,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "five-armies": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
@@ -498,7 +613,9 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 5,
+   "roles": []
   },
   "prelude-and-action": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3",
@@ -512,7 +629,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "ascending-the-vale": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
@@ -526,7 +648,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "ossuary-6-air": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
@@ -539,7 +666,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "ossuary-5-rest": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%205%20-%20Rest.mp3",
@@ -553,7 +687,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "long-note-four": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Four.mp3",
@@ -566,7 +705,13 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "long-note-three": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Three.mp3",
@@ -580,7 +725,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "darkest-child": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
@@ -593,7 +745,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "dark-fog": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Fog.mp3",
@@ -606,7 +765,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "dark-times": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
@@ -620,7 +786,13 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "clean-soul": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3",
@@ -634,7 +806,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "heartbreaking": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3",
@@ -647,7 +824,13 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "healing": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3",
@@ -661,7 +844,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "bittersweet": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
@@ -674,7 +862,12 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "lasting-hope": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3",
@@ -688,7 +881,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-lento": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Lento.mp3",
@@ -702,7 +902,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "long-note-one": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3",
@@ -716,7 +923,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "long-note-two": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Two.mp3",
@@ -730,7 +944,14 @@
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
-   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+   "license_url": "https://creativecommons.org/licenses/by/4.0/",
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   }
  }
 }

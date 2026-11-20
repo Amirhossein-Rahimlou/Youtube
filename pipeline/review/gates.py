@@ -206,6 +206,7 @@ def plan_gates(vdir, pub):
     R.gate("G7", "Design system lint", not issues, f"{len(issues)} issues", "0", issues)
 
     music_gates(R, vdir, plan)
+    score_gates(R, vdir, plan)
     look_gates(R, vdir, edit)
     gates_3d(R, vdir, plan, edit)
 
@@ -263,6 +264,118 @@ def music_gates(R, vdir, plan):
            ["Split the longest stretch with a new cue at a story turn"])
     run = max((sum(1 for _ in g) for _, g in __import__("itertools").groupby(c["song"] for c in cues)), default=0)
     R.gate("G11f", "Next cue changes the song", run <= 1, f"{run} cues in a row on one song", "1", ["Give back-to-back cues different songs"])
+
+
+def score_gates(R, vdir, plan):
+    """G14 the score follows the story (owner feedback 2026-11-20 on 002: songs too epic and too loud for an
+    explanation; the music must change with what the voice is saying). docs/10 section 5d."""
+    sys.path.insert(0, str(ROOT / "pipeline/audio"))
+    import music as M  # noqa: E402
+    from library import MAX_ENERGY, ROLES, energy_of  # noqa: E402
+    mj = vdir / "music.json"
+    if not mj.exists():
+        return
+    cues, lib = json.loads(mj.read_text())["cues"], M.songs()
+    bad = []
+    for c in cues:
+        song = lib.get(c["song"], {})
+        e, role = song.get("energy") or energy_of(song), c.get("role")
+        lo, hi, _ = ROLES.get(role, (0, -1, ""))
+        if not (lo <= e <= hi) or e > MAX_ENERGY:
+            bad.append(f"{c['song']} (energy {e}) as {role or 'no role'}")
+    R.gate("G14a", "Song energy fits its story role", not bad, f"{len(bad)} misfits" + (f": {'; '.join(bad)}" if bad else ""),
+           "bed 1-2, build 2-3, hook 2-4, peak 3-4, outro 1-3; never 5 (trailer epic)",
+           [f"{b}: music.py pick --force, or set the cue's role" for b in bad])
+    mus, end = plan["music"], plan["narrationEnd"]
+    roles = [c.get("role") for c in mus]
+    dur = lambda r: sum(max(0, min(c["to"], end) - c["from"]) for c in mus if c.get("role") == r)  # noqa: E731
+    peaks = [c for c in mus if c.get("role") == "peak"]
+    peak_ok = all(any(c["from"] <= d < c["to"] for d in plan["drops"]) for c in peaks)
+    arc = bool(mus) and roles[0] == "hook" and roles[-1] == "outro" and 1 <= len(peaks) <= 2 and peak_ok
+    calm = dur("bed") + dur("build")
+    R.gate("G14b", "Music arc: hook, explanation bed, peak on a reveal, outro", arc and dur("bed") >= 0.25 * end and calm >= 0.5 * end and dur("peak") <= 0.25 * end,
+           f"{' > '.join(r or '?' for r in roles)}; bed {dur('bed') / end:.0%}, bed+build {calm / end:.0%}, peak {dur('peak') / end:.0%}",
+           "first hook, last outro, 1-2 peaks each holding a reveal; bed >= 25%, bed+build >= 50%, peak <= 25% of narration",
+           ["Give the cue that holds the biggest reveal role \"peak\" and the explaining stretches role \"bed\" (music.py derives roles from reveal: true shots)"])
+    words, _ = M.words_of(vdir)
+    mid = [c for c in mus[1:] if any(w["s"] < c["from"] - 0.02 and w["e"] > c["from"] + 0.02 for w in words)]
+    R.gate("G14c", "Music changes land in pauses", not mid, f"{len(mid)} cue changes mid-word", "0",
+           [f"{c['track']} at {c['from']:.1f} s starts inside a word: move the cue anchor to a sentence start" for c in mid])
+    noprof = [c["song"] for c in cues if not lib.get(c["song"], {}).get("profile")]
+    R.gate("G14d", "Every song is measured (loudness shape, attack)", not noprof, f"{len(noprof)} unmeasured", "0",
+           ["Run python pipeline/audio/library.py analyze, then music.py pick --force"])
+
+
+def ebu_series(path):
+    """[(t, momentary LUFS)] every 100 ms."""
+    err = ff(["-i", str(path), "-vn", "-af", "ebur128"])
+    return [(float(a), float(b)) for a, b in re.findall(r"t:\s*([\d.]+)\s+TARGET:.*?M:\s*(-?[\d.]+)", err)]
+
+
+def mix_gates(R, vdir, pub, stem):
+    """R8 measured music-under-voice balance: the narration file against the music stem (same timeline, no effects).
+    Broadcast documentary practice keeps a music bed about 20-25 LU under dialogue; 002 sat about 8 LU under."""
+    narr = vdir / "build/narration.mp3"
+    if not stem.exists() or not narr.exists():
+        R.gate("R8a", "Music stem measured", False, "no music stem", "out/music.wav", ["Render the music stem (props-music.json)"])
+        return
+    plan = json.loads((pub / "plan.json").read_text())
+    import music as M  # noqa: E402  (sys.path set by score_gates' caller below)
+    words, _ = M.words_of(vdir)
+    v = dict((round(t, 1), m) for t, m in ebu_series(narr))
+    mseries = [(round(t, 1), m) for t, m in ebu_series(stem)]
+    vI = plan.get("voiceLufs", -16)
+    starts = [w["s"] for w in words]
+    import bisect
+
+    def speaking(t):  # the momentary window (t-0.4, t) is mostly inside a word
+        x = t - 0.2
+        i = bisect.bisect_right(starts, x) - 1
+        return i >= 0 and words[i]["s"] <= x <= words[i]["e"]
+    under, alone = [], []
+    for t, m in mseries:
+        if t >= plan["narrationEnd"]:
+            break
+        vm = v.get(t)
+        if vm is not None and speaking(t) and vm > vI - 10:
+            under.append(vm - m)
+        elif not speaking(t):
+            alone.append(m)
+    if not under:
+        R.gate("R8a", "Music stem measured", False, "no speech frames", "narration + stem", [])
+        return
+    under.sort()
+    med, p5 = under[len(under) // 2], under[len(under) // 20]
+    R.gate("R8a", "Music sits under the voice (median)", med >= 18, f"{med:.1f} LU below the voice", ">= 18 LU",
+           ["Lower LEVEL in prepare_film.mjs or pick calmer bed songs"])
+    R.gate("R8b", "Music never crowds a word", p5 >= 10, f"{p5:.1f} LU (5th percentile)", ">= 10 LU",
+           ["A loud passage sits under speech: move the cue, or pick a bed song with fewer attacks"])
+    top = max(alone) if alone else -70
+    R.gate("R8c", "Music in pauses stays below the voice level", top <= vI - 3, f"loudest {top:.1f} LUFS vs voice {vI:.1f}",
+           "<= voice - 3 LU", ["Lower GAP_LIFT/SOLO_LIFT in prepare_film.mjs"])
+    by = {}
+    for c in plan["music"]:
+        xs = [m for t, m in mseries if c["from"] + c.get("fin", 1) <= t < min(c["to"], plan["narrationEnd"]) and m > -60]
+        if xs:
+            by.setdefault(c.get("role"), []).extend(xs)
+    medr = {r: st.median(x) for r, x in by.items()}
+    ok = "bed" in medr and medr.get("peak", 99) - medr["bed"] >= 3 and medr.get("hook", 99) - medr["bed"] >= 2
+    R.gate("R8d", "Music follows the story (bed calm, hook and peak lift)", ok,
+           ", ".join(f"{r} {x:.1f}" for r, x in sorted(medr.items())) + " LUFS", "peak >= bed + 3 LU, hook >= bed + 2 LU",
+           ["Check the cue roles in music.json and the LEVEL table in prepare_film.mjs"])
+
+
+def judge_gate(R, vdir, pub, mp4):
+    """R9 listening review of the music by Gemini (audio in, scores out). Blocks below 8/10; warns if unavailable."""
+    sys.path.insert(0, str(ROOT / "pipeline/review"))
+    import music_judge  # noqa: E402
+    res = music_judge.judge(vdir, pub, mp4)
+    if res.get("error"):
+        R.gate("R9", "Music listening review (Gemini)", False, res["error"], "scores >= 8", ["Listen to the four clips in build/review/music-*.mp3 yourself"], blocker=False)
+        return
+    low = {k: x for k, x in res["scores"].items() if x < 8}
+    R.gate("R9", "Music listening review (Gemini)", not low, json.dumps(res["scores"]), "every axis >= 8/10",
+           [f"{k} {x}/10: {res.get('notes', {}).get(k, '')}" for k, x in low.items()])
 
 
 # Look slots (pipeline/render/src/film/look.ts). Defaults = the look videos had before the look system.
@@ -390,6 +503,9 @@ def render_gates(vdir, pub, mp4):
     sc = ff(["-i", str(mp4), "-vf", "scdet=threshold=8", "-an"])
     cuts = len(re.findall(r"lavfi\.scd\.time", sc))
     R.gate("R7", "Measured visual change rate", cuts / (end / 60) >= 12, f"{cuts / (end / 60):.1f}/min", ">= 12 per minute")
+    sys.path.insert(0, str(ROOT / "pipeline/audio"))
+    mix_gates(R, vdir, pub, mp4.parent / "music.wav")
+    judge_gate(R, vdir, pub, mp4)
     sheets(vdir, plan, mp4)
     return R
 

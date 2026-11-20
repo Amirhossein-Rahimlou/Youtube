@@ -26,7 +26,7 @@ This is the standard for every channel in this repo, not only Priced In. A new c
 | 6 | Asset needs + scout ("find before generate") | writer session + Actions: **Scout assets** | `scout.json`, `build/scout/*.jpg` | licenses filtered |
 | 7 | Asset picks (reviewed on sheets) | writer session | `assets.json` | every pick seen on a sheet |
 | 8 | Edit decision list | writer session | `shots.json` | plan gates G1-G7 |
-| 9 | Render + mix | Actions: **Produce video** | MP4 + `build/review/sheet-*.jpg` | render gates R1-R7 |
+| 9 | Render + mix | Actions: **Produce video** | MP4 + `build/review/sheet-*.jpg` | render gates R1-R9 |
 | 10 | Visual review (forced revision loop) | reviewer session | `review/visual.json` | every shot pass, every axis >= 8 |
 | 11 | **Owner gate:** watch the 720p preview from the release | project chat | `review/visual.json` `owner.video` | human |
 | 11b | Thumbnails: 3 variants per docs/13 | Produce video (or **Thumbnail** workflow) | `build/review/thumbs.md`, `thumbs-sheet.jpg` | thumbnail gate T1-T12, sheet ticks, `owner.thumbnail` |
@@ -138,6 +138,10 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G11d | cold-open music length differs from the previous video's by >= 5 s | same song + same length read as a copy |
 | G11e | no music cue over 150 s | a long loop tires the ear |
 | G11f | back-to-back cues never repeat a song | |
+| G14a | every song's energy fits its story role (bed 1-2, build 2-3, hook 2-4, peak 3-4, outro 1-3); energy 5 never | 002 played trailer-epic songs under explanation (owner, 2026-11-20) |
+| G14b | arc: first cue hook, last outro, 1-2 peaks each holding a reveal; bed >= 25%, bed+build >= 50%, peak <= 25% | music follows the story, not one mood throughout |
+| G14c | every music change lands in a pause, never inside a word | |
+| G14d | every song measured (library.py analyze: loudness shape, attack rate) | levels and start points come from measurements |
 | G12 | >= 50% of the look slots differ from the previous video of the channel | 002 looked like 001 with another topic (owner, 2026-11-20) |
 | G13a-c | Minute Zero: >= 8 scene3d shots and >= 15% of runtime; every set lists real sources; no set geometry or camera move reused whole from any video (docs/18) | owner, 2026-11-20: detailed 3D from real plans, nothing repeated |
 
@@ -146,9 +150,10 @@ On-screen text is reserved for numbers, names, dates and the one key line per be
 
 ### Sound (automatic from the edit)
 
-- Voice at full level; music ducked to about -16 dB under speech with fast attack, slow release; music
-  rises in gaps and transitions.
-- Music cue per chapter mood (`tension`, `pulse`, `rise`, `dark`, `warm`, `resolve`), 1.2 s crossfades.
+- Voice at full level. Music levels are measured, relative to the narration (section 5d): bed -25 LU under
+  speech, +7 dB in pauses, music alone (before the first word, end card) at most voice -6 LU. Fast attack, slow release.
+- Music cue per story beat: a mood for colour (`tension`, `pulse`, `rise`, `dark`, `warm`, `resolve`) and a role
+  for energy and level (section 5d). Crossfades by role: peak hits in 0.35 s, bed 2 s, outro 2.5 s.
 - `reveal: true` on a shot: riser 1.6 s before, music cut to silence 0.75 s before, impact on the cut.
 - Effects are trimmed at fetch (`library.py` PLAY caps), peak-normalized to -3 dBFS, and play only for their
   trimmed length. One hit per number: no ticking, counting or beeping under numbers (owner feedback on 001).
@@ -164,6 +169,43 @@ workflow drops any that do not download or whose incompetech "feel" is playful).
 no video has opened with, then songs the previous video did not use, then songs no video used, never the same song
 twice in a row. A cue can force a song with `"song": "<id>"`. `music.py pick --force` re-picks. music.json is kept
 in the repo, so the next video knows what this one used. "warm" means reflective, never cheerful.
+
+### 5d. Score follows the story (gates G14, R8, R9)
+
+Owner feedback 2026-11-20 on 002: after the playful opener of 001, 002 swung to songs that were too epic and too
+loud for an explanation; music and words are one thing and must move together. Measured cause: 5 of 002's 10
+songs were trailer-epic (Action + Epic + Driving + Intense), and the old fixed gains put the music only about 8 LU
+under the voice (documentary practice is 20-25 LU).
+
+1. **Energy.** Every song has an energy 1-5 (library.py `energy_of`: incompetech feel tags, refined by the
+   measured attack rate). Energy 5 is never used on any channel.
+2. **Roles.** Every cue has a story role. music.py derives it (first = hook, last = outro, the cue with the most
+   `reveal: true` shots = peak, a second peak only in videos over 8 min, the cue before a peak = build, the rest =
+   bed); a cue may set `"role"` in shots.json to override.
+
+| Role | Energy | Under speech | What it does |
+|---|---|---|---|
+| hook | 2-4 (needs motion or intrigue) | -18 LU | cold open; plays alone before the first word |
+| bed | 1-2 | -25 LU | explanation; the voice carries the video |
+| build | 2-3 | -22 LU | rising toward a reveal |
+| peak | 3-4 | -19 LU | the big turn; the song's loudest moment lands on the reveal |
+| outro | 1-3 | -21 LU | landing; back-timed so the song really ends with the video |
+
+3. **Where in the song.** `library.py analyze` measures each song (per-second loudness, onsets per minute,
+   level in the voice band). music.py starts a bed at the calmest stretch, a build on a rising stretch, lines up
+   a peak's loudest 4 s with the reveal, and back-times the outro.
+4. **Mix.** Songs are normalized to -16 LUFS with a 1-4 kHz cut (a pocket for the voice) at fetch.
+   prepare_film.mjs measures the narration and sets each cue's gain from the role table and the loudness of the
+   part that plays. +7 dB in pauses >= 0.6 s, +13 dB alone, never above voice -6 LU; silence 0.75 s before reveals.
+   Cue changes move to the nearest pause.
+5. **Gates.** Plan: G14a-d. Render: the workflow renders a music-only stem; R8a median music >= 18 LU under the
+   voice, R8b 5th percentile >= 10 LU, R8c music in pauses <= voice - 3 LU, R8d peak >= bed + 3 LU and hook >= bed
+   + 2 LU (the music really follows the story). R9: Gemini listens to four clips of the final mix (hook, bed, peak,
+   outro; kept in build/review/music-*.mp3) and scores fit, balance, intensity, transitions, quality; every axis
+   >= 8/10 or the video is blocked (warning only if Gemini is unavailable; then a person listens to the clips).
+
+Upgrade path when money allows: Epidemic Sound / Artlist (stems: drop the melody under speech). Free upgrade:
+YouTube Audio Library tracks added by hand to the library.
 
 ### 5c. Look per video (gate G12)
 
@@ -187,7 +229,7 @@ instead of cycling back to the previous video's.
 
 ## 6. Review loop (stage 10)
 
-After a render passes R1-R7, the reviewer opens every `build/review/sheet-*.jpg` (one frame per shot,
+After a render passes R1-R9, the reviewer opens every `build/review/sheet-*.jpg` (one frame per shot,
 labelled with the shot id and what it should show) and writes `review/visual.json`:
 
 ```json

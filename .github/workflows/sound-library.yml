@@ -1,6 +1,7 @@
 name: Sound library
 
-# Find SFX (Mixkit free license) and music (incompetech, CC BY 4.0) and pin them in pipeline/audio/library.lock.json.
+# Find SFX (Mixkit free license) and music (incompetech, CC BY 4.0), measure every song (energy, loudness shape) and
+# pin them in pipeline/audio/library.lock.json.
 on:
   workflow_dispatch:
 
@@ -13,9 +14,10 @@ jobs:
     defaults:
       run:
         shell: bash
-    timeout-minutes: 20
+    timeout-minutes: 90
     env:
       PYTHONUTF8: "1"
+      ASSET_CACHE: C:\yt-cache
     steps:
       - name: Use Git Bash and real Python (self-hosted Windows runner)
         shell: cmd
@@ -35,6 +37,7 @@ jobs:
           cygpath -w "$D/bin" >> "$GITHUB_PATH"
           "$D/bin/ffmpeg.exe" -version | head -1
       - uses: actions/checkout@v5
+      # scout: curated songs + serious pieces found in the incompetech catalog; then measures every song (analyze).
       - run: python pipeline/audio/library.py scout
       - name: Check every pick downloads
         run: |

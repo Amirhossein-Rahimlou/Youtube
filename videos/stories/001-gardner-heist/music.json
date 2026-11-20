@@ -4,56 +4,110 @@
   {
    "at": "At one twenty",
    "mood": "tension",
+   "role": "hook",
    "song": "crypto",
-   "title": "Crypto"
+   "title": "Crypto",
+   "energy": 2,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 56.9,
+   "measured": false
   },
   {
    "at": "To understand why",
    "mood": "warm",
+   "role": "bed",
    "song": "heartbreaking",
-   "title": "Heartbreaking"
+   "title": "Heartbreaking",
+   "energy": 2,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 98.4,
+   "measured": false
   },
   {
    "at": "It was Saint Patrick's",
    "mood": "pulse",
-   "song": "prelude-and-action",
-   "title": "Prelude and Action"
+   "role": "bed",
+   "song": "night-on-the-docks-sax",
+   "title": "Night on the Docks - Sax",
+   "energy": 2,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 61.7,
+   "measured": false
   },
   {
    "at": "The two officers walked",
    "mood": "dark",
-   "song": "oppressive-gloom",
-   "title": "Oppressive Gloom"
+   "role": "bed",
+   "song": "ossuary-6-air",
+   "title": "Ossuary 6 - Air",
+   "energy": 2,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 64.8,
+   "measured": false
   },
   {
    "at": "At one forty eight",
    "mood": "tension",
-   "song": "ether-vox",
-   "title": "Ether Vox"
+   "role": "build",
+   "song": "oppressive-gloom",
+   "title": "Oppressive Gloom",
+   "energy": 3,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 122.3,
+   "measured": false
   },
   {
    "at": "There is one more",
    "mood": "dark",
+   "role": "peak",
    "song": "long-note-one",
-   "title": "Long Note One"
+   "title": "Long Note One",
+   "energy": 3,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 67.3,
+   "measured": false
   },
   {
    "at": "The guards sat there",
    "mood": "pulse",
-   "song": "night-on-the-docks-sax",
-   "title": "Night on the Docks - Sax"
+   "role": "build",
+   "song": "exit-the-premises",
+   "title": "Exit the Premises",
+   "energy": 3,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 94.2,
+   "measured": false
   },
   {
    "at": "On the twenty third",
    "mood": "rise",
-   "song": "impact-andante",
-   "title": "Impact Andante"
+   "role": "peak",
+   "song": "prelude-and-action",
+   "title": "Prelude and Action",
+   "energy": 4,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 60.0,
+   "measured": false
   },
   {
    "at": "So where does that",
    "mood": "resolve",
-   "song": "long-note-two",
-   "title": "Long Note Two"
+   "role": "outro",
+   "song": "impact-andante",
+   "title": "Impact Andante",
+   "energy": 1,
+   "offset": 0.0,
+   "seg_lufs": -16.0,
+   "span": 85.1,
+   "measured": false
   }
  ]
 }

@@ -2,6 +2,7 @@
 
 Usage:
   python3 pipeline/audio/library.py scout            # search sources, write pipeline/audio/library.lock.json
+  python3 pipeline/audio/library.py analyze [--force]  # measure songs (loudness shape, attack, presence) -> energy, roles
   python3 pipeline/audio/library.py fetch <outDir> [music.json]   # download to <outDir>/{sfx,music}; with
                                                                  # music.json only that video's songs
 
@@ -79,6 +80,64 @@ BANNED = {"Investigations", "Wholesome", "Carefree", "Easy Lemon", "Inspired", "
           "Monkeys Spinning Monkeys", "Fluffing a Duck", "Hyperfun", "Pixel Peeker Polka - faster"}
 BANNED_FEEL = {"bright", "bouncy", "humorous", "humor", "quirky", "playful", "silly", "comedy", "comedic", "goofy",
                "cheerful", "happy", "whimsical", "carefree", "uplifting", "fun", "light"}
+# Energy and roles (owner feedback 2026-11-20 on video 002: the songs were "too epic", too loud, and did not follow
+# the story). Every song gets an energy 1-5 from its incompetech feel tags (refined by the measured attack rate once
+# `analyze` ran), and every music cue gets a story role. A role only takes songs inside its energy window, and energy 5
+# (full trailer/epic: Action + Epic + Driving ...) is never used: it fights an explanatory voice.
+FEEL_ENERGY = {"action": 1.0, "epic": 1.0, "aggressive": 1.0, "intense": 0.5, "driving": 0.5, "calming": -0.5, "relaxed": -0.5}
+ROLES = {  # role: (lowest energy, highest energy, what it is for)
+    "hook":  (2, 4, "cold open: intrigue with a clear motif, before and under the first lines"),
+    "bed":   (1, 2, "explanation: sparse and calm, the voice carries the video"),
+    "build": (2, 3, "tension rising toward a reveal"),
+    "peak":  (3, 4, "the big turn or reveal of the video; at most two per video"),
+    "outro": (1, 3, "landing and call to action; the song ends with the video"),
+}
+MAX_ENERGY = 4
+HOOK_FEEL = {"suspenseful", "mysterious", "driving", "grooving", "intense", "unnerving"}  # a hook needs motion or intrigue
+# Auto-discovery from the incompetech catalog (scout): serious pieces whose feel fits a documentary bed.
+DISCOVER_FEEL = {"calming", "mysterious", "somber", "suspenseful", "dark", "eerie", "mystical", "relaxed", "unnerving",
+                 "grooving", "intense", "driving"}
+DISCOVER_MAX = 70
+
+
+def feel_tags(feel):
+    return {x.strip().lower() for x in re.split(r"[,/]", feel or "") if x.strip()}
+
+
+def energy_of(song, attack_pct=None):
+    """1 (still, ambient) .. 5 (trailer epic). attack_pct: the song's attack rate percentile in the library (0-1)."""
+    e = 2 + sum(FEEL_ENERGY.get(t, 0) for t in feel_tags(song.get("feel")))
+    if attack_pct is not None:
+        e += 0.5 if attack_pct >= 0.8 else (-0.5 if attack_pct <= 0.2 else 0)
+    return max(1, min(5, int(e + 0.5)))
+
+
+def roles_of(song):
+    """Roles a song may play: its energy is inside the role's window (a hook also needs motion or intrigue)."""
+    e = song.get("energy") or energy_of(song)
+    out = [r for r, (lo, hi, _) in ROLES.items() if lo <= e <= hi and e <= MAX_ENERGY]
+    if "hook" in out and not feel_tags(song.get("feel")) & HOOK_FEEL:
+        out.remove("hook")
+    return out
+
+
+def moods_from_feel(tags):
+    m = []
+    if tags & {"suspenseful", "unnerving", "mysterious"}:
+        m.append("tension")
+    if tags & {"driving", "grooving"}:
+        m.append("pulse")
+    if tags & {"dark", "eerie"} or ("somber" in tags and "calming" not in tags):
+        m.append("dark")
+    if tags & {"somber", "calming"} and not tags & {"eerie", "unnerving"}:
+        m.append("warm")
+    if tags & {"calming", "relaxed", "mystical"}:
+        m.append("resolve")
+    if "intense" in tags and not tags & {"aggressive"}:
+        m.append("rise")
+    return m
+
+
 # Songs videos 001 (economics) and 001 (stories) used before music.py existed: one fixed song per mood.
 LEGACY = {"tension": "Investigations", "pulse": "Hitman", "rise": "Impact Prelude", "dark": "Ossuary 6 - Air",
           "warm": "Wholesome", "resolve": "Impact Lento"}
@@ -116,9 +175,13 @@ def mixkit_page(slug):
     return list(out.values())
 
 
+_TITLES = []
+
+
 def scout():
     lock = {"sfx": {}, "music": {}}
     cache, used = {}, set()
+    prev_lock = json.loads(LOCK.read_text())["music"] if LOCK.exists() else {}
     for sid, (slugs, keys, maxs) in SFX.items():
         pool = []
         for s in slugs:
@@ -147,11 +210,27 @@ def scout():
             low = {k.lower(): v for k, v in p.items()}
             if low.get("title"):
                 feels[low["title"].strip().lower()] = str(low.get("feel") or "")
+                _TITLES.append(low["title"].strip())
         print(f"incompetech catalog: {len(feels)} pieces")
     except Exception as e:
         print(f"incompetech catalog not available ({e}); keeping the curated list without feel tags")
-    for title, moods in SONGS:
-        feel = feels.get(title.lower(), "")
+    songs = list(SONGS)
+    known = {t.lower() for t, _ in songs}
+    found = []
+    for low_title, feel in feels.items():
+        tags = feel_tags(feel)
+        if low_title in known or not tags or tags & BANNED_FEEL or not tags <= DISCOVER_FEEL | {"epic", "action", "aggressive"}:
+            continue
+        if energy_of({"feel": feel}) > MAX_ENERGY or not moods_from_feel(tags):
+            continue
+        found.append((len(tags & DISCOVER_FEEL), low_title, moods_from_feel(tags)))
+    found.sort(key=lambda x: (-x[0], x[1]))
+    titles = {t.lower(): t for t in _TITLES}
+    for _, low_title, moods in found[:DISCOVER_MAX]:
+        songs.append((titles.get(low_title, low_title.title()), moods))
+    print(f"catalog discovery: {len(found)} serious pieces, trying {min(len(found), DISCOVER_MAX)}")
+    for title, moods in songs:
+        feel = feels.get(title.lower(), "") or prev_lock.get(song_id(title), {}).get("feel", "")
         tags = {x.strip().lower() for x in re.split(r"[,/]", feel) if x.strip()}
         if title in BANNED or tags & BANNED_FEEL:
             print(f"music {title}: skipped (feel: {feel})")
@@ -163,14 +242,26 @@ def scout():
         except Exception as e:
             print(f"music {title}: not found ({e})")
             continue
+        if energy_of({"feel": feel}) > MAX_ENERGY:
+            print(f"music {title}: skipped (energy 5, too epic for narration: {feel})")
+            continue
+        old_prof = prev_lock.get(song_id(title), {}).get("profile")
         lock["music"][song_id(title)] = {"url": url, "title": title, "moods": moods, "feel": feel, "source": "incompetech",
                                          "author": "Kevin MacLeod", "page": "https://incompetech.com", "license": "CC BY 4.0",
                                          "license_url": "https://creativecommons.org/licenses/by/4.0/"}
+        if old_prof:
+            lock["music"][song_id(title)]["profile"] = old_prof
         print(f"music {title}: {', '.join(moods)} ({feel or 'no feel tag'})")
+    for m in lock["music"].values():
+        m["energy"] = energy_of(m)
+        m["roles"] = roles_of(m)
     for mood in MOODS:
         n = sum(mood in m["moods"] for m in lock["music"].values())
         print(f"mood {mood}: {n} songs")
+    for role in ROLES:
+        print(f"role {role}: {sum(role in m['roles'] for m in lock['music'].values())} songs")
     LOCK.write_text(json.dumps(lock, indent=1))
+    analyze()
 
 
 SYNTH = {  # last resort only
@@ -213,6 +304,105 @@ def trim(path, sid):
     return round(float(out or cap), 3)
 
 
+# ---------- music analysis and loudness (docs/10 section 5d) ----------
+TARGET_LUFS = -16.0  # every song file is normalized to this integrated loudness at fetch; mix levels count from here
+# A static "pocket" for the voice: cut the songs where speech intelligibility lives (1-4 kHz), so the bed can sit
+# under the narration without masking consonants. Broadcast mixers do this with EQ before they touch the fader.
+POCKET = "equalizer=f=1200:t=q:w=1.0:g=-2,equalizer=f=2800:t=q:w=1.2:g=-4"
+EBU = re.compile(r"t:\s*([\d.]+)\s+TARGET:.*?M:\s*(-?[\d.]+)\s+S:\s*(-?[\d.]+)")
+
+
+def ebur(path, af=""):
+    """[(t, momentary, short-term)] every 100 ms and the integrated loudness of an audio file."""
+    err = subprocess.run(["ffmpeg", "-hide_banner", "-nostats", "-i", str(path), "-af", (af + "," if af else "") + "ebur128",
+                          "-f", "null", "-"], capture_output=True, text=True, errors="ignore").stderr
+    rows = [(float(a), float(b), float(c)) for a, b, c in EBU.findall(err)]
+    I = re.findall(r"I:\s+(-?[\d.]+) LUFS", err)
+    return rows, (float(I[-1]) if I else -70.0)
+
+
+def profile(path):
+    """Loudness shape of a song: per-second short-term loudness relative to its integrated loudness, attack rate
+    (onsets per minute: drums, stabs, busy writing) and presence (level in the voice band)."""
+    rows, I = ebur(path)
+    if not rows:
+        return None
+    dur = rows[-1][0]
+    s, k = [], 0
+    for t, _, S in rows:
+        if t >= k + 1:
+            s.append(round(max(S, I - 30) - I))
+            k += 1
+    jumps = attacks(path, I)
+    _, band = ebur(path, "highpass=f=1000,lowpass=f=4000")
+    return {"I": round(I, 1), "len": round(dur, 1), "s": s, "attack": round(jumps / max(dur / 60, 0.1), 1),
+            "presence": round(band - I, 1)}
+
+
+def attacks(path, I):
+    """Onsets: 20 ms frames that jump >= 6 dB above the quietest of the previous 100 ms and reach I - 20 dB."""
+    import array
+    import math
+    pcm = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", "8000", "-f", "s16le", "-"],
+                         capture_output=True).stdout
+    a = array.array("h", pcm[: len(pcm) // 2 * 2])
+    n, db = 160, []
+    for i in range(0, len(a) - n, n):
+        seg = a[i:i + n]
+        db.append(10 * math.log10(sum(x * x for x in seg) / n / 32768 ** 2 + 1e-12))
+    floor, count, last = I - 20, 0, -99
+    for k in range(5, len(db)):
+        if db[k] >= floor and db[k] - min(db[k - 5:k]) >= 6 and k - last >= 5:
+            count, last = count + 1, k
+    return count
+
+
+def song_file(sid, it, dest=None):
+    """The original song file (runner cache first). Returns a path."""
+    cache = Path(os.environ["ASSET_CACHE"]) / "music" if os.environ.get("ASSET_CACHE") else None
+    if cache and (cache / f"{sid}.mp3").exists():
+        return cache / f"{sid}.mp3"
+    data = get(it["url"], timeout=120)
+    if cache:
+        cache.mkdir(parents=True, exist_ok=True)
+        (cache / f"{sid}.mp3").write_bytes(data)
+        return cache / f"{sid}.mp3"
+    dest = dest or Path(os.environ.get("RUNNER_TEMP", "/tmp")) / f"song-{sid}.mp3"
+    dest.write_bytes(data)
+    return dest
+
+
+def analyze(force=False):
+    """Profile every song in the lock that has no profile yet, then re-rate energy with the measured attack rate."""
+    lock = json.loads(LOCK.read_text())
+    for sid, it in lock["music"].items():
+        if it.get("profile") and not force:
+            continue
+        try:
+            it["profile"] = profile(song_file(sid, it))
+            p = it["profile"] or {}
+            print(f"profile {sid}: I {p.get('I')} LUFS, {p.get('len')} s, attack {p.get('attack')}/min, presence {p.get('presence')} dB")
+        except Exception as e:
+            print(f"profile {sid} failed: {e}")
+    attacks = sorted(it["profile"]["attack"] for it in lock["music"].values() if it.get("profile"))
+    for it in lock["music"].values():
+        pct = None
+        if it.get("profile") and len(attacks) >= 5:
+            pct = sum(a <= it["profile"]["attack"] for a in attacks) / len(attacks)
+        it["energy"] = energy_of(it, pct)
+        it["roles"] = roles_of(it)
+    LOCK.write_text(json.dumps(lock, indent=1))
+
+
+def normalize(src, dest):
+    """Song to TARGET_LUFS with the voice pocket cut, peak-limited. Returns the gain applied in dB."""
+    _, I = ebur(src)
+    gain = TARGET_LUFS - I
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(src), "-af",
+                    f"volume={gain:.2f}dB,{POCKET},alimiter=limit=0.9:level=false", "-ar", "44100", "-b:a", "256k", str(dest)], check=True)
+    return round(gain, 2)
+
+
 def fetch(out):
     lock = json.loads(LOCK.read_text())
     (out / "sfx").mkdir(parents=True, exist_ok=True)
@@ -233,19 +423,16 @@ def fetch(out):
     want = None
     if len(sys.argv) > 3:
         want = {c["song"] for c in json.loads(Path(sys.argv[3]).read_text())["cues"]}
-    cache = Path(os.environ["ASSET_CACHE"]) / "music" if os.environ.get("ASSET_CACHE") else None
     for sid, it in lock["music"].items():
         if want is not None and sid not in want:
             continue
         dest = out / "music" / f"{sid}.mp3"
         try:
-            if cache and (cache / f"{sid}.mp3").exists():
-                dest.write_bytes((cache / f"{sid}.mp3").read_bytes())
-            else:
-                dest.write_bytes(get(it["url"], timeout=120))
-                if cache:
-                    cache.mkdir(parents=True, exist_ok=True)
-                    (cache / f"{sid}.mp3").write_bytes(dest.read_bytes())
+            # Every song plays from a file normalized to TARGET_LUFS with the voice pocket cut (section 5d), so the
+            # mix levels in prepare_film.mjs mean the same thing for a quiet piano piece and a dense orchestra.
+            it["norm_gain"] = normalize(song_file(sid, it, out / "music" / f"{sid}.orig.mp3"), dest)
+            print(f"music {sid}: normalized {it['norm_gain']:+.1f} dB to {TARGET_LUFS} LUFS")
+            (out / "music" / f"{sid}.orig.mp3").unlink(missing_ok=True)
         except Exception as e:
             print(f"music {sid} failed: {e}")
             if want is not None:
@@ -256,5 +443,7 @@ def fetch(out):
 if __name__ == "__main__":
     if sys.argv[1] == "scout":
         scout()
+    elif sys.argv[1] == "analyze":
+        analyze("--force" in sys.argv)
     else:
         fetch(Path(sys.argv[2]))
