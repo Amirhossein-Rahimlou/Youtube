@@ -186,54 +186,601 @@
   }
  },
  "music": {
-  "tension": {
-   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Investigations.mp3",
-   "title": "Investigations",
+  "lightless-dawn": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lightless%20Dawn.mp3",
+   "title": "Lightless Dawn",
+   "moods": [
+    "tension",
+    "dark"
+   ],
+   "feel": "",
    "source": "incompetech",
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "pulse": {
+  "darkling": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkling.mp3",
+   "title": "Darkling",
+   "moods": [
+    "tension",
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "interloper": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Interloper.mp3",
+   "title": "Interloper",
+   "moods": [
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "static-motion": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Static%20Motion.mp3",
+   "title": "Static Motion",
+   "moods": [
+    "tension",
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "clenched-teeth": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clenched%20Teeth.mp3",
+   "title": "Clenched Teeth",
+   "moods": [
+    "tension",
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "decisions": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Decisions.mp3",
+   "title": "Decisions",
+   "moods": [
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "unanswered-questions": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unanswered%20Questions.mp3",
+   "title": "Unanswered Questions",
+   "moods": [
+    "tension",
+    "dark",
+    "warm"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "the-descent": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Descent.mp3",
+   "title": "The Descent",
+   "moods": [
+    "tension",
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "gathering-darkness": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
+   "title": "Gathering Darkness",
+   "moods": [
+    "tension",
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "oppressive-gloom": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3",
+   "title": "Oppressive Gloom",
+   "moods": [
+    "dark",
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "hitman": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hitman.mp3",
    "title": "Hitman",
+   "moods": [
+    "pulse"
+   ],
+   "feel": "",
    "source": "incompetech",
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "rise": {
+  "volatile-reaction": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Volatile%20Reaction.mp3",
+   "title": "Volatile Reaction",
+   "moods": [
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "crypto": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
+   "title": "Crypto",
+   "moods": [
+    "pulse",
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "stay-the-course": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Stay%20the%20Course.mp3",
+   "title": "Stay the Course",
+   "moods": [
+    "pulse",
+    "rise"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "cipher": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cipher.mp3",
+   "title": "Cipher",
+   "moods": [
+    "pulse",
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "movement-proposition": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Movement%20Proposition.mp3",
+   "title": "Movement Proposition",
+   "moods": [
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "aggressor": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aggressor.mp3",
+   "title": "Aggressor",
+   "moods": [
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "exit-the-premises": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exit%20the%20Premises.mp3",
+   "title": "Exit the Premises",
+   "moods": [
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "ether-vox": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ether%20Vox.mp3",
+   "title": "Ether Vox",
+   "moods": [
+    "pulse",
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "night-on-the-docks-sax": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Sax.mp3",
+   "title": "Night on the Docks - Sax",
+   "moods": [
+    "tension",
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "impact-prelude": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
    "title": "Impact Prelude",
+   "moods": [
+    "rise"
+   ],
+   "feel": "",
    "source": "incompetech",
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "dark": {
+  "impact-moderato": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3",
+   "title": "Impact Moderato",
+   "moods": [
+    "rise"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "impact-allegretto": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Allegretto.mp3",
+   "title": "Impact Allegretto",
+   "moods": [
+    "rise",
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "impact-andante": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Andante.mp3",
+   "title": "Impact Andante",
+   "moods": [
+    "rise",
+    "resolve"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "heroic-age": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heroic%20Age.mp3",
+   "title": "Heroic Age",
+   "moods": [
+    "rise"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "five-armies": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Five%20Armies.mp3",
+   "title": "Five Armies",
+   "moods": [
+    "rise",
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "prelude-and-action": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3",
+   "title": "Prelude and Action",
+   "moods": [
+    "rise",
+    "pulse"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "ascending-the-vale": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
+   "title": "Ascending the Vale",
+   "moods": [
+    "rise",
+    "resolve"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "ossuary-6-air": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
    "title": "Ossuary 6 - Air",
+   "moods": [
+    "dark"
+   ],
+   "feel": "",
    "source": "incompetech",
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "warm": {
-   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wholesome.mp3",
-   "title": "Wholesome",
+  "ossuary-5-rest": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%205%20-%20Rest.mp3",
+   "title": "Ossuary 5 - Rest",
+   "moods": [
+    "dark",
+    "resolve"
+   ],
+   "feel": "",
    "source": "incompetech",
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/"
   },
-  "resolve": {
+  "long-note-four": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Four.mp3",
+   "title": "Long Note Four",
+   "moods": [
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "long-note-three": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Three.mp3",
+   "title": "Long Note Three",
+   "moods": [
+    "dark",
+    "tension"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "darkest-child": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+   "title": "Darkest Child",
+   "moods": [
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dark-fog": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Fog.mp3",
+   "title": "Dark Fog",
+   "moods": [
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "dark-times": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
+   "title": "Dark Times",
+   "moods": [
+    "dark",
+    "warm"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "clean-soul": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3",
+   "title": "Clean Soul",
+   "moods": [
+    "warm",
+    "resolve"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "heartbreaking": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3",
+   "title": "Heartbreaking",
+   "moods": [
+    "warm"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "ever-mindful": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ever%20Mindful.mp3",
+   "title": "Ever Mindful",
+   "moods": [
+    "warm",
+    "resolve"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "healing": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3",
+   "title": "Healing",
+   "moods": [
+    "warm",
+    "resolve"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "bittersweet": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
+   "title": "Bittersweet",
+   "moods": [
+    "warm"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "lasting-hope": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3",
+   "title": "Lasting Hope",
+   "moods": [
+    "resolve",
+    "warm"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "impact-lento": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Lento.mp3",
    "title": "Impact Lento",
+   "moods": [
+    "resolve",
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "long-note-one": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3",
+   "title": "Long Note One",
+   "moods": [
+    "resolve",
+    "dark"
+   ],
+   "feel": "",
+   "source": "incompetech",
+   "author": "Kevin MacLeod",
+   "page": "https://incompetech.com",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "long-note-two": {
+   "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Two.mp3",
+   "title": "Long Note Two",
+   "moods": [
+    "resolve",
+    "dark"
+   ],
+   "feel": "",
    "source": "incompetech",
    "author": "Kevin MacLeod",
    "page": "https://incompetech.com",

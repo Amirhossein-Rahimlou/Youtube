@@ -131,6 +131,13 @@ Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number
 | G7 | design lint | |
 | G8 | length 10-16 min (warning; R2 blocks under 8:00) | more mid-rolls; video 001 shipped at 8:12 |
 | G10 | casefile theme: story clock has >= 1 stamp per 2 min (min 3), first within 30 s | the "minute by minute" promise (docs/16) |
+| G11a | every song is in the lock, fits its cue's mood, and is not playful/comic (BANNED, BANNED_FEEL) | the owner heard 002's opener as "fun" (2026-11-20) |
+| G11b | the opening song never opened any other video (all channels) | 001 and 002 opened with the same song |
+| G11c | <= 50% of songs shared with the previous video of the channel | every video has its own soundtrack |
+| G11d | cold-open music length differs from the previous video's by >= 5 s | same song + same length read as a copy |
+| G11e | no music cue over 150 s | a long loop tires the ear |
+| G11f | back-to-back cues never repeat a song | |
+| G12 | >= 50% of the look slots differ from the previous video of the channel | 002 looked like 001 with another topic (owner, 2026-11-20) |
 
 No burned-in subtitles (they read as Shorts/TikTok); the SRT is uploaded as closed captions instead.
 On-screen text is reserved for numbers, names, dates and the one key line per beat (`kinetic`).
@@ -146,6 +153,35 @@ On-screen text is reserved for numbers, names, dates and the one key line per be
 - Per shot type: impact on numbers landing, typewriter + stamp hit on dockets, paper on headlines,
   whoosh/whip on motion transitions, ticks on timelines, pops on map pins.
 - Final loudness -14 LUFS integrated, true peak <= -1 dBTP (R5).
+
+### 5b. Music per video (gate G11)
+
+`pipeline/audio/library.py` keeps a pool of serious Kevin MacLeod songs per mood (`SONGS`; the Sound library
+workflow drops any that do not download or whose incompetech "feel" is playful). `pipeline/audio/music.py pick
+<videoDir>` turns the mood cues in shots.json into songs and writes `<videoDir>/music.json`: the opening song is one
+no video has opened with, then songs the previous video did not use, then songs no video used, never the same song
+twice in a row. A cue can force a song with `"song": "<id>"`. `music.py pick --force` re-picks. music.json is kept
+in the repo, so the next video knows what this one used. "warm" means reflective, never cheerful.
+
+### 5c. Look per video (gate G12)
+
+The channel theme (tokens.ts) is the brand; shots.json `"look"` is how one video wears it, so two videos never look
+like copies. Slots and variants (`src/film/look.ts`; first = default):
+
+| Slot | Variants |
+|---|---|
+| accent | `marker` (theme signature), `cyan`, `orange`, `lime` |
+| paper | `newsprint`, `slate`, `kraft` |
+| chapter | `numeral` (paper, giant numeral), `slate` (ink card, outline numeral, accent bar) |
+| ledger | `stamps` (paper table, rubber stamps), `tally` (ink, accent bars, mono values) |
+| number | `center` (odometer), `split` (left-aligned, drawn rule, label below) |
+| kinetic | `slam` (words slam up), `focus` (centered, words sharpen out of a blur, accent underline) |
+| photo | `print` (taped, tilted print), `plate` (straight plate, thin accent frame, mono caption) |
+| grade | `neutral`, `warm`, `cool`, `mono` (photos and footage) |
+
+Change at least half the slots from the previous video of the channel (G12), and pick variants that fit the topic
+(002 Nvidia: cyan, slate chapters, tally, split, plate, cool). When a slot has had every variant, add a new variant
+instead of cycling back to the previous video's.
 
 ## 6. Review loop (stage 10)
 

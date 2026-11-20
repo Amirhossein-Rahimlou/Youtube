@@ -14,7 +14,7 @@
    "id": "G0",
    "name": "Lessons from published videos applied",
    "ok": true,
-   "value": "report 0 d old, 0 lessons, 0 unanswered",
+   "value": "report 1 d old, 0 lessons, 0 unanswered",
    "target": "learn.json <= 14 days old; every lesson id answered in lessons.md",
    "blocker": true
   },
@@ -224,6 +224,62 @@
    "ok": true,
    "value": "0 issues",
    "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "G11a",
+   "name": "Every song is licensed, serious, and fits its mood",
+   "ok": true,
+   "value": "0 bad",
+   "target": "0 (no playful or comic songs)",
+   "blocker": true
+  },
+  {
+   "id": "G11b",
+   "name": "Opening song is new",
+   "ok": true,
+   "value": "the-descent",
+   "target": "never opened another video",
+   "blocker": true
+  },
+  {
+   "id": "G11c",
+   "name": "Soundtrack differs from the previous video",
+   "ok": true,
+   "value": "0% of songs shared with 001-qvc-bankruptcy",
+   "target": "<= 50%",
+   "blocker": true
+  },
+  {
+   "id": "G11d",
+   "name": "Cold-open music is not the same length as last time",
+   "ok": true,
+   "value": "50 s vs 41 s (001-qvc-bankruptcy)",
+   "target": ">= 5 s apart",
+   "blocker": true
+  },
+  {
+   "id": "G11e",
+   "name": "No song runs too long",
+   "ok": true,
+   "value": "longest cue 99 s",
+   "target": "<= 150 s",
+   "blocker": true
+  },
+  {
+   "id": "G11f",
+   "name": "Next cue changes the song",
+   "ok": true,
+   "value": "1 cues in a row on one song",
+   "target": "1",
+   "blocker": true
+  },
+  {
+   "id": "G12",
+   "name": "Look differs from the previous video",
+   "ok": true,
+   "value": "6/8 slots differ from 001-qvc-bankruptcy (same: paper, kinetic)",
+   "target": ">= 50% of look slots",
    "blocker": true
   }
  ],

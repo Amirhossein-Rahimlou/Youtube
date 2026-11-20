@@ -1,6 +1,6 @@
 import React from "react";
 import { AbsoluteFill, Img, interpolate, useCurrentFrame } from "remotion";
-import { COLOR, EASE, FONT } from "../tokens";
+import { COLOR, EASE, FONT, LOOK } from "../tokens";
 import { clamp, Credit, Kicker, Print, src, Tag, useP } from "../lib";
 
 // Real photo of the real subject.
@@ -18,6 +18,36 @@ export const Photo: React.FC<any> = ({ dur, img, bg, img2, style = "full", focus
     const scale = interpolate(t, [0, 1], [1.0, 1.07]);
     const enter = useP(0, 14);
     const enter2 = useP(5, 19);
+    if (LOOK.photo === "plate") {
+      // Straight plate: no tilt, no tape; a thin accent frame, flat slide-in, and a mono caption under the image.
+      const w = style === "pair" ? 760 : 1180, h = style === "pair" ? 560 : 680;
+      const plate = (im: string, p: number) => (
+        <div style={{ transform: `scale(${scale}) translateX(${(1 - p) * 90}px)`, opacity: p }}>
+          <div style={{ width: w, height: h, border: `3px solid ${COLOR.marker}`, padding: 10, background: COLOR.ink, boxShadow: "0 30px 60px rgba(0,0,0,0.55)" }}>
+            <Img src={src(im)} style={{ width: "100%", height: "100%", objectFit: fit || "cover", objectPosition: pos || "50% 50%", display: "block" }} />
+          </div>
+        </div>
+      );
+      return (
+        <AbsoluteFill style={{ background: COLOR.ink }}>
+          <AbsoluteFill style={{ transform: `scale(${1.15 + t * 0.06})`, opacity: 0.4, filter: "blur(18px)" }}>
+            <Img src={src(bg || img)} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
+          </AbsoluteFill>
+          <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.25) 0%, rgba(0,0,0,0.7) 100%)" }} />
+          <AbsoluteFill style={{ justifyContent: "center", alignItems: "center", flexDirection: "row", gap: 60, paddingBottom: 60 }}>
+            {plate(img, enter)}
+            {style === "pair" && img2 ? plate(img2, enter2) : null}
+          </AbsoluteFill>
+          {tag ? (
+            <div style={{ position: "absolute", left: 0, right: 0, bottom: 70, textAlign: "center", fontFamily: FONT.mono, fontWeight: 800, fontSize: 34,
+              letterSpacing: "0.14em", textTransform: "uppercase", color: COLOR.text, opacity: pTag }}>
+              <span style={{ color: COLOR.marker }}>{"// "}</span>{tag}
+            </div>
+          ) : null}
+          <Credit text={credit} />
+        </AbsoluteFill>
+      );
+    }
     return (
       <AbsoluteFill style={{ background: COLOR.ink }}>
         <AbsoluteFill style={{ transform: `scale(${1.15 + t * 0.06})`, opacity: 0.55 }}>

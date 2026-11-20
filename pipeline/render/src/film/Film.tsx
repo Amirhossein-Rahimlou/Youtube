@@ -1,6 +1,7 @@
 import React from "react";
 import { AbsoluteFill, Audio, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { COLOR, EASE, FONT } from "./tokens";
+import { COLOR, EASE, FONT, LOOK } from "./tokens";
+import { GRADE } from "./look";
 import { clamp } from "./lib";
 import { Photo } from "./shots/Photo";
 import { Clip } from "./shots/Clip";
@@ -99,6 +100,7 @@ const Texture: React.FC = () => {
 
 export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, clock }) => {
   const { fps } = useVideoConfig();
+  const grade = GRADE[LOOK.grade];
   return (
     <AbsoluteFill style={{ background: COLOR.ink }}>
       {shots.map((s) => {
@@ -107,7 +109,11 @@ export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, cloc
         const K = KINDS[s.kind];
         return (
           <Sequence key={s.id} from={from} durationInFrames={dur} name={`${s.id} ${s.kind}`}>
-            <Enter type={s.in}>{K ? <K {...s.props} dur={dur} /> : null}</Enter>
+            <Enter type={s.in}>
+              {K ? (grade && (s.kind === "photo" || s.kind === "clip")
+                ? <AbsoluteFill style={{ filter: grade }}><K {...s.props} dur={dur} /></AbsoluteFill>
+                : <K {...s.props} dur={dur} />) : null}
+            </Enter>
           </Sequence>
         );
       })}

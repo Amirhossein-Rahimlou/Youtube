@@ -21,6 +21,7 @@ import "@fontsource/courier-prime/400.css";
 import "@fontsource/courier-prime/700.css";
 import { Easing } from "remotion";
 import { THEME_NAME } from "./theme.gen";
+import { LOOK } from "./look";
 
 // "The Ledger" (Priced In): newsprint paper vs. ink-black stage, highlighter yellow, Fraunces serif.
 const LEDGER = {
@@ -112,7 +113,15 @@ const CASEFILE: typeof LEDGER = {
 const THEMES = { ledger: LEDGER, casefile: CASEFILE };
 const T = THEMES[THEME_NAME as keyof typeof THEMES] || LEDGER;
 export const THEME = THEME_NAME;
-export const COLOR = T.color;
+
+// Look overrides (look.ts): the accent and the paper stock change per video; the rest of the palette is the brand.
+const ACCENTS: Record<string, string> = { cyan: "#4fd1e8", orange: "#ff8a3d", lime: "#c8f169" };
+const PAPERS: Record<string, { paper: string; paper2: string; rule: string }> = {
+  slate: { paper: "#e3e6e8", paper2: "#d3d8dc", rule: "#b3bbc1" },
+  kraft: { paper: "#dcc6a0", paper2: "#cdb48a", rule: "#a88d62" },
+};
+export const COLOR = { ...T.color, ...(ACCENTS[LOOK.accent] ? { marker: ACCENTS[LOOK.accent] } : {}), ...(PAPERS[LOOK.paper] || {}) };
+export { LOOK };
 export const THUMB = T.thumb;
 export const FONT = T.font;
 export const BRAND = T.brand;

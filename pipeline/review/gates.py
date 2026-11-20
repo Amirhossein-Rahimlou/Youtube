@@ -191,6 +191,9 @@ def plan_gates(vdir, pub):
             issues.append(f"{f.name}: literal font (use FONT tokens)")
     R.gate("G7", "Design system lint", not issues, f"{len(issues)} issues", "0", issues)
 
+    music_gates(R, vdir, plan)
+    look_gates(R, vdir, edit)
+
     # G10 story clock (Minute Zero, theme casefile): the channel promises "minute by minute", so the story clock
     # must move through the video: at least one stamp per 2 minutes of narration and one in the first 30 s.
     if plan.get("theme") == "casefile":
@@ -202,6 +205,78 @@ def plan_gates(vdir, pub):
                ["Add shots.json \"clock\" stamps [{at, label, sub}] at each time jump of the story"])
     return R
 
+
+
+def music_gates(R, vdir, plan):
+    """G11 music variety and fit (owner feedback 2026-11-20): every video has its own soundtrack. The opening song
+    is new to the whole repo, at most half the songs repeat the previous video of the channel, no playful songs,
+    the cold open is not the same length as last time, and no single song plays long enough to tire the ear."""
+    sys.path.insert(0, str(ROOT / "pipeline/audio"))
+    import music as M  # noqa: E402
+    from library import BANNED  # noqa: E402
+    mj = vdir / "music.json"
+    if not mj.exists():
+        R.gate("G11a", "Songs picked for this video", False, "no music.json", "music.json",
+               ["Run python pipeline/audio/music.py pick <videoDir>"])
+        return
+    cues = json.loads(mj.read_text())["cues"]
+    lib = M.songs()
+    bad = [c["song"] for c in cues if c["song"] not in lib or lib[c["song"]]["title"] in BANNED
+           or c["mood"] not in lib.get(c["song"], {}).get("moods", [c["mood"]])]
+    R.gate("G11a", "Every song is licensed, serious, and fits its mood", not bad, f"{len(bad)} bad" + (f": {', '.join(bad)}" if bad else ""),
+           "0 (no playful or comic songs)", [f"{b}: pick another song (music.py pick --force)" for b in bad])
+    allv, prev = M.others(vdir)
+    opener = cues[0]["song"] if cues else None
+    used_open = sorted({d.parent.name + "/" + d.name for d in allv if M.video_songs(d) and M.video_songs(d)[0][1] == opener})
+    R.gate("G11b", "Opening song is new", opener and not used_open, f"{opener}" + (f" (opened {', '.join(used_open)})" if used_open else ""),
+           "never opened another video", ["music.py pick --force, or set a new \"song\" on the first cue"])
+    mine = {c["song"] for c in cues}
+    if prev:
+        theirs = {s for _, s in M.video_songs(prev)}
+        share = len(mine & theirs) / max(1, len(mine))
+        R.gate("G11c", "Soundtrack differs from the previous video", share <= 0.5, f"{share:.0%} of songs shared with {prev.name}",
+               "<= 50%", ["music.py pick --force"])
+        a, b = plan["music"], M.cue_times(prev)
+        mine_open = a[1]["from"] if len(a) > 1 else plan["duration"]
+        their_open = b[1] if len(b) > 1 and b[1] is not None else None
+        if their_open is not None:
+            R.gate("G11d", "Cold-open music is not the same length as last time", abs(mine_open - their_open) >= 5,
+                   f"{mine_open:.0f} s vs {their_open:.0f} s ({prev.name})", ">= 5 s apart",
+                   ["Move the second music cue to another line of the cold open"])
+    longest = max((c["to"] - c["from"] for c in plan["music"]), default=0)
+    R.gate("G11e", "No song runs too long", longest <= 150, f"longest cue {longest:.0f} s", "<= 150 s",
+           ["Split the longest stretch with a new cue at a story turn"])
+    run = max((sum(1 for _ in g) for _, g in __import__("itertools").groupby(c["song"] for c in cues)), default=0)
+    R.gate("G11f", "Next cue changes the song", run <= 1, f"{run} cues in a row on one song", "1", ["Give back-to-back cues different songs"])
+
+
+# Look slots (pipeline/render/src/film/look.ts). Defaults = the look videos had before the look system.
+LOOK_DEFAULT = {"accent": "marker", "paper": "newsprint", "chapter": "numeral", "ledger": "stamps", "number": "center",
+                "kinetic": "slam", "photo": "print", "grade": "neutral"}
+
+
+def look_of(vdir):
+    sj = vdir / "shots.json"
+    look = dict(LOOK_DEFAULT)
+    if sj.exists():
+        look.update(json.loads(sj.read_text()).get("look") or {})
+    return look
+
+
+def look_gates(R, vdir, edit):
+    """G12 fresh look (owner feedback 2026-11-20): video 002 looked like a copy of 001 with another topic. Each video
+    sets shots.json "look" so at least half of the look slots differ from the previous video of the channel."""
+    sys.path.insert(0, str(ROOT / "pipeline/audio"))
+    import music as M  # noqa: E402
+    _, prev = M.others(vdir)
+    if not prev:
+        return
+    mine, theirs = look_of(vdir), look_of(prev)
+    same = [k for k in LOOK_DEFAULT if mine[k] == theirs[k]]
+    diff = len(LOOK_DEFAULT) - len(same)
+    R.gate("G12", "Look differs from the previous video", diff * 2 >= len(LOOK_DEFAULT),
+           f"{diff}/{len(LOOK_DEFAULT)} slots differ from {prev.name}" + (f" (same: {', '.join(same)})" if same else ""),
+           ">= 50% of look slots", [f"Set shots.json look.{k} to another variant (docs/10 section 5c)" for k in same])
 
 def ff(args):
     return subprocess.run(["ffmpeg", "-hide_banner", "-nostats", *args, "-f", "null", "-"], capture_output=True, text=True).stderr

@@ -2,7 +2,8 @@
 
 Usage:
   python3 pipeline/audio/library.py scout            # search sources, write pipeline/audio/library.lock.json
-  python3 pipeline/audio/library.py fetch <outDir>   # download everything in the lock to <outDir>/{sfx,music}
+  python3 pipeline/audio/library.py fetch <outDir> [music.json]   # download to <outDir>/{sfx,music}; with
+                                                                 # music.json only that video's songs
 
 Sources (in order):
   SFX   Mixkit (Mixkit Sound Effects Free License: commercial use, no attribution), then ffmpeg synthesis.
@@ -11,6 +12,7 @@ Sources (in order):
 The lock file pins the exact files, so every render uses the same reviewed sounds.
 """
 import json
+import os
 import re
 import subprocess
 import sys
@@ -48,15 +50,42 @@ SFX = {
     "boom":       (["cinematic", "impact", "explosion"], ["trailer", "boom", "bass"], 5),
 }
 
-# Music cues by mood. First track that downloads wins; all are Kevin MacLeod, CC BY 4.0.
-MUSIC = {
-    "tension": ["Investigations", "Lightless Dawn", "Spy Glass", "Darkling"],
-    "pulse":   ["Hitman", "Volatile Reaction", "Crypto", "Stay the Course"],
-    "rise":    ["Impact Prelude", "Impact Moderato", "Inspired", "Heroic Age"],
-    "dark":    ["Ossuary 6 - Air", "Long Note Four", "Darkest Child", "Dark Fog"],
-    "warm":    ["Wholesome", "Carefree", "Inspired", "Easy Lemon"],
-    "resolve": ["Impact Lento", "Long Note One", "Clean Soul", "Lasting Hope"],
-}
+# Music: a pool of several songs per mood, so no two videos open with the same song or share most of their
+# soundtrack (owner feedback 2026-11-20: video 002 opened with the same song, same length, same feel as 001, and
+# that opening song sounded playful). pipeline/audio/music.py picks songs per video; gates.py G11 checks them.
+# (title, moods). All Kevin MacLeod, CC BY 4.0. Moods: tension, pulse, rise, dark, warm (reflective, never cheerful),
+# resolve. scout() keeps only songs that download and whose incompetech "feel" is not in BANNED_FEEL.
+SONGS = [
+    ("Lightless Dawn", ["tension", "dark"]), ("Darkling", ["tension", "dark"]), ("Interloper", ["tension"]),
+    ("Static Motion", ["tension", "pulse"]), ("Clenched Teeth", ["tension", "pulse"]), ("Decisions", ["tension"]),
+    ("Unanswered Questions", ["tension", "dark", "warm"]), ("The Descent", ["tension", "dark"]),
+    ("Gathering Darkness", ["tension", "dark"]), ("Oppressive Gloom", ["dark", "tension"]),
+    ("Hitman", ["pulse"]), ("Volatile Reaction", ["pulse"]), ("Crypto", ["pulse", "tension"]), ("Stay the Course", ["pulse", "rise"]),
+    ("Cipher", ["pulse", "tension"]), ("Movement Proposition", ["pulse"]), ("Aggressor", ["pulse"]),
+    ("Exit the Premises", ["pulse"]), ("Ether Vox", ["pulse", "tension"]), ("Night on the Docks - Sax", ["tension", "pulse"]),
+    ("Impact Prelude", ["rise"]), ("Impact Moderato", ["rise"]), ("Impact Allegretto", ["rise", "pulse"]),
+    ("Impact Andante", ["rise", "resolve"]), ("Heroic Age", ["rise"]), ("Five Armies", ["rise", "tension"]),
+    ("Prelude and Action", ["rise", "pulse"]), ("Ascending the Vale", ["rise", "resolve"]),
+    ("Ossuary 6 - Air", ["dark"]), ("Ossuary 5 - Rest", ["dark", "resolve"]), ("Long Note Four", ["dark"]),
+    ("Long Note Three", ["dark", "tension"]), ("Darkest Child", ["dark"]), ("Dark Fog", ["dark"]), ("Dark Times", ["dark", "warm"]),
+    ("Clean Soul", ["warm", "resolve"]), ("Heartbreaking", ["warm"]), ("Ever Mindful", ["warm", "resolve"]),
+    ("Healing", ["warm", "resolve"]), ("Bittersweet", ["warm"]), ("Lasting Hope", ["resolve", "warm"]),
+    ("Impact Lento", ["resolve", "dark"]), ("Long Note One", ["resolve", "dark"]), ("Long Note Two", ["resolve", "dark"]),
+]
+MOODS = ["tension", "pulse", "rise", "dark", "warm", "resolve"]
+# Never on these channels (serious documentary tone): playful, comic or happy songs. "Investigations" (pizzicato,
+# light) opened videos 001 and 002 and the owner heard it as "fun"; it and the old cheerful "warm" picks are out.
+BANNED = {"Investigations", "Wholesome", "Carefree", "Easy Lemon", "Inspired", "Spy Glass", "Sneaky Snitch",
+          "Monkeys Spinning Monkeys", "Fluffing a Duck", "Hyperfun", "Pixel Peeker Polka - faster"}
+BANNED_FEEL = {"bright", "bouncy", "humorous", "humor", "quirky", "playful", "silly", "comedy", "comedic", "goofy",
+               "cheerful", "happy", "whimsical", "carefree", "uplifting", "fun", "light"}
+# Songs videos 001 (economics) and 001 (stories) used before music.py existed: one fixed song per mood.
+LEGACY = {"tension": "Investigations", "pulse": "Hitman", "rise": "Impact Prelude", "dark": "Ossuary 6 - Air",
+          "warm": "Wholesome", "resolve": "Impact Lento"}
+
+
+def song_id(title):
+    return re.sub(r"[^a-z0-9]+", "-", title.lower()).strip("-")
 
 
 def get(url, timeout=40):
@@ -112,19 +141,35 @@ def scout():
         else:
             lock["sfx"][sid] = {"source": "synth", "license": "own", "title": f"synthesized {sid}"}
         print(f"sfx {sid}: {lock['sfx'][sid].get('title')}")
-    for mood, titles in MUSIC.items():
-        for t in titles:
-            url = "https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(t) + ".mp3"
-            try:
-                req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
-                urllib.request.urlopen(req, timeout=30)
-            except Exception:
-                continue
-            lock["music"][mood] = {"url": url, "title": t, "source": "incompetech", "author": "Kevin MacLeod",
-                                   "page": "https://incompetech.com", "license": "CC BY 4.0",
-                                   "license_url": "https://creativecommons.org/licenses/by/4.0/"}
-            break
-        print(f"music {mood}: {lock['music'].get(mood, {}).get('title', 'NONE')}")
+    feels = {}
+    try:  # incompetech catalog: title -> "feel" tags (Dark, Suspenseful, Bright, Humorous, ...)
+        for p in json.loads(get("https://incompetech.com/music/royalty-free/pieces.json", timeout=60)):
+            low = {k.lower(): v for k, v in p.items()}
+            if low.get("title"):
+                feels[low["title"].strip().lower()] = str(low.get("feel") or "")
+        print(f"incompetech catalog: {len(feels)} pieces")
+    except Exception as e:
+        print(f"incompetech catalog not available ({e}); keeping the curated list without feel tags")
+    for title, moods in SONGS:
+        feel = feels.get(title.lower(), "")
+        tags = {x.strip().lower() for x in re.split(r"[,/]", feel) if x.strip()}
+        if title in BANNED or tags & BANNED_FEEL:
+            print(f"music {title}: skipped (feel: {feel})")
+            continue
+        url = "https://incompetech.com/music/royalty-free/mp3-royaltyfree/" + urllib.parse.quote(title) + ".mp3"
+        try:
+            req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": UA})
+            urllib.request.urlopen(req, timeout=30)
+        except Exception as e:
+            print(f"music {title}: not found ({e})")
+            continue
+        lock["music"][song_id(title)] = {"url": url, "title": title, "moods": moods, "feel": feel, "source": "incompetech",
+                                         "author": "Kevin MacLeod", "page": "https://incompetech.com", "license": "CC BY 4.0",
+                                         "license_url": "https://creativecommons.org/licenses/by/4.0/"}
+        print(f"music {title}: {', '.join(moods)} ({feel or 'no feel tag'})")
+    for mood in MOODS:
+        n = sum(mood in m["moods"] for m in lock["music"].values())
+        print(f"mood {mood}: {n} songs")
     LOCK.write_text(json.dumps(lock, indent=1))
 
 
@@ -184,11 +229,27 @@ def fetch(out):
             synth(sid, dest)
         it["seconds"] = trim(dest, sid)
         print(f"sfx {sid}: {it['seconds']} s")
-    for mood, it in lock["music"].items():
+    # Only the songs this video uses (music.json from pipeline/audio/music.py), cached on the runner.
+    want = None
+    if len(sys.argv) > 3:
+        want = {c["song"] for c in json.loads(Path(sys.argv[3]).read_text())["cues"]}
+    cache = Path(os.environ["ASSET_CACHE"]) / "music" if os.environ.get("ASSET_CACHE") else None
+    for sid, it in lock["music"].items():
+        if want is not None and sid not in want:
+            continue
+        dest = out / "music" / f"{sid}.mp3"
         try:
-            (out / "music" / f"{mood}.mp3").write_bytes(get(it["url"], timeout=120))
+            if cache and (cache / f"{sid}.mp3").exists():
+                dest.write_bytes((cache / f"{sid}.mp3").read_bytes())
+            else:
+                dest.write_bytes(get(it["url"], timeout=120))
+                if cache:
+                    cache.mkdir(parents=True, exist_ok=True)
+                    (cache / f"{sid}.mp3").write_bytes(dest.read_bytes())
         except Exception as e:
-            print(f"music {mood} failed: {e}")
+            print(f"music {sid} failed: {e}")
+            if want is not None:
+                raise
     (out / "audio.lock.json").write_text(json.dumps(lock, indent=1))
 
 

@@ -1,0 +1,65 @@
+{
+ "previous": "001-qvc-bankruptcy",
+ "cues": [
+  {
+   "at": "",
+   "mood": "tension",
+   "song": "the-descent",
+   "title": "The Descent"
+  },
+  {
+   "at": "The story starts in late 1992",
+   "mood": "rise",
+   "song": "five-armies",
+   "title": "Five Armies"
+  },
+  {
+   "at": "Nvidia goes public in January 1999",
+   "mood": "pulse",
+   "song": "static-motion",
+   "title": "Static Motion"
+  },
+  {
+   "at": "When ChatGPT arrives",
+   "mood": "rise",
+   "song": "ascending-the-vale",
+   "title": "Ascending the Vale"
+  },
+  {
+   "at": "Here is the part most people miss",
+   "mood": "tension",
+   "song": "darkling",
+   "title": "Darkling"
+  },
+  {
+   "at": "Then come fourteen days",
+   "mood": "dark",
+   "song": "long-note-three",
+   "title": "Long Note Three"
+  },
+  {
+   "at": "Now put the numbers together",
+   "mood": "pulse",
+   "song": "clenched-teeth",
+   "title": "Clenched Teeth"
+  },
+  {
+   "at": "Wall Street has seen this movie",
+   "mood": "warm",
+   "song": "clean-soul",
+   "title": "Clean Soul"
+  },
+  {
+   "at": "So whoever gets the job",
+   "mood": "tension",
+   "song": "interloper",
+   "title": "Interloper"
+  },
+  {
+   "at": "Remember the motto",
+   "mood": "resolve",
+   "song": "lasting-hope",
+   "title": "Lasting Hope"
+  }
+ ]
+}

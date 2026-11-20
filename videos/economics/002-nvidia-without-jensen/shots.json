@@ -2485,5 +2485,13 @@
    "reveal": true,
    "src": "About 24 billion shares"
   }
- ]
+ ],
+ "look": {
+  "accent": "cyan",
+  "chapter": "slate",
+  "ledger": "tally",
+  "number": "split",
+  "photo": "plate",
+  "grade": "cool"
+ }
 }

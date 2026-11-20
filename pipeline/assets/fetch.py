@@ -165,7 +165,10 @@ def main():
     alock = pub / "audio.lock.json"
     music = []
     if alock.exists():
-        music = sorted({m["title"] for m in json.loads(alock.read_text()).get("music", {}).values()})
+        songs = json.loads(alock.read_text()).get("music", {})
+        mj = vdir / "music.json"  # only the songs this video plays (pipeline/audio/music.py)
+        ids = {c["song"] for c in json.loads(mj.read_text())["cues"]} if mj.exists() else set(songs)
+        music = sorted({songs[i]["title"] for i in ids if i in songs})
     music_line = ("Music by Kevin MacLeod (incompetech.com), licensed under Creative Commons: By Attribution 4.0 License, "
                   "http://creativecommons.org/licenses/by/4.0/ : " + ", ".join(f'"{t}"' for t in music)) if music else ""
     (pub / "assets.lock.json").write_text(json.dumps(lock, indent=1))

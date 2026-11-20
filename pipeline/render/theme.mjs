@@ -11,7 +11,12 @@ export function applyTheme(videoDir) {
   const channel = path.basename(path.dirname(path.resolve(videoDir)));
   const cy = path.join(here, "../../channels", channel, "channel.yaml");
   const theme = (fs.existsSync(cy) && (fs.readFileSync(cy, "utf8").match(/^theme:\s*([a-z]+)/m) || [])[1]) || "ledger";
+  // Per-video look (docs/10 section 5c): shots.json "look" picks a variant per slot, so two videos of one channel
+  // share the brand but not the same face. Missing slots keep the defaults (src/film/look.ts LOOK_DEFAULT).
+  const sj = path.join(path.resolve(videoDir), "shots.json");
+  const look = fs.existsSync(sj) ? JSON.parse(fs.readFileSync(sj, "utf8")).look || {} : {};
   fs.writeFileSync(path.join(here, "src/film/theme.gen.ts"),
-    `// Written by prepare_film.mjs from channels/<channel>/channel.yaml \`theme\`. Default: Priced In.\nexport const THEME_NAME: string = "${theme}";\n`);
+    `// Written by prepare_film.mjs from channels/<channel>/channel.yaml \`theme\` and shots.json \`look\`. Default: Priced In.\n` +
+    `export const THEME_NAME: string = "${theme}";\nexport const LOOK_SET: Record<string, string> = ${JSON.stringify(look)};\n`);
   return theme;
 }

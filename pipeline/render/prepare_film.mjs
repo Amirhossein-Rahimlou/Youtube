@@ -130,7 +130,11 @@ const clock = stamps.map((c, i) => ({ ...c, from: +c.from.toFixed(3), to: +(i + 
 
 // ---------- music: cues, ducking under the voice, drops before reveals ----------
 cursor = 0;
-const cues = (edit.music || []).map((c) => ({ track: c.track, from: anchor(c.at, `music ${c.track}`), gain: c.gain ?? 0.5 }));
+// Songs per cue come from <videoDir>/music.json (pipeline/audio/music.py pick); the file is music/<song id>.mp3.
+const mj = path.join(videoDir, "music.json");
+const picks = fs.existsSync(mj) ? JSON.parse(fs.readFileSync(mj, "utf8")).cues : [];
+if (!fake && picks.length !== (edit.music || []).length) throw new Error("music.json missing or stale: run python pipeline/audio/music.py pick <videoDir>");
+const cues = (edit.music || []).map((c, i) => ({ track: picks[i]?.song || c.track, mood: c.track, from: anchor(c.at, `music ${c.track}`), gain: c.gain ?? 0.5 }));
 cues.sort((a, b) => a.from - b.from);
 const music = cues.map((c, i) => ({ ...c, to: i + 1 < cues.length ? cues[i + 1].from + 1.2 : duration }));
 const N = Math.ceil(duration * FPS);

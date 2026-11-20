@@ -11,3 +11,8 @@ all three thumbnails use the Jensen Huang photo (after-jobs: Jensen vs Jobs).
 All render gates pass. Every fixed shot checked on the new sheets; all 177 shots pass, all axes >= 8.
 The 720p preview release upload failed (home uplink); the owner watches the full file on the runner PC
 (C:\yt-out\render-002-nvidia-without-jensen-28). Owner approval of video and thumbnail still pending.
+
+## Owner review - render 28 (2026-11-20): not approved
+Opening song playful and identical to 001 (song, length, feel); the whole look a copy of 001. System changes:
+music pools + music.py + G11, look slots + G12. 002 re-cut with a new soundtrack (music.json) and look
+(cyan, slate chapters, tally ledgers, split numbers, plate photos, cool grade). Thumbnail pick: after-jobs.

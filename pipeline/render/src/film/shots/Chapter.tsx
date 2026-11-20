@@ -1,7 +1,7 @@
 import React from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { ACCENT_STYLE, COLOR, EASE, FONT } from "../tokens";
-import { clamp, Paper, useP } from "../lib";
+import { ACCENT_STYLE, COLOR, EASE, FONT, LOOK } from "../tokens";
+import { clamp, Ink, Paper, useP } from "../lib";
 
 // Chapter break: giant numeral, title set in, rule drawn. A breath between acts (music swells here).
 export const Chapter: React.FC<any> = ({ dur, n, title, sub }) => {
@@ -11,6 +11,25 @@ export const Chapter: React.FC<any> = ({ dur, n, title, sub }) => {
   const pr = useP(14, 34, EASE.inOut);
   const ps = useP(22, 36);
   const drift = interpolate(f, [0, dur], [0, -40], clamp);
+  if (LOOK.chapter === "slate") {
+    // Ink card: a huge outline numeral bleeds off the right edge, an accent bar draws across the top, the title
+    // sits low left. Reads as a different show from the paper "numeral" card.
+    const zoom = interpolate(f, [0, dur], [1.0, 1.08], clamp);
+    return (
+      <Ink>
+        <div style={{ position: "absolute", right: -140, top: -150, fontFamily: FONT.display, fontWeight: 900, fontSize: 900, lineHeight: 0.8,
+          color: "transparent", WebkitTextStroke: `6px ${COLOR.marker}`, opacity: 0.55 * pn, transform: `scale(${zoom}) translateX(${(1 - pn) * 120}px)` }}>
+          {String(n).padStart(2, "0")}
+        </div>
+        <div style={{ position: "absolute", left: 0, top: 120, height: 14, width: `${pr * 62}%`, background: COLOR.marker }} />
+        <AbsoluteFill style={{ padding: "0 150px 170px", justifyContent: "flex-end" }}>
+          <div style={{ fontFamily: FONT.mono, fontWeight: 800, fontSize: 34, letterSpacing: "0.2em", textTransform: "uppercase", color: COLOR.marker, opacity: pt }}>Part {n}</div>
+          <div style={{ fontFamily: FONT.display, fontWeight: 900, fontSize: 132, lineHeight: 1.0, color: COLOR.text, opacity: pt, transform: `translateY(${(1 - pt) * 40}px)`, maxWidth: 1300, marginTop: 12 }}>{title}</div>
+          {sub ? <div style={{ fontFamily: FONT.label, fontWeight: 700, fontSize: 38, color: COLOR.muted, marginTop: 22, opacity: ps }}>{sub}</div> : null}
+        </AbsoluteFill>
+      </Ink>
+    );
+  }
   return (
     <Paper tone="paper">
       <AbsoluteFill style={{ padding: "0 150px", justifyContent: "center", transform: `translateX(${drift}px)` }}>
