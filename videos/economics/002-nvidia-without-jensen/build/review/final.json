@@ -1,0 +1,63 @@
+{
+ "stage": "final",
+ "pass": true,
+ "gates": [
+  {
+   "id": "F-plan",
+   "name": "plan gates passed",
+   "ok": true,
+   "value": "pass",
+   "target": "pass",
+   "blocker": true
+  },
+  {
+   "id": "F-render",
+   "name": "render gates passed",
+   "ok": true,
+   "value": "pass",
+   "target": "pass",
+   "blocker": true
+  },
+  {
+   "id": "F-shots",
+   "name": "Every shot passes visual review",
+   "ok": true,
+   "value": "0 failed",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "F-scores",
+   "name": "Craft scores",
+   "ok": true,
+   "value": "{\"relevance\": 9, \"variety\": 9, \"typography\": 9, \"motion\": 8, \"sound\": 8, \"brand\": 9, \"legal\": 9, \"hook\": 8}",
+   "target": "every axis >= 8/10",
+   "blocker": true
+  },
+  {
+   "id": "F-thumbs",
+   "name": "Thumbnail gate passed",
+   "ok": true,
+   "value": "pass",
+   "target": "build/review/thumbs.json pass",
+   "blocker": true
+  },
+  {
+   "id": "F-thumb-review",
+   "name": "Thumbnail sheet reviewed",
+   "ok": true,
+   "value": "5/5 ticked",
+   "target": "all ticked",
+   "blocker": true
+  },
+  {
+   "id": "F-owner",
+   "name": "Owner approved video and thumbnail",
+   "ok": true,
+   "value": "{\"video\": \"approved 2026-11-20 (render 31, owner's message: record round 3 and my approval in review/visual.json)\", \"thumbnail\": \"approved 2026-11-20 (after-jobs, owner's pick)\"}",
+   "target": "owner.video and owner.thumbnail 'approved <date>'",
+   "blocker": true
+  }
+ ],
+ "fixes": []
+}
