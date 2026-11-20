@@ -67,13 +67,13 @@
   },
   {
    "id": "s003",
-   "at": "at three in the morning",
+   "at": "at three in the morning-0.25",
    "kind": "photo",
    "shows": "QVC studio set",
    "props": {
     "img": "@qvc-studio",
     "style": "print",
-    "tag": "QVC \u00b7 live, 24/7",
+    "tag": "QVC · live, 24/7",
     "pos": "50% 20%"
    },
    "match": "exact"
@@ -88,7 +88,7 @@
     "prefix": "$",
     "suffix": "B",
     "decimals": 1,
-    "kicker": "QVC Group sales \u00b7 2020",
+    "kicker": "QVC Group sales · 2020",
     "land": 30
    },
    "in": "zoom",
@@ -120,7 +120,7 @@
      0.5,
      0.45
     ],
-    "kicker": "2026 \u00b7 Houston, Texas",
+    "kicker": "2026 · Houston, Texas",
     "title": "Bankruptcy court"
    },
    "match": "exact"
@@ -176,13 +176,13 @@
     "title": "One app vs. QVC's best year",
     "items": [
      {
-      "label": "QVC Group \u00b7 2020",
+      "label": "QVC Group · 2020",
       "value": 14.2,
       "tone": "ink",
       "logo": "@qvc-logo"
      },
      {
-      "label": "TikTok Shop US \u00b7 2025",
+      "label": "TikTok Shop US · 2025",
       "value": 15.1,
       "tone": "red",
       "logo": "@tiktok-icon"
@@ -224,7 +224,7 @@
    "props": {
     "img": "@qvc-outlet",
     "style": "print",
-    "tag": "QVC \u00b7 since 1986"
+    "tag": "QVC · since 1986"
    },
    "match": "exact"
   },
@@ -246,7 +246,7 @@
    "props": {
     "n": 1,
     "title": "Quality, Value, Convenience",
-    "sub": "1986 \u2013 2013"
+    "sub": "1986 – 2013"
    },
    "in": "dip"
   },
@@ -293,7 +293,7 @@
    "shows": "the original QVC logo",
    "props": {
     "logo": "@qvc-logo-classic",
-    "label": "Quality \u00b7 Value \u00b7 Convenience",
+    "label": "Quality · Value · Convenience",
     "sub": "QVC, 1986"
    },
    "match": "exact"
@@ -306,7 +306,7 @@
    "props": {
     "img": "@ralph-roberts",
     "style": "print",
-    "tag": "Ralph Roberts (left) \u00b7 Comcast founder",
+    "tag": "Ralph Roberts (left) · Comcast founder",
     "pos": "28% 30%"
    },
    "match": "exact"
@@ -490,7 +490,7 @@
    "shows": "380,000 chargers in one day",
    "props": {
     "value": 380000,
-    "kicker": "Halo2Cloud chargers \u00b7 one day",
+    "kicker": "Halo2Cloud chargers · one day",
     "label": "sold on QVC, December 2013",
     "land": 30
    },
@@ -545,7 +545,7 @@
    "shows": "216,000 pillow sets in one day",
    "props": {
     "value": 216000,
-    "kicker": "Pillow sets \u00b7 one day",
+    "kicker": "Pillow sets · one day",
     "label": "sold on HSN",
     "land": 30
    },
@@ -617,7 +617,7 @@
    "props": {
     "n": 2,
     "title": "An empire on the bundle",
-    "sub": "1994 \u2013 2020"
+    "sub": "1994 – 2020"
    },
    "in": "dip"
   },
@@ -677,7 +677,7 @@
    "props": {
     "img": "@barry-diller",
     "style": "print",
-    "tag": "Barry Diller \u00b7 QVC chairman"
+    "tag": "Barry Diller · QVC chairman"
    },
    "match": "exact"
   },
@@ -788,7 +788,7 @@
     "prefix": "$",
     "suffix": "B",
     "decimals": 1,
-    "kicker": "Liberty pays Comcast \u00b7 2003",
+    "kicker": "Liberty pays Comcast · 2003",
     "label": "for the remaining 56.5%",
     "land": 26
    },
@@ -820,7 +820,7 @@
     "prefix": "$",
     "suffix": "B",
     "decimals": 1,
-    "kicker": "HSN deal \u00b7 2017",
+    "kicker": "HSN deal · 2017",
     "label": "all stock",
     "land": 24
    },
@@ -998,7 +998,7 @@
    "props": {
     "n": 3,
     "title": "The melting floor",
-    "sub": "2018 \u2013 2025"
+    "sub": "2018 – 2025"
    },
    "in": "dip"
   },
@@ -1015,8 +1015,18 @@
    "match": "related"
   },
   {
-   "id": "s073",
+   "id": "s073a",
    "at": "close to eighty percent",
+   "kind": "clip",
+   "shows": "a cable being cut: homes dropping pay TV",
+   "props": {
+    "video": "@cables"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s073",
+   "at": "By the end of 2025, that number",
    "kind": "line",
    "shows": "pay-TV share of US homes 2018 to 2025",
    "props": {
@@ -1067,7 +1077,7 @@
    "props": {
     "value": -6,
     "suffix": "%",
-    "kicker": "Pay-TV homes \u00b7 one year",
+    "kicker": "Pay-TV homes · one year",
     "tone": "red",
     "land": 30,
     "label": "Q3 2025"
@@ -1237,7 +1247,7 @@
    "props": {
     "value": -6,
     "suffix": "%",
-    "kicker": "Revenue \u00b7 Q3 2025",
+    "kicker": "Revenue · Q3 2025",
     "tone": "red",
     "land": 26
    },
@@ -1279,8 +1289,23 @@
    }
   },
   {
+   "id": "s090a",
+   "at": "By the end of 2025, QVC",
+   "kind": "photo",
+   "shows": "QVC headquarters building",
+   "props": {
+    "img": "@qvc-building",
+    "style": "full",
+    "focus": [
+     0.5,
+     0.4
+    ]
+   },
+   "match": "exact"
+  },
+  {
    "id": "s090",
-   "at": "By the end of 2025, QVC Group had",
+   "at": "QVC Group had about",
    "kind": "number",
    "shows": "$6.6B funded debt",
    "props": {
@@ -1288,7 +1313,7 @@
     "prefix": "$",
     "suffix": "B",
     "decimals": 1,
-    "kicker": "Funded debt \u00b7 end of 2025",
+    "kicker": "Funded debt · end of 2025",
     "tone": "red",
     "land": 30
    },
@@ -1328,7 +1353,7 @@
     "prefix": "$",
     "suffix": "B",
     "decimals": 1,
-    "kicker": "Written down \u00b7 first half 2025",
+    "kicker": "Written down · first half 2025",
     "tone": "red",
     "land": 24,
     "strike": true
@@ -1336,8 +1361,18 @@
    "src": "Impairments H1 2025"
   },
   {
-   "id": "s094",
+   "id": "s094a",
    "at": "That's accountant language",
+   "kind": "clip",
+   "shows": "a falling red chart: the write-down",
+   "props": {
+    "video": "@chart-red2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s094",
+   "at": "the brands and the TV business",
    "kind": "kinetic",
    "shows": "key line: worth far less",
    "props": {
@@ -1354,7 +1389,7 @@
    "kind": "bars",
    "shows": "owed $10.5B vs owned $7.6B",
    "props": {
-    "title": "Balance sheet \u00b7 Sep 30, 2025",
+    "title": "Balance sheet · Sep 30, 2025",
     "items": [
      {
       "label": "Owed",
@@ -1424,7 +1459,7 @@
     "value": 102,
     "prefix": "+$",
     "suffix": "M",
-    "kicker": "Free cash \u00b7 first 9 months 2024",
+    "kicker": "Free cash · first 9 months 2024",
     "tone": "green",
     "land": 24
    },
@@ -1439,7 +1474,7 @@
     "value": -184,
     "prefix": "$",
     "suffix": "M",
-    "kicker": "Same period \u00b7 2025",
+    "kicker": "Same period · 2025",
     "tone": "red",
     "land": 24
    },
@@ -1475,7 +1510,7 @@
     "focus": [
      "NC"
     ],
-    "label": "Rocky Mount, North Carolina \u00b7 Dec 18, 2021",
+    "label": "Rocky Mount, North Carolina · Dec 18, 2021",
     "pins": [
      {
       "x": 827,
@@ -1561,7 +1596,7 @@
    "props": {
     "n": 5,
     "title": "The courtroom",
-    "sub": "April \u2013 July 2026"
+    "sub": "April – July 2026"
    },
    "in": "dip",
    "reveal": true
@@ -1607,8 +1642,8 @@
    "shows": "UK, Germany, Japan, Italy excluded",
    "props": {
     "lines": [
-     "UK \u00b7 Germany",
-     "Japan \u00b7 Italy",
+     "UK · Germany",
+     "Japan · Italy",
      "_left out._"
     ],
     "bg": "paper",
@@ -1645,7 +1680,7 @@
     "title": "Funded debt",
     "items": [
      {
-      "label": "Before \u2192 after the plan",
+      "label": "Before → after the plan",
       "from": 6.6,
       "value": 1.3,
       "display": "$1.3B",
@@ -1767,7 +1802,7 @@
    "props": {
     "n": 6,
     "title": "The irony",
-    "sub": "2025 \u2013 2026"
+    "sub": "2025 – 2026"
    },
    "in": "dip"
   },
@@ -1778,7 +1813,7 @@
    "shows": "TikTok logo",
    "props": {
     "logo": "@tiktok-wordmark",
-    "sub": "TikTok Shop \u00b7 United States"
+    "sub": "TikTok Shop · United States"
    },
    "match": "exact",
    "in": "whip"
@@ -1895,7 +1930,7 @@
    "props": {
     "img": "@qvc-outlet",
     "style": "print",
-    "tag": "QVC \u00b7 2025"
+    "tag": "QVC · 2025"
    },
    "match": "exact"
   },
@@ -1949,7 +1984,7 @@
     "value": 19,
     "prefix": "+",
     "suffix": "%",
-    "kicker": "Streaming sales \u00b7 2025",
+    "kicker": "Streaming sales · 2025",
     "tone": "green",
     "land": 22
    },

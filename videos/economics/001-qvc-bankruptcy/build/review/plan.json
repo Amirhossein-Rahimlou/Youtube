@@ -1,6 +1,6 @@
 {
  "stage": "plan",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "G9",
@@ -22,23 +22,23 @@
    "id": "G1a",
    "name": "Median shot length",
    "ok": true,
-   "value": "3.24 s",
+   "value": "3.21 s",
    "target": "<= 4.0 s",
    "blocker": true
   },
   {
    "id": "G1b",
    "name": "No over-long shot",
-   "ok": false,
-   "value": "3 too long",
+   "ok": true,
+   "value": "0 too long",
    "target": "photo/clip <= 6.5 s, data and 3D <= 9 s",
    "blocker": true
   },
   {
    "id": "G1c",
    "name": "No flash-frame shots",
-   "ok": false,
-   "value": "1 under 0.9 s",
+   "ok": true,
+   "value": "0 under 0.9 s",
    "target": ">= 0.9 s",
    "blocker": true
   },
@@ -78,7 +78,7 @@
    "id": "G2c",
    "name": "No type dominates",
    "ok": true,
-   "value": "clip 25%",
+   "value": "clip 27%",
    "target": "<= 35% of runtime",
    "blocker": true
   },
@@ -86,7 +86,7 @@
    "id": "G2d",
    "name": "Transition mix",
    "ok": true,
-   "value": "72% hard cuts",
+   "value": "73% hard cuts",
    "target": "50-88% cuts, rest motivated transitions",
    "blocker": true
   },
@@ -118,7 +118,7 @@
    "id": "G3d",
    "name": "Subject-specific visuals",
    "ok": true,
-   "value": "71%",
+   "value": "70%",
    "target": ">= 65% (real subject or our sourced data)",
    "blocker": true
   },
@@ -261,10 +261,6 @@
  ],
  "fixes": [
   "[G9] Pick another topic or angle and run Research (mode topic) again",
-  "[G1b] s073 (line) holds 9.4 s: split it or add a second visual",
-  "[G1b] s090 (number) holds 7.0 s: split it or add a second visual",
-  "[G1b] s094 (kinetic) holds 6.9 s: split it or add a second visual",
-  "[G1c] s003 is 0.90 s",
   "[G8] Lengthen the script: add a beat to the unravel or the aftermath, not padding"
  ]
 }
