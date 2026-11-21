@@ -101,6 +101,20 @@ const Texture: React.FC = () => {
   );
 };
 
+// One music cue. Gain comes from the cue's own whole frame (useCurrentFrame), not from the frame Remotion hands the
+// volume callback: with `loop` that frame restarts at every loop and can be fractional, which indexed the duck curve
+// with a non-integer (NaN volume, render aborted at frame 14137 of 001-gardner-heist) and would re-fade each loop.
+const MusicCue: React.FC<{ c: Cue; from: number; len: number; duck: number[] }> = ({ c, from, len, duck }) => {
+  const f = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const k = from + f;
+  const g = k >= 0 && k < duck.length && isFinite(duck[k]) ? duck[k] : 1;
+  const fade = Math.min(1, f / (fps * (c.fin ?? 1.2)), (len - f) / (fps * (c.fout ?? 1.2)));
+  const raw = Math.max(0, Math.min(c.cap ?? 1, (c.gain ?? 1) * g) * fade);
+  const v = isFinite(raw) ? raw : 0;
+  return <Audio src={staticFile(`music/${c.track}.mp3`)} loop trimBefore={Math.round((c.offset ?? 0) * fps)} volume={() => v} />;
+};
+
 export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, clock }) => {
   const { fps } = useVideoConfig();
   const grade = GRADE[LOOK.grade];
@@ -128,11 +142,7 @@ export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, cloc
         const len = Math.max(1, Math.round(c.to * fps) - from);
         return (
           <Sequence key={`m${i}`} from={from} durationInFrames={len} name={`music ${c.track}`}>
-            <Audio src={staticFile(`music/${c.track}.mp3`)} loop trimBefore={Math.round((c.offset ?? 0) * fps)} volume={(f) => {
-              const g = from + f < duck.length ? duck[from + f] : 1;
-              const fade = Math.min(1, f / (fps * (c.fin ?? 1.2)), (len - f) / (fps * (c.fout ?? 1.2)));
-              return Math.max(0, Math.min(c.cap ?? 1, c.gain * g) * fade);
-            }} />
+            <MusicCue c={c} from={from} len={len} duck={duck} />
           </Sequence>
         );
       })}
