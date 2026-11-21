@@ -1,0 +1,276 @@
+{
+ "pick": "still-missing",
+ "pass": false,
+ "variants": [
+  {
+   "id": "still-missing",
+   "pass": false,
+   "checks": [
+    {
+     "id": "T1",
+     "name": "Size and format",
+     "ok": true,
+     "value": "1280x720, 1187 KB",
+     "target": "1280x720 PNG under 2 MB"
+    },
+    {
+     "id": "T2",
+     "name": "Overlay text is short",
+     "ok": true,
+     "value": "2 words: STILL MISSING",
+     "target": "1-4 words"
+    },
+    {
+     "id": "T3",
+     "name": "Text adds to the title instead of repeating it",
+     "ok": true,
+     "value": "shared: none",
+     "target": "<= 1 shared word"
+    },
+    {
+     "id": "T4",
+     "name": "Every number is in the sources",
+     "ok": true,
+     "value": "unsourced: none",
+     "target": "0 unsourced numbers"
+    },
+    {
+     "id": "T5",
+     "name": "Readable on a phone",
+     "ok": true,
+     "value": "smallest line 111 px",
+     "target": ">= 110 px at 1280 wide"
+    },
+    {
+     "id": "T6",
+     "name": "One focal subject (two for versus)",
+     "ok": true,
+     "value": "1 subject(s), layout hero",
+     "target": "hero: 1, versus: 2"
+    },
+    {
+     "id": "T7",
+     "name": "Bottom-right corner is free for the duration badge",
+     "ok": true,
+     "value": "0.00% edge pixels",
+     "target": "<= 0.2% edge pixels in x > 1050, y > 590"
+    },
+    {
+     "id": "T8",
+     "name": "Strong light/dark contrast (grayscale test)",
+     "ok": true,
+     "value": "RMS contrast 0.27",
+     "target": ">= 0.18"
+    },
+    {
+     "id": "T9",
+     "name": "Saturated, not grey",
+     "ok": false,
+     "value": "colourfulness 40",
+     "target": ">= 40 (Hasler-Suesstrunk)"
+    },
+    {
+     "id": "T10",
+     "name": "Stands out from YouTube's red/white/black interface",
+     "ok": false,
+     "value": "42% of pixels",
+     "target": "<= 35%"
+    },
+    {
+     "id": "T12",
+     "name": "Differs from the top competitor videos",
+     "ok": true,
+     "value": "checked against 10 titles",
+     "target": "<= 1 shared word (topic words excluded) with each top-10 title"
+    },
+    {
+     "id": "T11",
+     "name": "House style (palette and layout from the Thumb component)",
+     "ok": true,
+     "value": "bg navy, layout hero",
+     "target": "bg in ['navy', 'orange', 'purple', 'teal']"
+    }
+   ]
+  },
+  {
+   "id": "500m-gone",
+   "pass": true,
+   "checks": [
+    {
+     "id": "T1",
+     "name": "Size and format",
+     "ok": true,
+     "value": "1280x720, 1211 KB",
+     "target": "1280x720 PNG under 2 MB"
+    },
+    {
+     "id": "T2",
+     "name": "Overlay text is short",
+     "ok": true,
+     "value": "2 words: $500M GONE",
+     "target": "1-4 words"
+    },
+    {
+     "id": "T3",
+     "name": "Text adds to the title instead of repeating it",
+     "ok": true,
+     "value": "shared: none",
+     "target": "<= 1 shared word"
+    },
+    {
+     "id": "T4",
+     "name": "Every number is in the sources",
+     "ok": true,
+     "value": "unsourced: none",
+     "target": "0 unsourced numbers"
+    },
+    {
+     "id": "T5",
+     "name": "Readable on a phone",
+     "ok": true,
+     "value": "smallest line 155 px",
+     "target": ">= 110 px at 1280 wide"
+    },
+    {
+     "id": "T6",
+     "name": "One focal subject (two for versus)",
+     "ok": true,
+     "value": "1 subject(s), layout hero",
+     "target": "hero: 1, versus: 2"
+    },
+    {
+     "id": "T7",
+     "name": "Bottom-right corner is free for the duration badge",
+     "ok": true,
+     "value": "0.00% edge pixels",
+     "target": "<= 0.2% edge pixels in x > 1050, y > 590"
+    },
+    {
+     "id": "T8",
+     "name": "Strong light/dark contrast (grayscale test)",
+     "ok": true,
+     "value": "RMS contrast 0.26",
+     "target": ">= 0.18"
+    },
+    {
+     "id": "T9",
+     "name": "Saturated, not grey",
+     "ok": true,
+     "value": "colourfulness 55",
+     "target": ">= 40 (Hasler-Suesstrunk)"
+    },
+    {
+     "id": "T10",
+     "name": "Stands out from YouTube's red/white/black interface",
+     "ok": true,
+     "value": "18% of pixels",
+     "target": "<= 35%"
+    },
+    {
+     "id": "T12",
+     "name": "Differs from the top competitor videos",
+     "ok": true,
+     "value": "checked against 10 titles",
+     "target": "<= 1 shared word (topic words excluded) with each top-10 title"
+    },
+    {
+     "id": "T11",
+     "name": "House style (palette and layout from the Thumb component)",
+     "ok": true,
+     "value": "bg orange, layout hero",
+     "target": "bg in ['navy', 'orange', 'purple', 'teal']"
+    }
+   ]
+  },
+  {
+   "id": "fake-cops",
+   "pass": true,
+   "checks": [
+    {
+     "id": "T1",
+     "name": "Size and format",
+     "ok": true,
+     "value": "1280x720, 1181 KB",
+     "target": "1280x720 PNG under 2 MB"
+    },
+    {
+     "id": "T2",
+     "name": "Overlay text is short",
+     "ok": true,
+     "value": "2 words: FAKE COPS",
+     "target": "1-4 words"
+    },
+    {
+     "id": "T3",
+     "name": "Text adds to the title instead of repeating it",
+     "ok": true,
+     "value": "shared: none",
+     "target": "<= 1 shared word"
+    },
+    {
+     "id": "T4",
+     "name": "Every number is in the sources",
+     "ok": true,
+     "value": "unsourced: none",
+     "target": "0 unsourced numbers"
+    },
+    {
+     "id": "T5",
+     "name": "Readable on a phone",
+     "ok": true,
+     "value": "smallest line 194 px",
+     "target": ">= 110 px at 1280 wide"
+    },
+    {
+     "id": "T6",
+     "name": "One focal subject (two for versus)",
+     "ok": true,
+     "value": "1 subject(s), layout hero",
+     "target": "hero: 1, versus: 2"
+    },
+    {
+     "id": "T7",
+     "name": "Bottom-right corner is free for the duration badge",
+     "ok": true,
+     "value": "0.00% edge pixels",
+     "target": "<= 0.2% edge pixels in x > 1050, y > 590"
+    },
+    {
+     "id": "T8",
+     "name": "Strong light/dark contrast (grayscale test)",
+     "ok": true,
+     "value": "RMS contrast 0.27",
+     "target": ">= 0.18"
+    },
+    {
+     "id": "T9",
+     "name": "Saturated, not grey",
+     "ok": true,
+     "value": "colourfulness 52",
+     "target": ">= 40 (Hasler-Suesstrunk)"
+    },
+    {
+     "id": "T10",
+     "name": "Stands out from YouTube's red/white/black interface",
+     "ok": true,
+     "value": "33% of pixels",
+     "target": "<= 35%"
+    },
+    {
+     "id": "T12",
+     "name": "Differs from the top competitor videos",
+     "ok": true,
+     "value": "checked against 10 titles",
+     "target": "<= 1 shared word (topic words excluded) with each top-10 title"
+    },
+    {
+     "id": "T11",
+     "name": "House style (palette and layout from the Thumb component)",
+     "ok": true,
+     "value": "bg teal, layout hero",
+     "target": "bg in ['navy', 'orange', 'purple', 'teal']"
+    }
+   ]
+  }
+ ]
+}
