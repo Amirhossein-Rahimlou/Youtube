@@ -199,7 +199,12 @@ def render_shot(vdir, sid, spec, frames, args, deadline):
 
     have = lambda: sorted(int(p.stem) for p in (cdir / "frames").glob("*.png") if p.stat().st_size > 0)
     start = time.time()
+    stuck = 0
     while True:
+        # A cancelled run leaves empty placeholder files; with use_overwrite off Blender would skip them forever.
+        for p in (cdir / "frames").glob("*.png"):
+            if p.stat().st_size == 0:
+                p.unlink()
         done = set(have())
         todo = [f for f in range(1, frames + 1) if f not in done]
         if not todo:
@@ -216,6 +221,9 @@ def render_shot(vdir, sid, spec, frames, args, deadline):
         sc.frame_start, sc.frame_end = 1, frames
         el = time.time() - start
         n = len(have())
+        stuck = 0 if n > len(done) else stuck + 1
+        if stuck >= 3:
+            sys.exit(f"{sid}: frames {a}-{b} render nothing after 3 tries; stopping instead of looping")
         print(f"{sid}: {n}/{frames} frames, {el / max(1, n - len(done)) if n > len(done) else 0:.1f} s/frame this run", flush=True)
 
     json.dump({"w": 1920, "h": 1080, "fps": FPS, "frames": frames, "labels": anchors(setj, spec, frames, S)},
