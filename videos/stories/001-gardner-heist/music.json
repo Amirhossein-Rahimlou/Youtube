@@ -7,11 +7,11 @@
    "role": "hook",
    "song": "crypto",
    "title": "Crypto",
-   "energy": 2,
-   "offset": 0.0,
-   "seg_lufs": -16.0,
+   "energy": 3,
+   "offset": 2.0,
+   "seg_lufs": -15.6,
    "span": 56.9,
-   "measured": false
+   "measured": true
   },
   {
    "at": "To understand why",
@@ -20,94 +20,94 @@
    "song": "heartbreaking",
    "title": "Heartbreaking",
    "energy": 2,
-   "offset": 0.0,
-   "seg_lufs": -16.0,
+   "offset": 2.0,
+   "seg_lufs": -17.7,
    "span": 98.4,
-   "measured": false
+   "measured": true
   },
   {
    "at": "It was Saint Patrick's",
    "mood": "pulse",
    "role": "bed",
-   "song": "night-on-the-docks-sax",
-   "title": "Night on the Docks - Sax",
-   "energy": 2,
-   "offset": 0.0,
-   "seg_lufs": -16.0,
+   "song": "groove-grove",
+   "title": "Groove Grove",
+   "energy": 1,
+   "offset": 2.0,
+   "seg_lufs": -16.2,
    "span": 61.7,
-   "measured": false
+   "measured": true
   },
   {
    "at": "The two officers walked",
    "mood": "dark",
    "role": "bed",
-   "song": "ossuary-6-air",
-   "title": "Ossuary 6 - Air",
+   "song": "spellbound",
+   "title": "Spellbound",
    "energy": 2,
-   "offset": 0.0,
-   "seg_lufs": -16.0,
+   "offset": 2.0,
+   "seg_lufs": -17.1,
    "span": 64.8,
-   "measured": false
+   "measured": true
   },
   {
    "at": "At one forty eight",
    "mood": "tension",
    "role": "build",
-   "song": "oppressive-gloom",
-   "title": "Oppressive Gloom",
-   "energy": 3,
+   "song": "confused-state",
+   "title": "Confused State",
+   "energy": 2,
    "offset": 0.0,
-   "seg_lufs": -16.0,
+   "seg_lufs": -15.5,
    "span": 122.3,
-   "measured": false
+   "measured": true
   },
   {
    "at": "There is one more",
    "mood": "dark",
    "role": "peak",
-   "song": "long-note-one",
-   "title": "Long Note One",
+   "song": "cambodian-odyssey",
+   "title": "Cambodian Odyssey",
    "energy": 3,
-   "offset": 0.0,
+   "offset": 7.0,
    "seg_lufs": -16.0,
    "span": 67.3,
-   "measured": false
+   "measured": true
   },
   {
    "at": "The guards sat there",
    "mood": "pulse",
    "role": "build",
-   "song": "exit-the-premises",
-   "title": "Exit the Premises",
+   "song": "shamanistic",
+   "title": "Shamanistic",
    "energy": 3,
    "offset": 0.0,
-   "seg_lufs": -16.0,
+   "seg_lufs": -18.5,
    "span": 94.2,
-   "measured": false
+   "measured": true
   },
   {
    "at": "On the twenty third",
    "mood": "rise",
    "role": "peak",
-   "song": "prelude-and-action",
-   "title": "Prelude and Action",
+   "song": "ujangong-mix",
+   "title": "Ujangong Mix",
    "energy": 4,
-   "offset": 0.0,
-   "seg_lufs": -16.0,
+   "offset": 80.0,
+   "seg_lufs": -16.2,
    "span": 60.0,
-   "measured": false
+   "measured": true
   },
   {
    "at": "So where does that",
    "mood": "resolve",
    "role": "outro",
-   "song": "impact-andante",
-   "title": "Impact Andante",
+   "song": "greta-sting",
+   "title": "Greta Sting",
    "energy": 1,
    "offset": 0.0,
-   "seg_lufs": -16.0,
+   "seg_lufs": -17.4,
    "span": 85.1,
-   "measured": false
+   "measured": true
   }
  ]
 }
