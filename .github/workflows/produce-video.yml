@@ -145,6 +145,9 @@ jobs:
       - name: Render and mix
         working-directory: pipeline/render
         run: |
+          # Keep this step's output in the repo (Save reports commits build/review/*.md): job logs are not always readable.
+          mkdir -p "../../$V/build/review"
+          exec > >(tee "../../$V/build/review/render-log.md") 2>&1
           # Remotion downloads its headless Chrome into node_modules/.remotion, which checkout wipes every run, and
           # Google's download host answers 403 "not available in your location" when the home VPN is off. Keep a copy
           # on the runner and restore it before rendering.
