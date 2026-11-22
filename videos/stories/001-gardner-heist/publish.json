@@ -27,7 +27,7 @@
     {
       "id": "still-missing",
       "layout": "hero",
-      "bg": "navy",
+      "bg": "purple",
       "hero": {
         "img": "@storm-galilee",
         "kind": "photo",
@@ -69,7 +69,7 @@
       "layout": "hero",
       "bg": "teal",
       "hero": {
-        "img": "@storm-galilee",
+        "img": "@gardner-door",
         "kind": "photo"
       },
       "lines": [
