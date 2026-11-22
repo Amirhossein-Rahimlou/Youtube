@@ -1,16 +1,16 @@
 {
  "pick": "still-missing",
- "pass": false,
+ "pass": true,
  "variants": [
   {
    "id": "still-missing",
-   "pass": false,
+   "pass": true,
    "checks": [
     {
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1187 KB",
+     "value": "1280x720, 1214 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -59,21 +59,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.27",
+     "value": "RMS contrast 0.26",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
-     "ok": false,
-     "value": "colourfulness 40",
+     "ok": true,
+     "value": "colourfulness 41",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
-     "ok": false,
-     "value": "42% of pixels",
+     "ok": true,
+     "value": "34% of pixels",
      "target": "<= 35%"
     },
     {
@@ -87,7 +87,7 @@
      "id": "T11",
      "name": "House style (palette and layout from the Thumb component)",
      "ok": true,
-     "value": "bg navy, layout hero",
+     "value": "bg purple, layout hero",
      "target": "bg in ['navy', 'orange', 'purple', 'teal']"
     }
    ]
@@ -190,7 +190,7 @@
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1181 KB",
+     "value": "1280x720, 1212 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -239,21 +239,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.27",
+     "value": "RMS contrast 0.29",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 52",
+     "value": "colourfulness 48",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "33% of pixels",
+     "value": "34% of pixels",
      "target": "<= 35%"
     },
     {

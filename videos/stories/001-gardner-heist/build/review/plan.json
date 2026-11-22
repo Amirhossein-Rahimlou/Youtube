@@ -14,7 +14,7 @@
    "id": "G0",
    "name": "Lessons from published videos applied",
    "ok": true,
-   "value": "report 1 d old, 0 lessons, 0 unanswered",
+   "value": "report 2 d old, 0 lessons, 0 unanswered",
    "target": "learn.json <= 14 days old; every lesson id answered in lessons.md",
    "blocker": true
   },

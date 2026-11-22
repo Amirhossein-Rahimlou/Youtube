@@ -1,0 +1,116 @@
+{
+ "stage": "render",
+ "pass": false,
+ "gates": [
+  {
+   "id": "R1",
+   "name": "Format",
+   "ok": true,
+   "value": "1920x1080 30/1",
+   "target": "1920x1080 30fps",
+   "blocker": true
+  },
+  {
+   "id": "R2",
+   "name": "Length (mid-roll ads)",
+   "ok": true,
+   "value": "11.8 min",
+   "target": ">= 8:00",
+   "blocker": true
+  },
+  {
+   "id": "R3",
+   "name": "No frozen picture",
+   "ok": false,
+   "value": "1 freezes",
+   "target": "none >= 1.6 s",
+   "blocker": true
+  },
+  {
+   "id": "R4",
+   "name": "No black gaps",
+   "ok": false,
+   "value": "2",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "R5a",
+   "name": "Loudness",
+   "ok": true,
+   "value": "-14.0 LUFS",
+   "target": "-14 +/- 1 LUFS",
+   "blocker": true
+  },
+  {
+   "id": "R5b",
+   "name": "True peak",
+   "ok": true,
+   "value": "-1.4 dBTP",
+   "target": "<= -1 dBTP",
+   "blocker": true
+  },
+  {
+   "id": "R6",
+   "name": "No dead air",
+   "ok": true,
+   "value": "0 gaps",
+   "target": "none >= 1.2 s (except planned drops)",
+   "blocker": true
+  },
+  {
+   "id": "R7",
+   "name": "Measured visual change rate",
+   "ok": true,
+   "value": "13.1/min",
+   "target": ">= 12 per minute",
+   "blocker": true
+  },
+  {
+   "id": "R8a",
+   "name": "Music sits under the voice (median)",
+   "ok": true,
+   "value": "22.2 LU below the voice",
+   "target": ">= 18 LU",
+   "blocker": true
+  },
+  {
+   "id": "R8b",
+   "name": "Music never crowds a word",
+   "ok": true,
+   "value": "13.3 LU (5th percentile)",
+   "target": ">= 10 LU",
+   "blocker": true
+  },
+  {
+   "id": "R8c",
+   "name": "Music in pauses stays below the voice level",
+   "ok": true,
+   "value": "loudest -27.2 LUFS vs voice -17.2",
+   "target": "<= voice - 3 LU",
+   "blocker": true
+  },
+  {
+   "id": "R8d",
+   "name": "Music follows the story (bed calm, hook and peak lift)",
+   "ok": true,
+   "value": "bed -44.1, build -40.6, hook -35.6, outro -37.8, peak -37.0 LUFS",
+   "target": "peak >= bed + 3 LU, hook >= bed + 2 LU",
+   "blocker": true
+  },
+  {
+   "id": "R9",
+   "name": "Music listening review (Gemini)",
+   "ok": false,
+   "value": "Gemini unavailable: HTTP Error 404: Not Found",
+   "target": "scores >= 8",
+   "blocker": false
+  }
+ ],
+ "fixes": [
+  "[R3] static frame 2.9-6.1 s: add motion",
+  "[R4] black 2.9-6.1 s",
+  "[R4] black 186.2-187.2 s",
+  "[R9] Listen to the four clips in build/review/music-*.mp3 yourself"
+ ]
+}

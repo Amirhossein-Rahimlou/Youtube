@@ -3,7 +3,7 @@
 | Gate | Check | Value | Target | Result |
 |---|---|---|---|---|
 | G9 | Topic has high potential | demand 30/30, subtotal 77 | high_potential in research/topics/<slug>/data.json (median top-10 >= 300k, >= 3 small-channel wins) | pass |
-| G0 | Lessons from published videos applied | report 1 d old, 0 lessons, 0 unanswered | learn.json <= 14 days old; every lesson id answered in lessons.md | pass |
+| G0 | Lessons from published videos applied | report 2 d old, 0 lessons, 0 unanswered | learn.json <= 14 days old; every lesson id answered in lessons.md | pass |
 | G1a | Median shot length | 3.50 s | <= 4.0 s | pass |
 | G1b | No over-long shot | 0 too long | photo/clip <= 6.5 s, data and 3D <= 9 s | pass |
 | G1c | No flash-frame shots | 0 under 0.9 s | >= 0.9 s | pass |
