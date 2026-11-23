@@ -438,6 +438,23 @@
     "boxes stack"
    ],
    "note": "returns / boxes"
+  },
+  {
+   "id": "phone-delete",
+   "media": "video",
+   "q": [
+    "delete app phone",
+    "uninstall app smartphone"
+   ],
+   "note": "deleting an app"
+  },
+  {
+   "id": "stadium",
+   "media": "video",
+   "q": [
+    "stadium lights night crowd"
+   ],
+   "note": "stadium at night"
   }
  ]
 }

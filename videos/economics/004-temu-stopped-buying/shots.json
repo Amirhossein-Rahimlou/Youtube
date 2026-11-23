@@ -1,0 +1,2300 @@
+{
+ "look": {
+  "accent": "lime",
+  "paper": "slate",
+  "chapter": "band",
+  "ledger": "tally",
+  "number": "tag",
+  "kinetic": "type",
+  "photo": "plate",
+  "grade": "neutral"
+ },
+ "music": [
+  {
+   "at": "",
+   "track": "tension"
+  },
+  {
+   "at": "The story starts with Colin Huang",
+   "track": "warm"
+  },
+  {
+   "at": "In September 2022, the same company",
+   "track": "rise"
+  },
+  {
+   "at": "Remember the number",
+   "track": "pulse"
+  },
+  {
+   "at": "On April ninth, 2025",
+   "track": "dark"
+  },
+  {
+   "at": "First, it moved the goods closer",
+   "track": "pulse"
+  },
+  {
+   "at": "Europe was supposed to be the escape",
+   "track": "tension"
+  },
+  {
+   "at": "So now look at November nineteenth",
+   "track": "rise"
+  },
+  {
+   "at": "Go back to the start",
+   "track": "resolve"
+  }
+ ],
+ "endcard": {
+  "line": "What are you paying for that you think is free?"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "at": "",
+   "kind": "clip",
+   "shows": "a thumb scrolling a cheap-goods shopping app",
+   "props": {
+    "video": "@phone-shopping"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s002",
+   "at": "the company that owns Temu",
+   "kind": "docket",
+   "shows": "PDD Holdings Q3 2026 results release",
+   "props": {
+    "lines": [
+     "PDD HOLDINGS INC.",
+     "Dublin · Nov 19, 2026 · 7:30 AM ET",
+     "",
+     "Third Quarter 2026",
+     "Unaudited Financial Results",
+     "",
+     "Total revenues: RMB 108.3 billion"
+    ],
+    "stamp": "Flat",
+    "stampAt": 120,
+    "focusLine": 6,
+    "cps": 2.6
+   },
+   "src": "Revenue"
+  },
+  {
+   "id": "s003",
+   "at": "Not one percent of growth",
+   "kind": "number",
+   "shows": "revenue growth 0%",
+   "props": {
+    "value": 0,
+    "suffix": "%",
+    "kicker": "Sales growth · Q3 2026",
+    "decimals": 0,
+    "tone": "text"
+   },
+   "src": "Revenue",
+   "in": "push"
+  },
+  {
+   "id": "s004",
+   "at": "But it spent seventeen percent less",
+   "kind": "ledger",
+   "shows": "the three numbers",
+   "props": {
+    "title": "PDD · Q3 2026 vs Q3 2025",
+    "rows": [
+     {
+      "label": "Revenue",
+      "detail": "",
+      "stamp": "0%",
+      "tone": "ink",
+      "at": 15
+     },
+     {
+      "label": "Marketing",
+      "detail": "",
+      "stamp": "-17%",
+      "tone": "red",
+      "at": 55
+     },
+     {
+      "label": "Operating profit",
+      "detail": "",
+      "stamp": "+25%",
+      "tone": "green",
+      "at": 95
+     }
+    ]
+   },
+   "src": "Operating profit"
+  },
+  {
+   "id": "s005",
+   "at": "its operating profit jumped twenty five percent",
+   "kind": "number",
+   "shows": "operating profit +25%",
+   "props": {
+    "value": 25,
+    "prefix": "+",
+    "suffix": "%",
+    "kicker": "Operating profit",
+    "tone": "green"
+   },
+   "src": "Operating profit",
+   "in": "zoom"
+  },
+  {
+   "id": "s006",
+   "at": "The stock rose eleven percent",
+   "kind": "clip",
+   "shows": "green stock chart rising",
+   "props": {
+    "video": "@stock-up"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s007",
+   "at": "eleven percent in a day",
+   "kind": "number",
+   "shows": "PDD +11% in a day",
+   "props": {
+    "value": 11,
+    "prefix": "+",
+    "suffix": "%",
+    "kicker": "PDD shares · Nov 19, 2026",
+    "decimals": 0,
+    "tone": "green"
+   },
+   "src": "Stock move",
+   "in": "whip"
+  },
+  {
+   "id": "s008",
+   "at": "This is the app that bought ads",
+   "kind": "photo",
+   "shows": "stadium at night during the Super Bowl",
+   "props": {
+    "img": "@super-bowl",
+    "style": "full",
+    "kicker": "Super Bowl · 2023 and 2024"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s009",
+   "at": "The app that was in every feed",
+   "kind": "clip",
+   "shows": "ads scrolling past in a social feed",
+   "props": {
+    "video": "@social-feed"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s010",
+   "at": "And now it is making more money",
+   "kind": "logo",
+   "shows": "Temu logo",
+   "props": {
+    "logo": "@temu-logo",
+    "label": "Temu",
+    "sub": "buying less, earning more"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s011",
+   "at": "Why did the loudest store",
+   "kind": "kinetic",
+   "shows": "key line: Why did Temu stop buying customers?",
+   "props": {
+    "lines": [
+     "Why did Temu",
+     "*stop buying customers?*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s012",
+   "at": "go quiet, and get richer",
+   "kind": "clip",
+   "shows": "a small parcel left at a front door",
+   "props": {
+    "video": "@parcel-door"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s013",
+   "at": "packages under eight hundred dollars",
+   "kind": "number",
+   "shows": "$800",
+   "props": {
+    "value": 800,
+    "prefix": "$",
+    "kicker": "Remember this number",
+    "decimals": 0
+   },
+   "src": "De minimis",
+   "in": "flash"
+  },
+  {
+   "id": "s014",
+   "at": "Hold on to that number",
+   "kind": "kinetic",
+   "shows": "key line: Hold on to that number.",
+   "props": {
+    "lines": [
+     "Hold on",
+     "*to that number.*"
+    ]
+   }
+  },
+  {
+   "id": "s015",
+   "at": "The story starts with Colin Huang",
+   "kind": "chapter",
+   "shows": "chapter 1 title",
+   "props": {
+    "n": 1,
+    "title": "The engineer from Google",
+    "sub": "1980 – 2020"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s016",
+   "at": "Born in Hangzhou in 1980",
+   "kind": "map",
+   "shows": "map: Hangzhou, China",
+   "props": {
+    "world": true,
+    "focus": [
+     "China"
+    ],
+    "label": "Hangzhou, China · 1980",
+    "pins": [
+     {
+      "lon": 120.15,
+      "lat": 30.27,
+      "label": "Hangzhou"
+     }
+    ],
+    "zoom": 2.6
+   },
+   "src": "Colin Huang"
+  },
+  {
+   "id": "s017",
+   "at": "A master's degree in computer science",
+   "kind": "photo",
+   "shows": "portrait of Colin Huang",
+   "props": {
+    "img": "@colin-huang",
+    "style": "print",
+    "tag": "Colin Huang · founder, Pinduoduo",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s018",
+   "at": "three years as an engineer at Google",
+   "kind": "logo",
+   "shows": "Google logo",
+   "props": {
+    "logo": "@google-logo",
+    "label": "Engineer at Google · 2004–2007"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s019",
+   "at": "In 2015, in Shanghai",
+   "kind": "photo",
+   "shows": "Shanghai skyline",
+   "props": {
+    "img": "@shanghai",
+    "style": "full",
+    "kicker": "Shanghai · 2015"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s020",
+   "at": "he starts Pinduoduo",
+   "kind": "logo",
+   "shows": "Pinduoduo logo",
+   "props": {
+    "logo": "@pinduoduo-logo",
+    "label": "Pinduoduo",
+    "sub": "founded 2015"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s021",
+   "at": "The name means, roughly",
+   "kind": "kinetic",
+   "shows": "key line: Together, more savings.",
+   "props": {
+    "lines": [
+     "Together,",
+     "*more savings.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s022",
+   "at": "You do not buy alone",
+   "kind": "clip",
+   "shows": "friends sharing a phone screen",
+   "props": {
+    "video": "@phone-shopping-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s023",
+   "at": "You share a deal with friends on WeChat",
+   "kind": "logo",
+   "shows": "WeChat logo",
+   "props": {
+    "logo": "@wechat-logo",
+    "label": "Deals shared on WeChat"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s024",
+   "at": "The more people join",
+   "kind": "kinetic",
+   "shows": "key line: More friends. Lower price.",
+   "props": {
+    "lines": [
+     "More friends.",
+     "*Lower price.*"
+    ]
+   }
+  },
+  {
+   "id": "s025",
+   "at": "Shoppers do the advertising",
+   "kind": "kinetic",
+   "shows": "key line: Shoppers do the advertising for free.",
+   "props": {
+    "lines": [
+     "Shoppers do the",
+     "*advertising for free.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s026",
+   "at": "In July 2018, three years after launch",
+   "kind": "ledger",
+   "shows": "IPO",
+   "props": {
+    "title": "Pinduoduo IPO · July 2018",
+    "rows": [
+     {
+      "label": "Exchange",
+      "detail": "Nasdaq",
+      "stamp": "PDD",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Raised",
+      "detail": "",
+      "stamp": "$1.6B",
+      "tone": "green",
+      "at": 70
+     }
+    ]
+   },
+   "src": "IPO"
+  },
+  {
+   "id": "s027",
+   "at": "and raises one point six billion dollars",
+   "kind": "logo",
+   "shows": "Nasdaq logo",
+   "props": {
+    "logo": "@nasdaq-logo",
+    "label": "Nasdaq · July 2018"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s028",
+   "at": "By 2020, it has seven hundred eighty eight million",
+   "kind": "bars",
+   "shows": "Pinduoduo passes Alibaba",
+   "props": {
+    "title": "Buyers a year, 2020",
+    "items": [
+     {
+      "label": "Pinduoduo",
+      "value": 788.4,
+      "tone": "marker"
+     },
+     {
+      "label": "Alibaba",
+      "value": 779,
+      "tone": "ink"
+     }
+    ],
+    "suffix": "M"
+   },
+   "src": "Buyers 2020"
+  },
+  {
+   "id": "s029",
+   "at": "More than Alibaba",
+   "kind": "logo",
+   "shows": "Alibaba logo",
+   "props": {
+    "logo": "@alibaba-logo",
+    "label": "Alibaba · 779M buyers"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s030",
+   "at": "A five year old company",
+   "kind": "kinetic",
+   "shows": "key line: Five years old. Bigger than Alibaba.",
+   "props": {
+    "lines": [
+     "Five years old.",
+     "*Bigger than Alibaba.*"
+    ]
+   }
+  },
+  {
+   "id": "s031",
+   "at": "Then the founder steps back",
+   "kind": "timeline",
+   "shows": "Huang steps back",
+   "props": {
+    "title": "Colin Huang steps back",
+    "events": [
+     {
+      "year": "2020",
+      "label": "CEO job to Chen Lei"
+     },
+     {
+      "year": "2021",
+      "label": "leaves the chair"
+     }
+    ]
+   },
+   "src": "Huang steps down"
+  },
+  {
+   "id": "s032",
+   "at": "In March 2021, he leaves the chair",
+   "kind": "photo",
+   "shows": "Pinduoduo office, Shanghai",
+   "props": {
+    "img": "@pdd-office",
+    "style": "full",
+    "kicker": "Shanghai · 2021"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s033",
+   "at": "in 2023, the company moves its legal home",
+   "kind": "map",
+   "shows": "map: Shanghai to Dublin",
+   "props": {
+    "world": true,
+    "focus": [
+     "Ireland"
+    ],
+    "label": "Legal home moved · 2023",
+    "zoom": 1.4,
+    "pins": [
+     {
+      "lon": 121.47,
+      "lat": 31.23,
+      "label": "Shanghai"
+     },
+     {
+      "lon": -6.26,
+      "lat": 53.35,
+      "label": "Dublin"
+     }
+    ],
+    "route": [
+     {
+      "lon": 121.47,
+      "lat": 31.23
+     },
+     {
+      "lon": 60,
+      "lat": 50
+     },
+     {
+      "lon": -6.26,
+      "lat": 53.35
+     }
+    ]
+   },
+   "src": "Dublin"
+  },
+  {
+   "id": "s034",
+   "at": "A Chinese shopping giant, now with an address",
+   "kind": "photo",
+   "shows": "Dublin docklands",
+   "props": {
+    "img": "@dublin",
+    "style": "full",
+    "kicker": "Dublin, Ireland"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s035",
+   "at": "That tells you where it wants",
+   "kind": "kinetic",
+   "shows": "key line: Next: the rest of the world.",
+   "props": {
+    "lines": [
+     "Next:",
+     "*the rest of the world.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s036",
+   "at": "In September 2022, the same company",
+   "kind": "chapter",
+   "shows": "chapter 2 title",
+   "props": {
+    "n": 2,
+    "title": "Team up, price down",
+    "sub": "2022 – 2024"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s037",
+   "at": "It calls it Temu",
+   "kind": "logo",
+   "shows": "Temu logo",
+   "props": {
+    "logo": "@temu-logo",
+    "label": "Temu · September 2022"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s038",
+   "at": "Team up, price down",
+   "kind": "kinetic",
+   "shows": "key line: Team up, price down.",
+   "props": {
+    "lines": [
+     "Team up,",
+     "*price down.*"
+    ]
+   }
+  },
+  {
+   "id": "s039",
+   "at": "Five weeks later, Temu is the most downloaded",
+   "kind": "number",
+   "shows": "#1 shopping app",
+   "props": {
+    "value": 1,
+    "prefix": "#",
+    "kicker": "US shopping apps · Oct 17, 2022",
+    "decimals": 0
+   },
+   "src": "Top app",
+   "in": "flash"
+  },
+  {
+   "id": "s040",
+   "at": "Then come the ads",
+   "kind": "clip",
+   "shows": "people watching a TV ad",
+   "props": {
+    "video": "@tv-ad"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s041",
+   "at": "In February 2023, Temu buys time",
+   "kind": "photo",
+   "shows": "Super Bowl stadium",
+   "props": {
+    "img": "@super-bowl-2",
+    "style": "full",
+    "tag": "Super Bowl · February 2023"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s042",
+   "at": "In February 2024 it comes back",
+   "kind": "clip",
+   "shows": "stadium lights and crowd at night",
+   "props": {
+    "video": "@stadium"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s043",
+   "at": "fifteen million dollars in giveaways",
+   "kind": "number",
+   "shows": "$15M giveaways",
+   "props": {
+    "value": 15,
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "Super Bowl giveaways · Feb 2024",
+    "decimals": 0
+   },
+   "src": "Super Bowl",
+   "in": "push"
+  },
+  {
+   "id": "s044",
+   "at": "Analysts estimate Temu spent",
+   "kind": "ledger",
+   "shows": "ad spend 2024",
+   "props": {
+    "title": "Temu ads · 2024 (analyst estimate)",
+    "rows": [
+     {
+      "label": "Ad spend",
+      "detail": "yuan",
+      "stamp": "RMB 30B",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "In dollars",
+      "detail": "",
+      "stamp": "≈ $4.2B",
+      "tone": "red",
+      "at": 70
+     }
+    ]
+   },
+   "src": "Ad spend 2024"
+  },
+  {
+   "id": "s045",
+   "at": "That is around four billion dollars",
+   "kind": "clip",
+   "shows": "money counted",
+   "props": {
+    "video": "@money"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s046",
+   "at": "more than fifty one million Americans",
+   "kind": "number",
+   "shows": "51M US monthly users",
+   "props": {
+    "value": 51,
+    "suffix": "M",
+    "kicker": "US monthly users · Jan 2024",
+    "decimals": 0
+   },
+   "src": "US users"
+  },
+  {
+   "id": "s047",
+   "at": "And it does not stop at America",
+   "kind": "map",
+   "shows": "world: Temu countries",
+   "props": {
+    "world": true,
+    "focus": [
+     "South Africa",
+     "United States of America",
+     "Germany",
+     "Japan",
+     "Brazil",
+     "Mexico",
+     "Australia",
+     "United Kingdom",
+     "France"
+    ],
+    "label": "49 countries by Jan 2024 · 90+ by Apr 2025",
+    "zoom": 1.0
+   },
+   "src": "Countries"
+  },
+  {
+   "id": "s048",
+   "at": "By April 2025, Temu sells",
+   "kind": "number",
+   "shows": "90+ markets",
+   "props": {
+    "value": 90,
+    "suffix": "+",
+    "kicker": "Markets · April 2025",
+    "decimals": 0
+   },
+   "src": "Countries"
+  },
+  {
+   "id": "s049",
+   "at": "more people use the Temu app every month than",
+   "kind": "logo",
+   "shows": "Amazon logo",
+   "props": {
+    "logo": "@amazon-logo",
+    "label": "Temu app passes Amazon · Dec 2024"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s050",
+   "at": "The prices look impossible",
+   "kind": "photo",
+   "shows": "pile of cheap small goods",
+   "props": {
+    "img": "@cheap-goods",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s051",
+   "at": "Socks for a dollar",
+   "kind": "kinetic",
+   "shows": "key line: Socks: $1. A phone case: less than shipping.",
+   "props": {
+    "lines": [
+     "Socks: *$1.*",
+     "A phone case: *less than shipping.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s052",
+   "at": "How does any of that make money",
+   "kind": "kinetic",
+   "shows": "key line: How does that make money?",
+   "props": {
+    "lines": [
+     "How does that",
+     "*make money?*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s053",
+   "at": "Temu lost more than twenty billion yuan",
+   "kind": "number",
+   "shows": "loss RMB 20B+ in 2024",
+   "props": {
+    "value": 20,
+    "prefix": "RMB ",
+    "suffix": "B+",
+    "kicker": "Estimated loss · 2024",
+    "tone": "red"
+   },
+   "src": "Losses 2024",
+   "in": "whip"
+  },
+  {
+   "id": "s054",
+   "at": "But the losses were part of the plan",
+   "kind": "kinetic",
+   "shows": "key line: The losses were the plan.",
+   "props": {
+    "lines": [
+     "The losses",
+     "*were the plan.*"
+    ]
+   }
+  },
+  {
+   "id": "s055",
+   "at": "Remember the number",
+   "kind": "chapter",
+   "shows": "chapter 3 title",
+   "props": {
+    "n": 3,
+    "title": "The $800 door",
+    "sub": "2022 – 2025"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s056",
+   "at": "Under an old US customs rule",
+   "kind": "docket",
+   "shows": "US customs de minimis rule",
+   "props": {
+    "lines": [
+     "19 U.S.C. § 1321",
+     "ADMINISTRATIVE EXEMPTIONS",
+     "",
+     "Articles valued at not more than",
+     "$800, imported by one person",
+     "on one day: admitted free of duty."
+    ],
+    "stamp": "$800",
+    "stampAt": 110,
+    "focusLine": 4,
+    "cps": 2.6
+   },
+   "src": "De minimis"
+  },
+  {
+   "id": "s057",
+   "at": "enters the country with no duty",
+   "kind": "photo",
+   "shows": "US customs officers with parcels",
+   "props": {
+    "img": "@customs",
+    "style": "full",
+    "tag": "US customs"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s058",
+   "at": "Temu built its whole machine",
+   "kind": "clip",
+   "shows": "factory line packing small goods",
+   "props": {
+    "video": "@factory-china"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s059",
+   "at": "A seller in China packs one order",
+   "kind": "photo",
+   "shows": "Chinese factory floor",
+   "props": {
+    "img": "@guangzhou-factory",
+    "style": "full",
+    "kicker": "Guangdong, China"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s060",
+   "at": "It flies straight to your house",
+   "kind": "clip",
+   "shows": "air cargo loaded onto a plane",
+   "props": {
+    "video": "@cargo-plane"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s061",
+   "at": "No import tax",
+   "kind": "clip",
+   "shows": "a parcel at a front door",
+   "props": {
+    "video": "@parcel-door-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s062",
+   "at": "In June 2023, a US House committee",
+   "kind": "photo",
+   "shows": "US Capitol",
+   "props": {
+    "img": "@us-capitol",
+    "style": "full",
+    "tag": "House Select Committee · June 2023"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s063",
+   "at": "Temu and Shein together",
+   "kind": "logo",
+   "shows": "Shein logo",
+   "props": {
+    "logo": "@shein-logo",
+    "label": "Temu + Shein"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s064",
+   "at": "more than thirty percent of all de minimis packages",
+   "kind": "number",
+   "shows": "30%+ of de minimis packages",
+   "props": {
+    "value": 30,
+    "suffix": "%+",
+    "kicker": "Temu + Shein, daily de minimis parcels",
+    "decimals": 0
+   },
+   "src": "House committee"
+  },
+  {
+   "id": "s065",
+   "at": "And Temu ran the whole chain",
+   "kind": "ledger",
+   "shows": "the fully managed model",
+   "props": {
+    "title": "Fully managed model",
+    "rows": [
+     {
+      "label": "Seller",
+      "detail": "ships goods to Temu",
+      "stamp": "China",
+      "tone": "ink",
+      "at": 15
+     },
+     {
+      "label": "Price",
+      "detail": "set by Temu",
+      "stamp": "Temu",
+      "tone": "red",
+      "at": 55
+     },
+     {
+      "label": "Ads, shipping",
+      "detail": "run by Temu",
+      "stamp": "Temu",
+      "tone": "red",
+      "at": 95
+     }
+    ]
+   },
+   "src": "Fully managed / sellers at a loss"
+  },
+  {
+   "id": "s066",
+   "at": "Sellers said they were pushed so low",
+   "kind": "kinetic",
+   "shows": "key line: Sellers: sold at a loss.",
+   "props": {
+    "lines": [
+     "Sellers:",
+     "*sold at a loss.*"
+    ]
+   }
+  },
+  {
+   "id": "s067",
+   "at": "Cheap goods from the factory",
+   "kind": "ledger",
+   "shows": "three legs",
+   "props": {
+    "title": "Temu's three legs",
+    "rows": [
+     {
+      "label": "Cheap goods",
+      "detail": "from the factory",
+      "stamp": "1",
+      "tone": "ink",
+      "at": 10
+     },
+     {
+      "label": "Free entry",
+      "detail": "the $800 door",
+      "stamp": "2",
+      "tone": "ink",
+      "at": 45
+     },
+     {
+      "label": "Huge ads",
+      "detail": "billions a year",
+      "stamp": "3",
+      "tone": "ink",
+      "at": 80
+     }
+    ]
+   },
+   "src": "De minimis"
+  },
+  {
+   "id": "s068",
+   "at": "Now watch what happens",
+   "kind": "kinetic",
+   "shows": "key line: Three legs. Watch two break.",
+   "props": {
+    "lines": [
+     "Three legs.",
+     "*Watch two break.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s069",
+   "at": "On April ninth, 2025",
+   "kind": "chapter",
+   "shows": "chapter 4 title",
+   "props": {
+    "n": 4,
+    "title": "The door closes",
+    "sub": "2025"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s070",
+   "at": "Temu stops all its Google Shopping ads",
+   "kind": "logo",
+   "shows": "Google logo",
+   "props": {
+    "logo": "@google-logo",
+    "label": "Google Shopping ads, US: stopped · April 9, 2025"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s071",
+   "at": "Analysts tracked its ad budget",
+   "kind": "bars",
+   "shows": "US ad share 8% to 3%",
+   "props": {
+    "title": "Share of Temu's ads in the US (estimate)",
+    "items": [
+     {
+      "label": "May 2025",
+      "value": 8,
+      "tone": "ink"
+     },
+     {
+      "label": "June 2025",
+      "value": 3,
+      "tone": "red"
+     }
+    ],
+    "suffix": "%",
+    "decimals": 0
+   },
+   "src": "US ad share",
+   "in": "flash"
+  },
+  {
+   "id": "s072",
+   "at": "Then, on May second, 2025",
+   "kind": "docket",
+   "shows": "de minimis ends for China",
+   "props": {
+    "lines": [
+     "U.S. CUSTOMS AND BORDER PROTECTION",
+     "Effective May 2, 2025",
+     "",
+     "Duty-free de minimis treatment",
+     "ends for goods from China."
+    ],
+    "stamp": "Closed",
+    "stampAt": 100,
+    "focusLine": 3,
+    "cps": 2.6
+   },
+   "src": "De minimis China end"
+  },
+  {
+   "id": "s073",
+   "at": "Temu says it will stop shipping",
+   "kind": "clip",
+   "shows": "containers at a port",
+   "props": {
+    "video": "@container-port"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s074",
+   "at": "The tariffs are brutal",
+   "kind": "bars",
+   "shows": "apparel duties 42.4%",
+   "props": {
+    "title": "Duty on a basic shirt (example)",
+    "items": [
+     {
+      "label": "Base",
+      "value": 14.9,
+      "tone": "ink"
+     },
+     {
+      "label": "Section 301",
+      "value": 7.5,
+      "tone": "ink"
+     },
+     {
+      "label": "Fentanyl tariff",
+      "value": 20,
+      "tone": "red"
+     }
+    ],
+    "suffix": "%"
+   },
+   "src": "Apparel duties"
+  },
+  {
+   "id": "s075",
+   "at": "forty two point four percent in duties",
+   "kind": "number",
+   "shows": "42.4% duties",
+   "props": {
+    "value": 42.4,
+    "suffix": "%",
+    "decimals": 1,
+    "kicker": "Total duty · basic clothing",
+    "tone": "red"
+   },
+   "src": "Apparel duties",
+   "in": "push"
+  },
+  {
+   "id": "s076",
+   "at": "Prices go up",
+   "kind": "clip",
+   "shows": "prices on a shopping app",
+   "props": {
+    "video": "@phone-shopping-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s077",
+   "at": "Temu's US sales were down more than thirty percent",
+   "kind": "number",
+   "shows": "US sales -30%+",
+   "props": {
+    "value": 30,
+    "prefix": "-",
+    "suffix": "%",
+    "kicker": "US sales · some weeks, June 2025",
+    "tone": "red",
+    "decimals": 0
+   },
+   "src": "US sales June 2025",
+   "in": "zoom"
+  },
+  {
+   "id": "s078",
+   "at": "And on August twenty ninth, 2025",
+   "kind": "docket",
+   "shows": "de minimis ends everywhere",
+   "props": {
+    "lines": [
+     "U.S. CUSTOMS AND BORDER PROTECTION",
+     "Effective August 29, 2025",
+     "",
+     "De minimis ends for",
+     "every country."
+    ],
+    "stamp": "All countries",
+    "stampAt": 100,
+    "focusLine": 4,
+    "cps": 2.6
+   },
+   "src": "De minimis all countries"
+  },
+  {
+   "id": "s079",
+   "at": "not just China",
+   "kind": "clip",
+   "shows": "cranes moving containers",
+   "props": {
+    "video": "@container-port-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s080",
+   "at": "Free entry is gone",
+   "kind": "kinetic",
+   "shows": "key line: Free entry: gone. Big ads: stopped.",
+   "props": {
+    "lines": [
+     "Free entry: *gone.*",
+     "Big ads: *stopped.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s081",
+   "at": "Temu changed the machine",
+   "kind": "kinetic",
+   "shows": "key line: Temu changed the machine.",
+   "props": {
+    "lines": [
+     "Temu changed",
+     "*the machine.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s082",
+   "at": "First, it moved the goods closer",
+   "kind": "chapter",
+   "shows": "chapter 5 title",
+   "props": {
+    "n": 5,
+    "title": "The new machine",
+    "sub": "2025 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s083",
+   "at": "In the semi-managed model",
+   "kind": "clip",
+   "shows": "goods on shelves in a US warehouse",
+   "props": {
+    "video": "@warehouse"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s084",
+   "at": "No package crosses the border",
+   "kind": "photo",
+   "shows": "US fulfillment warehouse",
+   "props": {
+    "img": "@warehouse-us",
+    "style": "full",
+    "kicker": "Stock already in the country"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s085",
+   "at": "about seventy percent of Temu's US business",
+   "kind": "number",
+   "shows": "semi-managed ~70% of US",
+   "props": {
+    "value": 70,
+    "suffix": "%",
+    "kicker": "US business · semi-managed (estimate)",
+    "decimals": 0
+   },
+   "src": "Semi-managed",
+   "in": "flash"
+  },
+  {
+   "id": "s086",
+   "at": "Second, it opened the door to local sellers",
+   "kind": "map",
+   "shows": "world: local seller program",
+   "props": {
+    "world": true,
+    "focus": [
+     "Germany",
+     "Japan",
+     "United Kingdom",
+     "France",
+     "Italy",
+     "Spain",
+     "United States of America",
+     "Canada",
+     "Australia",
+     "Mexico"
+    ],
+    "label": "Local sellers · 30+ countries, Oct 2025",
+    "zoom": 1.0
+   },
+   "src": "Local seller program"
+  },
+  {
+   "id": "s087",
+   "at": "Third, and most important",
+   "kind": "docket",
+   "shows": "the 40% rule",
+   "props": {
+    "lines": [
+     "TEMU · NEW-USER SPEND RULE",
+     "",
+     "Every dollar spent to win a",
+     "new customer must return 40%.",
+     "",
+     "If not: the ad stops."
+    ],
+    "stamp": "Circuit breaker",
+    "stampAt": 110,
+    "focusLine": 3,
+    "cps": 2.8
+   },
+   "src": "40% ROI rule"
+  },
+  {
+   "id": "s088",
+   "at": "money spent to win a new customer",
+   "kind": "clip",
+   "shows": "an ad in a social feed",
+   "props": {
+    "video": "@social-feed-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s089",
+   "at": "If it does not, a circuit breaker",
+   "kind": "kinetic",
+   "shows": "key line: No return? Circuit breaker.",
+   "props": {
+    "lines": [
+     "No return?",
+     "*Circuit breaker.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s090",
+   "at": "In early 2024, marketing ate",
+   "kind": "line",
+   "shows": "marketing share of sales value",
+   "props": {
+    "title": "Marketing as a share of sales (estimate)",
+    "unit": "%",
+    "points": [
+     {
+      "x": "early 2024",
+      "y": 20
+     },
+     {
+      "x": "Aug 2025",
+      "y": 12
+     }
+    ],
+    "tone": "green"
+   },
+   "src": "Marketing share of GMV"
+  },
+  {
+   "id": "s091",
+   "at": "analysts put it at about twelve",
+   "kind": "number",
+   "shows": "about 12 cents",
+   "props": {
+    "value": 12,
+    "suffix": "¢",
+    "kicker": "Marketing per $1 sold · Aug 2025",
+    "decimals": 0
+   },
+   "src": "Marketing share of GMV",
+   "in": "zoom"
+  },
+  {
+   "id": "s092",
+   "at": "Why would a growth machine",
+   "kind": "kinetic",
+   "shows": "key line: Why slow your own engine?",
+   "props": {
+    "lines": [
+     "Why slow",
+     "*your own engine?*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s093",
+   "at": "Because the old customers did not stay",
+   "kind": "clip",
+   "shows": "a finger deleting an app from a phone",
+   "props": {
+    "video": "@phone-delete"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s094",
+   "at": "Analysts estimate only a third",
+   "kind": "bars",
+   "shows": "retention 33% to 8%",
+   "props": {
+    "title": "US users still buying (estimate)",
+    "items": [
+     {
+      "label": "Month 2",
+      "value": 33,
+      "tone": "ink"
+     },
+     {
+      "label": "Month 6",
+      "value": 8,
+      "tone": "red"
+     }
+    ],
+    "suffix": "%",
+    "decimals": 0
+   },
+   "src": "Retention"
+  },
+  {
+   "id": "s095",
+   "at": "Temu was paying for the same customer",
+   "kind": "kinetic",
+   "shows": "key line: Paying for the same customer again.",
+   "props": {
+    "lines": [
+     "Paying for the same",
+     "*customer again.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s096",
+   "at": "That is a treadmill",
+   "kind": "kinetic",
+   "shows": "key line: A treadmill. An expensive one.",
+   "props": {
+    "lines": [
+     "A treadmill.",
+     "*An expensive one.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s097",
+   "at": "There is another cost hiding",
+   "kind": "chapter",
+   "shows": "chapter 6 title",
+   "props": {
+    "n": 6,
+    "title": "The cost of a cheap basket",
+    "sub": "2025 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s098",
+   "at": "Analysts put the average US order",
+   "kind": "number",
+   "shows": "average order $40",
+   "props": {
+    "value": 40,
+    "prefix": "$",
+    "kicker": "Average US order · Oct 2025",
+    "decimals": 0
+   },
+   "src": "Order value"
+  },
+  {
+   "id": "s099",
+   "at": "And after the tariffs, the markup grew",
+   "kind": "clip",
+   "shows": "hands opening a small parcel",
+   "props": {
+    "video": "@unboxing"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s100",
+   "at": "from about two and a half times",
+   "kind": "number",
+   "shows": "markup 2.5x to ~3x",
+   "props": {
+    "value": 3,
+    "suffix": "x",
+    "decimals": 1,
+    "kicker": "Temu price / seller price",
+    "tone": "red",
+    "from": 2.5
+   },
+   "src": "Price multiplier"
+  },
+  {
+   "id": "s101",
+   "at": "Then the boxes come back",
+   "kind": "clip",
+   "shows": "boxes stacked for return",
+   "props": {
+    "video": "@returns"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s102",
+   "at": "About one order in seven is returned",
+   "kind": "number",
+   "shows": "1 in 7 returned",
+   "props": {
+    "value": 7,
+    "prefix": "1 in ",
+    "kicker": "Orders returned (estimate)",
+    "decimals": 0
+   },
+   "src": "Returns"
+  },
+  {
+   "id": "s103",
+   "at": "Every return is a package",
+   "kind": "map",
+   "shows": "a parcel crossing the world twice",
+   "props": {
+    "world": true,
+    "label": "There and back",
+    "zoom": 1.0,
+    "route": [
+     {
+      "lon": 113.26,
+      "lat": 23.13
+     },
+     {
+      "lon": -150,
+      "lat": 40
+     },
+     {
+      "lon": -84.5,
+      "lat": 39.1
+     },
+     {
+      "lon": -150,
+      "lat": 30
+     },
+     {
+      "lon": 113.26,
+      "lat": 23.13
+     }
+    ],
+    "pins": [
+     {
+      "lon": 113.26,
+      "lat": 23.13,
+      "label": "Guangzhou"
+     },
+     {
+      "lon": -84.5,
+      "lat": 39.1,
+      "label": "Ohio"
+     }
+    ]
+   },
+   "src": "Returns"
+  },
+  {
+   "id": "s104",
+   "at": "The sellers feel it too",
+   "kind": "clip",
+   "shows": "workers packing orders",
+   "props": {
+    "video": "@factory-china-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s105",
+   "at": "Temu asks new sellers to sell",
+   "kind": "ledger",
+   "shows": "seller minimums",
+   "props": {
+    "title": "New seller minimum",
+    "rows": [
+     {
+      "label": "Pieces",
+      "detail": "in 14 days",
+      "stamp": "30",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Sales",
+      "detail": "in 14 days",
+      "stamp": "$90",
+      "tone": "ink",
+      "at": 60
+     }
+    ]
+   },
+   "src": "Fully managed / sellers at a loss"
+  },
+  {
+   "id": "s106",
+   "at": "Many say the platform squeezed",
+   "kind": "photo",
+   "shows": "Chinese workshop workers",
+   "props": {
+    "img": "@guangzhou-factory-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s107",
+   "at": "So the cheap basket was never cheap",
+   "kind": "kinetic",
+   "shows": "key line: Cheap for you. Expensive for everyone else.",
+   "props": {
+    "lines": [
+     "Cheap for you.",
+     "*Expensive for everyone else.*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s108",
+   "at": "The seller, the ad budget, or the border",
+   "kind": "kinetic",
+   "shows": "key line: The seller. The ads. The border.",
+   "props": {
+    "lines": [
+     "The seller.",
+     "The ads.",
+     "*The border.*"
+    ]
+   }
+  },
+  {
+   "id": "s109",
+   "at": "And at home, in China",
+   "kind": "map",
+   "shows": "map: China home market",
+   "props": {
+    "world": true,
+    "focus": [
+     "China"
+    ],
+    "label": "Home market · China",
+    "pins": [
+     {
+      "lon": 121.47,
+      "lat": 31.23,
+      "label": "Shanghai"
+     }
+    ],
+    "zoom": 2.4
+   },
+   "src": "Zhao Jiazhen quotes"
+  },
+  {
+   "id": "s110",
+   "at": "PDD's co-chief executive Zhao Jiazhen",
+   "kind": "quote",
+   "shows": "Zhao quote",
+   "props": {
+    "text": "No platform is pulling back.",
+    "by": "Zhao Jiazhen",
+    "role": "co-CEO, PDD Holdings · Nov 2026"
+   },
+   "src": "Zhao Jiazhen quotes"
+  },
+  {
+   "id": "s111",
+   "at": "one hundred billion yuan over three years",
+   "kind": "number",
+   "shows": "RMB 100B support program",
+   "props": {
+    "value": 100,
+    "prefix": "RMB ",
+    "suffix": "B",
+    "kicker": "Support for merchants · 3 years",
+    "decimals": 0
+   },
+   "src": "RMB 100B support program",
+   "in": "push"
+  },
+  {
+   "id": "s112",
+   "at": "Money that, in Temu's early days",
+   "kind": "kinetic",
+   "shows": "key line: Money that once went into ads.",
+   "props": {
+    "lines": [
+     "Money that once",
+     "*went into ads.*"
+    ]
+   }
+  },
+  {
+   "id": "s113",
+   "at": "Europe was supposed to be the escape",
+   "kind": "chapter",
+   "shows": "chapter 7 title",
+   "props": {
+    "n": 7,
+    "title": "Europe",
+    "sub": "2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s114",
+   "at": "It did not stay one for long",
+   "kind": "photo",
+   "shows": "European Commission building, Brussels",
+   "props": {
+    "img": "@berlaymont",
+    "style": "full",
+    "kicker": "Brussels"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s115",
+   "at": "In May 2026, the European Commission",
+   "kind": "headline",
+   "shows": "EU fines Temu",
+   "props": {
+    "source": "European Commission",
+    "date": "May 28, 2026",
+    "text": "Commission fines Temu €200 million over illegal products",
+    "deck": "Unsafe baby toys and faulty chargers."
+   },
+   "src": "EU fine"
+  },
+  {
+   "id": "s116",
+   "at": "two hundred million euros",
+   "kind": "number",
+   "shows": "€200M fine",
+   "props": {
+    "value": 200,
+    "prefix": "€",
+    "suffix": "M",
+    "kicker": "EU fine · May 2026",
+    "tone": "red",
+    "decimals": 0
+   },
+   "src": "EU fine"
+  },
+  {
+   "id": "s117",
+   "at": "like unsafe baby toys",
+   "kind": "photo",
+   "shows": "cheap toys and chargers",
+   "props": {
+    "img": "@cheap-goods-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s118",
+   "at": "Europe ended its own duty-free door",
+   "kind": "clip",
+   "shows": "EU flags in Brussels",
+   "props": {
+    "video": "@brussels"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s119",
+   "at": "Every item in a parcel under",
+   "kind": "ledger",
+   "shows": "EU parcel duty",
+   "props": {
+    "title": "EU parcels under €150",
+    "rows": [
+     {
+      "label": "From July 1, 2026",
+      "detail": "per item",
+      "stamp": "€3",
+      "tone": "red",
+      "at": 20
+     },
+     {
+      "label": "From November 2026",
+      "detail": "handling",
+      "stamp": "+€2",
+      "tone": "red",
+      "at": 70
+     }
+    ]
+   },
+   "src": "EU parcel duty"
+  },
+  {
+   "id": "s120",
+   "at": "In November, a two euro handling fee",
+   "kind": "clip",
+   "shows": "parcels on a doorstep",
+   "props": {
+    "video": "@parcel-door-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s121",
+   "at": "Temu's monthly users were down eighteen percent",
+   "kind": "number",
+   "shows": "MAU -18%",
+   "props": {
+    "value": 18,
+    "prefix": "-",
+    "suffix": "%",
+    "kicker": "Temu monthly users · Oct 2026",
+    "tone": "red",
+    "decimals": 0
+   },
+   "src": "Users October 2026",
+   "in": "zoom"
+  },
+  {
+   "id": "s122",
+   "at": "Two days before the earnings",
+   "kind": "docket",
+   "shows": "EU preliminary findings",
+   "props": {
+    "lines": [
+     "EUROPEAN COMMISSION",
+     "Brussels · Nov 17, 2026",
+     "",
+     "Preliminary findings:",
+     "checks on unsafe products",
+     "",
+     "Possible fine: up to 6% of turnover"
+    ],
+    "stamp": "Up to 6%",
+    "stampAt": 120,
+    "focusLine": 6,
+    "cps": 2.6
+   },
+   "src": "EU preliminary findings"
+  },
+  {
+   "id": "s123",
+   "at": "The possible fine",
+   "kind": "kinetic",
+   "shows": "key line: Up to 6% of yearly sales.",
+   "props": {
+    "lines": [
+     "Up to *6%*",
+     "of yearly sales."
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s124",
+   "at": "So now look at November nineteenth",
+   "kind": "chapter",
+   "shows": "chapter 8 title",
+   "props": {
+    "n": 8,
+    "title": "The numbers",
+    "sub": "Q3 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s125",
+   "at": "Revenue: one hundred eight point three billion",
+   "kind": "ledger",
+   "shows": "revenue flat",
+   "props": {
+    "title": "PDD · Q3 2026",
+    "rows": [
+     {
+      "label": "Revenue",
+      "detail": "yuan",
+      "stamp": "RMB 108.3B",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "In dollars",
+      "detail": "",
+      "stamp": "$16.2B",
+      "tone": "ink",
+      "at": 60
+     },
+     {
+      "label": "Change",
+      "detail": "year on year",
+      "stamp": "0%",
+      "tone": "ink",
+      "at": 100
+     }
+    ]
+   },
+   "src": "Revenue"
+  },
+  {
+   "id": "s126",
+   "at": "Inside, two lines move",
+   "kind": "ledger",
+   "shows": "+12% vs -12%",
+   "props": {
+    "title": "Q3 2026 vs Q3 2025",
+    "rows": [
+     {
+      "label": "Ads sold to sellers",
+      "detail": "online marketing",
+      "stamp": "+12%",
+      "tone": "green",
+      "at": 20
+     },
+     {
+      "label": "Transaction fees",
+      "detail": "includes Temu",
+      "stamp": "-12%",
+      "tone": "red",
+      "at": 70
+     }
+    ]
+   },
+   "src": "Online marketing services"
+  },
+  {
+   "id": "s127",
+   "at": "Transaction fees, the line that includes",
+   "kind": "clip",
+   "shows": "parcels being delivered",
+   "props": {
+    "video": "@warehouse-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s128",
+   "at": "And marketing fell from thirty point three",
+   "kind": "bars",
+   "shows": "marketing 30.3 to 25.3",
+   "props": {
+    "title": "Sales and marketing (RMB)",
+    "items": [
+     {
+      "label": "Q3 2025",
+      "value": 30.3,
+      "tone": "ink"
+     },
+     {
+      "label": "Q3 2026",
+      "value": 25.3,
+      "tone": "green"
+     }
+    ],
+    "suffix": "B"
+   },
+   "src": "Sales and marketing"
+  },
+  {
+   "id": "s129",
+   "at": "About seven hundred fifty million dollars not spent",
+   "kind": "number",
+   "shows": "$750M not spent",
+   "props": {
+    "value": 750,
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "Not spent · one quarter",
+    "tone": "green",
+    "decimals": 0
+   },
+   "src": "Sales and marketing",
+   "in": "flash"
+  },
+  {
+   "id": "s130",
+   "at": "That money went straight to profit",
+   "kind": "clip",
+   "shows": "stacks of money",
+   "props": {
+    "video": "@money-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s131",
+   "at": "Operating profit: thirty one point two billion yuan",
+   "kind": "number",
+   "shows": "operating profit ≈ $4.7B",
+   "props": {
+    "value": 4.7,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Operating profit · Q3 2026"
+   },
+   "src": "Operating profit",
+   "in": "push"
+  },
+  {
+   "id": "s132",
+   "at": "Up twenty five percent",
+   "kind": "number",
+   "shows": "+25%",
+   "props": {
+    "value": 25,
+    "prefix": "+",
+    "suffix": "%",
+    "kicker": "Year on year",
+    "tone": "green",
+    "decimals": 0
+   },
+   "src": "Operating profit"
+  },
+  {
+   "id": "s133",
+   "at": "And the company now sits",
+   "kind": "photo",
+   "shows": "Shanghai at night",
+   "props": {
+    "img": "@shanghai-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s134",
+   "at": "sixty eight billion dollars in cash",
+   "kind": "number",
+   "shows": "$68B cash",
+   "props": {
+    "value": 68,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Cash and short-term investments",
+    "decimals": 0
+   },
+   "src": "Cash and short-term investments"
+  },
+  {
+   "id": "s135",
+   "at": "Even its own finance chief warned",
+   "kind": "quote",
+   "shows": "Jun Liu quote",
+   "props": {
+    "text": "Single-quarter metrics should not be extrapolated as a reliable indicator of future trends.",
+    "by": "Jun Liu",
+    "role": "VP of Finance, PDD · Nov 2026"
+   },
+   "src": "Jun Liu quote"
+  },
+  {
+   "id": "s136",
+   "at": "not to read too much into one quarter",
+   "kind": "kinetic",
+   "shows": "key line: Education only. Not financial advice.",
+   "props": {
+    "lines": [
+     "Education only.",
+     "*Not financial advice.*"
+    ]
+   }
+  },
+  {
+   "id": "s137",
+   "at": "Go back to the start",
+   "kind": "chapter",
+   "shows": "chapter 9 title",
+   "props": {
+    "n": 9,
+    "title": "The lesson",
+    "sub": "2022 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s138",
+   "at": "A store that spent billions",
+   "kind": "photo",
+   "shows": "Super Bowl stadium",
+   "props": {
+    "img": "@super-bowl",
+    "style": "full",
+    "tag": "2024 · billions in ads"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s139",
+   "at": "And a quarter where it spent less",
+   "kind": "ledger",
+   "shows": "spent less, sold same, earned more",
+   "props": {
+    "title": "Q3 2026",
+    "rows": [
+     {
+      "label": "Marketing",
+      "detail": "",
+      "stamp": "-17%",
+      "tone": "green",
+      "at": 15
+     },
+     {
+      "label": "Sales",
+      "detail": "",
+      "stamp": "0%",
+      "tone": "ink",
+      "at": 55
+     },
+     {
+      "label": "Profit",
+      "detail": "",
+      "stamp": "+25%",
+      "tone": "green",
+      "at": 95
+     }
+    ]
+   },
+   "src": "Operating profit"
+  },
+  {
+   "id": "s140",
+   "at": "Temu's first machine was a loop",
+   "kind": "timeline",
+   "shows": "the old loop",
+   "props": {
+    "title": "Temu's first machine",
+    "events": [
+     {
+      "year": "1",
+      "label": "Ads"
+     },
+     {
+      "year": "2",
+      "label": "New users"
+     },
+     {
+      "year": "3",
+      "label": "Users leave"
+     },
+     {
+      "year": "4",
+      "label": "More ads"
+     }
+    ]
+   },
+   "src": "Retention"
+  },
+  {
+   "id": "s141",
+   "at": "refill a bucket with a hole",
+   "kind": "kinetic",
+   "shows": "key line: A bucket with a hole in it.",
+   "props": {
+    "lines": [
+     "A bucket",
+     "*with a hole in it.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s142",
+   "at": "When the border closed, the loop broke",
+   "kind": "kinetic",
+   "shows": "key line: The border closed. The loop broke.",
+   "props": {
+    "lines": [
+     "The border closed.",
+     "*The loop broke.*"
+    ]
+   }
+  },
+  {
+   "id": "s143",
+   "at": "So Temu stopped paying for users",
+   "kind": "clip",
+   "shows": "a shopping app, used calmly",
+   "props": {
+    "video": "@phone-shopping-4"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s144",
+   "at": "Fewer new users. Same sales",
+   "kind": "kinetic",
+   "shows": "key line: Fewer users. Same sales. More profit.",
+   "props": {
+    "lines": [
+     "Fewer users.",
+     "Same sales.",
+     "*More profit.*"
+    ]
+   }
+  },
+  {
+   "id": "s145",
+   "at": "Growth you buy is rented",
+   "kind": "kinetic",
+   "shows": "key line: Growth you buy is rented. Profit you keep is owned.",
+   "props": {
+    "lines": [
+     "Growth you buy is *rented.*",
+     "Profit you keep is *owned.*"
+    ]
+   },
+   "reveal": true,
+   "in": "whip"
+  },
+  {
+   "id": "s146",
+   "at": "Whether Temu can grow again",
+   "kind": "clip",
+   "shows": "cargo plane taking off at dusk",
+   "props": {
+    "video": "@cargo-plane-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s147",
+   "at": "The next quarters will answer it",
+   "kind": "kinetic",
+   "shows": "key line: Can Temu grow without the door?",
+   "props": {
+    "lines": [
+     "Can Temu grow",
+     "*without the door?*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s148",
+   "at": "Costco makes half its profit",
+   "kind": "clip",
+   "shows": "a membership card at a register",
+   "props": {
+    "video": "@card-tap"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s149",
+   "at": "Temu just learned how much",
+   "kind": "photo",
+   "shows": "Temu app on a phone",
+   "props": {
+    "img": "@temu-app",
+    "style": "full",
+    "tag": "Temu"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s150",
+   "at": "Watch the Costco story next",
+   "kind": "endcard",
+   "shows": "end card: next video Costco",
+   "props": {}
+  }
+ ]
+}

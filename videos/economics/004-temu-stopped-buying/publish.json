@@ -1,0 +1,61 @@
+{
+ "topic": "temu-business",
+ "title": "How Temu Makes Money Now (It Stopped Buying Ads)",
+ "title_tests": [
+  "Temu Stopped Buying Customers. Its Profit Jumped 25%.",
+  "Temu Lost Its $800 Loophole. Then Profit Went Up."
+ ],
+ "keyword": "how temu makes money",
+ "intro": "How Temu makes money changed in 2026: on November 19, its owner PDD reported flat sales, 17% less marketing and a 25% jump in operating profit.\n\nTemu grew by buying users with billions in ads and by shipping parcels through the US $800 de minimis door with no duty. In 2025 both closed. This is the story of Colin Huang, Pinduoduo, the Super Bowl ads, the de minimis loophole, the 40% ad rule and why a store that sold the same made more.",
+ "cold_open": "Flat sales, more profit",
+ "tags": [
+  "how temu makes money",
+  "Temu",
+  "Temu business model",
+  "PDD Holdings",
+  "Pinduoduo",
+  "Temu de minimis",
+  "Temu tariffs",
+  "Colin Huang",
+  "Temu earnings",
+  "PDD stock",
+  "business explained",
+  "Priced In"
+ ],
+ "category_id": "27",
+ "disclaimer": "This video is for education and entertainment. It is not financial advice. Analyst estimates are labelled as estimates.",
+ "thumbnails": [
+  {
+   "id": "ads-off",
+   "layout": "hero",
+   "bg": "navy",
+   "hero": {"img": "@temu-logo", "kind": "logo"},
+   "arrow": "up",
+   "lines": [{"t": "ADS OFF", "c": "text"}, {"t": "+25%", "c": "marker"}]
+  },
+  {
+   "id": "the-door",
+   "layout": "hero",
+   "bg": "purple",
+   "hero": {"img": "@temu-package", "kind": "photo", "pos": "50% 50%"},
+   "lines": [{"t": "$800", "c": "marker"}, {"t": "DOOR SHUT", "c": "text"}]
+  },
+  {
+   "id": "vs-amazon",
+   "layout": "versus",
+   "bg": "teal",
+   "hero": {"img": "@temu-logo", "kind": "logo"},
+   "rival": {"img": "@amazon-logo", "kind": "logo"},
+   "lines": [{"t": "WHO PAYS?", "c": "text"}]
+  }
+ ],
+ "thumbnail_pick": "ads-off",
+ "hashtags": ["#temu"],
+ "playlist": "Business Breakdowns: Why Companies Rise and Fall",
+ "next_video": "",
+ "altered_content": {
+  "value": false,
+  "reason": "Real licensed photos, charts, maps and kinetic text; no realistic AI or 3D scene of a real person or event."
+ },
+ "pinned_question": "Do you still order from Temu after the price rises? Tell me below."
+}
