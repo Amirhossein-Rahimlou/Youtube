@@ -87,7 +87,7 @@
   "v-intercom-1": {
    "need": "v-intercom",
    "pick": "pixabay:28237",
-   "start": 0,
+   "start": 20,
    "seconds": 10
   },
   "v-intercom-2": {
@@ -171,8 +171,8 @@
   "v-door-night-1": {
    "need": "v-door-night",
    "pick": "pixabay:6714",
-   "start": 0,
-   "seconds": 10
+   "start": 1.5,
+   "seconds": 9.3
   },
   "v-basement-1": {
    "need": "v-basement",
