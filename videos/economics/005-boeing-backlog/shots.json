@@ -1,0 +1,2261 @@
+{
+ "look": {
+  "accent": "marker",
+  "paper": "newsprint",
+  "chapter": "numeral",
+  "ledger": "stamps",
+  "number": "split",
+  "kinetic": "slam",
+  "photo": "print",
+  "grade": "mono"
+ },
+ "music": [
+  {
+   "at": "",
+   "track": "tension"
+  },
+  {
+   "at": "Boeing starts in Seattle in 1916",
+   "track": "warm"
+  },
+  {
+   "at": "Now look at where the money went",
+   "track": "pulse"
+  },
+  {
+   "at": "On December first, 2010",
+   "track": "rise"
+  },
+  {
+   "at": "On October twenty ninth, 2018",
+   "track": "dark"
+  },
+  {
+   "at": "Boeing says it has learned",
+   "track": "tension"
+  },
+  {
+   "at": "Then the workers walk out",
+   "track": "pulse"
+  },
+  {
+   "at": "So why don't the customers just leave",
+   "track": "rise"
+  },
+  {
+   "at": "Go back to 1997",
+   "track": "resolve"
+  }
+ ],
+ "endcard": {
+  "line": "Would you fly on the next 737?"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "at": "",
+   "kind": "clip",
+   "shows": "a 737 fuselage moving down a dim assembly line",
+   "props": {
+    "video": "@aircraft-factory-5"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s002",
+   "at": "seven hundred forty five billion",
+   "kind": "number",
+   "shows": "Boeing backlog $745B",
+   "props": {
+    "value": 745,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Boeing order backlog · record",
+    "decimals": 0
+   },
+   "src": "Backlog"
+  },
+  {
+   "id": "s003",
+   "at": "orders on its books",
+   "kind": "clip",
+   "shows": "airliners taxiing at a busy airport",
+   "props": {
+    "video": "@airport-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s004",
+   "at": "The biggest backlog in its history",
+   "kind": "photo",
+   "shows": "737 fuselages on the assembly line",
+   "props": {
+    "img": "@737-assembly",
+    "style": "full",
+    "tag": "Renton, Washington"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s005",
+   "at": "More than six thousand three hundred airplanes",
+   "kind": "number",
+   "shows": "6,300+ airplanes ordered",
+   "props": {
+    "value": 6300,
+    "suffix": "+",
+    "kicker": "Airplanes already ordered",
+    "decimals": 0
+   },
+   "src": "Backlog",
+   "in": "push"
+  },
+  {
+   "id": "s006",
+   "at": "that airlines have already promised to buy",
+   "kind": "clip",
+   "shows": "airliners at gates",
+   "props": {
+    "video": "@airport"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s007",
+   "at": "And yet this month, its stock is down",
+   "kind": "line",
+   "shows": "Boeing shares 2026, falling",
+   "props": {
+    "title": "Boeing shares · 2026",
+    "unit": "%",
+    "points": [
+     {
+      "x": "Jan",
+      "y": 0
+     },
+     {
+      "x": "May",
+      "y": -8
+     },
+     {
+      "x": "Oct",
+      "y": -18
+     },
+     {
+      "x": "Nov",
+      "y": -25
+     }
+    ],
+    "tone": "red"
+   },
+   "src": "Stock 2026"
+  },
+  {
+   "id": "s008",
+   "at": "And its airplane business is cutting",
+   "kind": "docket",
+   "shows": "internal memo: job cuts",
+   "props": {
+    "lines": [
+     "BOEING COMMERCIAL AIRPLANES",
+     "Internal memo · November 2026",
+     "",
+     "Workforce reduction:",
+     "about 2,500 positions"
+    ],
+    "stamp": "2,500 jobs",
+    "stampAt": 100,
+    "focusLine": 4,
+    "cps": 2.6
+   },
+   "src": "Job cuts"
+  },
+  {
+   "id": "s009",
+   "at": "So how does a company with more customers",
+   "kind": "kinetic",
+   "shows": "key line: Full order book. Empty factory slots.",
+   "props": {
+    "lines": [
+     "Full order book.",
+     "*Empty factory slots.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s010",
+   "at": "The problem is not demand",
+   "kind": "clip",
+   "shows": "a jet taking off",
+   "props": {
+    "video": "@jet-takeoff"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s011",
+   "at": "The problem is the factory",
+   "kind": "kinetic",
+   "shows": "key line: Not demand. The factory.",
+   "props": {
+    "lines": [
+     "Not demand.",
+     "*The factory.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s012",
+   "at": "we have to go back almost thirty years",
+   "kind": "clip",
+   "shows": "archive footage of 1960s airliners",
+   "props": {
+    "video": "@archive-aviation"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s013",
+   "at": "Boeing starts in Seattle in 1916",
+   "kind": "chapter",
+   "shows": "chapter 1 title",
+   "props": {
+    "n": 1,
+    "title": "The airplane company",
+    "sub": "1916 – 2001"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s014",
+   "at": "when a timber businessman named William Boeing",
+   "kind": "photo",
+   "shows": "archive portrait of William Boeing",
+   "props": {
+    "img": "@william-boeing",
+    "style": "print",
+    "tag": "William Boeing · founder, 1916",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s015",
+   "at": "begins building seaplanes",
+   "kind": "map",
+   "shows": "map: Seattle",
+   "props": {
+    "focus": [
+     "WA"
+    ],
+    "label": "Seattle · 1916",
+    "pins": [
+     {
+      "lon": -122.33,
+      "lat": 47.6,
+      "label": "Seattle"
+     }
+    ],
+    "zoom": 5
+   },
+   "src": "Founded"
+  },
+  {
+   "id": "s016",
+   "at": "For most of the twentieth century",
+   "kind": "photo",
+   "shows": "1968 Boeing 747 rollout at Everett",
+   "props": {
+    "img": "@boeing-747-rollout",
+    "style": "full",
+    "tag": "747 rollout · Everett, 1968"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s017",
+   "at": "The 707 started the jet age",
+   "kind": "kinetic",
+   "shows": "key line: 707: the jet age. 747: flying for everyone.",
+   "props": {
+    "lines": [
+     "707: the jet age.",
+     "*747: flying for everyone.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s018",
+   "at": "It was run from Seattle, next to its factories",
+   "kind": "photo",
+   "shows": "Boeing Everett factory, largest building by volume",
+   "props": {
+    "img": "@everett-factory",
+    "style": "full",
+    "tag": "Everett factory"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s019",
+   "at": "by people who mostly started as engineers",
+   "kind": "clip",
+   "shows": "engineers and mechanics on an aircraft floor",
+   "props": {
+    "video": "@aircraft-factory"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s020",
+   "at": "Then, on August first, 1997",
+   "kind": "logo",
+   "shows": "Boeing and McDonnell Douglas logos",
+   "props": {
+    "logo": "@boeing-logo",
+    "right": "@mdd-logo",
+    "label": "Merger completed · August 1, 1997"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s021",
+   "at": "On paper, Boeing bought McDonnell Douglas",
+   "kind": "kinetic",
+   "shows": "key line: Who bought whom?",
+   "props": {
+    "lines": [
+     "Who bought",
+     "*whom?*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s022",
+   "at": "many people inside and outside Boeing",
+   "kind": "photo",
+   "shows": "Boeing factory exterior",
+   "props": {
+    "img": "@everett-factory-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s023",
+   "at": "Several McDonnell Douglas executives",
+   "kind": "logo",
+   "shows": "McDonnell Douglas logo",
+   "props": {
+    "logo": "@mdd-logo",
+    "label": "McDonnell Douglas"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s024",
+   "at": "Hold on to that idea",
+   "kind": "kinetic",
+   "shows": "key line: Hold on to that. It comes back.",
+   "props": {
+    "lines": [
+     "Hold on to that.",
+     "*It comes back.*"
+    ]
+   }
+  },
+  {
+   "id": "s025",
+   "at": "In 2001, Boeing moves its head office",
+   "kind": "map",
+   "shows": "map: Seattle to Chicago",
+   "props": {
+    "label": "Head office moves · 2001",
+    "pins": [
+     {
+      "lon": -122.33,
+      "lat": 47.6,
+      "label": "Seattle"
+     },
+     {
+      "lon": -87.63,
+      "lat": 41.88,
+      "label": "Chicago"
+     }
+    ],
+    "route": [
+     {
+      "lon": -122.33,
+      "lat": 47.6
+     },
+     {
+      "lon": -87.63,
+      "lat": 41.88
+     }
+    ],
+    "zoom": 1.6
+   },
+   "src": "HQ"
+  },
+  {
+   "id": "s026",
+   "at": "More than a thousand miles from the factories",
+   "kind": "photo",
+   "shows": "Boeing headquarters building, Chicago",
+   "props": {
+    "img": "@chicago-hq",
+    "style": "full",
+    "tag": "Chicago head office · 2001"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s027",
+   "at": "In 2022, it moves again",
+   "kind": "number",
+   "shows": "move to Arlington 2022",
+   "props": {
+    "value": 2022,
+    "kicker": "Head office to Arlington, Virginia",
+    "decimals": 0
+   },
+   "src": "HQ",
+   "in": "flash"
+  },
+  {
+   "id": "s028",
+   "at": "Now look at where the money went",
+   "kind": "chapter",
+   "shows": "chapter 2 title",
+   "props": {
+    "n": 2,
+    "title": "Sixty billion dollars",
+    "sub": "2013 – 2019"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s029",
+   "at": "From 2013 to 2019, Boeing spent",
+   "kind": "ledger",
+   "shows": "$60B to shareholders",
+   "props": {
+    "title": "Boeing · 2013 to 2019",
+    "rows": [
+     {
+      "label": "Dividends",
+      "detail": "to shareholders",
+      "stamp": "paid",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Buybacks",
+      "detail": "own shares",
+      "stamp": "bought",
+      "tone": "ink",
+      "at": 60
+     },
+     {
+      "label": "Total",
+      "detail": "seven years",
+      "stamp": "$60B+",
+      "tone": "red",
+      "at": 100
+     }
+    ]
+   },
+   "src": "Buybacks"
+  },
+  {
+   "id": "s030",
+   "at": "buying back its own shares",
+   "kind": "clip",
+   "shows": "money counted",
+   "props": {
+    "video": "@money"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s031",
+   "at": "That is about twice what it cost",
+   "kind": "bars",
+   "shows": "$60B vs 787 cost",
+   "props": {
+    "title": "Billions of dollars",
+    "items": [
+     {
+      "label": "To shareholders",
+      "value": 60,
+      "tone": "red"
+     },
+     {
+      "label": "787 development",
+      "value": 32,
+      "tone": "ink"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 0
+   },
+   "src": "787 cost",
+   "in": "push"
+  },
+  {
+   "id": "s032",
+   "at": "its newest airplane at the time",
+   "kind": "photo",
+   "shows": "Boeing 787 Dreamliner",
+   "props": {
+    "img": "@787",
+    "style": "full",
+    "tag": "787 Dreamliner"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s033",
+   "at": "Buybacks are not illegal",
+   "kind": "kinetic",
+   "shows": "key line: Money back to owners. Not into new planes.",
+   "props": {
+    "lines": [
+     "Money back to owners.",
+     "*Not into new planes.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s034",
+   "at": "every dollar sent back to shareholders",
+   "kind": "clip",
+   "shows": "Wall Street",
+   "props": {
+    "video": "@wall-street"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s035",
+   "at": "And Boeing was about to need a new airplane",
+   "kind": "kinetic",
+   "shows": "key line: About to need a new airplane.",
+   "props": {
+    "lines": [
+     "About to need",
+     "*a new airplane.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s036",
+   "at": "On December first, 2010",
+   "kind": "chapter",
+   "shows": "chapter 3 title",
+   "props": {
+    "n": 3,
+    "title": "The decision",
+    "sub": "2010 – 2017"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s037",
+   "at": "Airbus launches the A320neo",
+   "kind": "photo",
+   "shows": "Airbus A320neo",
+   "props": {
+    "img": "@a320neo",
+    "style": "full",
+    "tag": "Airbus A320neo · Dec 1, 2010"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s038",
+   "at": "Same body as its best seller",
+   "kind": "logo",
+   "shows": "Airbus logo",
+   "props": {
+    "logo": "@airbus-logo",
+    "label": "New engines, less fuel"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s039",
+   "at": "Then, on July twentieth, 2011, American Airlines",
+   "kind": "logo",
+   "shows": "American Airlines logo",
+   "props": {
+    "logo": "@american-airlines-logo",
+    "label": "American Airlines · July 20, 2011"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s040",
+   "at": "orders two hundred sixty Airbus jets",
+   "kind": "number",
+   "shows": "260 Airbus jets",
+   "props": {
+    "value": 260,
+    "kicker": "Airbus jets ordered by a Boeing customer",
+    "decimals": 0,
+    "tone": "red"
+   },
+   "src": "American order"
+  },
+  {
+   "id": "s041",
+   "at": "Six weeks later, on August thirtieth",
+   "kind": "timeline",
+   "shows": "6 weeks: July 20 to Aug 30, 2011",
+   "props": {
+    "title": "Summer 2011",
+    "events": [
+     {
+      "year": "Jul 20",
+      "label": "American orders Airbus"
+     },
+     {
+      "year": "Aug 30",
+      "label": "Boeing: re-engine the 737"
+     }
+    ]
+   },
+   "src": "MAX launch"
+  },
+  {
+   "id": "s042",
+   "at": "No new airplane",
+   "kind": "clip",
+   "shows": "a boardroom meeting",
+   "props": {
+    "video": "@v-boardroom"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s043",
+   "at": "Instead, put bigger, more efficient engines",
+   "kind": "kinetic",
+   "shows": "key line: No new plane. New engines on a 1960s design.",
+   "props": {
+    "lines": [
+     "No new plane.",
+     "*New engines on a 1960s design.*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s044",
+   "at": "They call it the 737 MAX",
+   "kind": "photo",
+   "shows": "Boeing 737 MAX in flight",
+   "props": {
+    "img": "@737-max",
+    "style": "full",
+    "tag": "737 MAX"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s045",
+   "at": "The new engines are bigger",
+   "kind": "photo",
+   "shows": "LEAP-1B engine under the 737 MAX wing",
+   "props": {
+    "img": "@leap-engine",
+    "style": "full",
+    "tag": "Bigger engine · further forward, higher"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s046",
+   "at": "they sit further forward and higher",
+   "kind": "clip",
+   "shows": "a jet engine on a wing in a hangar",
+   "props": {
+    "video": "@hangar-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s047",
+   "at": "That changes how the plane handles",
+   "kind": "kinetic",
+   "shows": "key line: New engines. New handling.",
+   "props": {
+    "lines": [
+     "New engines.",
+     "*New handling.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s048",
+   "at": "Boeing's fix is software",
+   "kind": "docket",
+   "shows": "MCAS explained",
+   "props": {
+    "lines": [
+     "MCAS",
+     "Maneuvering Characteristics",
+     "Augmentation System",
+     "",
+     "Pushes the nose down automatically.",
+     "Input: one angle-of-attack sensor."
+    ],
+    "stamp": "One sensor",
+    "stampAt": 120,
+    "focusLine": 4,
+    "cps": 2.6
+   },
+   "src": "MCAS"
+  },
+  {
+   "id": "s049",
+   "at": "Investigators later found",
+   "kind": "kinetic",
+   "shows": "key line: One faulty sensor could trigger it.",
+   "props": {
+    "lines": [
+     "One faulty sensor",
+     "*could trigger it.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s050",
+   "at": "And many pilots were never told",
+   "kind": "clip",
+   "shows": "pilots in a cockpit",
+   "props": {
+    "video": "@cockpit"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s051",
+   "at": "The FAA certifies the 737 MAX",
+   "kind": "ledger",
+   "shows": "certification and first delivery",
+   "props": {
+    "title": "737 MAX",
+    "rows": [
+     {
+      "label": "FAA certification",
+      "detail": "",
+      "stamp": "Mar 8, 2017",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "First delivery",
+      "detail": "",
+      "stamp": "May 16, 2017",
+      "tone": "green",
+      "at": 70
+     }
+    ]
+   },
+   "src": "Certification"
+  },
+  {
+   "id": "s052",
+   "at": "Orders pour in",
+   "kind": "clip",
+   "shows": "a 737 taking off",
+   "props": {
+    "video": "@jet-takeoff-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s053",
+   "at": "On October twenty ninth, 2018",
+   "kind": "chapter",
+   "shows": "chapter 4 title",
+   "props": {
+    "n": 4,
+    "title": "346",
+    "sub": "2018 – 2021"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s054",
+   "at": "Lion Air Flight 610 crashes",
+   "kind": "kinetic",
+   "shows": "Lion Air 610",
+   "props": {
+    "lines": [
+     "October 29, 2018.",
+     "Lion Air Flight 610.",
+     "*189 people.*"
+    ],
+    "size": 110
+   },
+   "src": "Lion Air 610"
+  },
+  {
+   "id": "s055",
+   "at": "off Indonesia, minutes after takeoff",
+   "kind": "map",
+   "shows": "map: Jakarta, Indonesia",
+   "props": {
+    "world": true,
+    "focus": [
+     "Indonesia"
+    ],
+    "label": "Off Jakarta · Oct 29, 2018",
+    "pins": [
+     {
+      "lon": 107.1,
+      "lat": -5.8,
+      "label": "Java Sea"
+     }
+    ],
+    "zoom": 2.4
+   },
+   "src": "Lion Air 610"
+  },
+  {
+   "id": "s056",
+   "at": "on March tenth, 2019",
+   "kind": "kinetic",
+   "shows": "Ethiopian 302",
+   "props": {
+    "lines": [
+     "March 10, 2019.",
+     "Ethiopian Airlines Flight 302.",
+     "*157 people.*"
+    ],
+    "size": 110
+   },
+   "src": "Ethiopian 302"
+  },
+  {
+   "id": "s057",
+   "at": "crashes near Addis Ababa",
+   "kind": "map",
+   "shows": "map: Addis Ababa, Ethiopia",
+   "props": {
+    "world": true,
+    "focus": [
+     "Ethiopia"
+    ],
+    "label": "Near Addis Ababa · Mar 10, 2019",
+    "pins": [
+     {
+      "lon": 39.25,
+      "lat": 8.88,
+      "label": "Bishoftu"
+     }
+    ],
+    "zoom": 2.4
+   },
+   "src": "Ethiopian 302"
+  },
+  {
+   "id": "s058",
+   "at": "Three hundred forty six people",
+   "kind": "number",
+   "shows": "346",
+   "props": {
+    "value": 346,
+    "kicker": "People killed",
+    "decimals": 0,
+    "tone": "text"
+   },
+   "src": "Crashes",
+   "reveal": true
+  },
+  {
+   "id": "s059",
+   "at": "Both crashes were linked to MCAS",
+   "kind": "kinetic",
+   "shows": "key line: Both linked to MCAS.",
+   "props": {
+    "lines": [
+     "Both linked",
+     "*to MCAS.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s060",
+   "at": "China grounds the plane first",
+   "kind": "map",
+   "shows": "world grounding the MAX",
+   "props": {
+    "world": true,
+    "focus": [
+     "China",
+     "Indonesia",
+     "Ethiopia",
+     "United Kingdom",
+     "Germany",
+     "France",
+     "Australia",
+     "India",
+     "Canada",
+     "United States of America",
+     "Brazil"
+    ],
+    "label": "Grounded worldwide · March 11–13, 2019",
+    "zoom": 1.0
+   },
+   "src": "Grounding"
+  },
+  {
+   "id": "s061",
+   "at": "Every 737 MAX on Earth stays on the ground",
+   "kind": "number",
+   "shows": "20 months grounded",
+   "props": {
+    "value": 20,
+    "suffix": " months",
+    "kicker": "737 MAX grounded",
+    "decimals": 0
+   },
+   "src": "Grounding",
+   "in": "flash"
+  },
+  {
+   "id": "s062",
+   "at": "Three hundred eighty seven airplanes, parked",
+   "kind": "photo",
+   "shows": "rows of grounded 737 MAX jets",
+   "props": {
+    "img": "@parked-max",
+    "style": "full",
+    "tag": "387 airplanes parked"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s063",
+   "at": "Boeing keeps building them anyway",
+   "kind": "clip",
+   "shows": "aircraft assembly continues",
+   "props": {
+    "video": "@aircraft-factory-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s064",
+   "at": "In December 2019, the board removes the CEO",
+   "kind": "photo",
+   "shows": "Dennis Muilenburg",
+   "props": {
+    "img": "@dennis-muilenburg",
+    "style": "print",
+    "tag": "Dennis Muilenburg · CEO 2015–2019",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s065",
+   "at": "Dave Calhoun, a board member, takes over",
+   "kind": "photo",
+   "shows": "Dave Calhoun",
+   "props": {
+    "img": "@dave-calhoun",
+    "style": "print",
+    "tag": "Dave Calhoun · CEO 2020–2024",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s066",
+   "at": "The grounding costs Boeing about twenty billion",
+   "kind": "ledger",
+   "shows": "grounding costs",
+   "props": {
+    "title": "Cost of the grounding",
+    "rows": [
+     {
+      "label": "Direct",
+      "detail": "fines, compensation, legal",
+      "stamp": "$20B",
+      "tone": "red",
+      "at": 20
+     },
+     {
+      "label": "Indirect",
+      "detail": "lost orders",
+      "stamp": "$60B+",
+      "tone": "red",
+      "at": 70
+     },
+     {
+      "label": "Cancelled orders",
+      "detail": "",
+      "stamp": "≈1,200",
+      "tone": "ink",
+      "at": 120
+     }
+    ]
+   },
+   "src": "Grounding cost"
+  },
+  {
+   "id": "s067",
+   "at": "from about one thousand two hundred cancelled orders",
+   "kind": "number",
+   "shows": "1,200 cancelled orders",
+   "props": {
+    "value": 1200,
+    "kicker": "Orders cancelled",
+    "decimals": 0,
+    "tone": "red"
+   },
+   "src": "Grounding cost",
+   "in": "push"
+  },
+  {
+   "id": "s068",
+   "at": "Remember the sixty billion dollars",
+   "kind": "kinetic",
+   "shows": "key line: $60B out to shareholders. $60B lost on the MAX.",
+   "props": {
+    "lines": [
+     "$60B out to shareholders.",
+     "*$60B lost on the MAX.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s069",
+   "at": "In January 2021, Boeing agrees to pay",
+   "kind": "logo",
+   "shows": "US Department of Justice seal",
+   "props": {
+    "logo": "@doj-seal",
+    "label": "Justice Department · January 7, 2021"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s070",
+   "at": "over two and a half billion dollars",
+   "kind": "number",
+   "shows": "$2.5B settlement",
+   "props": {
+    "value": 2.5,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Deferred prosecution agreement"
+   },
+   "src": "DOJ"
+  },
+  {
+   "id": "s071",
+   "at": "over how it dealt with the FAA",
+   "kind": "kinetic",
+   "shows": "key line: A criminal charge: misleading the FAA.",
+   "props": {
+    "lines": [
+     "A criminal charge:",
+     "*misleading the FAA.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s072",
+   "at": "Two hundred forty three point six million",
+   "kind": "number",
+   "shows": "$243.6M penalty",
+   "props": {
+    "value": 243.6,
+    "prefix": "$",
+    "suffix": "M",
+    "decimals": 1,
+    "kicker": "Criminal penalty"
+   },
+   "src": "DOJ"
+  },
+  {
+   "id": "s073",
+   "at": "One point seven seven billion goes to airlines",
+   "kind": "number",
+   "shows": "$1.77B airlines",
+   "props": {
+    "value": 1.77,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 2,
+    "kicker": "To airlines for parked planes"
+   },
+   "src": "DOJ",
+   "in": "whip"
+  },
+  {
+   "id": "s074",
+   "at": "Five hundred million goes to a fund",
+   "kind": "photo",
+   "shows": "Ethiopian Airlines 737 MAX",
+   "props": {
+    "img": "@ethiopian-max",
+    "style": "full",
+    "tag": "$500M fund for the families"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s075",
+   "at": "Boeing says it has learned",
+   "kind": "chapter",
+   "shows": "chapter 5 title",
+   "props": {
+    "n": 5,
+    "title": "Four missing bolts",
+    "sub": "2024"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s076",
+   "at": "The plane flies again from November 2020",
+   "kind": "clip",
+   "shows": "a 737 MAX back in service",
+   "props": {
+    "video": "@jet-takeoff-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s077",
+   "at": "Then comes January fifth, 2024",
+   "kind": "logo",
+   "shows": "Alaska Airlines logo",
+   "props": {
+    "logo": "@alaska-airlines-logo",
+    "label": "Flight 1282 · Jan 5, 2024 · 5:06 PM"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s078",
+   "at": "at about sixteen thousand feet",
+   "kind": "number",
+   "shows": "16,000 feet",
+   "props": {
+    "value": 16000,
+    "suffix": " ft",
+    "kicker": "Altitude when the door plug blew out",
+    "decimals": 0
+   },
+   "src": "Alaska 1282"
+  },
+  {
+   "id": "s079",
+   "at": "a panel called a door plug blows out",
+   "kind": "photo",
+   "shows": "Alaska 1282 door plug opening (NTSB)",
+   "props": {
+    "img": "@alaska-1282",
+    "style": "full",
+    "tag": "Door plug · 737 MAX 9"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s080",
+   "at": "The crew lands back in Portland",
+   "kind": "clip",
+   "shows": "airplane cabin with passengers",
+   "props": {
+    "video": "@cabin"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s081",
+   "at": "Nobody dies",
+   "kind": "ledger",
+   "shows": "171 + 6, 0 killed",
+   "props": {
+    "title": "Alaska Airlines Flight 1282",
+    "rows": [
+     {
+      "label": "Passengers",
+      "detail": "",
+      "stamp": "171",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Crew",
+      "detail": "",
+      "stamp": "6",
+      "tone": "ink",
+      "at": 50
+     },
+     {
+      "label": "Killed",
+      "detail": "",
+      "stamp": "0",
+      "tone": "green",
+      "at": 80
+     }
+    ]
+   },
+   "src": "Alaska 1282"
+  },
+  {
+   "id": "s082",
+   "at": "A month later, federal investigators",
+   "kind": "logo",
+   "shows": "NTSB seal",
+   "props": {
+    "logo": "@ntsb-seal",
+    "label": "NTSB preliminary report · Feb 6, 2024"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s083",
+   "at": "The four bolts that hold the door plug",
+   "kind": "number",
+   "shows": "four bolts missing",
+   "props": {
+    "value": 4,
+    "kicker": "Bolts missing",
+    "decimals": 0,
+    "tone": "red"
+   },
+   "src": "Alaska 1282",
+   "in": "flash"
+  },
+  {
+   "id": "s084",
+   "at": "Boeing's own records showed the plug",
+   "kind": "clip",
+   "shows": "factory detail: bolts and rivets",
+   "props": {
+    "video": "@rivets"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s085",
+   "at": "This time it was not a software design",
+   "kind": "kinetic",
+   "shows": "key line: Not a design flaw. A factory flaw.",
+   "props": {
+    "lines": [
+     "Not a design flaw.",
+     "*A factory flaw.*"
+    ]
+   },
+   "reveal": true,
+   "in": "push"
+  },
+  {
+   "id": "s086",
+   "at": "And the FAA responds by refusing",
+   "kind": "logo",
+   "shows": "FAA seal",
+   "props": {
+    "logo": "@faa-seal",
+    "label": "No faster 737 production until quality is fixed"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s087",
+   "at": "until it fixes its quality control",
+   "kind": "clip",
+   "shows": "an inspector checking fasteners",
+   "props": {
+    "video": "@rivets-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s088",
+   "at": "In March 2024, Calhoun says he will step down",
+   "kind": "headline",
+   "shows": "Calhoun to step down",
+   "props": {
+    "source": "Boeing",
+    "date": "March 25, 2024",
+    "text": "CEO Dave Calhoun to step down at the end of 2024",
+    "deck": "Board chair also leaves."
+   },
+   "src": "Calhoun exit"
+  },
+  {
+   "id": "s089",
+   "at": "In July 2024, Boeing pleads guilty",
+   "kind": "photo",
+   "shows": "Boeing executive at a congressional hearing",
+   "props": {
+    "img": "@capitol-hearing",
+    "style": "full",
+    "tag": "Guilty plea · July 2024"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s090",
+   "at": "In December, a federal judge rejects",
+   "kind": "kinetic",
+   "shows": "key line: December 2024: judge rejects the deal.",
+   "props": {
+    "lines": [
+     "December 2024:",
+     "*judge rejects the deal.*"
+    ]
+   }
+  },
+  {
+   "id": "s091",
+   "at": "The legal fight over the crashes drags on",
+   "kind": "kinetic",
+   "shows": "key line: The legal fight drags on.",
+   "props": {
+    "lines": [
+     "The legal fight",
+     "*drags on.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s092",
+   "at": "Then the workers walk out",
+   "kind": "chapter",
+   "shows": "chapter 6 title",
+   "props": {
+    "n": 6,
+    "title": "The bill comes due",
+    "sub": "2024 – 2025"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s093",
+   "at": "On September thirteenth, 2024",
+   "kind": "photo",
+   "shows": "machinists' picket line",
+   "props": {
+    "img": "@iam-strike",
+    "style": "full",
+    "tag": "Strike · Sept 13, 2024"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s094",
+   "at": "more than thirty three thousand machinists",
+   "kind": "number",
+   "shows": "33,000 machinists",
+   "props": {
+    "value": 33000,
+    "suffix": "+",
+    "kicker": "Machinists on strike",
+    "decimals": 0
+   },
+   "src": "Strike"
+  },
+  {
+   "id": "s095",
+   "at": "The factories stop for about seven weeks",
+   "kind": "clip",
+   "shows": "workers on a picket line",
+   "props": {
+    "video": "@protest"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s096",
+   "at": "They return with a thirty eight percent raise",
+   "kind": "number",
+   "shows": "38% raise",
+   "props": {
+    "value": 38,
+    "suffix": "%",
+    "kicker": "Raise over four years",
+    "decimals": 0,
+    "tone": "green"
+   },
+   "src": "Strike"
+  },
+  {
+   "id": "s097",
+   "at": "Boeing announces it will cut about seventeen thousand",
+   "kind": "number",
+   "shows": "17,000 job cuts",
+   "props": {
+    "value": 17000,
+    "kicker": "Jobs cut · 10% of workforce",
+    "decimals": 0,
+    "tone": "red"
+   },
+   "src": "Job cuts 2024",
+   "in": "whip"
+  },
+  {
+   "id": "s098",
+   "at": "To stay afloat, it sells new shares",
+   "kind": "ledger",
+   "shows": "share sale $19B",
+   "props": {
+    "title": "Share sale · October 2024",
+    "rows": [
+     {
+      "label": "New shares sold",
+      "detail": "",
+      "stamp": "≈ $19B",
+      "tone": "red",
+      "at": 20
+     }
+    ]
+   },
+   "src": "Share sale"
+  },
+  {
+   "id": "s099",
+   "at": "Owners who had received sixty billion",
+   "kind": "kinetic",
+   "shows": "key line: Got $60B. Asked to put $19B back.",
+   "props": {
+    "lines": [
+     "Got $60B.",
+     "*Asked to put $19B back.*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s100",
+   "at": "are now asked to put money back in",
+   "kind": "clip",
+   "shows": "trading floor",
+   "props": {
+    "video": "@wall-street-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s101",
+   "at": "Look at the profit line",
+   "kind": "bars",
+   "shows": "losses 2019-2024",
+   "props": {
+    "title": "Boeing net income ($B)",
+    "items": [
+     {
+      "label": "2019",
+      "value": 0.6,
+      "tone": "red"
+     },
+     {
+      "label": "2020",
+      "value": 11.9,
+      "tone": "red"
+     },
+     {
+      "label": "2021",
+      "value": 4.2,
+      "tone": "red"
+     },
+     {
+      "label": "2022",
+      "value": 5.1,
+      "tone": "red"
+     },
+     {
+      "label": "2023",
+      "value": 2.2,
+      "tone": "red"
+     },
+     {
+      "label": "2024",
+      "value": 11.8,
+      "tone": "red"
+     }
+    ],
+    "prefix": "-$",
+    "suffix": "B"
+   },
+   "src": "Net income",
+   "in": "push"
+  },
+  {
+   "id": "s102",
+   "at": "Close to thirty six billion dollars in total",
+   "kind": "number",
+   "shows": "$36B lost",
+   "props": {
+    "value": 36,
+    "prefix": "-$",
+    "suffix": "B",
+    "kicker": "Losses · 2019 to 2024",
+    "tone": "red",
+    "decimals": 0
+   },
+   "src": "Net income"
+  },
+  {
+   "id": "s103",
+   "at": "In 2025, it finally made a profit again",
+   "kind": "number",
+   "shows": "2025 profit $2.2B",
+   "props": {
+    "value": 2.2,
+    "prefix": "+$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Net income · 2025",
+    "tone": "green"
+   },
+   "src": "Net income",
+   "in": "zoom"
+  },
+  {
+   "id": "s104",
+   "at": "So by 2026, the new CEO",
+   "kind": "chapter",
+   "shows": "chapter 7 title",
+   "props": {
+    "n": 7,
+    "title": "The wings",
+    "sub": "2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s105",
+   "at": "Kelly Ortberg, has one job",
+   "kind": "photo",
+   "shows": "Kelly Ortberg",
+   "props": {
+    "img": "@kelly-ortberg",
+    "style": "print",
+    "tag": "Kelly Ortberg · CEO since Aug 2024",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s106",
+   "at": "Build the planes customers already ordered",
+   "kind": "kinetic",
+   "shows": "key line: Build the planes already ordered.",
+   "props": {
+    "lines": [
+     "Build the planes",
+     "*already ordered.*"
+    ]
+   }
+  },
+  {
+   "id": "s107",
+   "at": "There is real progress",
+   "kind": "ledger",
+   "shows": "MAX 7, MAX 10, Everett line",
+   "props": {
+    "title": "2026 progress",
+    "rows": [
+     {
+      "label": "737 MAX 7",
+      "detail": "FAA certified",
+      "stamp": "Aug 2026",
+      "tone": "green",
+      "at": 20
+     },
+     {
+      "label": "737 MAX 10",
+      "detail": "FAA certified",
+      "stamp": "Oct 2026",
+      "tone": "green",
+      "at": 60
+     },
+     {
+      "label": "4th 737 line",
+      "detail": "Everett",
+      "stamp": "July 2026",
+      "tone": "green",
+      "at": 100
+     }
+    ]
+   },
+   "src": "MAX 7 / MAX 10"
+  },
+  {
+   "id": "s108",
+   "at": "A fourth 737 production line opens",
+   "kind": "photo",
+   "shows": "Everett factory",
+   "props": {
+    "img": "@everett-factory-3",
+    "style": "full",
+    "tag": "Everett · 4th 737 line"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s109",
+   "at": "But the big new widebody, the 777X",
+   "kind": "photo",
+   "shows": "Boeing 777-9 test aircraft",
+   "props": {
+    "img": "@777x",
+    "style": "full",
+    "tag": "777-9 · first delivery 2027"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s110",
+   "at": "Its first delivery is now planned",
+   "kind": "kinetic",
+   "shows": "key line: 777X: 2027.",
+   "props": {
+    "lines": [
+     "777X:",
+     "*2027.*"
+    ]
+   }
+  },
+  {
+   "id": "s111",
+   "at": "The plan was to go from forty two",
+   "kind": "number",
+   "shows": "42 to 47 a month",
+   "props": {
+    "value": 47,
+    "kicker": "737s per month · target",
+    "decimals": 0,
+    "from": 42
+   },
+   "src": "737 rate",
+   "in": "whip"
+  },
+  {
+   "id": "s112",
+   "at": "Then fifty two",
+   "kind": "number",
+   "shows": "then 52",
+   "props": {
+    "value": 52,
+    "kicker": "Next target · 2nd half 2027",
+    "decimals": 0
+   },
+   "src": "737 rate"
+  },
+  {
+   "id": "s113",
+   "at": "Boeing could not get enough wings built",
+   "kind": "clip",
+   "shows": "wing assembly in a factory",
+   "props": {
+    "video": "@aircraft-factory-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s114",
+   "at": "The forty seven target is now pushed",
+   "kind": "kinetic",
+   "shows": "key line: 47 a month: early 2027.",
+   "props": {
+    "lines": [
+     "47 a month:",
+     "*early 2027.*"
+    ]
+   }
+  },
+  {
+   "id": "s115",
+   "at": "Ortberg told investors in October",
+   "kind": "quote",
+   "shows": "Ortberg quote",
+   "props": {
+    "text": "I am expecting it will take us into next year to get fully stable at this rate.",
+    "by": "Kelly Ortberg",
+    "role": "Boeing CEO · October 2026",
+    "img": "@kelly-ortberg"
+   },
+   "src": "Ortberg quote"
+  },
+  {
+   "id": "s116",
+   "at": "And November is slow",
+   "kind": "bars",
+   "shows": "10 vs 19",
+   "props": {
+    "title": "737 MAX deliveries, Nov 1–19",
+    "items": [
+     {
+      "label": "2025",
+      "value": 19,
+      "tone": "ink"
+     },
+     {
+      "label": "2026",
+      "value": 10,
+      "tone": "red"
+     }
+    ],
+    "decimals": 0
+   },
+   "src": "November deliveries"
+  },
+  {
+   "id": "s117",
+   "at": "Every plane that stays in the factory",
+   "kind": "photo",
+   "shows": "Renton 737 factory",
+   "props": {
+    "img": "@renton-factory",
+    "style": "full",
+    "tag": "Renton factory"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s118",
+   "at": "forty five point nine billion dollars of debt",
+   "kind": "number",
+   "shows": "$45.9B debt",
+   "props": {
+    "value": 45.9,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Debt · Sept 30, 2026",
+    "tone": "red"
+   },
+   "src": "Debt"
+  },
+  {
+   "id": "s119",
+   "at": "lost six and a half cents on every dollar",
+   "kind": "number",
+   "shows": "-6.5% margin",
+   "props": {
+    "value": -6.5,
+    "suffix": "%",
+    "decimals": 1,
+    "kicker": "Commercial Airplanes margin · Q3 2026",
+    "tone": "red"
+   },
+   "src": "Margin",
+   "in": "flash"
+  },
+  {
+   "id": "s120",
+   "at": "That is where the two thousand five hundred",
+   "kind": "docket",
+   "shows": "memo returns: job cuts",
+   "props": {
+    "lines": [
+     "BOEING COMMERCIAL AIRPLANES",
+     "",
+     "About 2,500 positions",
+     "about 5% of the business",
+     "",
+     "Notices expected: December 9"
+    ],
+    "stamp": "Dec 9",
+    "stampAt": 100,
+    "focusLine": 2,
+    "cps": 2.6
+   },
+   "src": "Job cuts"
+  },
+  {
+   "id": "s121",
+   "at": "Notices are expected around December",
+   "kind": "kinetic",
+   "shows": "key line: Notices: around December 9.",
+   "props": {
+    "lines": [
+     "Notices:",
+     "*around December 9.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s122",
+   "at": "So why don't the customers just leave",
+   "kind": "chapter",
+   "shows": "chapter 8 title",
+   "props": {
+    "n": 8,
+    "title": "Why airlines still wait",
+    "sub": "2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s123",
+   "at": "Only two companies in the world",
+   "kind": "logo",
+   "shows": "Airbus vs Boeing",
+   "props": {
+    "logo": "@airbus-logo",
+    "right": "@boeing-logo",
+    "label": "Only two makers of big passenger jets"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s124",
+   "at": "Airbus is sold out for years too",
+   "kind": "clip",
+   "shows": "airport apron with airliners",
+   "props": {
+    "video": "@airport-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s125",
+   "at": "Avolon ordered one hundred forty",
+   "kind": "number",
+   "shows": "140 MAX for Avolon",
+   "props": {
+    "value": 140,
+    "kicker": "737 MAX ordered by Avolon · Oct 2026",
+    "decimals": 0,
+    "tone": "green"
+   },
+   "src": "October orders",
+   "in": "zoom"
+  },
+  {
+   "id": "s126",
+   "at": "It was Boeing's best October",
+   "kind": "kinetic",
+   "shows": "key line: Best October since 1997.",
+   "props": {
+    "lines": [
+     "Best October",
+     "*since 1997.*"
+    ]
+   }
+  },
+  {
+   "id": "s127",
+   "at": "In May, China committed to two hundred",
+   "kind": "map",
+   "shows": "map: China order",
+   "props": {
+    "world": true,
+    "focus": [
+     "China"
+    ],
+    "label": "200 Boeing aircraft · May 20, 2026",
+    "pins": [
+     {
+      "lon": 116.4,
+      "lat": 39.9,
+      "label": "Beijing"
+     }
+    ],
+    "zoom": 2.4
+   },
+   "src": "China order"
+  },
+  {
+   "id": "s128",
+   "at": "That is why the backlog keeps growing",
+   "kind": "kinetic",
+   "shows": "key line: The backlog is a promise. Not money.",
+   "props": {
+    "lines": [
+     "The backlog is a promise.",
+     "*Not money.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s129",
+   "at": "The orders are real",
+   "kind": "kinetic",
+   "shows": "key line: The orders are real.",
+   "props": {
+    "lines": [
+     "The orders",
+     "*are real.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s130",
+   "at": "It turns into money only when a plane leaves",
+   "kind": "clip",
+   "shows": "a finished plane rolls out of a hangar",
+   "props": {
+    "video": "@hangar"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s131",
+   "at": "Here is the strangest number",
+   "kind": "bars",
+   "shows": "$745B vs $129B",
+   "props": {
+    "title": "Billions of dollars",
+    "items": [
+     {
+      "label": "Backlog",
+      "value": 745,
+      "tone": "ink"
+     },
+     {
+      "label": "Company value",
+      "value": 129,
+      "tone": "red"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 0
+   },
+   "src": "Market value",
+   "in": "flash"
+  },
+  {
+   "id": "s132",
+   "at": "every factory, every contract, every share",
+   "kind": "photo",
+   "shows": "Renton factory aerial",
+   "props": {
+    "img": "@renton-factory-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s133",
+   "at": "Less than one fifth of the orders",
+   "kind": "kinetic",
+   "shows": "key line: Worth less than one fifth of its orders.",
+   "props": {
+    "lines": [
+     "Worth less than",
+     "*one fifth of its orders.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s134",
+   "at": "Why so little? Because investors",
+   "kind": "line",
+   "shows": "free cash flow plan",
+   "props": {
+    "title": "Boeing free cash flow plan ($B)",
+    "unit": "$B",
+    "points": [
+     {
+      "x": "2026",
+      "y": 2
+     },
+     {
+      "x": "2027",
+      "y": 3
+     },
+     {
+      "x": "2028",
+      "y": 6
+     },
+     {
+      "x": "2029",
+      "y": 10
+     }
+    ],
+    "tone": "green"
+   },
+   "src": "FCF plan"
+  },
+  {
+   "id": "s135",
+   "at": "They pay for cash",
+   "kind": "clip",
+   "shows": "money",
+   "props": {
+    "video": "@money-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s136",
+   "at": "About two billion dollars of free cash",
+   "kind": "number",
+   "shows": "$2B this year",
+   "props": {
+    "value": 2,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Free cash · 2026",
+    "decimals": 0
+   },
+   "src": "FCF plan"
+  },
+  {
+   "id": "s137",
+   "at": "Ten billion in 2029",
+   "kind": "number",
+   "shows": "$10B in 2029",
+   "props": {
+    "value": 10,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Free cash target · 2029",
+    "decimals": 0,
+    "tone": "green"
+   },
+   "src": "FCF plan",
+   "in": "zoom"
+  },
+  {
+   "id": "s138",
+   "at": "Every month the factory slips",
+   "kind": "kinetic",
+   "shows": "key line: Every delay pushes the line to the right.",
+   "props": {
+    "lines": [
+     "Every delay pushes",
+     "*the line to the right.*"
+    ]
+   }
+  },
+  {
+   "id": "s139",
+   "at": "That is what the falling stock is pricing in",
+   "kind": "clip",
+   "shows": "stock screen falling",
+   "props": {
+    "video": "@stock-falling"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s140",
+   "at": "Most analysts still rate the stock",
+   "kind": "kinetic",
+   "shows": "key line: Education only. Not financial advice.",
+   "props": {
+    "lines": [
+     "Education only.",
+     "*Not financial advice.*"
+    ]
+   }
+  },
+  {
+   "id": "s141",
+   "at": "Some board members bought shares",
+   "kind": "photo",
+   "shows": "Boeing head office",
+   "props": {
+    "img": "@chicago-hq-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s142",
+   "at": "Go back to 1997",
+   "kind": "chapter",
+   "shows": "chapter 9 title",
+   "props": {
+    "n": 9,
+    "title": "The lesson",
+    "sub": "1997 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s143",
+   "at": "A company built by engineers merges",
+   "kind": "photo",
+   "shows": "1968 747 rollout",
+   "props": {
+    "img": "@boeing-747-rollout",
+    "style": "full",
+    "tag": "1968"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s144",
+   "at": "moves its head office far from its factories",
+   "kind": "map",
+   "shows": "Seattle to Chicago again",
+   "props": {
+    "label": "Far from the factories",
+    "pins": [
+     {
+      "lon": -122.33,
+      "lat": 47.6,
+      "label": "Factories"
+     },
+     {
+      "lon": -87.63,
+      "lat": 41.88,
+      "label": "Head office"
+     }
+    ],
+    "route": [
+     {
+      "lon": -122.33,
+      "lat": 47.6
+     },
+     {
+      "lon": -87.63,
+      "lat": 41.88
+     }
+    ],
+    "zoom": 1.6
+   },
+   "src": "HQ"
+  },
+  {
+   "id": "s145",
+   "at": "and sends more than sixty billion dollars",
+   "kind": "kinetic",
+   "shows": "key line: $60B+ in seven years.",
+   "props": {
+    "lines": [
+     "$60B+",
+     "*in seven years.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s146",
+   "at": "Every step that saved money then",
+   "kind": "timeline",
+   "shows": "the chain of decisions",
+   "props": {
+    "title": "How it broke",
+    "events": [
+     {
+      "year": "1997",
+      "label": "Merger"
+     },
+     {
+      "year": "2013–19",
+      "label": "$60B out"
+     },
+     {
+      "year": "2011",
+      "label": "MAX, not a new plane"
+     },
+     {
+      "year": "2019",
+      "label": "346 dead, grounded"
+     },
+     {
+      "year": "2024",
+      "label": "Door plug, strike"
+     }
+    ]
+   },
+   "src": "Buybacks"
+  },
+  {
+   "id": "s147",
+   "at": "The factory that cannot keep a steady pace",
+   "kind": "clip",
+   "shows": "a quiet factory floor",
+   "props": {
+    "video": "@aircraft-factory-4"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s148",
+   "at": "Boeing can still sell airplanes",
+   "kind": "kinetic",
+   "shows": "key line: You can't buy back trust.",
+   "props": {
+    "lines": [
+     "You can't buy back",
+     "*trust.*"
+    ]
+   },
+   "reveal": true
+  },
+  {
+   "id": "s149",
+   "at": "Seven hundred forty five billion dollars of them",
+   "kind": "number",
+   "shows": "$745B",
+   "props": {
+    "value": 745,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 0,
+    "kicker": "Already sold"
+   },
+   "src": "Backlog",
+   "in": "flash"
+  },
+  {
+   "id": "s150",
+   "at": "What it has to prove now is that it can build them",
+   "kind": "clip",
+   "shows": "a new 737 taking off at dusk",
+   "props": {
+    "video": "@jet-takeoff-4"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s151",
+   "at": "that it can build them",
+   "kind": "kinetic",
+   "shows": "key line: Can it build them?",
+   "props": {
+    "lines": [
+     "Can it",
+     "*build them?*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s152",
+   "at": "watch our Nvidia video next",
+   "kind": "endcard",
+   "shows": "end card: next video Nvidia",
+   "props": {}
+  }
+ ]
+}

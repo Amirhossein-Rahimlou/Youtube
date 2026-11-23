@@ -1,0 +1,61 @@
+{
+ "topic": "boeing-crisis",
+ "title": "What Happened to Boeing? $745 Billion in Orders, No Planes",
+ "title_tests": [
+  "Boeing Has $745 Billion of Orders. Why Is It Cutting Jobs?",
+  "Boeing Can Sell Planes. It Can't Build Them."
+ ],
+ "keyword": "what happened to boeing",
+ "intro": "What happened to Boeing? In November 2026 it holds a record $745 billion of orders, yet its stock is down about a quarter this year and its airplane business is cutting about 2,500 jobs.\n\nThe problem is not demand. It is the factory. From the 1997 McDonnell Douglas merger and $60 billion of buybacks to the 737 MAX decision, 346 deaths, four missing bolts, a 53-day strike and a 737 line that cannot reach 47 a month, this is how the world's airplane company lost the ability to build its own planes.",
+ "cold_open": "A record backlog",
+ "tags": [
+  "what happened to boeing",
+  "Boeing",
+  "Boeing crisis",
+  "Boeing 737 MAX",
+  "Boeing backlog",
+  "Boeing stock",
+  "Kelly Ortberg",
+  "Boeing layoffs",
+  "Alaska Airlines door plug",
+  "McDonnell Douglas merger",
+  "business explained",
+  "Priced In"
+ ],
+ "category_id": "27",
+ "disclaimer": "This video is for education and entertainment. It is not financial advice.",
+ "thumbnails": [
+  {
+   "id": "orders-no-planes",
+   "layout": "hero",
+   "bg": "orange",
+   "hero": {"img": "@737-max", "kind": "photo", "pos": "50% 50%"},
+   "arrow": "down",
+   "lines": [{"t": "$745B", "c": "marker"}, {"t": "STUCK", "c": "red"}]
+  },
+  {
+   "id": "four-bolts",
+   "layout": "hero",
+   "bg": "navy",
+   "hero": {"img": "@alaska-1282", "kind": "photo", "pos": "50% 50%"},
+   "lines": [{"t": "4 BOLTS", "c": "marker"}, {"t": "MISSING", "c": "text"}]
+  },
+  {
+   "id": "vs-airbus",
+   "layout": "versus",
+   "bg": "purple",
+   "hero": {"img": "@boeing-logo", "kind": "logo"},
+   "rival": {"img": "@airbus-logo", "kind": "logo"},
+   "lines": [{"t": "SOLD OUT", "c": "text"}]
+  }
+ ],
+ "thumbnail_pick": "orders-no-planes",
+ "hashtags": ["#boeing"],
+ "playlist": "Business Breakdowns: Why Companies Rise and Fall",
+ "next_video": "",
+ "altered_content": {
+  "value": false,
+  "reason": "Real licensed photos, charts, maps and kinetic text; no realistic AI or 3D scene of a real person or event."
+ },
+ "pinned_question": "Would you book a flight on a 737 MAX today? Tell me below."
+}

@@ -50,7 +50,7 @@ Then, on August first, 1997, Boeing completes a merger with its old rival, McDon
 
 [Kinetic text: Who bought whom?]
 
-On paper, Boeing bought McDonnell Douglas. But many people inside Boeing later said it felt the other way around. Several McDonnell Douglas executives took top jobs at the new Boeing. Hold on to that idea. It comes back.
+On paper, Boeing bought McDonnell Douglas. But many people inside and outside Boeing later said it felt the other way around. Several McDonnell Douglas executives took top jobs at the new Boeing. Hold on to that idea. It comes back.
 
 [Map animation: a line from Seattle to Chicago. Date: 2001.]
 
@@ -192,9 +192,9 @@ So by 2026, the new CEO, Kelly Ortberg, has one job. Build the planes customers 
 
 There is real progress. After years of delays, the FAA certifies the smaller 737 MAX 7 in August 2026, and the larger MAX 10 in October. A fourth 737 production line opens in Everett in July.
 
-[Photo: 777X. Stamp: still waiting.]
+[Photo: 777X. Stamp: first delivery 2027.]
 
-But the big new widebody, the 777X, still does not have full approval for flight testing.
+But the big new widebody, the 777X, is still in certification flight tests. Its first delivery is now planned for 2027.
 
 [Gauge: 737 production per month. Needle at 42. Target mark at 47.]
 
