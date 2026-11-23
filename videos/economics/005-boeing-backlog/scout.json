@@ -1,0 +1,505 @@
+{
+ "needs": [
+  {
+   "id": "boeing-logo",
+   "media": "logo",
+   "q": [
+    "Boeing logo",
+    "Boeing wordmark"
+   ],
+   "note": "Boeing logo"
+  },
+  {
+   "id": "mdd-logo",
+   "media": "logo",
+   "q": [
+    "McDonnell Douglas logo"
+   ],
+   "note": "McDonnell Douglas logo (1997 merger)"
+  },
+  {
+   "id": "airbus-logo",
+   "media": "logo",
+   "q": [
+    "Airbus logo"
+   ],
+   "note": "Airbus logo"
+  },
+  {
+   "id": "american-airlines-logo",
+   "media": "logo",
+   "q": [
+    "American Airlines logo"
+   ],
+   "note": "American Airlines logo (2011 order)"
+  },
+  {
+   "id": "alaska-airlines-logo",
+   "media": "logo",
+   "q": [
+    "Alaska Airlines logo"
+   ],
+   "note": "Alaska Airlines logo (Flight 1282)"
+  },
+  {
+   "id": "doj-seal",
+   "media": "logo",
+   "q": [
+    "United States Department of Justice seal",
+    "DOJ seal"
+   ],
+   "note": "DOJ seal (2021 agreement)"
+  },
+  {
+   "id": "ntsb-seal",
+   "media": "logo",
+   "q": [
+    "NTSB seal",
+    "National Transportation Safety Board logo"
+   ],
+   "note": "NTSB seal"
+  },
+  {
+   "id": "faa-seal",
+   "media": "logo",
+   "q": [
+    "FAA seal",
+    "Federal Aviation Administration logo"
+   ],
+   "note": "FAA seal"
+  },
+  {
+   "id": "william-boeing",
+   "media": "image",
+   "q": [
+    "William E. Boeing",
+    "William Boeing 1916"
+   ],
+   "note": "archive portrait of William Boeing",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "boeing-747-rollout",
+   "media": "image",
+   "q": [
+    "Boeing 747 rollout 1968",
+    "747 City of Everett",
+    "first Boeing 747"
+   ],
+   "note": "1968 747 rollout, Everett",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "everett-factory",
+   "media": "image",
+   "q": [
+    "Boeing Everett Factory",
+    "Boeing Everett plant aerial"
+   ],
+   "note": "Everett factory, world's largest building by volume",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "renton-factory",
+   "media": "image",
+   "q": [
+    "Boeing Renton Factory",
+    "Boeing Renton 737 assembly"
+   ],
+   "note": "Renton 737 factory",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "737-assembly",
+   "media": "image",
+   "q": [
+    "Boeing 737 assembly line",
+    "737 production line Renton"
+   ],
+   "note": "737 assembly line inside the factory",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "chicago-hq",
+   "media": "image",
+   "q": [
+    "Boeing International Headquarters Chicago",
+    "Boeing building Chicago"
+   ],
+   "note": "Boeing HQ in Chicago (2001)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "a320neo",
+   "media": "image",
+   "q": [
+    "Airbus A320neo",
+    "A320neo first flight"
+   ],
+   "note": "Airbus A320neo",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "737-max",
+   "media": "image",
+   "q": [
+    "Boeing 737 MAX 8",
+    "737 MAX in flight"
+   ],
+   "note": "737 MAX in flight",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "leap-engine",
+   "media": "image",
+   "q": [
+    "CFM LEAP-1B",
+    "737 MAX engine"
+   ],
+   "note": "LEAP-1B engine on the MAX (larger engine)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "lion-air-max",
+   "media": "image",
+   "q": [
+    "Lion Air Boeing 737 MAX 8",
+    "PK-LQP"
+   ],
+   "note": "Lion Air 737 MAX",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "ethiopian-max",
+   "media": "image",
+   "q": [
+    "Ethiopian Airlines Boeing 737 MAX 8",
+    "ET-AVJ"
+   ],
+   "note": "Ethiopian Airlines 737 MAX",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "parked-max",
+   "media": "image",
+   "q": [
+    "grounded Boeing 737 MAX",
+    "737 MAX storage Moses Lake",
+    "parked 737 MAX Boeing Field"
+   ],
+   "note": "rows of grounded MAX jets",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "alaska-1282",
+   "media": "image",
+   "q": [
+    "Alaska Airlines Flight 1282",
+    "N704AL",
+    "737 MAX 9 door plug"
+   ],
+   "note": "Alaska 1282 aircraft / door plug (NTSB photos are public domain)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dennis-muilenburg",
+   "media": "image",
+   "q": [
+    "Dennis Muilenburg"
+   ],
+   "note": "portrait of Dennis Muilenburg",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dave-calhoun",
+   "media": "image",
+   "q": [
+    "Dave Calhoun",
+    "David L. Calhoun"
+   ],
+   "note": "portrait of Dave Calhoun",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "kelly-ortberg",
+   "media": "image",
+   "q": [
+    "Kelly Ortberg",
+    "Robert Ortberg"
+   ],
+   "note": "portrait of Kelly Ortberg",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "iam-strike",
+   "media": "image",
+   "q": [
+    "Boeing machinists strike 2024",
+    "IAM 751 picket line",
+    "Boeing strike picket"
+   ],
+   "note": "2024 machinists strike picket",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "777x",
+   "media": "image",
+   "q": [
+    "Boeing 777X",
+    "Boeing 777-9",
+    "777-9 first flight"
+   ],
+   "note": "777-9 test aircraft",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "787",
+   "media": "image",
+   "q": [
+    "Boeing 787 Dreamliner"
+   ],
+   "note": "787 Dreamliner (development cost beat)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "capitol-hearing",
+   "media": "image",
+   "q": [
+    "Boeing Senate hearing",
+    "Calhoun Senate hearing 2024",
+    "Muilenburg Senate testimony"
+   ],
+   "note": "congressional hearing with Boeing CEO",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "spirit-aero",
+   "media": "image",
+   "q": [
+    "Spirit AeroSystems Wichita",
+    "Spirit AeroSystems fuselage"
+   ],
+   "note": "Spirit AeroSystems fuselage plant",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "v-jet-takeoff",
+   "media": "video",
+   "q": [
+    "airplane takeoff",
+    "jet taking off runway"
+   ],
+   "note": "jet takeoff"
+  },
+  {
+   "id": "v-aircraft-factory",
+   "media": "video",
+   "q": [
+    "aircraft factory",
+    "airplane assembly",
+    "aircraft manufacturing"
+   ],
+   "note": "aircraft assembly"
+  },
+  {
+   "id": "v-airport",
+   "media": "video",
+   "q": [
+    "airport terminal planes",
+    "airport tarmac"
+   ],
+   "note": "airport / planes at gates"
+  },
+  {
+   "id": "v-cockpit",
+   "media": "video",
+   "q": [
+    "airplane cockpit",
+    "cockpit pilots flying"
+   ],
+   "note": "cockpit"
+  },
+  {
+   "id": "v-cabin",
+   "media": "video",
+   "q": [
+    "airplane cabin passengers",
+    "aircraft cabin interior"
+   ],
+   "note": "passenger cabin"
+  },
+  {
+   "id": "v-clouds-window",
+   "media": "video",
+   "q": [
+    "airplane window clouds",
+    "view from airplane window"
+   ],
+   "note": "window view in flight"
+  },
+  {
+   "id": "v-stock-falling",
+   "media": "video",
+   "q": [
+    "stock market falling",
+    "red stock chart",
+    "trading screen red"
+   ],
+   "note": "stock falling"
+  },
+  {
+   "id": "v-wall-street",
+   "media": "video",
+   "q": [
+    "wall street",
+    "new york stock exchange"
+   ],
+   "note": "Wall Street context"
+  },
+  {
+   "id": "v-money",
+   "media": "video",
+   "q": [
+    "money counting",
+    "cash dollars"
+   ],
+   "note": "money (buybacks)"
+  },
+  {
+   "id": "v-protest",
+   "media": "video",
+   "q": [
+    "workers strike picket",
+    "union picket line"
+   ],
+   "note": "strike picket"
+  },
+  {
+   "id": "v-boardroom",
+   "media": "video",
+   "q": [
+    "board meeting",
+    "boardroom"
+   ],
+   "note": "board decision"
+  },
+  {
+   "id": "v-rivets",
+   "media": "video",
+   "q": [
+    "riveting aircraft",
+    "aircraft rivets",
+    "drilling metal factory"
+   ],
+   "note": "factory detail: rivets, bolts"
+  },
+  {
+   "id": "v-seattle",
+   "media": "video",
+   "q": [
+    "Seattle skyline",
+    "Puget Sound aerial"
+   ],
+   "note": "Seattle"
+  },
+  {
+   "id": "v-chicago",
+   "media": "video",
+   "q": [
+    "Chicago skyline",
+    "Chicago aerial"
+   ],
+   "note": "Chicago (HQ move)"
+  },
+  {
+   "id": "v-hangar",
+   "media": "video",
+   "q": [
+    "aircraft hangar",
+    "airplane maintenance hangar"
+   ],
+   "note": "hangar"
+  },
+  {
+   "id": "v-archive-aviation",
+   "media": "video",
+   "q": [
+    "1960s airplane",
+    "vintage airliner"
+   ],
+   "note": "archive aviation (1960s)",
+   "sources": [
+    "archive_video",
+    "pixabay",
+    "pexels"
+   ]
+  }
+ ]
+}
