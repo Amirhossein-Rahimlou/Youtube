@@ -1,0 +1,96 @@
+{
+ "assets": {
+  "737-assembly": {
+   "need": "737-assembly",
+   "pick": "commons:147004894"
+  },
+  "william-boeing": {
+   "need": "william-boeing",
+   "pick": "commons:35275953"
+  },
+  "boeing-747-rollout": {
+   "need": "boeing-747-rollout",
+   "pick": "commons:35151334"
+  },
+  "everett-factory": {
+   "need": "everett-factory",
+   "pick": "commons:4118798"
+  },
+  "everett-factory-2": {
+   "need": "everett-factory",
+   "pick": "commons:115087258"
+  },
+  "everett-factory-3": {
+   "need": "everett-factory",
+   "pick": "commons:16996754"
+  },
+  "mdd-logo": {
+   "need": "mdd-logo",
+   "pick": "commons:160585350"
+  },
+  "chicago-hq": {
+   "need": "chicago-hq",
+   "pick": "commons:114857309"
+  },
+  "chicago-hq-2": {
+   "need": "chicago-hq",
+   "pick": "commons:73926601"
+  },
+  "a320neo": {
+   "need": "a320neo",
+   "pick": "commons:151723791"
+  },
+  "airbus-logo": {
+   "need": "airbus-logo",
+   "pick": "commons:10784367"
+  },
+  "american-airlines-logo": {
+   "need": "american-airlines-logo",
+   "pick": "commons:47309208"
+  },
+  "737-max": {
+   "need": "737-max",
+   "pick": "commons:146492348"
+  },
+  "leap-engine": {
+   "need": "leap-engine",
+   "pick": "commons:151659397"
+  },
+  "parked-max": {
+   "need": "parked-max",
+   "pick": "commons:164956533"
+  },
+  "doj-seal": {
+   "need": "doj-seal",
+   "pick": "commons:2595709"
+  },
+  "ethiopian-max": {
+   "need": "ethiopian-max",
+   "pick": "commons:77232751"
+  },
+  "alaska-airlines-logo": {
+   "need": "alaska-airlines-logo",
+   "pick": "commons:69446277"
+  },
+  "alaska-1282": {
+   "need": "alaska-1282",
+   "pick": "commons:143665718"
+  },
+  "ntsb-seal": {
+   "need": "ntsb-seal",
+   "pick": "commons:2650329"
+  },
+  "faa-seal": {
+   "need": "faa-seal",
+   "pick": "commons:2648362"
+  },
+  "renton-factory": {
+   "need": "renton-factory",
+   "pick": "commons:163155802"
+  },
+  "renton-factory-2": {
+   "need": "renton-factory",
+   "pick": "commons:17263171"
+  }
+ }
+}
