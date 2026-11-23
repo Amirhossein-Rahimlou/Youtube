@@ -1,9 +1,11 @@
 import React, { useMemo } from "react";
 import { AbsoluteFill, interpolate, useCurrentFrame } from "remotion";
-import { geoAlbersUsa, geoPath } from "d3-geo";
+import { geoAlbersUsa, geoNaturalEarth1, geoPath } from "d3-geo";
 import { feature, mesh } from "topojson-client";
 // @ts-ignore json import
 import us from "us-atlas/states-albers-10m.json";
+// @ts-ignore json import
+import world from "world-atlas/countries-110m.json";
 import { COLOR, EASE, FONT } from "../tokens";
 import { clamp, Ink, Tag, useP } from "../lib";
 
@@ -20,18 +22,27 @@ const FIPS: Record<string, string> = {
 };
 // Same projection us-atlas used to pre-project states-albers-10m.
 const proj = geoAlbersUsa().scale(1300).translate([487.5, 305]);
-const xy = (p: any): [number, number] => (p.lon !== undefined ? (proj([p.lon, p.lat]) as [number, number]) || [0, 0] : [p.x, p.y]);
+// World mode (`world: true`, added 2026-11-23 for stories outside the US): Natural Earth projection in the same
+// 975x610 space; `focus` takes country names as in world-atlas (e.g. "China", "Ireland", "Germany").
+const projW = geoNaturalEarth1().scale(175).translate([487.5, 330]);
+const xyOf = (pr: any) => (p: any): [number, number] => (p.lon !== undefined ? (pr([p.lon, p.lat]) as [number, number]) || [0, 0] : [p.x, p.y]);
 
-export const UsMap: React.FC<any> = ({ dur, focus = [], label, pins: rawPins = [], zoom = 3.2, route = [], routeLabel }) => {
+export const UsMap: React.FC<any> = ({ dur, focus = [], label, pins: rawPins = [], zoom = 3.2, route = [], routeLabel, world: isWorld = false }) => {
+  const xy = xyOf(isWorld ? projW : proj);
   const pins = (rawPins as any[]).map((p) => { const [x, y] = xy(p); return { ...p, x, y }; });
   const pts = (route as any[]).map(xy);
   const f = useCurrentFrame();
   const { states, borders, path } = useMemo(() => {
+    if (isWorld) {
+      const topo: any = world;
+      return { states: (feature(topo, topo.objects.countries) as any).features, borders: mesh(topo, topo.objects.countries, (a: any, b: any) => a !== b), path: geoPath(projW) };
+    }
     const topo: any = us;
     return { states: (feature(topo, topo.objects.states) as any).features, borders: mesh(topo, topo.objects.states, (a: any, b: any) => a !== b), path: geoPath() };
-  }, []);
+  }, [isWorld]);
   const ids = (focus as string[]).map((s) => FIPS[s] || s);
-  const targets = states.filter((s: any) => ids.includes(s.id));
+  const hitOf = (st: any) => ids.includes(st.id) || ids.includes(st.properties?.name);
+  const targets = states.filter(hitOf);
   const [[x0, y0], [x1, y1]] = pts.length && !targets.length
     ? [[Math.min(...pts.map((q) => q[0])), Math.min(...pts.map((q) => q[1]))], [Math.max(...pts.map((q) => q[0])), Math.max(...pts.map((q) => q[1]))]]
     : targets.length ? path.bounds({ type: "FeatureCollection", features: targets } as any) : [[0, 0], [975, 610]];
@@ -48,8 +59,8 @@ export const UsMap: React.FC<any> = ({ dur, focus = [], label, pins: rawPins = [
       <svg width={1920} height={1080} style={{ position: "absolute" }}>
         <g transform={`translate(${tx},${ty}) scale(${s})`}>
           {states.map((st: any) => {
-            const hit = ids.includes(st.id);
-            return <path key={st.id} d={path(st) || ""} fill={hit ? COLOR.marker : COLOR.ink2} fillOpacity={hit ? 0.25 + 0.75 * fill : 1} stroke="none" />;
+            const hit = hitOf(st);
+            return <path key={st.id ?? st.properties?.name} d={path(st) || ""} fill={hit ? COLOR.marker : COLOR.ink2} fillOpacity={hit ? 0.25 + 0.75 * fill : 1} stroke="none" />;
           })}
           <path d={path(borders) || ""} fill="none" stroke={COLOR.muted} strokeOpacity={0.45} strokeWidth={1.2 / s * 1.6} />
           {pts.length > 1 ? (() => {

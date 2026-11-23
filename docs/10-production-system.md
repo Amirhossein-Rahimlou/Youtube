@@ -107,7 +107,7 @@ no system fonts (lint G7). Film grain and vignette over every frame to unify sou
 
 Shot types (`shots.json` `kind`): `photo` (full / print / pair), `clip`, `number`, `kinetic`,
 `headline`, `docket`, `ledger`, `chapter`, `line`, `bars`, `map`, `logo` (single / versus),
-`timeline`, `quote`, `endcard`, `plan` (floor-plan reconstruction, docs/16). `map` also draws routes
+`timeline`, `quote`, `endcard`, `plan` (floor-plan reconstruction, docs/16). `map` is the US by default and the world with `world: true` (focus by country name); it also draws routes
 (`route: [{lon, lat}]`). Any video may add a story clock (`"clock"` in shots.json, docs/16).
 
 | Gate | Rule | Why |
@@ -216,15 +216,17 @@ like copies. Slots and variants (`src/film/look.ts`; first = default):
 |---|---|
 | accent | `marker` (theme signature), `cyan`, `orange`, `lime` |
 | paper | `newsprint`, `slate`, `kraft` |
-| chapter | `numeral` (paper, giant numeral), `slate` (ink card, outline numeral, accent bar) |
+| chapter | `numeral` (paper, giant numeral), `slate` (ink card, outline numeral, accent bar), `band` (accent band wipes across ink, title on the band) |
 | ledger | `stamps` (paper table, rubber stamps), `tally` (ink, accent bars, mono values) |
-| number | `center` (odometer), `split` (left-aligned, drawn rule, label below) |
-| kinetic | `slam` (words slam up), `focus` (centered, words sharpen out of a blur, accent underline) |
+| number | `center` (odometer), `split` (left-aligned, drawn rule, label below), `tag` (swinging price tag) |
+| kinetic | `slam` (words slam up), `focus` (centered, words sharpen out of a blur, accent underline), `type` (typed with a caret, accent words in a block) |
 | photo | `print` (taped, tilted print), `plate` (straight plate, thin accent frame, mono caption) |
 | grade | `neutral`, `warm`, `cool`, `mono` (photos and footage) |
 
 Change at least half the slots from the previous video of the channel (G12), and pick variants that fit the topic
-(002 Nvidia: cyan, slate chapters, tally, split, plate, cool). When a slot has had every variant, add a new variant
+(002 Nvidia: cyan, slate chapters, tally, split, plate, cool; 003 Costco: orange, kraft, numeral, stamps, center, focus,
+print, warm; 004 Temu: lime, slate paper, band, tally, tag, type, plate, neutral; the band, tag and type variants were
+added for 004 because those slots had used every variant). When a slot has had every variant, add a new variant
 instead of cycling back to the previous video's.
 
 ## 6. Review loop (stage 10)

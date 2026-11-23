@@ -19,6 +19,31 @@ export const Number: React.FC<any> = ({ dur = 120, value, prefix = "", suffix = 
   const push = interpolate(f, [0, dur], [1, 1.07], clamp);
   const rise = interpolate(f, [0, dur], [14, -14], clamp);
   const pSub = useP(land + 8, land + 20);
+  if (LOOK.number === "tag") {
+    // A price tag on a string swings in from the top and settles; the figure is printed on the tag. Reads as a
+    // shop's price label, not a report page or an odometer (look variant added 2026-11-23 for video 004).
+    const swing = interpolate(f, [0, 18, 30, 44, 60], [-28, 9, -4, 1.5, 0], clamp);
+    const drop = interpolate(f, [0, 16], [-700, 0], { ...clamp, easing: EASE.out });
+    return (
+      <Bg>
+        <AbsoluteFill style={{ alignItems: "center", transform: `translate(${sh.x}px, ${sh.y}px) scale(${push})` }}>
+          <div style={{ position: "absolute", top: -40, left: "50%", width: 4, height: 250, background: bg === "paper" ? COLOR.textInk : COLOR.muted, transform: `translateY(${drop}px)` }} />
+          <div style={{ position: "absolute", top: 200, transform: `translateY(${drop}px) rotate(${swing}deg)`, transformOrigin: "50% 0%" }}>
+            <div style={{ position: "relative", background: color, color: COLOR.textInk, padding: "90px 110px 60px", clipPath: "polygon(50% 0, 100% 16%, 100% 100%, 0 100%, 0 16%)", minWidth: 760, textAlign: "center", boxShadow: "0 30px 60px rgba(0,0,0,0.45)" }}>
+              <div style={{ position: "absolute", top: 34, left: "50%", width: 34, height: 34, marginLeft: -17, borderRadius: 17, background: bg === "paper" ? COLOR.paper : COLOR.ink }} />
+              {kicker ? <div style={{ fontFamily: FONT.mono, fontWeight: 800, fontSize: 30, letterSpacing: "0.14em", textTransform: "uppercase", opacity: pk, marginTop: 30 }}>{kicker}</div> : null}
+              <div style={{ position: "relative", fontFamily: FONT.display, fontWeight: 900, fontSize: 230, lineHeight: 1, letterSpacing: "-0.02em", transform: `scale(${pop})`, fontVariantNumeric: "tabular-nums lining-nums", margin: "10px 0 0" }}>
+                {v < 0 ? "-" : ""}{prefix}{fmt(Math.abs(v), decimals)}{suffix}
+                {strike ? <div style={{ position: "absolute", left: -20, right: -20, top: "52%", height: 20, background: COLOR.red, transform: `scaleX(${pStrike}) rotate(-4deg)`, transformOrigin: "left" }} /> : null}
+              </div>
+              {label ? <div style={{ fontFamily: FONT.label, fontWeight: 700, fontSize: 40, opacity: pl, maxWidth: 900, margin: "10px auto 0" }}>{label}</div> : null}
+            </div>
+          </div>
+          {sub ? <div style={{ position: "absolute", bottom: 90 }}><Tag text={sub} p={pSub} dark={bg === "paper"} /></div> : null}
+        </AbsoluteFill>
+      </Bg>
+    );
+  }
   if (LOOK.number === "split") {
     // Left-aligned figure, a rule draws under it, the label sits under the rule: an annual-report page, not a
     // centered odometer.

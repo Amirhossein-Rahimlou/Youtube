@@ -6,10 +6,10 @@ import { LOOK_SET } from "./theme.gen";
 export const LOOK_DEFAULT = {
   accent: "marker",     // marker (theme signature) | cyan | orange | lime: highlighter, kickers, tags, big numbers
   paper: "newsprint",   // newsprint (theme paper) | slate (cool grey) | kraft (brown)
-  chapter: "numeral",   // numeral (giant numeral on paper) | slate (ink card, outline numeral, accent bar)
+  chapter: "numeral",   // numeral (giant numeral on paper) | slate (ink card, outline numeral, accent bar) | band (accent band wipes across ink)
   ledger: "stamps",     // stamps (paper table, rubber stamps) | tally (ink, accent bars, values in mono)
-  number: "center",     // center (odometer, centered) | split (left-aligned, drawn rule, label below)
-  kinetic: "slam",      // slam (words slam up) | focus (centered, words sharpen out of a blur, accent underline)
+  number: "center",     // center (odometer, centered) | split (left-aligned, drawn rule, label below) | tag (swinging price tag)
+  kinetic: "slam",      // slam (words slam up) | focus (centered, words sharpen out of a blur, accent underline) | type (typed with a caret, accent blocks)
   photo: "print",       // print (taped, tilted print) | plate (straight plate, thin accent frame, mono caption)
   grade: "neutral",     // neutral | warm | cool | mono: color grade on photos and footage
 };

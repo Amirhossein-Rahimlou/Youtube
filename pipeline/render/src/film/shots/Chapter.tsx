@@ -11,6 +11,23 @@ export const Chapter: React.FC<any> = ({ dur, n, title, sub }) => {
   const pr = useP(14, 34, EASE.inOut);
   const ps = useP(22, 36);
   const drift = interpolate(f, [0, dur], [0, -40], clamp);
+  if (LOOK.chapter === "band") {
+    // A wide accent band wipes across the middle of an ink frame, the title is printed on the band in ink, the part
+    // number sits above in mono. Neither the paper numeral card nor the slate card (variant added 2026-11-23).
+    const wipe = interpolate(f, [0, 16], [0, 1], { ...clamp, easing: EASE.inOut });
+    const slide = interpolate(f, [0, dur], [0, -30], clamp);
+    return (
+      <Ink>
+        <AbsoluteFill style={{ justifyContent: "center" }}>
+          <div style={{ fontFamily: FONT.mono, fontWeight: 800, fontSize: 40, letterSpacing: "0.3em", textTransform: "uppercase", color: COLOR.marker, padding: "0 150px", marginBottom: 26, opacity: pt }}>Part {String(n).padStart(2, "0")}</div>
+          <div style={{ background: COLOR.marker, clipPath: `inset(0 ${(1 - wipe) * 100}% 0 0)`, padding: "36px 150px" }}>
+            <div style={{ fontFamily: FONT.display, fontWeight: 900, fontSize: 120, lineHeight: 1.0, color: COLOR.textInk, transform: `translateX(${slide + (1 - pt) * 60}px)`, opacity: pt, maxWidth: 1600 }}>{title}</div>
+          </div>
+          {sub ? <div style={{ fontFamily: FONT.label, fontWeight: 700, fontSize: 40, color: COLOR.muted, padding: "0 150px", marginTop: 28, opacity: ps }}>{sub}</div> : null}
+        </AbsoluteFill>
+      </Ink>
+    );
+  }
   if (LOOK.chapter === "slate") {
     // Ink card: a huge outline numeral bleeds off the right edge, an accent bar draws across the top, the title
     // sits low left. Reads as a different show from the paper "numeral" card.

@@ -12,6 +12,38 @@ export const Kinetic: React.FC<any> = ({ lines, bg = "ink", every = 4, size = 15
   const Bg = bg === "paper" ? Paper : Ink;
   const base = bg === "paper" ? COLOR.textInk : COLOR.text;
   const drift = interpolate(f, [0, 200], [0, -30], clamp);
+  if (LOOK.kinetic === "type") {
+    // Typed out letter by letter with a block caret, left aligned in a condensed face; accent words print inside
+    // an accent block. Reads as a terminal or a receipt printer (look variant added 2026-11-23 for video 004).
+    const cps = 1.4; // frames per letter
+    let t = 0;
+    const per = words.map((w) => { const s0 = t; t += (w.w.replace(/[*_]/g, "").length + 1) * cps; return s0; });
+    const done = t;
+    const blink = Math.floor(f / 8) % 2 === 0;
+    return (
+      <Bg>
+        <AbsoluteFill style={{ justifyContent: "center", padding: "0 170px", transform: `translateX(${drift * 0.5}px)` }}>
+          {(lines as string[]).map((_, li) => (
+            <div key={li} style={{ display: "flex", flexWrap: "wrap", gap: "0 0.3em", fontFamily: FONT.display, fontWeight: 900, fontSize: size * 0.9, lineHeight: 1.12, color: base, textTransform: "uppercase" }}>
+              {words.filter((w) => w.line === li).map(({ w, i }) => {
+                const accent = /^[*_].*[*_][.,!?]*$/.test(w);
+                const clean = w.replace(/[*_]/g, "");
+                const n = Math.max(0, Math.min(clean.length, Math.floor((f - per[i]) / cps)));
+                const shown = clean.slice(0, n);
+                const last = f >= per[i] && (i === words.length - 1 ? true : f < per[i + 1]);
+                return (
+                  <span key={i} style={{ display: "inline-block", position: "relative", padding: accent ? "0 0.12em" : 0, background: accent && n > 0 ? COLOR.marker : undefined, color: accent ? COLOR.textInk : undefined }}>
+                    <span style={{ visibility: "hidden" }}>{clean}</span>
+                    <span style={{ position: "absolute", left: accent ? "0.12em" : 0, top: 0 }}>{shown}{last && (f < done || blink) ? <span style={{ color: COLOR.marker }}>▌</span> : null}</span>
+                  </span>
+                );
+              })}
+            </div>
+          ))}
+        </AbsoluteFill>
+      </Bg>
+    );
+  }
   if (LOOK.kinetic === "focus") {
     // Centered; each word sharpens out of a blur and settles; accent words get an accent underline that draws.
     const zoom = interpolate(f, [0, 200], [1.0, 1.05], clamp);
