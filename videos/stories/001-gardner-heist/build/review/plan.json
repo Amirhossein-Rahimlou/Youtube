@@ -1,6 +1,6 @@
 {
  "stage": "plan",
- "pass": true,
+ "pass": false,
  "gates": [
   {
    "id": "G9",
@@ -14,7 +14,7 @@
    "id": "G0",
    "name": "Lessons from published videos applied",
    "ok": true,
-   "value": "report 2 d old, 0 lessons, 0 unanswered",
+   "value": "report 4 d old, 0 lessons, 0 unanswered",
    "target": "learn.json <= 14 days old; every lesson id answered in lessons.md",
    "blocker": true
   },
@@ -229,8 +229,8 @@
   {
    "id": "G7",
    "name": "Design system lint",
-   "ok": true,
-   "value": "0 issues",
+   "ok": false,
+   "value": "1 issues",
    "target": "0",
    "blocker": true
   },
@@ -331,5 +331,7 @@
    "blocker": true
   }
  ],
- "fixes": []
+ "fixes": [
+  "[G7] Number.tsx: rounded corners '17' (house style is hard edges)"
+ ]
 }
