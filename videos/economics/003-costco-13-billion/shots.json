@@ -280,15 +280,15 @@
   {
    "id": "s017",
    "at": "Sol Price had just been pushed out",
-   "kind": "photo",
-   "shows": "portrait of Sol Price",
+   "kind": "kinetic",
+   "shows": "key line: Sol Price. Pushed out of his own chain.",
    "props": {
-    "img": "@sol-price",
-    "style": "print",
-    "tag": "Sol Price · founder, FedMart and Price Club",
-    "pos": "50% 25%"
+    "lines": [
+     "Sol Price.",
+     "*Pushed out* of his own chain."
+    ]
    },
-   "match": "exact"
+   "in": "whip"
   },
   {
    "id": "s018",
@@ -305,12 +305,12 @@
   {
    "id": "s019",
    "at": "he opens a new kind of store",
-   "kind": "logo",
-   "shows": "Price Club logo",
+   "kind": "photo",
+   "shows": "a real Price Club shopping cart",
    "props": {
-    "logo": "@price-club-logo",
-    "label": "Price Club",
-    "sub": "San Diego, 1976"
+    "img": "@price-club-cart",
+    "style": "print",
+    "tag": "Price Club · San Diego, 1976"
    },
    "match": "exact"
   },
@@ -318,13 +318,13 @@
    "id": "s020",
    "at": "The store has no decoration",
    "kind": "photo",
-   "shows": "Price Club warehouse with goods on pallets",
+   "shows": "a warehouse club floor, goods on pallets",
    "props": {
     "img": "@price-club-store",
     "style": "full",
     "kicker": "No decoration. Goods on pallets."
    },
-   "match": "exact"
+   "match": "related"
   },
   {
    "id": "s021",
@@ -383,7 +383,7 @@
      "*before you buy* anything."
     ]
    },
-   "in": "whip"
+   "in": "flash"
   },
   {
    "id": "s026",
@@ -433,7 +433,7 @@
     "decimals": 0
    },
    "src": "Sinegal",
-   "in": "flash"
+   "in": "push"
   },
   {
    "id": "s030",
@@ -459,15 +459,15 @@
   {
    "id": "s031",
    "at": "and a Seattle lawyer named Jeffrey Brotman",
-   "kind": "photo",
-   "shows": "portrait of Jeffrey Brotman",
+   "kind": "kinetic",
+   "shows": "key line: And a Seattle lawyer: Jeffrey Brotman.",
    "props": {
-    "img": "@jeffrey-brotman",
-    "style": "print",
-    "tag": "Jeffrey Brotman · co-founder",
-    "pos": "50% 25%"
+    "lines": [
+     "And a Seattle lawyer:",
+     "*Jeffrey Brotman.*"
+    ]
    },
-   "match": "exact"
+   "in": "zoom"
   },
   {
    "id": "s032",
@@ -504,7 +504,7 @@
     "decimals": 0
    },
    "src": "Early markup",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s034",
@@ -587,7 +587,7 @@
     "decimals": 0
    },
    "src": "Products",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s038",
@@ -733,14 +733,14 @@
   {
    "id": "s048",
    "at": "Price Club is struggling",
-   "kind": "photo",
-   "shows": "Price Club store",
+   "kind": "kinetic",
+   "shows": "key line: Price Club is struggling.",
    "props": {
-    "img": "@price-club-store-2",
-    "style": "print",
-    "tag": "Price Club · early 1990s"
-   },
-   "match": "exact"
+    "lines": [
+     "Price Club",
+     "*is struggling.*"
+    ]
+   }
   },
   {
    "id": "s049",
@@ -755,7 +755,7 @@
     "kicker": "Price Club earnings"
    },
    "src": "Merger",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s050",
@@ -779,7 +779,7 @@
      "*says no.*"
     ]
    },
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s052",
@@ -820,15 +820,14 @@
   {
    "id": "s054",
    "at": "A year later, the Price family leaves",
-   "kind": "photo",
-   "shows": "Sol Price",
+   "kind": "kinetic",
+   "shows": "key line: The Price family walks away.",
    "props": {
-    "img": "@sol-price-2",
-    "style": "print",
-    "tag": "Sol Price",
-    "pos": "50% 25%"
-   },
-   "match": "exact"
+    "lines": [
+     "The Price family",
+     "*walks away.*"
+    ]
+   }
   },
   {
    "id": "s055",
@@ -841,7 +840,7 @@
     "decimals": 0
    },
    "src": "Merger",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s056",
@@ -936,7 +935,7 @@
      "*has to go up.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s064",
@@ -1086,7 +1085,7 @@
     "kicker": "Two million chickens a week"
    },
    "src": "Chicken",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s076",
@@ -1159,7 +1158,7 @@
     "decimals": 0
    },
    "src": "Gold bars",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s082",
@@ -1282,7 +1281,7 @@
     "suffix": "B"
    },
    "src": "Fees share of revenue",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s090",
@@ -1319,7 +1318,7 @@
     "suffix": "B"
    },
    "src": "Fees share of operating profit",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s092",
@@ -1415,7 +1414,7 @@
     "kicker": "Cardholders"
    },
    "src": "Members",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s100",
@@ -1591,7 +1590,7 @@
     "decimals": 0
    },
    "src": "Benefits, turnover",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s110",
@@ -1640,7 +1639,7 @@
     "decimals": 0
    },
    "src": "Benefits, turnover",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s114",
@@ -1663,7 +1662,7 @@
      "*renew.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s116",
@@ -1746,7 +1745,7 @@
      "*of everything Costco sells.*"
     ]
    },
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s122",
@@ -1792,7 +1791,7 @@
     "decimals": 0
    },
    "src": "Markup cap",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s126",
@@ -1856,7 +1855,7 @@
     "from": 60
    },
    "src": "Fees",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s130",
@@ -1883,7 +1882,7 @@
      "*members hit.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s132",
@@ -1923,7 +1922,7 @@
     "decimals": 0
    },
    "src": "Fee growth",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s134",
@@ -1973,7 +1972,7 @@
      "*Almost nobody left.*"
     ]
    },
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s138",
@@ -2038,7 +2037,7 @@
     "tone": "green"
    },
    "src": "Cash",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s142",
@@ -2075,7 +2074,7 @@
      "*$4 billion buyback.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s144",
@@ -2098,7 +2097,7 @@
     "decimals": 0
    },
    "src": "Buyback",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s146",
@@ -2135,7 +2134,7 @@
      "*since 2012.*"
     ]
    },
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s148",
@@ -2161,7 +2160,7 @@
      "*is double.*"
     ]
    },
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s150",
@@ -2186,7 +2185,7 @@
     "decimals": 0
    },
    "src": "Warehouses",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s152",
@@ -2210,7 +2209,7 @@
     "decimals": 0
    },
    "src": "Valuation",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s154",
@@ -2245,7 +2244,7 @@
     "decimals": 0
    },
    "src": "Nvidia about 12x",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s156",
@@ -2343,7 +2342,7 @@
     ]
    },
    "reveal": true,
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s164",
@@ -2366,7 +2365,7 @@
      "*92% renew.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s166",
@@ -2468,7 +2467,7 @@
     ]
    },
    "reveal": true,
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s172",

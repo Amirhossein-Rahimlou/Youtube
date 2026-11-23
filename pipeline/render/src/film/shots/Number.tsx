@@ -30,7 +30,7 @@ export const Number: React.FC<any> = ({ dur = 120, value, prefix = "", suffix = 
           <div style={{ position: "absolute", top: -40, left: "50%", width: 4, height: 250, background: bg === "paper" ? COLOR.textInk : COLOR.muted, transform: `translateY(${drop}px)` }} />
           <div style={{ position: "absolute", top: 200, transform: `translateY(${drop}px) rotate(${swing}deg)`, transformOrigin: "50% 0%" }}>
             <div style={{ position: "relative", background: color, color: COLOR.textInk, padding: "90px 110px 60px", clipPath: "polygon(50% 0, 100% 16%, 100% 100%, 0 100%, 0 16%)", minWidth: 760, textAlign: "center", boxShadow: "0 30px 60px rgba(0,0,0,0.45)" }}>
-              <div style={{ position: "absolute", top: 34, left: "50%", width: 34, height: 34, marginLeft: -17, borderRadius: 17, background: bg === "paper" ? COLOR.paper : COLOR.ink }} />
+              <div style={{ position: "absolute", top: 34, left: "50%", width: 34, height: 34, marginLeft: -17, background: bg === "paper" ? COLOR.paper : COLOR.ink }} />
               {kicker ? <div style={{ fontFamily: FONT.mono, fontWeight: 800, fontSize: 30, letterSpacing: "0.14em", textTransform: "uppercase", opacity: pk, marginTop: 30 }}>{kicker}</div> : null}
               <div style={{ position: "relative", fontFamily: FONT.display, fontWeight: 900, fontSize: 230, lineHeight: 1, letterSpacing: "-0.02em", transform: `scale(${pop})`, fontVariantNumeric: "tabular-nums lining-nums", margin: "10px 0 0" }}>
                 {v < 0 ? "-" : ""}{prefix}{fmt(Math.abs(v), decimals)}{suffix}

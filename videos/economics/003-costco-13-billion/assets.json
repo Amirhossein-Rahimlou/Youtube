@@ -1,0 +1,88 @@
+{
+ "assets": {
+  "costco-logo": {
+   "need": "costco-logo",
+   "pick": "commons:11890678"
+  },
+  "kirkland-logo": {
+   "need": "kirkland-logo",
+   "pick": "commons:44698977"
+  },
+  "walmart-logo": {
+   "need": "walmart-logo",
+   "pick": "commons:11887955"
+  },
+  "pepsi-logo": {
+   "need": "pepsi-logo",
+   "pick": "commons:46814341"
+  },
+  "nasdaq-logo": {
+   "need": "nasdaq-logo",
+   "pick": "commons:10967794"
+  },
+  "nvidia-logo": {
+   "need": "nvidia-logo",
+   "pick": "commons:53138542"
+  },
+  "jim-sinegal": {
+   "need": "jim-sinegal",
+   "pick": "commons:119464110"
+  },
+  "jim-sinegal-2": {
+   "need": "jim-sinegal",
+   "pick": "commons:51168106"
+  },
+  "jim-sinegal-3": {
+   "need": "jim-sinegal",
+   "pick": "commons:51168030"
+  },
+  "craig-jelinek": {
+   "need": "craig-jelinek",
+   "pick": "commons:166568323"
+  },
+  "fedmart": {
+   "need": "fedmart",
+   "pick": "commons:37965093"
+  },
+  "price-club-cart": {
+   "need": "price-club-store",
+   "pick": "commons:11982232"
+  },
+  "price-club-store": {
+   "need": "costco-interior",
+   "pick": "commons:3549622"
+  },
+  "costco-exterior": {
+   "need": "costco-exterior",
+   "pick": "commons:113345487"
+  },
+  "costco-exterior-2": {
+   "need": "costco-exterior",
+   "pick": "commons:149692843"
+  },
+  "costco-interior": {
+   "need": "costco-interior",
+   "pick": "commons:181749776"
+  },
+  "costco-interior-2": {
+   "need": "costco-interior",
+   "pick": "commons:99107459"
+  },
+  "costco-checkout": {
+   "need": "costco-interior",
+   "pick": "commons:149010412"
+  },
+  "food-court": {
+   "need": "costco-food-court",
+   "pick": "commons:155991156"
+  },
+  "chicken": {
+   "need": "rotisserie-chicken",
+   "pick": "commons:201007587"
+  },
+  "costco-card": {
+   "need": "costco-card",
+   "pick": "commons:133146461"
+  }
+ }
+}
