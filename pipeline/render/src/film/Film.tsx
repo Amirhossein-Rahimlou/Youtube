@@ -42,7 +42,7 @@ const Clock: React.FC<{ stamps: Stamp[]; shots: Shot[] }> = ({ stamps, shots }) 
   const t = f / fps;
   const st = stamps.find((c) => t >= c.from && t < c.to);
   const shot = shots.find((x) => t >= x.from && t < x.to);
-  if (!st || !shot || shot.kind === "chapter" || shot.kind === "endcard") return null;
+  if (!st || !shot || shot.kind === "chapter" || shot.kind === "endcard" || shot.kind === "timeline") return null; // timeline has its own title top-left
   const k = (t - st.from) * fps;
   const chars = Math.floor(interpolate(k, [0, 14], [0, st.label.length], clamp));
   const o = interpolate(k, [0, 6], [0, 1], { ...clamp, easing: EASE.out });
