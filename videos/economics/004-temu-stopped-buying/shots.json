@@ -292,15 +292,15 @@
   {
    "id": "s017",
    "at": "A master's degree in computer science",
-   "kind": "photo",
-   "shows": "portrait of Colin Huang",
+   "kind": "kinetic",
+   "shows": "key line: A quiet founder: Colin Huang.",
    "props": {
-    "img": "@colin-huang",
-    "style": "print",
-    "tag": "Colin Huang · founder, Pinduoduo",
-    "pos": "50% 25%"
+    "lines": [
+     "A quiet founder:",
+     "*Colin Huang.*"
+    ]
    },
-   "match": "exact"
+   "in": "push"
   },
   {
    "id": "s018",
@@ -328,14 +328,14 @@
   {
    "id": "s020",
    "at": "he starts Pinduoduo",
-   "kind": "logo",
-   "shows": "Pinduoduo logo",
+   "kind": "kinetic",
+   "shows": "key line: Pinduoduo. Shanghai, 2015.",
    "props": {
-    "logo": "@pinduoduo-logo",
-    "label": "Pinduoduo",
-    "sub": "founded 2015"
-   },
-   "match": "exact"
+    "lines": [
+     "*Pinduoduo.*",
+     "Shanghai, 2015."
+    ]
+   }
   },
   {
    "id": "s021",
@@ -348,7 +348,7 @@
      "*more savings.*"
     ]
    },
-   "in": "push"
+   "in": "zoom"
   },
   {
    "id": "s022",
@@ -363,13 +363,15 @@
   {
    "id": "s023",
    "at": "You share a deal with friends on WeChat",
-   "kind": "logo",
-   "shows": "WeChat logo",
+   "kind": "kinetic",
+   "shows": "key line: Share the deal with friends.",
    "props": {
-    "logo": "@wechat-logo",
-    "label": "Deals shared on WeChat"
+    "lines": [
+     "Share the deal",
+     "*with friends.*"
+    ]
    },
-   "match": "exact"
+   "in": "whip"
   },
   {
    "id": "s024",
@@ -394,7 +396,7 @@
      "*advertising for free.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s026",
@@ -503,9 +505,9 @@
    "id": "s032",
    "at": "In March 2021, he leaves the chair",
    "kind": "photo",
-   "shows": "Pinduoduo office, Shanghai",
+   "shows": "Pudong, Shanghai",
    "props": {
-    "img": "@pdd-office",
+    "img": "@shanghai-3",
     "style": "full",
     "kicker": "Shanghai · 2021"
    },
@@ -575,7 +577,7 @@
      "*the rest of the world.*"
     ]
    },
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s036",
@@ -624,7 +626,7 @@
     "decimals": 0
    },
    "src": "Top app",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s040",
@@ -671,7 +673,7 @@
     "decimals": 0
    },
    "src": "Super Bowl",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s044",
@@ -791,7 +793,7 @@
      "A phone case: *less than shipping.*"
     ]
    },
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s052",
@@ -819,7 +821,7 @@
     "tone": "red"
    },
    "src": "Losses 2024",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s054",
@@ -1093,7 +1095,7 @@
     "decimals": 0
    },
    "src": "US ad share",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s072",
@@ -1166,7 +1168,7 @@
     "tone": "red"
    },
    "src": "Apparel duties",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s076",
@@ -1192,7 +1194,7 @@
     "decimals": 0
    },
    "src": "US sales June 2025",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s078",
@@ -1248,7 +1250,7 @@
      "*the machine.*"
     ]
    },
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s082",
@@ -1296,7 +1298,7 @@
     "decimals": 0
    },
    "src": "Semi-managed",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s086",
@@ -1364,7 +1366,7 @@
      "*Circuit breaker.*"
     ]
    },
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s090",
@@ -1400,7 +1402,7 @@
     "decimals": 0
    },
    "src": "Marketing share of GMV",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s092",
@@ -1460,7 +1462,7 @@
      "*customer again.*"
     ]
    },
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s096",
@@ -1652,7 +1654,7 @@
      "*Expensive for everyone else.*"
     ]
    },
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s108",
@@ -1714,7 +1716,7 @@
     "decimals": 0
    },
    "src": "RMB 100B support program",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s112",
@@ -1783,13 +1785,15 @@
   {
    "id": "s117",
    "at": "like unsafe baby toys",
-   "kind": "photo",
-   "shows": "cheap toys and chargers",
+   "kind": "kinetic",
+   "shows": "key line: Unsafe baby toys.",
    "props": {
-    "img": "@cheap-goods-2",
-    "style": "full"
+    "lines": [
+     "Unsafe",
+     "*baby toys.*"
+    ]
    },
-   "match": "related"
+   "in": "flash"
   },
   {
    "id": "s118",
@@ -1851,7 +1855,7 @@
     "decimals": 0
    },
    "src": "Users October 2026",
-   "in": "zoom"
+   "in": "push"
   },
   {
    "id": "s122",
@@ -1886,7 +1890,7 @@
      "of yearly sales."
     ]
    },
-   "in": "whip"
+   "in": "zoom"
   },
   {
    "id": "s124",
@@ -2006,7 +2010,7 @@
     "decimals": 0
    },
    "src": "Sales and marketing",
-   "in": "flash"
+   "in": "whip"
   },
   {
    "id": "s130",
@@ -2031,7 +2035,7 @@
     "kicker": "Operating profit · Q3 2026"
    },
    "src": "Operating profit",
-   "in": "push"
+   "in": "flash"
   },
   {
    "id": "s132",
@@ -2193,7 +2197,7 @@
      "*with a hole in it.*"
     ]
    },
-   "in": "zoom"
+   "in": "push"
   },
   {
    "id": "s142",
@@ -2242,7 +2246,7 @@
     ]
    },
    "reveal": true,
-   "in": "whip"
+   "in": "zoom"
   },
   {
    "id": "s146",
@@ -2265,7 +2269,7 @@
      "*without the door?*"
     ]
    },
-   "in": "flash"
+   "in": "whip"
   },
   {
    "id": "s148",
@@ -2280,12 +2284,11 @@
   {
    "id": "s149",
    "at": "Temu just learned how much",
-   "kind": "photo",
-   "shows": "Temu app on a phone",
+   "kind": "logo",
+   "shows": "Temu logo",
    "props": {
-    "img": "@temu-app",
-    "style": "full",
-    "tag": "Temu"
+    "logo": "@temu-logo",
+    "label": "Temu"
    },
    "match": "exact"
   },

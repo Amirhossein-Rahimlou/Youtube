@@ -455,6 +455,16 @@
     "stadium lights night crowd"
    ],
    "note": "stadium at night"
+  },
+  {
+   "id": "v-card-tap",
+   "media": "video",
+   "q": [
+    "credit card payment",
+    "card swipe terminal",
+    "membership card"
+   ],
+   "note": "card payment / swipe"
   }
  ]
 }

@@ -1,0 +1,80 @@
+{
+ "assets": {
+  "temu-logo": {
+   "need": "temu-logo",
+   "pick": "commons:152239803"
+  },
+  "google-logo": {
+   "need": "google-logo",
+   "pick": "commons:42827827"
+  },
+  "amazon-logo": {
+   "need": "amazon-logo",
+   "pick": "commons:131955091"
+  },
+  "alibaba-logo": {
+   "need": "alibaba-logo",
+   "pick": "commons:137803776"
+  },
+  "nasdaq-logo": {
+   "need": "nasdaq-logo",
+   "pick": "commons:92702459"
+  },
+  "shein-logo": {
+   "need": "shein-logo",
+   "pick": "commons:128727560"
+  },
+  "super-bowl": {
+   "need": "super-bowl",
+   "pick": "commons:152968571"
+  },
+  "super-bowl-2": {
+   "need": "super-bowl",
+   "pick": "openverse:2c8b3398-6689-44c5-93d4-515d2e58fc98"
+  },
+  "shanghai": {
+   "need": "shanghai",
+   "pick": "commons:86794481"
+  },
+  "shanghai-2": {
+   "need": "shanghai",
+   "pick": "commons:92117337"
+  },
+  "shanghai-3": {
+   "need": "shanghai",
+   "pick": "commons:181916049"
+  },
+  "dublin": {
+   "need": "dublin",
+   "pick": "commons:85071567"
+  },
+  "cheap-goods": {
+   "need": "cheap-goods",
+   "pick": "pixabay:img5671111"
+  },
+  "customs": {
+   "need": "customs",
+   "pick": "commons:167983670"
+  },
+  "guangzhou-factory": {
+   "need": "guangzhou-factory",
+   "pick": "commons:444550"
+  },
+  "guangzhou-factory-2": {
+   "need": "guangzhou-factory",
+   "pick": "openverse:25af6943-3a5e-4946-b109-bde09d4ebf74"
+  },
+  "us-capitol": {
+   "need": "us-capitol",
+   "pick": "commons:28359031"
+  },
+  "warehouse-us": {
+   "need": "warehouse-us",
+   "pick": "pixabay:img408222"
+  },
+  "berlaymont": {
+   "need": "berlaymont",
+   "pick": "commons:191799123"
+  }
+ }
+}
