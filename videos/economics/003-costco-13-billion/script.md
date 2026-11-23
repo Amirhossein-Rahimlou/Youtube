@@ -1,6 +1,6 @@
 # 003 - Costco Just Gave Away $13 Billion. Groceries Didn't Pay for It.
 
-Status: draft, waiting for owner approval (topic and script)
+Status: owner asked to build it (2026-11-23); facts rechecked 2026-11-23
 Target: 12 to 13 minutes at about 150 words per minute. Narration only is read by the voice.
 Lines in [brackets] are visual cues for the render stage, not narration. No investment advice.
 Every number has a row in sources.md. Lines marked (check) in sources.md are rechecked before the voice step.
@@ -33,11 +33,11 @@ So where does a store that barely marks anything up find thirteen billion dollar
 
 [Map: San Diego, California. Pin on Morena Boulevard. Date: July 12, 1976.]
 
-The idea starts in San Diego, in 1976. An old airplane factory building on Morena Boulevard, once owned by Howard Hughes.
+The idea starts in San Diego, in 1976. A row of old airplane hangars on Morena Boulevard, once owned by Howard Hughes.
 
 [Photo: Sol Price. Label: founder, FedMart, then Price Club.]
 
-Sol Price had just been pushed out of FedMart, the discount chain he built. With his son Robert and some friends, he puts in two and a half million dollars and opens a new kind of store. He calls it Price Club.
+Sol Price had just been pushed out of FedMart, the discount chain he built. With his son Robert, he opens a new kind of store. He calls it Price Club.
 
 [Ledger: Membership: $25 a year.]
 
@@ -117,11 +117,11 @@ Sinegal's answer, as Jelinek later told it: "If you raise the effing hot dog, I 
 
 [Kinetic text: Figure it out.]
 
-So they figured it out. In 2009, Costco started making its own hot dogs. In 2013, it switched sodas from Coke to Pepsi to protect the price. The price never moved.
+So they figured it out. In April 2013, Costco switched its sodas from Coke to Pepsi, and the price never moved.
 
 [Photo: rotisserie chicken in a clear box. Price tag $4.99.]
 
-The rotisserie chicken is the same story. Four ninety nine since 2009. Costco said in 2015 it gave up thirty to forty million dollars of profit a year by not raising that price.
+The rotisserie chicken is the same story. Four ninety nine since 2009. In 2015, Costco's finance chief admitted the company took a hit of millions of dollars a year by not raising that price.
 
 [Map: Fremont, Nebraska. Photo: poultry plant. Label: about $450 million.]
 
@@ -131,9 +131,9 @@ To protect it, Costco built its own chicken company in Nebraska. It opened in 20
 
 Why would a company lose money on purpose? Remember the plastic card. The chicken is not the product. The chicken is the ad.
 
-[Photo: one-ounce gold bar. Date: October 2023. Label: about 2% over spot price.]
+[Photo: one-ounce gold bar. Date: 2023. Label: about 2% over spot price.]
 
-Costco even does it with gold. In October 2023 it started selling one ounce gold bars, at about two percent over the market price. That is almost no profit on a two thousand dollar item. And Executive members get two percent back on it. The bars sell out anyway, and people line up for them. Each one is another reason to keep the card.
+Costco even does it with gold. In 2023 it started selling one ounce gold bars, at about two percent over the market price. That is almost no profit on a two thousand dollar item. The bars sell out, and only members can buy them. Each one is another reason to keep the card.
 
 [Kinetic text: Cheap on purpose.]
 

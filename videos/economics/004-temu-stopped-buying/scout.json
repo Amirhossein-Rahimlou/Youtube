@@ -1,0 +1,443 @@
+{
+ "needs": [
+  {
+   "id": "temu-logo",
+   "media": "logo",
+   "q": [
+    "Temu logo",
+    "Temu wordmark"
+   ],
+   "note": "Temu logo"
+  },
+  {
+   "id": "pinduoduo-logo",
+   "media": "logo",
+   "q": [
+    "Pinduoduo logo",
+    "PDD Holdings logo"
+   ],
+   "note": "Pinduoduo / PDD logo"
+  },
+  {
+   "id": "amazon-logo",
+   "media": "logo",
+   "q": [
+    "Amazon logo"
+   ],
+   "note": "Amazon (app users comparison)"
+  },
+  {
+   "id": "alibaba-logo",
+   "media": "logo",
+   "q": [
+    "Alibaba Group logo",
+    "Taobao logo"
+   ],
+   "note": "Alibaba (2020 buyers comparison)"
+  },
+  {
+   "id": "google-logo",
+   "media": "logo",
+   "q": [
+    "Google logo"
+   ],
+   "note": "Google (Huang's employer; Google Shopping ads)"
+  },
+  {
+   "id": "wechat-logo",
+   "media": "logo",
+   "q": [
+    "WeChat logo"
+   ],
+   "note": "WeChat (group buying)"
+  },
+  {
+   "id": "nasdaq-logo",
+   "media": "logo",
+   "q": [
+    "Nasdaq logo"
+   ],
+   "note": "Nasdaq (2018 IPO)"
+  },
+  {
+   "id": "eu-flag",
+   "media": "logo",
+   "q": [
+    "Flag of Europe",
+    "European Commission logo"
+   ],
+   "note": "EU flag / Commission"
+  },
+  {
+   "id": "shein-logo",
+   "media": "logo",
+   "q": [
+    "Shein logo"
+   ],
+   "note": "Shein (de minimis report)"
+  },
+  {
+   "id": "colin-huang",
+   "media": "image",
+   "q": [
+    "Colin Huang",
+    "Huang Zheng Pinduoduo"
+   ],
+   "note": "portrait of Colin Huang",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "pdd-office",
+   "media": "image",
+   "q": [
+    "Pinduoduo headquarters Shanghai",
+    "Pinduoduo office"
+   ],
+   "note": "Pinduoduo office, Shanghai",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "temu-app",
+   "media": "image",
+   "q": [
+    "Temu app",
+    "Temu app screenshot",
+    "Temu website"
+   ],
+   "note": "Temu app on a phone",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "temu-package",
+   "media": "image",
+   "q": [
+    "Temu package",
+    "Temu parcel",
+    "Temu delivery box"
+   ],
+   "note": "Temu parcel at a door",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "super-bowl",
+   "media": "image",
+   "q": [
+    "Super Bowl LVIII Allegiant Stadium",
+    "Super Bowl stadium night",
+    "State Farm Stadium Super Bowl LVII"
+   ],
+   "note": "Super Bowl stadium (2023/2024)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "hangzhou",
+   "media": "image",
+   "q": [
+    "Hangzhou skyline",
+    "Hangzhou West Lake"
+   ],
+   "note": "Hangzhou",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "shanghai",
+   "media": "image",
+   "q": [
+    "Shanghai skyline Lujiazui",
+    "Shanghai Pudong"
+   ],
+   "note": "Shanghai skyline",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dublin",
+   "media": "image",
+   "q": [
+    "Dublin docklands",
+    "Dublin Ireland skyline"
+   ],
+   "note": "Dublin (2023 domicile)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "guangzhou-factory",
+   "media": "image",
+   "q": [
+    "Guangzhou factory",
+    "Chinese factory workers sewing",
+    "Shenzhen electronics factory"
+   ],
+   "note": "Chinese factory floor",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "cargo-plane",
+   "media": "image",
+   "q": [
+    "cargo plane loading",
+    "air freight containers",
+    "freighter aircraft"
+   ],
+   "note": "air cargo",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "customs",
+   "media": "image",
+   "q": [
+    "US Customs and Border Protection cargo inspection",
+    "CBP mail facility",
+    "customs officer packages"
+   ],
+   "note": "US customs inspecting parcels",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "us-capitol",
+   "media": "image",
+   "q": [
+    "United States Capitol"
+   ],
+   "note": "Capitol (House committee)",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "berlaymont",
+   "media": "image",
+   "q": [
+    "Berlaymont building",
+    "European Commission headquarters Brussels"
+   ],
+   "note": "European Commission building",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "warehouse-us",
+   "media": "image",
+   "q": [
+    "fulfillment center warehouse shelves",
+    "distribution warehouse interior"
+   ],
+   "note": "US warehouse (semi-managed model)",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "cheap-goods",
+   "media": "image",
+   "q": [
+    "cheap phone cases",
+    "socks pile",
+    "dollar store items"
+   ],
+   "note": "pile of cheap small goods",
+   "sources": [
+    "pexels",
+    "pixabay",
+    "openverse"
+   ]
+  },
+  {
+   "id": "returns",
+   "media": "image",
+   "q": [
+    "returned packages pile",
+    "cardboard boxes pile"
+   ],
+   "note": "pile of boxes (returns)",
+   "sources": [
+    "pexels",
+    "pixabay",
+    "openverse"
+   ]
+  },
+  {
+   "id": "v-phone-shopping",
+   "media": "video",
+   "q": [
+    "shopping app phone",
+    "online shopping smartphone",
+    "scrolling phone"
+   ],
+   "note": "scrolling a shopping app"
+  },
+  {
+   "id": "v-parcel-door",
+   "media": "video",
+   "q": [
+    "package delivery doorstep",
+    "parcel at front door",
+    "delivery driver package"
+   ],
+   "note": "parcel at a front door"
+  },
+  {
+   "id": "v-cargo-plane",
+   "media": "video",
+   "q": [
+    "cargo plane",
+    "air freight loading"
+   ],
+   "note": "cargo plane loading"
+  },
+  {
+   "id": "v-container-port",
+   "media": "video",
+   "q": [
+    "container port",
+    "shipping containers crane"
+   ],
+   "note": "container port"
+  },
+  {
+   "id": "v-factory-china",
+   "media": "video",
+   "q": [
+    "factory production line",
+    "sewing factory",
+    "assembly line workers"
+   ],
+   "note": "factory line"
+  },
+  {
+   "id": "v-warehouse",
+   "media": "video",
+   "q": [
+    "warehouse shelves",
+    "fulfillment center",
+    "warehouse worker scanning"
+   ],
+   "note": "warehouse"
+  },
+  {
+   "id": "v-unboxing",
+   "media": "video",
+   "q": [
+    "opening package",
+    "unboxing cardboard box"
+   ],
+   "note": "opening a parcel"
+  },
+  {
+   "id": "v-stadium",
+   "media": "video",
+   "q": [
+    "football stadium night",
+    "stadium lights crowd"
+   ],
+   "note": "stadium at night (Super Bowl beat)"
+  },
+  {
+   "id": "v-tv-ad",
+   "media": "video",
+   "q": [
+    "watching tv commercial",
+    "family watching tv"
+   ],
+   "note": "people watching TV ads"
+  },
+  {
+   "id": "v-stock-up",
+   "media": "video",
+   "q": [
+    "stock market chart rising",
+    "green stock chart"
+   ],
+   "note": "stock rising"
+  },
+  {
+   "id": "v-money",
+   "media": "video",
+   "q": [
+    "money counting",
+    "yuan banknotes",
+    "cash"
+   ],
+   "note": "money"
+  },
+  {
+   "id": "v-shanghai",
+   "media": "video",
+   "q": [
+    "Shanghai aerial",
+    "Shanghai night"
+   ],
+   "note": "Shanghai"
+  },
+  {
+   "id": "v-brussels",
+   "media": "video",
+   "q": [
+    "Brussels",
+    "European Union flags"
+   ],
+   "note": "Brussels / EU flags"
+  },
+  {
+   "id": "v-social-feed",
+   "media": "video",
+   "q": [
+    "social media feed scrolling",
+    "phone ads scrolling"
+   ],
+   "note": "ads in a social feed"
+  },
+  {
+   "id": "v-returns",
+   "media": "video",
+   "q": [
+    "returning package",
+    "boxes stack"
+   ],
+   "note": "returns / boxes"
+  }
+ ]
+}
