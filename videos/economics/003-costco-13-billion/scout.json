@@ -1,0 +1,524 @@
+{
+ "needs": [
+  {
+   "id": "costco-logo",
+   "media": "logo",
+   "q": [
+    "Costco Wholesale logo",
+    "Costco logo"
+   ],
+   "note": "Costco Wholesale logo"
+  },
+  {
+   "id": "price-club-logo",
+   "media": "logo",
+   "q": [
+    "Price Club logo",
+    "PriceClub"
+   ],
+   "note": "Price Club logo (1976-1997)"
+  },
+  {
+   "id": "kirkland-logo",
+   "media": "logo",
+   "q": [
+    "Kirkland Signature logo",
+    "Kirkland Signature"
+   ],
+   "note": "Kirkland Signature store brand logo"
+  },
+  {
+   "id": "walmart-logo",
+   "media": "logo",
+   "q": [
+    "Walmart logo",
+    "Sam's Club logo"
+   ],
+   "note": "Walmart / Sam's Club (merger offer, product count)"
+  },
+  {
+   "id": "pepsi-logo",
+   "media": "logo",
+   "q": [
+    "Pepsi logo",
+    "Coca-Cola logo"
+   ],
+   "note": "Pepsi and Coke (2013 soda switch)"
+  },
+  {
+   "id": "nasdaq-logo",
+   "media": "logo",
+   "q": [
+    "Nasdaq logo"
+   ],
+   "note": "Nasdaq (1985 IPO)"
+  },
+  {
+   "id": "sol-price",
+   "media": "image",
+   "q": [
+    "Sol Price",
+    "Sol Price FedMart",
+    "Sol Price Price Club"
+   ],
+   "note": "portrait of Sol Price",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "jim-sinegal",
+   "media": "image",
+   "q": [
+    "Jim Sinegal",
+    "James Sinegal Costco"
+   ],
+   "note": "portrait of Jim Sinegal (several)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "jeffrey-brotman",
+   "media": "image",
+   "q": [
+    "Jeffrey Brotman",
+    "Jeff Brotman Costco"
+   ],
+   "note": "portrait of Jeffrey Brotman",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "craig-jelinek",
+   "media": "image",
+   "q": [
+    "Craig Jelinek",
+    "Craig Jelinek Costco"
+   ],
+   "note": "portrait of Craig Jelinek",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "ron-vachris",
+   "media": "image",
+   "q": [
+    "Ron Vachris",
+    "Ron Vachris Costco"
+   ],
+   "note": "portrait of Ron Vachris (current CEO)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "costco-exterior",
+   "media": "image",
+   "q": [
+    "Costco warehouse exterior",
+    "Costco store",
+    "Costco Wholesale building"
+   ],
+   "note": "Costco warehouse from outside",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "costco-interior",
+   "media": "image",
+   "q": [
+    "Costco interior",
+    "Costco aisle",
+    "inside Costco warehouse"
+   ],
+   "note": "inside a Costco: pallets, high shelves",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "costco-food-court",
+   "media": "image",
+   "q": [
+    "Costco food court",
+    "Costco hot dog",
+    "Costco hot dog combo 1.50"
+   ],
+   "note": "food court sign / hot dog and soda $1.50",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "rotisserie-chicken",
+   "media": "image",
+   "q": [
+    "Costco rotisserie chicken",
+    "rotisserie chicken 4.99"
+   ],
+   "note": "rotisserie chicken in clear box, $4.99",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "costco-card",
+   "media": "image",
+   "q": [
+    "Costco membership card",
+    "Costco card"
+   ],
+   "note": "Costco membership card",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "issaquah-hq",
+   "media": "image",
+   "q": [
+    "Costco headquarters Issaquah",
+    "Costco corporate office Issaquah"
+   ],
+   "note": "Costco HQ, Issaquah WA",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "first-costco",
+   "media": "image",
+   "q": [
+    "first Costco Seattle",
+    "Costco Seattle 4th Avenue",
+    "Costco 1983"
+   ],
+   "note": "first Costco, Seattle",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "price-club-store",
+   "media": "image",
+   "q": [
+    "Price Club store",
+    "Price Club San Diego",
+    "Price Club 1980s"
+   ],
+   "note": "Price Club warehouse",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "fedmart",
+   "media": "image",
+   "q": [
+    "FedMart",
+    "FedMart store"
+   ],
+   "note": "FedMart store",
+   "sources": [
+    "commons",
+    "openverse",
+    "loc"
+   ]
+  },
+  {
+   "id": "san-diego-morena",
+   "media": "image",
+   "q": [
+    "Morena Boulevard San Diego",
+    "San Diego 1970s"
+   ],
+   "note": "San Diego / Morena Blvd",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "kirkland-wa",
+   "media": "image",
+   "q": [
+    "Kirkland Washington waterfront",
+    "Kirkland Washington"
+   ],
+   "note": "town of Kirkland, WA",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "kirkland-products",
+   "media": "image",
+   "q": [
+    "Kirkland Signature products",
+    "Kirkland Signature water",
+    "Kirkland Signature bottle"
+   ],
+   "note": "Kirkland Signature products on shelf",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "lincoln-premium-poultry",
+   "media": "image",
+   "q": [
+    "Lincoln Premium Poultry",
+    "Fremont Nebraska poultry plant",
+    "Costco chicken plant Nebraska"
+   ],
+   "note": "Costco's Nebraska chicken plant",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "gold-bar",
+   "media": "image",
+   "q": [
+    "one ounce gold bar",
+    "gold bar PAMP",
+    "gold bullion bar"
+   ],
+   "note": "one-ounce gold bar",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "costco-gas",
+   "media": "image",
+   "q": [
+    "Costco gas station",
+    "Costco gasoline"
+   ],
+   "note": "Costco gas station",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "costco-checkout",
+   "media": "image",
+   "q": [
+    "Costco checkout",
+    "Costco cashier",
+    "Costco employees"
+   ],
+   "note": "Costco workers at the register",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "walmart-supercenter",
+   "media": "image",
+   "q": [
+    "Walmart Supercenter interior",
+    "Walmart Supercenter"
+   ],
+   "note": "Walmart Supercenter (140,000 items)",
+   "sources": [
+    "commons",
+    "openverse",
+    "pexels",
+    "pixabay"
+   ]
+  },
+  {
+   "id": "v-warehouse-aisle",
+   "media": "video",
+   "q": [
+    "warehouse store aisle",
+    "bulk store shopping",
+    "wholesale store"
+   ],
+   "note": "walking down tall warehouse-store aisles"
+  },
+  {
+   "id": "v-forklift",
+   "media": "video",
+   "q": [
+    "forklift warehouse pallets",
+    "forklift moving pallet"
+   ],
+   "note": "forklift moving pallets"
+  },
+  {
+   "id": "v-shopping-cart",
+   "media": "video",
+   "q": [
+    "shopping cart store",
+    "pushing shopping cart"
+   ],
+   "note": "shopping cart in a big store"
+  },
+  {
+   "id": "v-checkout",
+   "media": "video",
+   "q": [
+    "supermarket checkout",
+    "cashier scanning",
+    "checkout conveyor"
+   ],
+   "note": "checkout / cashier scanning"
+  },
+  {
+   "id": "v-card-tap",
+   "media": "video",
+   "q": [
+    "credit card payment",
+    "card swipe terminal",
+    "membership card"
+   ],
+   "note": "card payment / swipe"
+  },
+  {
+   "id": "v-hot-dog",
+   "media": "video",
+   "q": [
+    "hot dog grill",
+    "hot dog sausage cooking"
+   ],
+   "note": "hot dogs cooking"
+  },
+  {
+   "id": "v-chicken-roast",
+   "media": "video",
+   "q": [
+    "rotisserie chicken",
+    "roast chicken oven",
+    "chicken rotisserie spinning"
+   ],
+   "note": "chickens turning on a rotisserie"
+  },
+  {
+   "id": "v-gold",
+   "media": "video",
+   "q": [
+    "gold bars",
+    "gold bullion"
+   ],
+   "note": "gold bars"
+  },
+  {
+   "id": "v-trucks",
+   "media": "video",
+   "q": [
+    "semi truck highway",
+    "delivery truck distribution center"
+   ],
+   "note": "trucks / supply chain"
+  },
+  {
+   "id": "v-stock-ticker",
+   "media": "video",
+   "q": [
+    "stock market ticker",
+    "stock chart",
+    "trading screen"
+   ],
+   "note": "stock screens"
+  },
+  {
+   "id": "v-money",
+   "media": "video",
+   "q": [
+    "money counting",
+    "cash dollars",
+    "hundred dollar bills"
+   ],
+   "note": "cash / money"
+  },
+  {
+   "id": "v-boardroom",
+   "media": "video",
+   "q": [
+    "board meeting",
+    "boardroom"
+   ],
+   "note": "board meeting (dividend decision)"
+  },
+  {
+   "id": "v-parking-lot",
+   "media": "video",
+   "q": [
+    "big box store parking lot aerial",
+    "shopping center parking lot"
+   ],
+   "note": "busy warehouse store parking lot"
+  },
+  {
+   "id": "v-1970s-archive",
+   "media": "video",
+   "q": [
+    "1970s shopping",
+    "1970s supermarket"
+   ],
+   "note": "1970s shopping (Price Club era)"
+  },
+  {
+   "id": "v-seattle",
+   "media": "video",
+   "q": [
+    "Seattle skyline",
+    "Seattle aerial"
+   ],
+   "note": "Seattle (Costco founding city)"
+  },
+  {
+   "id": "v-poultry-farm",
+   "media": "video",
+   "q": [
+    "chicken farm",
+    "poultry farm"
+   ],
+   "note": "poultry farm (Nebraska plant beat)"
+  },
+  {
+   "id": "v-paper-calendar",
+   "media": "video",
+   "q": [
+    "calendar pages flipping",
+    "years passing"
+   ],
+   "note": "time passing (hot dog price 1985-2026)"
+  }
+ ]
+}
