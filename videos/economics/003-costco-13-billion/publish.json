@@ -1,0 +1,60 @@
+{
+ "topic": "costco-business",
+ "title": "How Costco Makes Money (It's Not the Groceries)",
+ "title_tests": [
+  "Costco Just Paid Out $13 Billion. Groceries Didn't Pay for It.",
+  "Costco's $1.50 Hot Dog Explains Its $13 Billion Check"
+ ],
+ "keyword": "how costco makes money",
+ "intro": "How Costco makes money is not what most shoppers think: on November 10, 2026, it declared a $13.3 billion special dividend, bigger than its whole year of profit.\n\nThe store sells a hot dog and soda for $1.50, the same price since 1985, and marks nothing up more than 14%. So where does the cash come from? The answer is a $65 plastic card: membership fees are under 2% of Costco's revenue but about half of its operating profit. The story of Sol Price, Jim Sinegal, the hot dog rule and the card that runs a $297 billion store.",
+ "cold_open": "A $13 billion check",
+ "tags": [
+  "how costco makes money",
+  "Costco",
+  "Costco special dividend",
+  "Costco business model",
+  "Costco membership",
+  "Costco hot dog",
+  "Kirkland Signature",
+  "Jim Sinegal",
+  "Costco stock",
+  "COST",
+  "business explained",
+  "Priced In"
+ ],
+ "category_id": "27",
+ "disclaimer": "This video is for education and entertainment. It is not financial advice.",
+ "thumbnails": [
+  {
+   "id": "card-not-food",
+   "layout": "hero",
+   "bg": "teal",
+   "hero": {"img": "@costco-card", "kind": "photo", "pos": "50% 50%"},
+   "arrow": "up",
+   "lines": [{"t": "$13B", "c": "marker"}, {"t": "FROM THIS", "c": "text"}]
+  },
+  {
+   "id": "hot-dog",
+   "layout": "hero",
+   "bg": "purple",
+   "hero": {"img": "@food-court", "kind": "photo", "pos": "50% 40%"},
+   "lines": [{"t": "$1.50", "c": "marker"}, {"t": "SINCE 1985", "c": "text"}]
+  },
+  {
+   "id": "half-profit",
+   "layout": "hero",
+   "bg": "navy",
+   "hero": {"img": "@costco-logo", "kind": "logo"},
+   "lines": [{"t": "HALF", "c": "marker"}, {"t": "THE PROFIT", "c": "text"}]
+  }
+ ],
+ "thumbnail_pick": "card-not-food",
+ "hashtags": ["#costco"],
+ "playlist": "Business Breakdowns: Why Companies Rise and Fall",
+ "next_video": "",
+ "altered_content": {
+  "value": false,
+  "reason": "Real licensed photos, charts, maps and kinetic text; no realistic AI or 3D scene of a real person or event."
+ },
+ "pinned_question": "Would you still shop at Costco if the card cost $100? Tell me below."
+}

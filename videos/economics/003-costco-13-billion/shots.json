@@ -1,0 +1,2501 @@
+{
+ "look": {
+  "accent": "orange",
+  "paper": "kraft",
+  "chapter": "numeral",
+  "ledger": "stamps",
+  "number": "center",
+  "kinetic": "focus",
+  "photo": "print",
+  "grade": "warm"
+ },
+ "music": [
+  {
+   "at": "",
+   "track": "pulse"
+  },
+  {
+   "at": "The idea starts in San Diego",
+   "track": "warm"
+  },
+  {
+   "at": "One of the people who learned",
+   "track": "rise"
+  },
+  {
+   "at": "Here is the decision",
+   "track": "tension"
+  },
+  {
+   "at": "Now open the books",
+   "track": "pulse"
+  },
+  {
+   "at": "Here is something that does not fit",
+   "track": "warm"
+  },
+  {
+   "at": "So what happens when Costco raises",
+   "track": "rise"
+  },
+  {
+   "at": "At the end of fiscal 2026",
+   "track": "tension"
+  },
+  {
+   "at": "Go back to the two numbers",
+   "track": "resolve"
+  }
+ ],
+ "endcard": {
+  "line": "Who owns the card in your wallet?"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "at": "",
+   "kind": "clip",
+   "shows": "a membership card tapped at a warehouse register, close up",
+   "props": {
+    "video": "@card-tap"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s002",
+   "at": "Costco sent a short press release",
+   "kind": "docket",
+   "shows": "Costco press release: special dividend",
+   "props": {
+    "lines": [
+     "COSTCO WHOLESALE CORPORATION",
+     "Issaquah, Wash. · Nov 10, 2026 · 4:15 PM",
+     "",
+     "Costco Declares $30 Special",
+     "Cash Dividend",
+     "",
+     "Payable December 4 to holders of record",
+     "on November 24, 2026."
+    ],
+    "stamp": "$30 a share",
+    "stampAt": 120,
+    "focusLine": 3,
+    "cps": 2.6
+   },
+   "src": "Special dividend"
+  },
+  {
+   "id": "s003",
+   "at": "About thirteen point three billion",
+   "kind": "number",
+   "shows": "special dividend $13.3B",
+   "props": {
+    "value": 13.3,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "One payment · Dec 4, 2026",
+    "in": "zoom"
+   },
+   "src": "Special dividend",
+   "in": "push"
+  },
+  {
+   "id": "s004",
+   "at": "Here is the strange part",
+   "kind": "photo",
+   "shows": "Costco warehouse from outside",
+   "props": {
+    "img": "@costco-exterior",
+    "style": "full",
+    "kicker": "Issaquah, Washington"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s005",
+   "at": "In its whole last fiscal year",
+   "kind": "ledger",
+   "shows": "payout bigger than a year of profit",
+   "props": {
+    "title": "Costco · fiscal 2026",
+    "rows": [
+     {
+      "label": "Net income",
+      "detail": "52 weeks to Aug 30, 2026",
+      "stamp": "$9.2B",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Special dividend",
+      "detail": "one payment",
+      "stamp": "$13.3B",
+      "tone": "red",
+      "at": 80
+     }
+    ]
+   },
+   "src": "FY2026"
+  },
+  {
+   "id": "s006",
+   "at": "So the payout is bigger",
+   "kind": "kinetic",
+   "shows": "key line: Bigger than a whole year of profit.",
+   "props": {
+    "lines": [
+     "Bigger than a",
+     "*whole year* of profit."
+    ]
+   }
+  },
+  {
+   "id": "s007",
+   "at": "And this is the store famous",
+   "kind": "clip",
+   "shows": "walking down tall warehouse aisles stacked with pallets",
+   "props": {
+    "video": "@aisle"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s008",
+   "at": "A hot dog and a soda",
+   "kind": "photo",
+   "shows": "Costco food court sign: hot dog and soda $1.50",
+   "props": {
+    "img": "@food-court",
+    "style": "full",
+    "tag": "Hot dog + soda · $1.50"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s009",
+   "at": "the same price since 1985",
+   "kind": "number",
+   "shows": "since 1985",
+   "props": {
+    "value": 1985,
+    "kicker": "Same price since",
+    "decimals": 0,
+    "tone": "marker"
+   },
+   "src": "Hot dog",
+   "in": "zoom"
+  },
+  {
+   "id": "s010",
+   "at": "A whole chicken for four ninety nine",
+   "kind": "photo",
+   "shows": "rotisserie chicken in a clear box, $4.99",
+   "props": {
+    "img": "@chicken",
+    "style": "print",
+    "tag": "Rotisserie chicken · $4.99"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s011",
+   "at": "So where does a store",
+   "kind": "kinetic",
+   "shows": "key line: Where does the money come from?",
+   "props": {
+    "lines": [
+     "Where does the",
+     "*money* come from?"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s012",
+   "at": "The answer is not in the aisles",
+   "kind": "clip",
+   "shows": "shopping cart rolling past high shelves",
+   "props": {
+    "video": "@cart"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s013",
+   "at": "on a small plastic card",
+   "kind": "photo",
+   "shows": "Costco membership card",
+   "props": {
+    "img": "@costco-card",
+    "style": "print",
+    "tag": "Costco membership card"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s014",
+   "at": "The idea starts in San Diego",
+   "kind": "chapter",
+   "shows": "chapter 1 title",
+   "props": {
+    "n": 1,
+    "title": "The man who charged people to shop",
+    "sub": "1976 – 1983"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s015",
+   "at": "in 1976. A row of old airplane hangars",
+   "kind": "map",
+   "shows": "map: San Diego, Morena Boulevard",
+   "props": {
+    "focus": [
+     "CA"
+    ],
+    "label": "San Diego, California",
+    "pins": [
+     {
+      "lon": -117.21,
+      "lat": 32.78,
+      "label": "Morena Blvd · July 12, 1976"
+     }
+    ],
+    "zoom": 5
+   },
+   "src": "Price Club",
+   "in": "zoom"
+  },
+  {
+   "id": "s016",
+   "at": "once owned by Howard Hughes",
+   "kind": "clip",
+   "shows": "1970s shopping footage, the Price Club era",
+   "props": {
+    "video": "@archive70s"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s017",
+   "at": "Sol Price had just been pushed out",
+   "kind": "photo",
+   "shows": "portrait of Sol Price",
+   "props": {
+    "img": "@sol-price",
+    "style": "print",
+    "tag": "Sol Price · founder, FedMart and Price Club",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s018",
+   "at": "the discount chain he built",
+   "kind": "photo",
+   "shows": "FedMart store",
+   "props": {
+    "img": "@fedmart",
+    "style": "full",
+    "tag": "FedMart"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s019",
+   "at": "he opens a new kind of store",
+   "kind": "logo",
+   "shows": "Price Club logo",
+   "props": {
+    "logo": "@price-club-logo",
+    "label": "Price Club",
+    "sub": "San Diego, 1976"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s020",
+   "at": "The store has no decoration",
+   "kind": "photo",
+   "shows": "Price Club warehouse with goods on pallets",
+   "props": {
+    "img": "@price-club-store",
+    "style": "full",
+    "kicker": "No decoration. Goods on pallets."
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s021",
+   "at": "Goods sit on pallets",
+   "kind": "clip",
+   "shows": "forklift moving pallets in a warehouse",
+   "props": {
+    "video": "@forklift"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s022",
+   "at": "Twenty five dollars a year",
+   "kind": "number",
+   "shows": "membership fee $25 a year",
+   "props": {
+    "value": 25,
+    "prefix": "$",
+    "kicker": "Price Club membership · per year",
+    "decimals": 0
+   },
+   "src": "Price Club"
+  },
+  {
+   "id": "s023",
+   "at": "It sounds backwards",
+   "kind": "kinetic",
+   "shows": "key line: Pay to shop?",
+   "props": {
+    "lines": [
+     "Pay",
+     "*to shop?*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s024",
+   "at": "It picks loyal, serious buyers",
+   "kind": "clip",
+   "shows": "cashier scanning a full cart",
+   "props": {
+    "video": "@checkout"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s025",
+   "at": "And it pays the store before",
+   "kind": "kinetic",
+   "shows": "key line: Paid before you buy anything.",
+   "props": {
+    "lines": [
+     "Paid",
+     "*before you buy* anything."
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s026",
+   "at": "Hold on to that second part",
+   "kind": "kinetic",
+   "shows": "key line: Hold on to that. It is the whole story.",
+   "props": {
+    "lines": [
+     "Hold on to that.",
+     "*It is the whole story.*"
+    ]
+   }
+  },
+  {
+   "id": "s027",
+   "at": "One of the people who learned",
+   "kind": "chapter",
+   "shows": "chapter 2 title",
+   "props": {
+    "n": 2,
+    "title": "Eight percent over cost",
+    "sub": "1983 – 1985"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s028",
+   "at": "Jim Sinegal. He started at FedMart",
+   "kind": "photo",
+   "shows": "portrait of Jim Sinegal",
+   "props": {
+    "img": "@jim-sinegal",
+    "style": "print",
+    "tag": "Jim Sinegal · started as a bagger, 1955",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s029",
+   "at": "He rose to executive vice president",
+   "kind": "number",
+   "shows": "started at FedMart in 1955",
+   "props": {
+    "value": 1955,
+    "kicker": "Grocery bagger at FedMart",
+    "decimals": 0
+   },
+   "src": "Sinegal",
+   "in": "flash"
+  },
+  {
+   "id": "s030",
+   "at": "On September fifteenth, 1983",
+   "kind": "map",
+   "shows": "map: Seattle, first Costco",
+   "props": {
+    "focus": [
+     "WA"
+    ],
+    "label": "Seattle, Washington",
+    "pins": [
+     {
+      "lon": -122.33,
+      "lat": 47.6,
+      "label": "First Costco · Sept 15, 1983"
+     }
+    ],
+    "zoom": 5
+   },
+   "src": "Costco founded"
+  },
+  {
+   "id": "s031",
+   "at": "and a Seattle lawyer named Jeffrey Brotman",
+   "kind": "photo",
+   "shows": "portrait of Jeffrey Brotman",
+   "props": {
+    "img": "@jeffrey-brotman",
+    "style": "print",
+    "tag": "Jeffrey Brotman · co-founder",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s032",
+   "at": "They call it Costco",
+   "kind": "logo",
+   "shows": "Costco logo",
+   "props": {
+    "logo": "@costco-logo",
+    "label": "Costco",
+    "sub": "Seattle, 1983"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s033",
+   "at": "Costco marks up goods only",
+   "kind": "bars",
+   "shows": "Costco 8-9% markup vs a much taller supermarket bar",
+   "props": {
+    "title": "Markup over cost",
+    "items": [
+     {
+      "label": "Costco, 1983",
+      "value": 9,
+      "tone": "marker"
+     },
+     {
+      "label": "Typical supermarket",
+      "value": 25,
+      "tone": "ink"
+     }
+    ],
+    "suffix": "%",
+    "decimals": 0
+   },
+   "src": "Early markup",
+   "in": "push"
+  },
+  {
+   "id": "s034",
+   "at": "A month later, a second store",
+   "kind": "timeline",
+   "shows": "first three Costcos, 1983",
+   "props": {
+    "title": "Costco, 1983",
+    "events": [
+     {
+      "year": "Sept",
+      "label": "Seattle"
+     },
+     {
+      "year": "Oct",
+      "label": "Portland"
+     },
+     {
+      "year": "Dec",
+      "label": "Spokane"
+     }
+    ]
+   },
+   "src": "Costco founded"
+  },
+  {
+   "id": "s035",
+   "at": "Over time, the habit becomes a rule",
+   "kind": "docket",
+   "shows": "rule card: markup caps 14% and 15%",
+   "props": {
+    "lines": [
+     "COSTCO PRICING RULE",
+     "",
+     "No regular item marked up",
+     "more than 14% over cost.",
+     "",
+     "No Kirkland Signature item",
+     "more than 15%."
+    ],
+    "stamp": "14% cap",
+    "stampAt": 110,
+    "focusLine": 3,
+    "cps": 2.8
+   },
+   "src": "Markup cap"
+  },
+  {
+   "id": "s036",
+   "at": "No store brand item more than fifteen",
+   "kind": "number",
+   "shows": "Kirkland cap 15%",
+   "props": {
+    "value": 15,
+    "suffix": "%",
+    "kicker": "Store brand cap",
+    "decimals": 0
+   },
+   "src": "Markup cap"
+  },
+  {
+   "id": "s037",
+   "at": "And Costco sells very few things",
+   "kind": "bars",
+   "shows": "3,700 vs 140,000 products",
+   "props": {
+    "title": "Products in one store",
+    "items": [
+     {
+      "label": "Costco warehouse",
+      "value": 3700,
+      "tone": "marker"
+     },
+     {
+      "label": "Walmart Supercenter",
+      "value": 140000,
+      "tone": "ink"
+     }
+    ],
+    "decimals": 0
+   },
+   "src": "Products",
+   "in": "zoom"
+  },
+  {
+   "id": "s038",
+   "at": "A typical Walmart Supercenter carries",
+   "kind": "photo",
+   "shows": "Walmart Supercenter aisles",
+   "props": {
+    "img": "@walmart-supercenter",
+    "style": "full",
+    "tag": "Walmart Supercenter · about 140,000 products"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s039",
+   "at": "Fewer products means huge orders",
+   "kind": "clip",
+   "shows": "trucks leaving a distribution center",
+   "props": {
+    "video": "@trucks"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s040",
+   "at": "Lower prices bring more members",
+   "kind": "kinetic",
+   "shows": "key line: More members. Bigger orders. Lower prices.",
+   "props": {
+    "lines": [
+     "More members.",
+     "Bigger orders.",
+     "*Lower prices.*"
+    ]
+   }
+  },
+  {
+   "id": "s041",
+   "at": "More members mean even bigger orders",
+   "kind": "clip",
+   "shows": "full warehouse-store parking lot from above",
+   "props": {
+    "video": "@parking"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s042",
+   "at": "Two years later, in December 1985",
+   "kind": "ledger",
+   "shows": "IPO ledger",
+   "props": {
+    "title": "Costco IPO · December 1985",
+    "rows": [
+     {
+      "label": "Exchange",
+      "detail": "Nasdaq",
+      "stamp": "Listed",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Price",
+      "detail": "per share",
+      "stamp": "$10",
+      "tone": "ink",
+      "at": 60
+     },
+     {
+      "label": "Warehouses",
+      "detail": "",
+      "stamp": "17",
+      "tone": "ink",
+      "at": 100
+     },
+     {
+      "label": "Employees",
+      "detail": "",
+      "stamp": "1,950",
+      "tone": "ink",
+      "at": 140
+     }
+    ]
+   },
+   "src": "IPO"
+  },
+  {
+   "id": "s043",
+   "at": "It has seventeen warehouses",
+   "kind": "clip",
+   "shows": "early warehouse rows of goods",
+   "props": {
+    "video": "@aisle-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s044",
+   "at": "Most companies that age",
+   "kind": "logo",
+   "shows": "Nasdaq logo",
+   "props": {
+    "logo": "@nasdaq-logo",
+    "label": "Nasdaq · December 1985"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s045",
+   "at": "Costco is already copying itself",
+   "kind": "clip",
+   "shows": "Seattle from the air, Costco's home city",
+   "props": {
+    "video": "@seattle"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s046",
+   "at": "That loop is the machine",
+   "kind": "kinetic",
+   "shows": "key line: That loop is the machine.",
+   "props": {
+    "lines": [
+     "That loop",
+     "*is the machine.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s047",
+   "at": "By the early 1990s",
+   "kind": "chapter",
+   "shows": "chapter 3 title",
+   "props": {
+    "n": 3,
+    "title": "The merger",
+    "sub": "1993 – 1997"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s048",
+   "at": "Price Club is struggling",
+   "kind": "photo",
+   "shows": "Price Club store",
+   "props": {
+    "img": "@price-club-store-2",
+    "style": "print",
+    "tag": "Price Club · early 1990s"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s049",
+   "at": "Its profit drops about forty percent",
+   "kind": "number",
+   "shows": "Price Club profit down about 40%",
+   "props": {
+    "value": 40,
+    "prefix": "-",
+    "suffix": "%",
+    "tone": "red",
+    "kicker": "Price Club earnings"
+   },
+   "src": "Merger",
+   "in": "whip"
+  },
+  {
+   "id": "s050",
+   "at": "Walmart offers to merge it",
+   "kind": "logo",
+   "shows": "Walmart / Sam's Club logo",
+   "props": {
+    "logo": "@walmart-logo",
+    "label": "The offer: merge into Sam's Club"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s051",
+   "at": "Sol Price says no",
+   "kind": "kinetic",
+   "shows": "key line: Sol Price says no.",
+   "props": {
+    "lines": [
+     "Sol Price",
+     "*says no.*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s052",
+   "at": "Instead, in 1993, Price Club merges",
+   "kind": "ledger",
+   "shows": "PriceCostco merger",
+   "props": {
+    "title": "PriceCostco · 1993",
+    "rows": [
+     {
+      "label": "Warehouses",
+      "detail": "",
+      "stamp": "206",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Yearly sales",
+      "detail": "",
+      "stamp": "$16B",
+      "tone": "green",
+      "at": 70
+     }
+    ]
+   },
+   "src": "Merger"
+  },
+  {
+   "id": "s053",
+   "at": "two hundred six warehouses",
+   "kind": "clip",
+   "shows": "trucks at a distribution yard",
+   "props": {
+    "video": "@trucks-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s054",
+   "at": "A year later, the Price family leaves",
+   "kind": "photo",
+   "shows": "Sol Price",
+   "props": {
+    "img": "@sol-price-2",
+    "style": "print",
+    "tag": "Sol Price",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s055",
+   "at": "By 1997, the Price Club name is gone",
+   "kind": "number",
+   "shows": "renamed Costco 1997",
+   "props": {
+    "value": 1997,
+    "kicker": "Every store: Costco",
+    "decimals": 0
+   },
+   "src": "Merger",
+   "in": "push"
+  },
+  {
+   "id": "s056",
+   "at": "The student had bought",
+   "kind": "kinetic",
+   "shows": "key line: The student bought the teacher's company.",
+   "props": {
+    "lines": [
+     "The student bought",
+     "*the teacher's company.*"
+    ]
+   }
+  },
+  {
+   "id": "s057",
+   "at": "Here is the decision",
+   "kind": "chapter",
+   "shows": "chapter 4 title",
+   "props": {
+    "n": 4,
+    "title": "The hot dog decision",
+    "sub": "1985 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s058",
+   "at": "In 1985, Costco starts selling",
+   "kind": "clip",
+   "shows": "hot dogs turning on a grill",
+   "props": {
+    "video": "@hotdog-cart"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s059",
+   "at": "The price is one dollar fifty",
+   "kind": "photo",
+   "shows": "food court sign $1.50",
+   "props": {
+    "img": "@food-court",
+    "style": "print",
+    "tag": "1985 · $1.50"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s060",
+   "at": "Forty one years later",
+   "kind": "kinetic",
+   "shows": "key line: 1985: $1.50 2026: $1.50",
+   "props": {
+    "lines": [
+     "1985: *$1.50*",
+     "2026: *$1.50*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s061",
+   "at": "the price is still one dollar fifty",
+   "kind": "clip",
+   "shows": "hot dogs on a grill",
+   "props": {
+    "video": "@hotdog"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s062",
+   "at": "When Craig Jelinek took over",
+   "kind": "photo",
+   "shows": "portrait of Craig Jelinek",
+   "props": {
+    "img": "@craig-jelinek",
+    "style": "print",
+    "tag": "Craig Jelinek · CEO 2012–2023",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s063",
+   "at": "the hot dog price had to go up",
+   "kind": "kinetic",
+   "shows": "key line: The hot dog has to go up.",
+   "props": {
+    "lines": [
+     "The hot dog",
+     "*has to go up.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s064",
+   "at": "Costco was losing money on it",
+   "kind": "clip",
+   "shows": "cash counted on a table",
+   "props": {
+    "video": "@money"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s065",
+   "at": "Sinegal's answer, as Jelinek later told it",
+   "kind": "quote",
+   "shows": "Sinegal's hot dog quote",
+   "props": {
+    "text": "If you raise the effing hot dog, I will kill you. Figure it out.",
+    "by": "Jim Sinegal",
+    "role": "as told by Craig Jelinek",
+    "img": "@jim-sinegal"
+   },
+   "src": "Hot dog quote"
+  },
+  {
+   "id": "s066",
+   "at": "So they figured it out",
+   "kind": "kinetic",
+   "shows": "key line: Figure it out.",
+   "props": {
+    "lines": [
+     "Figure",
+     "*it out.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s067",
+   "at": "Costco switched its sodas",
+   "kind": "logo",
+   "shows": "Pepsi logo",
+   "props": {
+    "logo": "@pepsi-logo",
+    "label": "April 2013: Coke out, Pepsi in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s068",
+   "at": "and the price never moved",
+   "kind": "clip",
+   "shows": "calendar pages flipping, years passing",
+   "props": {
+    "video": "@calendar"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s069",
+   "at": "The rotisserie chicken is the same story",
+   "kind": "photo",
+   "shows": "rotisserie chicken $4.99",
+   "props": {
+    "img": "@chicken",
+    "style": "full",
+    "tag": "$4.99 since 2009"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s070",
+   "at": "Four ninety nine since 2009",
+   "kind": "clip",
+   "shows": "chickens turning on a rotisserie",
+   "props": {
+    "video": "@chicken-roast"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s071",
+   "at": "Costco's finance chief admitted",
+   "kind": "photo",
+   "shows": "inside a Costco warehouse",
+   "props": {
+    "img": "@costco-interior",
+    "style": "full",
+    "kicker": "2015 earnings call"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s072",
+   "at": "by not raising that price",
+   "kind": "kinetic",
+   "shows": "key line: A hit of millions a year.",
+   "props": {
+    "lines": [
+     "A hit of",
+     "*millions* a year."
+    ]
+   }
+  },
+  {
+   "id": "s073",
+   "at": "To protect it, Costco built",
+   "kind": "map",
+   "shows": "map: Fremont, Nebraska",
+   "props": {
+    "focus": [
+     "NE"
+    ],
+    "label": "Fremont, Nebraska",
+    "pins": [
+     {
+      "lon": -96.5,
+      "lat": 41.43,
+      "label": "Costco chicken plant · 2019"
+     }
+    ],
+    "zoom": 5
+   },
+   "src": "Chicken"
+  },
+  {
+   "id": "s074",
+   "at": "It opened in 2019",
+   "kind": "photo",
+   "shows": "Costco's Nebraska poultry plant",
+   "props": {
+    "img": "@poultry-plant",
+    "style": "full",
+    "tag": "Nebraska plant · about $450M"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s075",
+   "at": "about four hundred fifty million dollars",
+   "kind": "number",
+   "shows": "plant cost $450M",
+   "props": {
+    "value": 450,
+    "prefix": "$",
+    "suffix": "M",
+    "kicker": "Two million chickens a week"
+   },
+   "src": "Chicken",
+   "in": "whip"
+  },
+  {
+   "id": "s076",
+   "at": "Why would a company lose money",
+   "kind": "kinetic",
+   "shows": "key line: Why lose money on purpose?",
+   "props": {
+    "lines": [
+     "Why lose money",
+     "*on purpose?*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s077",
+   "at": "Remember the plastic card",
+   "kind": "photo",
+   "shows": "Costco membership card",
+   "props": {
+    "img": "@costco-card",
+    "style": "print",
+    "tag": "The card"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s078",
+   "at": "The chicken is not the product",
+   "kind": "kinetic",
+   "shows": "key line: The chicken is the ad.",
+   "props": {
+    "lines": [
+     "The chicken",
+     "*is the ad.*"
+    ]
+   }
+  },
+  {
+   "id": "s079",
+   "at": "Costco even does it with gold",
+   "kind": "photo",
+   "shows": "one-ounce gold bar",
+   "props": {
+    "img": "@gold-bar",
+    "style": "full",
+    "tag": "1 oz gold bar · about 2% over spot"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s080",
+   "at": "In 2023 it started selling",
+   "kind": "clip",
+   "shows": "gold bars stacked",
+   "props": {
+    "video": "@gold"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s081",
+   "at": "at about two percent over the market price",
+   "kind": "number",
+   "shows": "2% over spot",
+   "props": {
+    "value": 2,
+    "suffix": "%",
+    "kicker": "Over the market price",
+    "decimals": 0
+   },
+   "src": "Gold bars",
+   "in": "flash"
+  },
+  {
+   "id": "s082",
+   "at": "That is almost no profit",
+   "kind": "kinetic",
+   "shows": "key line: Almost no profit on a $2,000 item.",
+   "props": {
+    "lines": [
+     "Almost no profit",
+     "*on a $2,000 item.*"
+    ]
+   }
+  },
+  {
+   "id": "s083",
+   "at": "The bars sell out",
+   "kind": "photo",
+   "shows": "members inside a Costco warehouse",
+   "props": {
+    "img": "@costco-interior-2",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s084",
+   "at": "Each one is another reason",
+   "kind": "kinetic",
+   "shows": "key line: Cheap on purpose.",
+   "props": {
+    "lines": [
+     "Cheap",
+     "*on purpose.*"
+    ]
+   }
+  },
+  {
+   "id": "s085",
+   "at": "Now open the books",
+   "kind": "chapter",
+   "shows": "chapter 5 title",
+   "props": {
+    "n": 5,
+    "title": "The real business",
+    "sub": "Fiscal 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s086",
+   "at": "In the fiscal year that ended",
+   "kind": "ledger",
+   "shows": "FY2026 sales and fees",
+   "props": {
+    "title": "Fiscal year to Aug 30, 2026",
+    "rows": [
+     {
+      "label": "Net sales",
+      "detail": "goods sold",
+      "stamp": "$297.2B",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Membership fees",
+      "detail": "cards",
+      "stamp": "$5.9B",
+      "tone": "green",
+      "at": 90
+     }
+    ]
+   },
+   "src": "FY2026"
+  },
+  {
+   "id": "s087",
+   "at": "Costco sold two hundred ninety seven billion",
+   "kind": "clip",
+   "shows": "full carts at checkout",
+   "props": {
+    "video": "@cart-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s088",
+   "at": "Membership fees brought in",
+   "kind": "number",
+   "shows": "fees $5.9B",
+   "props": {
+    "value": 5.9,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Membership fees · FY2026",
+    "tone": "green"
+   },
+   "src": "FY2026"
+  },
+  {
+   "id": "s089",
+   "at": "Fees are less than two percent",
+   "kind": "bars",
+   "shows": "fees a thin sliver of revenue",
+   "props": {
+    "title": "Where the money comes in",
+    "items": [
+     {
+      "label": "Goods",
+      "value": 297.2,
+      "tone": "ink"
+     },
+     {
+      "label": "Membership fees",
+      "value": 5.9,
+      "tone": "marker"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B"
+   },
+   "src": "Fees share of revenue",
+   "in": "push"
+  },
+  {
+   "id": "s090",
+   "at": "A rounding error, it seems",
+   "kind": "kinetic",
+   "shows": "key line: A rounding error?",
+   "props": {
+    "lines": [
+     "A rounding",
+     "*error?*"
+    ]
+   }
+  },
+  {
+   "id": "s091",
+   "at": "But look at profit",
+   "kind": "bars",
+   "shows": "fees half of operating profit",
+   "props": {
+    "title": "Where the profit comes from",
+    "items": [
+     {
+      "label": "Operating profit",
+      "value": 11.7,
+      "tone": "ink"
+     },
+     {
+      "label": "Membership fees",
+      "value": 5.9,
+      "tone": "marker"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B"
+   },
+   "src": "Fees share of operating profit",
+   "in": "zoom"
+  },
+  {
+   "id": "s092",
+   "at": "About half of all the profit",
+   "kind": "number",
+   "shows": "fees about half of profit",
+   "props": {
+    "value": 51,
+    "suffix": "%",
+    "kicker": "of operating profit comes from fees",
+    "decimals": 0
+   },
+   "src": "Fees share of operating profit"
+  },
+  {
+   "id": "s093",
+   "at": "a card that costs almost nothing",
+   "kind": "clip",
+   "shows": "plastic cards printed in a factory",
+   "props": {
+    "video": "@card-print"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s094",
+   "at": "Take the fees away",
+   "kind": "number",
+   "shows": "under 2 cents per dollar without fees",
+   "props": {
+    "value": 1.9,
+    "suffix": "¢",
+    "decimals": 1,
+    "kicker": "Profit per $1 of goods, without fees"
+   },
+   "src": "Profit per dollar without fees"
+  },
+  {
+   "id": "s095",
+   "at": "nearly three hundred billion dollars of goods",
+   "kind": "clip",
+   "shows": "aisles of goods",
+   "props": {
+    "video": "@aisle-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s096",
+   "at": "The warehouse is the ad",
+   "kind": "kinetic",
+   "shows": "key line: The warehouse is the ad. The card is the product.",
+   "props": {
+    "lines": [
+     "The warehouse is the ad.",
+     "*The card is the product.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s097",
+   "at": "And the card sells itself",
+   "kind": "clip",
+   "shows": "card tapped at the register",
+   "props": {
+    "video": "@card-tap"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s098",
+   "at": "eighty four point one million paid memberships",
+   "kind": "number",
+   "shows": "84.1M paid memberships",
+   "props": {
+    "value": 84.1,
+    "suffix": "M",
+    "decimals": 1,
+    "kicker": "Paid memberships"
+   },
+   "src": "Members"
+  },
+  {
+   "id": "s099",
+   "at": "over one hundred fifty million people",
+   "kind": "number",
+   "shows": "150.4M cardholders",
+   "props": {
+    "value": 150.4,
+    "suffix": "M",
+    "decimals": 1,
+    "kicker": "Cardholders"
+   },
+   "src": "Members",
+   "in": "whip"
+  },
+  {
+   "id": "s100",
+   "at": "ninety two point three percent of members renew",
+   "kind": "bars",
+   "shows": "renewal 92.3% vs worldwide 89.8%",
+   "props": {
+    "title": "Members who renew",
+    "items": [
+     {
+      "label": "US and Canada",
+      "value": 92.3,
+      "tone": "marker"
+     },
+     {
+      "label": "Worldwide",
+      "value": 89.8,
+      "tone": "ink"
+     }
+    ],
+    "suffix": "%",
+    "decimals": 1
+   },
+   "src": "Renewal"
+  },
+  {
+   "id": "s101",
+   "at": "Most gyms, streaming services",
+   "kind": "clip",
+   "shows": "subscriptions on a phone screen",
+   "props": {
+    "video": "@phone-subscriptions"
+   },
+   "match": "generic"
+  },
+  {
+   "id": "s102",
+   "at": "The basic card is sixty five dollars",
+   "kind": "ledger",
+   "shows": "Gold Star vs Executive",
+   "props": {
+    "title": "Two cards",
+    "rows": [
+     {
+      "label": "Gold Star",
+      "detail": "basic",
+      "stamp": "$65",
+      "tone": "ink",
+      "at": 20
+     },
+     {
+      "label": "Executive",
+      "detail": "2% back",
+      "stamp": "$130",
+      "tone": "ink",
+      "at": 60
+     },
+     {
+      "label": "Executive members",
+      "detail": "",
+      "stamp": "42.3M",
+      "tone": "green",
+      "at": 100
+     }
+    ]
+   },
+   "src": "Members"
+  },
+  {
+   "id": "s103",
+   "at": "Forty two point three million households",
+   "kind": "photo",
+   "shows": "Costco warehouse entrance",
+   "props": {
+    "img": "@costco-exterior-2",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s104",
+   "at": "make about three quarters of all sales",
+   "kind": "number",
+   "shows": "Executive about 3/4 of sales",
+   "props": {
+    "value": 75,
+    "suffix": "%",
+    "kicker": "of sales from Executive members",
+    "decimals": 0
+   },
+   "src": "Members"
+  },
+  {
+   "id": "s105",
+   "at": "Here is something that does not fit",
+   "kind": "chapter",
+   "shows": "chapter 6 title",
+   "props": {
+    "n": 6,
+    "title": "The expensive part",
+    "sub": "Wages"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s106",
+   "at": "Costco pays its workers well",
+   "kind": "photo",
+   "shows": "Costco workers at the register",
+   "props": {
+    "img": "@costco-checkout",
+    "style": "full",
+    "tag": "About 341,000 employees"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s107",
+   "at": "It raised starting pay to fourteen dollars",
+   "kind": "line",
+   "shows": "starting pay $14 to $16",
+   "props": {
+    "title": "Costco US starting pay",
+    "unit": "$/hr",
+    "points": [
+     {
+      "x": "2018",
+      "y": 14
+     },
+     {
+      "x": "2019",
+      "y": 15
+     },
+     {
+      "x": "2021",
+      "y": 16
+     }
+    ],
+    "tone": "green"
+   },
+   "src": "Wages"
+  },
+  {
+   "id": "s108",
+   "at": "years before many rivals",
+   "kind": "clip",
+   "shows": "warehouse workers stocking shelves",
+   "props": {
+    "video": "@warehouse-workers"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s109",
+   "at": "More than ninety percent of Costco staff",
+   "kind": "bars",
+   "shows": "health insurance 90% vs under 60%",
+   "props": {
+    "title": "Qualify for health insurance",
+    "items": [
+     {
+      "label": "Costco",
+      "value": 90,
+      "tone": "marker"
+     },
+     {
+      "label": "US retail average",
+      "value": 59,
+      "tone": "ink"
+     }
+    ],
+    "suffix": "%",
+    "decimals": 0
+   },
+   "src": "Benefits, turnover",
+   "in": "flash"
+  },
+  {
+   "id": "s110",
+   "at": "In US retail as a whole",
+   "kind": "kinetic",
+   "shows": "key line: Retail average: just under 60%.",
+   "props": {
+    "lines": [
+     "Retail average:",
+     "*just under 60%.*"
+    ]
+   }
+  },
+  {
+   "id": "s111",
+   "at": "Wall Street used to complain",
+   "kind": "clip",
+   "shows": "Wall Street, financial district",
+   "props": {
+    "video": "@wall-street"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s112",
+   "at": "Sinegal did not care",
+   "kind": "photo",
+   "shows": "Jim Sinegal",
+   "props": {
+    "img": "@jim-sinegal-3",
+    "style": "print",
+    "tag": "Jim Sinegal",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s113",
+   "at": "only six percent after one year",
+   "kind": "number",
+   "shows": "turnover 6% after one year",
+   "props": {
+    "value": 6,
+    "suffix": "%",
+    "kicker": "Staff who quit after year one · 2006",
+    "decimals": 0
+   },
+   "src": "Benefits, turnover",
+   "in": "push"
+  },
+  {
+   "id": "s114",
+   "at": "the people at the register know the store",
+   "kind": "clip",
+   "shows": "cashier at a register",
+   "props": {
+    "video": "@checkout"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s115",
+   "at": "And members who feel it renew",
+   "kind": "kinetic",
+   "shows": "key line: Members who feel it renew.",
+   "props": {
+    "lines": [
+     "Members who feel it",
+     "*renew.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s116",
+   "at": "There is a second engine",
+   "kind": "chapter",
+   "shows": "chapter 7 title",
+   "props": {
+    "n": 7,
+    "title": "The store brand",
+    "sub": "1995 – 2024"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s117",
+   "at": "It names it after the town",
+   "kind": "map",
+   "shows": "map: Kirkland, Washington",
+   "props": {
+    "focus": [
+     "WA"
+    ],
+    "label": "Kirkland, Washington",
+    "pins": [
+     {
+      "lon": -122.2,
+      "lat": 47.68,
+      "label": "Head office 1987–1996"
+     }
+    ],
+    "zoom": 5
+   },
+   "src": "Kirkland Signature"
+  },
+  {
+   "id": "s118",
+   "at": "Kirkland, Washington",
+   "kind": "logo",
+   "shows": "Kirkland Signature logo",
+   "props": {
+    "logo": "@kirkland-logo",
+    "label": "Kirkland Signature",
+    "sub": "since 1995"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s119",
+   "at": "By 2024, Kirkland Signature sold",
+   "kind": "photo",
+   "shows": "Kirkland Signature products on shelves",
+   "props": {
+    "img": "@kirkland-products",
+    "style": "full",
+    "tag": "Kirkland Signature"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s120",
+   "at": "about eighty six billion dollars",
+   "kind": "number",
+   "shows": "Kirkland $86B in 2024",
+   "props": {
+    "value": 86,
+    "prefix": "$",
+    "suffix": "B",
+    "kicker": "Kirkland Signature sales · 2024"
+   },
+   "src": "Kirkland Signature"
+  },
+  {
+   "id": "s121",
+   "at": "That is about one third",
+   "kind": "kinetic",
+   "shows": "key line: One third of everything Costco sells.",
+   "props": {
+    "lines": [
+     "One third",
+     "*of everything Costco sells.*"
+    ]
+   },
+   "in": "whip"
+  },
+  {
+   "id": "s122",
+   "at": "one third of everything Costco sells",
+   "kind": "clip",
+   "shows": "carts full of goods",
+   "props": {
+    "video": "@cart-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s123",
+   "at": "On its own, Kirkland would be bigger",
+   "kind": "clip",
+   "shows": "shelves of store-brand goods",
+   "props": {
+    "video": "@aisle-3"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s124",
+   "at": "bigger than most retail chains",
+   "kind": "kinetic",
+   "shows": "key line: Bigger than most retail chains.",
+   "props": {
+    "lines": [
+     "Bigger than most",
+     "*retail chains.*"
+    ]
+   }
+  },
+  {
+   "id": "s125",
+   "at": "no more than fifteen percent over cost",
+   "kind": "number",
+   "shows": "15% cap returns",
+   "props": {
+    "value": 15,
+    "suffix": "%",
+    "kicker": "Kirkland cap",
+    "decimals": 0
+   },
+   "src": "Markup cap",
+   "in": "flash"
+  },
+  {
+   "id": "s126",
+   "at": "Trust makes them renew",
+   "kind": "kinetic",
+   "shows": "key line: Trust. Renewal. Profit.",
+   "props": {
+    "lines": [
+     "Trust.",
+     "Renewal.",
+     "*Profit.*"
+    ]
+   }
+  },
+  {
+   "id": "s127",
+   "at": "So what happens when Costco raises",
+   "kind": "chapter",
+   "shows": "chapter 8 title",
+   "props": {
+    "n": 8,
+    "title": "The price of the card",
+    "sub": "2017 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s128",
+   "at": "In June 2017, the fee went",
+   "kind": "timeline",
+   "shows": "membership fee history",
+   "props": {
+    "title": "Costco membership fee",
+    "events": [
+     {
+      "year": "1976",
+      "label": "Price Club · $25"
+     },
+     {
+      "year": "2017",
+      "label": "$55 → $60"
+     },
+     {
+      "year": "2024",
+      "label": "$60 → $65 · Exec $130"
+     }
+    ]
+   },
+   "src": "Fees"
+  },
+  {
+   "id": "s129",
+   "at": "In September 2024, from sixty",
+   "kind": "number",
+   "shows": "fee $60 to $65",
+   "props": {
+    "value": 65,
+    "prefix": "$",
+    "kicker": "Gold Star · September 2024",
+    "decimals": 0,
+    "from": 60
+   },
+   "src": "Fees",
+   "in": "push"
+  },
+  {
+   "id": "s130",
+   "at": "The Executive card went from",
+   "kind": "number",
+   "shows": "Executive $120 to $130",
+   "props": {
+    "value": 130,
+    "prefix": "$",
+    "kicker": "Executive · September 2024",
+    "decimals": 0,
+    "from": 120
+   },
+   "src": "Fees"
+  },
+  {
+   "id": "s131",
+   "at": "About fifty two million members",
+   "kind": "kinetic",
+   "shows": "key line: 52 million members hit.",
+   "props": {
+    "lines": [
+     "52 million",
+     "*members hit.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s132",
+   "at": "You can see the hike in the numbers",
+   "kind": "line",
+   "shows": "membership fee growth by quarter",
+   "props": {
+    "title": "Membership fee growth",
+    "unit": "%",
+    "points": [
+     {
+      "x": "H1 FY26",
+      "y": 14
+     },
+     {
+      "x": "Q3",
+      "y": 10.7
+     },
+     {
+      "x": "Q4",
+      "y": 7.3
+     }
+    ],
+    "tone": "ink"
+   },
+   "src": "Fee growth"
+  },
+  {
+   "id": "s133",
+   "at": "fee income grew about fourteen percent",
+   "kind": "number",
+   "shows": "fee growth ~14% H1",
+   "props": {
+    "value": 14,
+    "suffix": "%",
+    "kicker": "Fee growth · first half FY2026",
+    "decimals": 0
+   },
+   "src": "Fee growth",
+   "in": "whip"
+  },
+  {
+   "id": "s134",
+   "at": "growth slowed to seven point three percent",
+   "kind": "number",
+   "shows": "Q4 fee growth 7.3%",
+   "props": {
+    "value": 7.3,
+    "suffix": "%",
+    "decimals": 1,
+    "kicker": "Fee growth · Q4 FY2026"
+   },
+   "src": "Fee growth"
+  },
+  {
+   "id": "s135",
+   "at": "And the members did not leave",
+   "kind": "clip",
+   "shows": "busy parking lot, members arriving",
+   "props": {
+    "video": "@parking"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s136",
+   "at": "from ninety two point two to ninety two point three",
+   "kind": "number",
+   "shows": "renewal 92.2 to 92.3%",
+   "props": {
+    "value": 92.3,
+    "suffix": "%",
+    "decimals": 1,
+    "kicker": "Renewal went up",
+    "from": 92.2
+   },
+   "src": "Renewal"
+  },
+  {
+   "id": "s137",
+   "at": "Five dollars more",
+   "kind": "kinetic",
+   "shows": "key line: Five dollars more. Almost nobody left.",
+   "props": {
+    "lines": [
+     "Five dollars more.",
+     "*Almost nobody left.*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s138",
+   "at": "That is pricing power",
+   "kind": "kinetic",
+   "shows": "key line: Pricing power.",
+   "props": {
+    "lines": [
+     "Pricing",
+     "*power.*"
+    ]
+   },
+   "in": "zoom",
+   "reveal": true
+  },
+  {
+   "id": "s139",
+   "at": "At the end of fiscal 2026",
+   "kind": "chapter",
+   "shows": "chapter 9 title",
+   "props": {
+    "n": 9,
+    "title": "Why $13 billion, and why now",
+    "sub": "2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s140",
+   "at": "Costco had twenty point two billion dollars",
+   "kind": "bars",
+   "shows": "cash $14.2B to $20.2B",
+   "props": {
+    "title": "Cash",
+    "items": [
+     {
+      "label": "Aug 2025",
+      "value": 14.2,
+      "tone": "ink"
+     },
+     {
+      "label": "Aug 2026",
+      "value": 20.2,
+      "tone": "green"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B"
+   },
+   "src": "Cash"
+  },
+  {
+   "id": "s141",
+   "at": "Six billion more in twelve months",
+   "kind": "number",
+   "shows": "six billion more",
+   "props": {
+    "value": 6,
+    "prefix": "+$",
+    "suffix": "B",
+    "kicker": "In twelve months",
+    "tone": "green"
+   },
+   "src": "Cash",
+   "in": "push"
+  },
+  {
+   "id": "s142",
+   "at": "The special dividend takes about two thirds",
+   "kind": "bars",
+   "shows": "payout two thirds of cash",
+   "props": {
+    "title": "Cash vs the payout",
+    "items": [
+     {
+      "label": "Cash",
+      "value": 20.2,
+      "tone": "ink"
+     },
+     {
+      "label": "Special dividend",
+      "value": 13.3,
+      "tone": "red"
+     }
+    ],
+    "prefix": "$",
+    "suffix": "B"
+   },
+   "src": "Payout vs cash"
+  },
+  {
+   "id": "s143",
+   "at": "On top of it",
+   "kind": "kinetic",
+   "shows": "key line: Plus a $4 billion buyback.",
+   "props": {
+    "lines": [
+     "Plus a",
+     "*$4 billion buyback.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s144",
+   "at": "the board renewed a four billion dollar share buyback",
+   "kind": "clip",
+   "shows": "board meeting",
+   "props": {
+    "video": "@boardroom"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s145",
+   "at": "running to November 2030",
+   "kind": "number",
+   "shows": "buyback runs to 2030",
+   "props": {
+    "value": 2030,
+    "kicker": "$4B buyback runs to November",
+    "decimals": 0
+   },
+   "src": "Buyback",
+   "in": "whip"
+  },
+  {
+   "id": "s146",
+   "at": "It is Costco's sixth special dividend",
+   "kind": "timeline",
+   "shows": "special dividends since 2012",
+   "props": {
+    "title": "Costco special dividends",
+    "events": [
+     {
+      "year": "2012",
+      "label": "first of six"
+     },
+     {
+      "year": "2023",
+      "label": "$15 a share · $6.7B"
+     },
+     {
+      "year": "2026",
+      "label": "$30 a share · $13.3B"
+     }
+    ]
+   },
+   "src": "Prior special"
+  },
+  {
+   "id": "s147",
+   "at": "dividend since 2012",
+   "kind": "kinetic",
+   "shows": "key line: Sixth special since 2012.",
+   "props": {
+    "lines": [
+     "Sixth special",
+     "*since 2012.*"
+    ]
+   },
+   "in": "flash"
+  },
+  {
+   "id": "s148",
+   "at": "The last one, in December 2023",
+   "kind": "number",
+   "shows": "$15 a share 2023",
+   "props": {
+    "value": 15,
+    "prefix": "$",
+    "kicker": "Per share · December 2023",
+    "decimals": 0
+   },
+   "src": "Prior special"
+  },
+  {
+   "id": "s149",
+   "at": "This one is double",
+   "kind": "kinetic",
+   "shows": "key line: This one is double.",
+   "props": {
+    "lines": [
+     "This one",
+     "*is double.*"
+    ]
+   },
+   "in": "push"
+  },
+  {
+   "id": "s150",
+   "at": "The message is simple",
+   "kind": "kinetic",
+   "shows": "key line: Cash it cannot spend fast enough.",
+   "props": {
+    "lines": [
+     "Cash it cannot",
+     "*spend fast enough.*"
+    ]
+   }
+  },
+  {
+   "id": "s151",
+   "at": "It runs nine hundred thirty nine",
+   "kind": "number",
+   "shows": "939 warehouses",
+   "props": {
+    "value": 939,
+    "kicker": "Warehouses worldwide",
+    "decimals": 0
+   },
+   "src": "Warehouses",
+   "in": "zoom"
+  },
+  {
+   "id": "s152",
+   "at": "Investors pay for that",
+   "kind": "clip",
+   "shows": "stock screens",
+   "props": {
+    "video": "@ticker"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s153",
+   "at": "forty times next year's expected profit",
+   "kind": "number",
+   "shows": "about 40x expected profit",
+   "props": {
+    "value": 40,
+    "suffix": "x",
+    "kicker": "Price / next year's profit · Sept 2026",
+    "decimals": 0
+   },
+   "src": "Valuation",
+   "in": "whip"
+  },
+  {
+   "id": "s154",
+   "at": "even after falling about seventeen percent",
+   "kind": "clip",
+   "shows": "stock screen falling",
+   "props": {
+    "video": "@ticker-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s155",
+   "at": "Nvidia, in mid November",
+   "kind": "bars",
+   "shows": "Costco 40x vs Nvidia 12x",
+   "props": {
+    "title": "Price per $1 of expected profit",
+    "items": [
+     {
+      "label": "Costco",
+      "value": 40,
+      "tone": "marker"
+     },
+     {
+      "label": "Nvidia",
+      "value": 12,
+      "tone": "ink"
+     }
+    ],
+    "suffix": "x",
+    "decimals": 0
+   },
+   "src": "Nvidia about 12x",
+   "in": "flash"
+  },
+  {
+   "id": "s156",
+   "at": "Investors paid more",
+   "kind": "kinetic",
+   "shows": "key line: More for a warehouse club than for AI chips.",
+   "props": {
+    "lines": [
+     "More for a warehouse club",
+     "*than for AI chips.*"
+    ]
+   }
+  },
+  {
+   "id": "s157",
+   "at": "than for each dollar of AI chip profit",
+   "kind": "logo",
+   "shows": "Nvidia logo",
+   "props": {
+    "logo": "@nvidia-logo",
+    "label": "Nvidia · about 12x"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s158",
+   "at": "Whether that price is too high",
+   "kind": "kinetic",
+   "shows": "key line: Education only. Not financial advice.",
+   "props": {
+    "lines": [
+     "Education only.",
+     "*Not financial advice.*"
+    ]
+   }
+  },
+  {
+   "id": "s159",
+   "at": "But it tells you how much",
+   "kind": "photo",
+   "shows": "Costco warehouse",
+   "props": {
+    "img": "@costco-exterior-2",
+    "style": "full"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s160",
+   "at": "Go back to the two numbers",
+   "kind": "chapter",
+   "shows": "chapter 10 title",
+   "props": {
+    "n": 10,
+    "title": "The lesson",
+    "sub": "1983 – 2026"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s161",
+   "at": "A hot dog that has not changed price",
+   "kind": "photo",
+   "shows": "hot dog $1.50",
+   "props": {
+    "img": "@food-court",
+    "style": "print",
+    "tag": "$1.50 · 41 years"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s162",
+   "at": "And a thirteen billion dollar check",
+   "kind": "number",
+   "shows": "$13.3B check",
+   "props": {
+    "value": 13.3,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Special dividend · Dec 4, 2026"
+   },
+   "src": "Special dividend"
+  },
+  {
+   "id": "s163",
+   "at": "They are not opposites",
+   "kind": "kinetic",
+   "shows": "key line: Not opposites. The same plan.",
+   "props": {
+    "lines": [
+     "Not opposites.",
+     "*The same plan.*"
+    ]
+   },
+   "reveal": true,
+   "in": "push"
+  },
+  {
+   "id": "s164",
+   "at": "Sell goods almost at cost",
+   "kind": "clip",
+   "shows": "warehouse aisles",
+   "props": {
+    "video": "@aisle"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s165",
+   "at": "Trust makes ninety two percent",
+   "kind": "kinetic",
+   "shows": "key line: Trust. 92% renew.",
+   "props": {
+    "lines": [
+     "Trust.",
+     "*92% renew.*"
+    ]
+   },
+   "in": "zoom"
+  },
+  {
+   "id": "s166",
+   "at": "Renewals bring nearly six billion",
+   "kind": "ledger",
+   "shows": "loop with real numbers",
+   "props": {
+    "title": "The machine, in numbers",
+    "rows": [
+     {
+      "label": "Markup cap",
+      "detail": "",
+      "stamp": "14%",
+      "tone": "ink",
+      "at": 15
+     },
+     {
+      "label": "Members",
+      "detail": "",
+      "stamp": "84.1M",
+      "tone": "ink",
+      "at": 45
+     },
+     {
+      "label": "Renewal",
+      "detail": "",
+      "stamp": "92.3%",
+      "tone": "green",
+      "at": 75
+     },
+     {
+      "label": "Fees a year",
+      "detail": "",
+      "stamp": "$5.9B",
+      "tone": "green",
+      "at": 105
+     }
+    ]
+   },
+   "src": "Members"
+  },
+  {
+   "id": "s167",
+   "at": "And that money piles up",
+   "kind": "clip",
+   "shows": "stacks of cash",
+   "props": {
+    "video": "@money"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s168",
+   "at": "Jim Sinegal once said",
+   "kind": "photo",
+   "shows": "Jim Sinegal",
+   "props": {
+    "img": "@jim-sinegal-2",
+    "style": "print",
+    "tag": "Jim Sinegal · CEO 1983–2011",
+    "pos": "50% 25%"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s169",
+   "at": "he wanted to build a company",
+   "kind": "quote",
+   "shows": "Sinegal 50-60 years quote",
+   "props": {
+    "text": "We want to build a company that will still be here 50 and 60 years from now.",
+    "by": "Jim Sinegal",
+    "role": "Houston Chronicle, 2005",
+    "img": "@jim-sinegal"
+   },
+   "src": "Sinegal quote"
+  },
+  {
+   "id": "s170",
+   "at": "It has been forty three years",
+   "kind": "number",
+   "shows": "43 years",
+   "props": {
+    "value": 43,
+    "kicker": "Years since the first Costco",
+    "decimals": 0
+   },
+   "src": "Years"
+  },
+  {
+   "id": "s171",
+   "at": "Costco is not a store",
+   "kind": "kinetic",
+   "shows": "key line: Not a store that sells memberships. A membership that runs a store.",
+   "props": {
+    "lines": [
+     "Not a store that sells memberships.",
+     "*A membership that runs a store.*"
+    ]
+   },
+   "reveal": true,
+   "in": "whip"
+  },
+  {
+   "id": "s172",
+   "at": "A membership that happens to run a store",
+   "kind": "clip",
+   "shows": "warehouse-store parking lot at dusk",
+   "props": {
+    "video": "@parking-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s173",
+   "at": "Costco's value rests on a plastic card",
+   "kind": "clip",
+   "shows": "the card at the register, last time",
+   "props": {
+    "video": "@card-tap-2"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s174",
+   "at": "Watch what happened when he left",
+   "kind": "endcard",
+   "shows": "end card: next video Nvidia",
+   "props": {}
+  }
+ ]
+}

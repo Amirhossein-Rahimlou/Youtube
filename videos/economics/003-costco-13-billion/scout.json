@@ -519,6 +519,41 @@
     "years passing"
    ],
    "note": "time passing (hot dog price 1985-2026)"
+  },
+  {
+   "id": "nvidia-logo",
+   "media": "logo",
+   "q": [
+    "Nvidia logo"
+   ],
+   "note": "Nvidia logo (valuation comparison)"
+  },
+  {
+   "id": "card-print",
+   "media": "video",
+   "q": [
+    "plastic card printing",
+    "card manufacturing"
+   ],
+   "note": "plastic cards being made"
+  },
+  {
+   "id": "phone-subscriptions",
+   "media": "video",
+   "q": [
+    "subscription app phone",
+    "streaming app phone"
+   ],
+   "note": "subscriptions on a phone"
+  },
+  {
+   "id": "warehouse-workers",
+   "media": "video",
+   "q": [
+    "warehouse worker stocking shelves",
+    "store employee stocking"
+   ],
+   "note": "workers stocking shelves"
   }
  ]
 }
