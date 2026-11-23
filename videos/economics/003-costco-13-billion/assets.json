@@ -83,6 +83,138 @@
   "costco-card": {
    "need": "costco-card",
    "pick": "commons:133146461"
+  },
+  "archive70s": {
+   "need": "san-diego-morena",
+   "pick": "commons:19729135"
+  },
+  "poultry-plant": {
+   "need": "v-poultry-farm",
+   "pick": "pixabay:165148"
+  },
+  "parking-2": {
+   "need": "costco-exterior",
+   "pick": "commons:27994742"
+  },
+  "parking": {
+   "need": "v-parking-lot",
+   "pick": "pixabay:29947"
+  },
+  "hotdog": {
+   "need": "v-hot-dog",
+   "pick": "pixabay:132536"
+  },
+  "hotdog-cart": {
+   "need": "v-hot-dog",
+   "pick": "pixabay:357406"
+  },
+  "checkout": {
+   "need": "v-checkout",
+   "pick": "pixabay:20895"
+  },
+  "cart": {
+   "need": "v-shopping-cart",
+   "pick": "pixabay:354492"
+  },
+  "cart-2": {
+   "need": "v-checkout",
+   "pick": "pixabay:20910"
+  },
+  "cart-3": {
+   "need": "v-checkout",
+   "pick": "pixabay:47601"
+  },
+  "aisle": {
+   "need": "v-forklift",
+   "pick": "pixabay:208160"
+  },
+  "aisle-2": {
+   "need": "v-warehouse-aisle",
+   "pick": "pixabay:43658"
+  },
+  "aisle-3": {
+   "need": "v-checkout",
+   "pick": "pixabay:159164"
+  },
+  "forklift": {
+   "need": "v-forklift",
+   "pick": "pixabay:43628"
+  },
+  "boardroom": {
+   "need": "v-boardroom",
+   "pick": "pixabay:358513"
+  },
+  "seattle": {
+   "need": "v-seattle",
+   "pick": "pixabay:372400"
+  },
+  "card-print": {
+   "need": "card-print",
+   "pick": "pixabay:34594"
+  },
+  "phone-subscriptions": {
+   "need": "phone-subscriptions",
+   "pick": "pixabay:3180"
+  },
+  "warehouse-workers": {
+   "need": "v-warehouse-aisle",
+   "pick": "pixabay:154950"
+  },
+  "wall-street": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:88697"
+  },
+  "ticker": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:204306"
+  },
+  "ticker-2": {
+   "need": "v-stock-ticker",
+   "pick": "pixabay:166289"
+  },
+  "money": {
+   "need": "v-money",
+   "pick": "pixabay:50622"
+  },
+  "trucks": {
+   "need": "v-trucks",
+   "pick": "pixabay:53582"
+  },
+  "trucks-2": {
+   "need": "v-trucks",
+   "pick": "pixabay:8357"
+  },
+  "gold": {
+   "need": "v-gold",
+   "pick": "pixabay:69279"
+  },
+  "chicken-roast": {
+   "need": "v-chicken-roast",
+   "pick": "pixabay:1765"
+  },
+  "calendar": {
+   "need": "v-paper-calendar",
+   "pick": "pixabay:370535"
+  },
+  "card-tap": {
+   "need": "v-card-tap",
+   "pick": "pixabay:63843"
+  },
+  "card-tap-2": {
+   "need": "v-card-tap",
+   "pick": "pixabay:304598"
+  },
+  "walmart-supercenter": {
+   "need": "walmart-supercenter",
+   "pick": "commons:155057686"
+  },
+  "kirkland-products": {
+   "need": "kirkland-products",
+   "pick": "commons:168708470"
+  },
+  "gold-bar": {
+   "need": "gold-bar",
+   "pick": "commons:40007664"
   }
  }
 }

@@ -270,10 +270,12 @@
   {
    "id": "s016",
    "at": "once owned by Howard Hughes",
-   "kind": "clip",
-   "shows": "1970s shopping footage, the Price Club era",
+   "kind": "photo",
+   "shows": "San Diego in the 1970s, period postcard",
    "props": {
-    "video": "@archive70s"
+    "img": "@archive70s",
+    "style": "print",
+    "tag": "San Diego · 1970s"
    },
    "match": "related"
   },
@@ -1064,14 +1066,12 @@
   {
    "id": "s074",
    "at": "It opened in 2019",
-   "kind": "photo",
-   "shows": "Costco's Nebraska poultry plant",
+   "kind": "clip",
+   "shows": "chickens on a farm (Costco's Nebraska chicken supply)",
    "props": {
-    "img": "@poultry-plant",
-    "style": "full",
-    "tag": "Nebraska plant · about $450M"
+    "video": "@poultry-plant"
    },
-   "match": "exact"
+   "match": "related"
   },
   {
    "id": "s075",
@@ -2472,10 +2472,11 @@
   {
    "id": "s172",
    "at": "A membership that happens to run a store",
-   "kind": "clip",
-   "shows": "warehouse-store parking lot at dusk",
+   "kind": "photo",
+   "shows": "a busy Costco warehouse and its lot",
    "props": {
-    "video": "@parking-2"
+    "img": "@parking-2",
+    "style": "full"
    },
    "match": "related"
   },
