@@ -1,5 +1,5 @@
 {
- "date": "2026-11-17",
+ "date": "2026-11-23",
  "checks": [
   {
    "id": "C1",
@@ -10,8 +10,8 @@
   {
    "id": "C2",
    "check": "Channel description 300-1000 chars, niche keywords in the first 150",
-   "ok": false,
-   "value": "820 chars"
+   "ok": true,
+   "value": "875 chars"
   },
   {
    "id": "C3",
@@ -40,7 +40,7 @@
   {
    "id": "C7",
    "check": "Trailer for new visitors",
-   "ok": null,
+   "ok": false,
    "value": "none"
   },
   {
@@ -52,14 +52,14 @@
   {
    "id": "C9",
    "check": "Upload cadence: >= 8 long videos in 28 days",
-   "ok": null,
-   "value": "0"
+   "ok": false,
+   "value": "2"
   },
   {
    "id": "C10",
    "check": "Profile picture is the brand mark (manual)",
-   "ok": false,
-   "value": "owner to confirm"
+   "ok": true,
+   "value": "ticked"
   },
   {
    "id": "C11",
@@ -76,14 +76,122 @@
   {
    "id": "C13",
    "check": "Phone verified (custom thumbnails, > 15 min) (manual)",
-   "ok": false,
-   "value": "owner to confirm"
+   "ok": true,
+   "value": "ticked"
   },
   {
    "id": "C14",
    "check": "AdSense linked / YPP application (at 1,000 subs + 4,000 h or 10M Shorts views) (manual)",
    "ok": false,
    "value": "owner to confirm"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V1",
+   "check": "Custom thumbnail (maxres present)",
+   "ok": true,
+   "value": ""
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V2",
+   "check": "Title <= 70 chars and <= 10 words",
+   "ok": true,
+   "value": "51 chars, 9 words"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V3",
+   "check": "Description has chapters from 0:00 and a sources list",
+   "ok": true,
+   "value": "5000 chars"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V4",
+   "check": "Tags set",
+   "ok": true,
+   "value": "12"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V5",
+   "check": "Captions track uploaded",
+   "ok": true,
+   "value": "2"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V6",
+   "check": "Not made for kids",
+   "ok": true,
+   "value": "False"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V7",
+   "check": "Long-form >= 8:00 (mid-roll ads)",
+   "ok": true,
+   "value": "PT11M1S"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V8",
+   "check": "Default language set",
+   "ok": true,
+   "value": "en"
+  },
+  {
+   "id": "V[i4Fa8F-c4IY] V9",
+   "check": "In a playlist",
+   "ok": false,
+   "value": ""
+  },
+  {
+   "id": "V[oXLwpetTeK8] V1",
+   "check": "Custom thumbnail (maxres present)",
+   "ok": true,
+   "value": ""
+  },
+  {
+   "id": "V[oXLwpetTeK8] V2",
+   "check": "Title <= 70 chars and <= 10 words",
+   "ok": true,
+   "value": "46 chars, 8 words"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V3",
+   "check": "Description has chapters from 0:00 and a sources list",
+   "ok": true,
+   "value": "2982 chars"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V4",
+   "check": "Tags set",
+   "ok": true,
+   "value": "12"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V5",
+   "check": "Captions track uploaded",
+   "ok": true,
+   "value": "2"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V6",
+   "check": "Not made for kids",
+   "ok": true,
+   "value": "False"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V7",
+   "check": "Long-form >= 8:00 (mid-roll ads)",
+   "ok": true,
+   "value": "PT8M31S"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V8",
+   "check": "Default language set",
+   "ok": true,
+   "value": "en"
+  },
+  {
+   "id": "V[oXLwpetTeK8] V9",
+   "check": "In a playlist",
+   "ok": false,
+   "value": ""
   }
  ]
 }
