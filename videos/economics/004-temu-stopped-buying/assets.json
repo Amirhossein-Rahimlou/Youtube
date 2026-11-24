@@ -75,6 +75,114 @@
   "berlaymont": {
    "need": "berlaymont",
    "pick": "commons:191799123"
+  },
+  "phone-shopping": {
+   "need": "v-phone-shopping",
+   "pick": "pixabay:224799"
+  },
+  "phone-shopping-2": {
+   "need": "v-phone-shopping",
+   "pick": "pixabay:83865"
+  },
+  "phone-shopping-3": {
+   "need": "v-phone-shopping",
+   "pick": "pixabay:108458"
+  },
+  "phone-shopping-4": {
+   "need": "v-phone-shopping",
+   "pick": "pixabay:3180"
+  },
+  "stock-up": {
+   "need": "v-stock-up",
+   "pick": "pixabay:349089"
+  },
+  "social-feed": {
+   "need": "v-social-feed",
+   "pick": "pixabay:1360"
+  },
+  "social-feed-2": {
+   "need": "v-social-feed",
+   "pick": "pixabay:35344"
+  },
+  "parcel-door": {
+   "need": "v-parcel-door",
+   "pick": "pixabay:43658"
+  },
+  "parcel-door-2": {
+   "need": "v-container-port",
+   "pick": "pixabay:141056"
+  },
+  "parcel-door-3": {
+   "need": "temu-package",
+   "pick": "commons:154208682"
+  },
+  "tv-ad": {
+   "need": "super-bowl",
+   "pick": "commons:152968320"
+  },
+  "stadium": {
+   "need": "v-stadium",
+   "pick": "pixabay:239964"
+  },
+  "money": {
+   "need": "v-money",
+   "pick": "pixabay:59139"
+  },
+  "money-2": {
+   "need": "v-money",
+   "pick": "pixabay:27710"
+  },
+  "factory-china": {
+   "need": "v-factory-china",
+   "pick": "pixabay:160986"
+  },
+  "factory-china-2": {
+   "need": "v-factory-china",
+   "pick": "pixabay:81241"
+  },
+  "returns": {
+   "need": "v-returns",
+   "pick": "pixabay:8686"
+  },
+  "cargo-plane": {
+   "need": "v-cargo-plane",
+   "pick": "pixabay:219046"
+  },
+  "cargo-plane-2": {
+   "need": "v-cargo-plane",
+   "pick": "pixabay:1384"
+  },
+  "container-port": {
+   "need": "v-container-port",
+   "pick": "pixabay:216619"
+  },
+  "container-port-2": {
+   "need": "v-container-port",
+   "pick": "pixabay:129250"
+  },
+  "warehouse": {
+   "need": "v-warehouse",
+   "pick": "pixabay:208160"
+  },
+  "warehouse-2": {
+   "need": "v-warehouse",
+   "pick": "pixabay:154950"
+  },
+  "unboxing": {
+   "need": "v-unboxing",
+   "pick": "pixabay:326954"
+  },
+  "brussels": {
+   "need": "v-brussels",
+   "pick": "pixabay:276971"
+  },
+  "phone-delete": {
+   "need": "phone-delete",
+   "pick": "pixabay:145013"
+  },
+  "card-tap": {
+   "need": "v-card-tap",
+   "pick": "pixabay:90251"
   }
  }
 }

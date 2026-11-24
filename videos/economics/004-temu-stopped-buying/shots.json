@@ -631,10 +631,11 @@
   {
    "id": "s040",
    "at": "Then come the ads",
-   "kind": "clip",
-   "shows": "people watching a TV ad",
+   "kind": "photo",
+   "shows": "Super Bowl welcome sign",
    "props": {
-    "video": "@tv-ad"
+    "img": "@tv-ad",
+    "style": "full"
    },
    "match": "related"
   },
@@ -915,10 +916,12 @@
   {
    "id": "s061",
    "at": "No import tax",
-   "kind": "clip",
-   "shows": "a parcel at a front door",
+   "kind": "photo",
+   "shows": "cheap gadgets bought on Temu",
    "props": {
-    "video": "@parcel-door-3"
+    "img": "@parcel-door-3",
+    "style": "full",
+    "tag": "Ordered on Temu"
    },
    "match": "related"
   },
