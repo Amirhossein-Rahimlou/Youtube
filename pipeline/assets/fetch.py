@@ -50,11 +50,15 @@ def fetch_clip(url, start, secs, f, src_dur=0):
     vf = f"scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,fps=30,{GRADE},format=yuv420p"
     enc = ["-t", str(secs), "-an", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(f)]
     need = 0.9 * (min(secs, src_dur - start) if src_dur > start else secs)
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-user_agent", UA, "-ss", str(start), "-i", url] + enc, timeout=600)
-    if f.exists() and probe_video(f) >= need:
-        return
+    try:
+        subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-user_agent", UA, "-ss", str(start), "-i", url] + enc, timeout=600)
+        if f.exists() and probe_video(f) >= need:
+            return
+    except subprocess.TimeoutExpired:
+        # A slow home link can stall the stream; a plain download of the file usually still gets through.
+        print(f"  {f.name}: stream timed out, downloading the whole file", flush=True)
     tmp = f.with_suffix(".src")
-    tmp.write_bytes(get_bytes(url, timeout=300))
+    tmp.write_bytes(get_bytes(url, timeout=900))
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-ss", str(start), "-i", str(tmp)] + enc, check=True, timeout=600)
     tmp.unlink()
     got = probe_video(f)
