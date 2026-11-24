@@ -54,10 +54,11 @@
   {
    "id": "s001",
    "at": "",
-   "kind": "clip",
-   "shows": "a 737 fuselage moving down a dim assembly line",
+   "kind": "photo",
+   "shows": "737 fuselages on a rail car to the Renton line",
    "props": {
-    "video": "@aircraft-factory-5"
+    "img": "@aircraft-factory-5",
+    "style": "full"
    },
    "match": "related"
   },
@@ -303,10 +304,11 @@
   {
    "id": "s019",
    "at": "by people who mostly started as engineers",
-   "kind": "clip",
-   "shows": "engineers and mechanics on an aircraft floor",
+   "kind": "photo",
+   "shows": "inside a Boeing factory, fuselages on the floor",
    "props": {
-    "video": "@aircraft-factory"
+    "img": "@aircraft-factory",
+    "style": "full"
    },
    "match": "related"
   },
@@ -685,10 +687,11 @@
   {
    "id": "s046",
    "at": "they sit further forward and higher",
-   "kind": "clip",
-   "shows": "a jet engine on a wing in a hangar",
+   "kind": "photo",
+   "shows": "LEAP-1B engine under a 737 MAX wing",
    "props": {
-    "video": "@hangar-2"
+    "img": "@hangar-2",
+    "style": "full"
    },
    "match": "related"
   },
@@ -952,10 +955,11 @@
   {
    "id": "s063",
    "at": "Boeing keeps building them anyway",
-   "kind": "clip",
-   "shows": "aircraft assembly continues",
+   "kind": "photo",
+   "shows": "737 assembly floor",
    "props": {
-    "video": "@aircraft-factory-2"
+    "img": "@aircraft-factory-2",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1253,10 +1257,11 @@
   {
    "id": "s084",
    "at": "Boeing's own records showed the plug",
-   "kind": "clip",
-   "shows": "factory detail: bolts and rivets",
+   "kind": "photo",
+   "shows": "the Alaska 1282 door plug at the NTSB lab",
    "props": {
-    "video": "@rivets"
+    "img": "@rivets",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1288,10 +1293,11 @@
   {
    "id": "s087",
    "at": "until it fixes its quality control",
-   "kind": "clip",
-   "shows": "an inspector checking fasteners",
+   "kind": "photo",
+   "shows": "an NTSB investigator inside the cabin",
    "props": {
-    "video": "@rivets-2"
+    "img": "@rivets-2",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1311,14 +1317,15 @@
   {
    "id": "s089",
    "at": "In July 2024, Boeing pleads guilty",
-   "kind": "photo",
-   "shows": "Boeing executive at a congressional hearing",
+   "kind": "kinetic",
+   "shows": "key line: Boeing pleads guilty.",
    "props": {
-    "img": "@capitol-hearing",
-    "style": "full",
-    "tag": "Guilty plea · July 2024"
+    "lines": [
+     "Boeing pleads",
+     "*guilty.*"
+    ]
    },
-   "match": "related"
+   "in": "zoom"
   },
   {
    "id": "s090",
@@ -1343,7 +1350,7 @@
      "*drags on.*"
     ]
    },
-   "in": "zoom"
+   "in": "whip"
   },
   {
    "id": "s092",
@@ -1360,14 +1367,15 @@
   {
    "id": "s093",
    "at": "On September thirteenth, 2024",
-   "kind": "photo",
-   "shows": "machinists' picket line",
+   "kind": "kinetic",
+   "shows": "key line: 33,000 machinists walk out.",
    "props": {
-    "img": "@iam-strike",
-    "style": "full",
-    "tag": "Strike · Sept 13, 2024"
+    "lines": [
+     "33,000 machinists",
+     "*walk out.*"
+    ]
    },
-   "match": "exact"
+   "in": "flash"
   },
   {
    "id": "s094",
@@ -1385,10 +1393,11 @@
   {
    "id": "s095",
    "at": "The factories stop for about seven weeks",
-   "kind": "clip",
-   "shows": "workers on a picket line",
+   "kind": "photo",
+   "shows": "the Renton factory, quiet",
    "props": {
-    "video": "@protest"
+    "img": "@protest",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1418,7 +1427,7 @@
     "tone": "red"
    },
    "src": "Job cuts 2024",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s098",
@@ -1450,7 +1459,7 @@
      "*Asked to put $19B back.*"
     ]
    },
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s100",
@@ -1505,7 +1514,7 @@
     "suffix": "B"
    },
    "src": "Net income",
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s102",
@@ -1536,7 +1545,7 @@
     "tone": "green"
    },
    "src": "Net income",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s104",
@@ -1656,7 +1665,7 @@
     "from": 42
    },
    "src": "737 rate",
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s112",
@@ -1768,7 +1777,7 @@
     "tone": "red"
    },
    "src": "Margin",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s120",
@@ -1802,7 +1811,7 @@
      "*around December 9.*"
     ]
    },
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s122",
@@ -1850,7 +1859,7 @@
     "tone": "green"
    },
    "src": "October orders",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s126",
@@ -1910,15 +1919,16 @@
      "*are real.*"
     ]
    },
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s130",
    "at": "It turns into money only when a plane leaves",
-   "kind": "clip",
-   "shows": "a finished plane rolls out of a hangar",
+   "kind": "photo",
+   "shows": "a new 737 on the Renton runway",
    "props": {
-    "video": "@hangar"
+    "img": "@hangar",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1946,7 +1956,7 @@
     "decimals": 0
    },
    "src": "Market value",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s132",
@@ -1970,7 +1980,7 @@
      "*one fifth of its orders.*"
     ]
    },
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s134",
@@ -2040,7 +2050,7 @@
     "tone": "green"
    },
    "src": "FCF plan",
-   "in": "zoom"
+   "in": "flash"
   },
   {
    "id": "s138",
@@ -2155,7 +2165,7 @@
      "*in seven years.*"
     ]
    },
-   "in": "whip"
+   "in": "push"
   },
   {
    "id": "s146",
@@ -2225,7 +2235,7 @@
     "kicker": "Already sold"
    },
    "src": "Backlog",
-   "in": "flash"
+   "in": "zoom"
   },
   {
    "id": "s150",
@@ -2248,7 +2258,7 @@
      "*build them?*"
     ]
    },
-   "in": "push"
+   "in": "whip"
   },
   {
    "id": "s152",

@@ -91,6 +91,134 @@
   "renton-factory-2": {
    "need": "renton-factory",
    "pick": "commons:17263171"
+  },
+  "aircraft-factory-5": {
+   "need": "renton-factory",
+   "pick": "openverse:32cc0c18-1bd5-443c-97ae-c083f8ae0766"
+  },
+  "aircraft-factory": {
+   "need": "everett-factory",
+   "pick": "commons:176314180"
+  },
+  "aircraft-factory-2": {
+   "need": "737-assembly",
+   "pick": "commons:58864827"
+  },
+  "aircraft-factory-3": {
+   "need": "v-aircraft-factory",
+   "pick": "pixabay:135849"
+  },
+  "aircraft-factory-4": {
+   "need": "v-aircraft-factory",
+   "pick": "pixabay:281546"
+  },
+  "hangar-2": {
+   "need": "leap-engine",
+   "pick": "commons:167907000"
+  },
+  "hangar": {
+   "need": "renton-factory",
+   "pick": "openverse:0c2fd79f-9667-41ef-832a-977e36104e43"
+  },
+  "rivets": {
+   "need": "alaska-1282",
+   "pick": "commons:144430054"
+  },
+  "rivets-2": {
+   "need": "alaska-1282",
+   "pick": "commons:143702687"
+  },
+  "protest": {
+   "need": "renton-factory",
+   "pick": "commons:17556939"
+  },
+  "airport": {
+   "need": "v-airport",
+   "pick": "pixabay:387414"
+  },
+  "airport-2": {
+   "need": "v-aircraft-factory",
+   "pick": "pixabay:47339"
+  },
+  "airport-3": {
+   "need": "v-airport",
+   "pick": "pixabay:3586"
+  },
+  "jet-takeoff": {
+   "need": "v-jet-takeoff",
+   "pick": "pixabay:160"
+  },
+  "jet-takeoff-2": {
+   "need": "v-jet-takeoff",
+   "pick": "pixabay:264862"
+  },
+  "jet-takeoff-3": {
+   "need": "v-jet-takeoff",
+   "pick": "pixabay:133368"
+  },
+  "jet-takeoff-4": {
+   "need": "v-jet-takeoff",
+   "pick": "pixabay:176930"
+  },
+  "archive-aviation": {
+   "need": "v-archive-aviation",
+   "pick": "archive:2_20220426"
+  },
+  "money": {
+   "need": "v-money",
+   "pick": "pixabay:153460"
+  },
+  "money-2": {
+   "need": "v-money",
+   "pick": "pixabay:109146"
+  },
+  "wall-street": {
+   "need": "v-wall-street",
+   "pick": "pixabay:124287"
+  },
+  "wall-street-2": {
+   "need": "v-wall-street",
+   "pick": "pixabay:307615"
+  },
+  "v-boardroom": {
+   "need": "v-boardroom",
+   "pick": "pixabay:2340"
+  },
+  "cockpit": {
+   "need": "v-cockpit",
+   "pick": "pixabay:242"
+  },
+  "cabin": {
+   "need": "v-cabin",
+   "pick": "pixabay:162756"
+  },
+  "stock-falling": {
+   "need": "v-stock-falling",
+   "pick": "pixabay:33805"
+  },
+  "dennis-muilenburg": {
+   "need": "dennis-muilenburg",
+   "pick": "commons:63934186"
+  },
+  "dave-calhoun": {
+   "need": "dave-calhoun",
+   "pick": "commons:134996746"
+  },
+  "kelly-ortberg": {
+   "need": "kelly-ortberg",
+   "pick": "commons:166924951"
+  },
+  "777x": {
+   "need": "777x",
+   "pick": "commons:128911215"
+  },
+  "787": {
+   "need": "787",
+   "pick": "commons:39240500"
+  },
+  "boeing-logo": {
+   "need": "boeing-logo",
+   "pick": "commons:41997648"
   }
  }
 }
