@@ -47,7 +47,7 @@ logo("Several McDonnell Douglas executives", "mdd-logo", "McDonnell Douglas logo
 kin("Hold on to that idea", ["Hold on to that.", "*It comes back.*"])
 sh("In 2001, Boeing moves its head office", "map", "map: Seattle to Chicago", {"label": "Head office moves · 2001", "pins": [{"lon": -122.33, "lat": 47.6, "label": "Seattle"}, {"lon": -87.63, "lat": 41.88, "label": "Chicago"}], "route": [{"lon": -122.33, "lat": 47.6}, {"lon": -87.63, "lat": 41.88}], "zoom": 1.6}, src="HQ")
 photo("More than a thousand miles from the factories", "chicago-hq", "Boeing headquarters building, Chicago", tag="Chicago head office · 2001")
-num("In 2022, it moves again", 2022, "move to Arlington 2022", "HQ", kicker="Head office to Arlington, Virginia", decimals=0)
+num("In 2022, it moves again", 2022, "move to Arlington 2022", "HQ", kicker="Head office to Arlington, Virginia", decimals=0, year=True)
 chapter("Now look at where the money went", 2, "Sixty billion dollars", "2013 – 2019")
 ledger("From 2013 to 2019, Boeing spent", "Boeing · 2013 to 2019", [row("Dividends", "to shareholders", "paid", "ink", 20), row("Buybacks", "own shares", "bought", "ink", 60), row("Total", "seven years", "$60B+", "red", 100)], "$60B to shareholders", "Buybacks")
 clip("buying back its own shares", "money", "money counted")

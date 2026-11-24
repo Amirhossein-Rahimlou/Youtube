@@ -423,9 +423,9 @@
    "shows": "move to Arlington 2022",
    "props": {
     "value": 2022,
-    "year": true,
     "kicker": "Head office to Arlington, Virginia",
-    "decimals": 0
+    "decimals": 0,
+    "year": true
    },
    "src": "HQ",
    "in": "flash"

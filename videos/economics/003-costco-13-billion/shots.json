@@ -179,10 +179,10 @@
    "shows": "since 1985",
    "props": {
     "value": 1985,
-    "year": true,
     "kicker": "Same price since",
     "decimals": 0,
-    "tone": "marker"
+    "tone": "marker",
+    "year": true
    },
    "src": "Hot dog",
    "in": "zoom"
@@ -432,9 +432,9 @@
    "shows": "started at FedMart in 1955",
    "props": {
     "value": 1955,
-    "year": true,
     "kicker": "Grocery bagger at FedMart",
-    "decimals": 0
+    "decimals": 0,
+    "year": true
    },
    "src": "Sinegal",
    "in": "push"
@@ -840,9 +840,9 @@
    "shows": "renamed Costco 1997",
    "props": {
     "value": 1997,
-    "year": true,
     "kicker": "Every store: Costco",
-    "decimals": 0
+    "decimals": 0,
+    "year": true
    },
    "src": "Merger",
    "in": "whip"
@@ -2096,9 +2096,9 @@
    "shows": "buyback runs to 2030",
    "props": {
     "value": 2030,
-    "year": true,
     "kicker": "$4B buyback runs to November",
-    "decimals": 0
+    "decimals": 0,
+    "year": true
    },
    "src": "Buyback",
    "in": "push"
