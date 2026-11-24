@@ -16,7 +16,7 @@
 | G3a | Every shot states what it shows | 0 missing | 0 | pass |
 | G3b | Every photo/clip/logo has a match level | 0 missing | exact|related|generic | pass |
 | G3c | Generic stock share | 1% | <= 15% of runtime | pass |
-| G3d | Subject-specific visuals | 78% | >= 65% (real subject or our sourced data) | pass |
+| G3d | Subject-specific visuals | 79% | >= 65% (real subject or our sourced data) | pass |
 | G3e | Generic only for footage | 0 | 0 | pass |
 | G3g | Years print as years | 0 unmarked | 0 | pass |
 | G3f | No footage repeated within 3 minutes | 0 repeats | 0 | pass |

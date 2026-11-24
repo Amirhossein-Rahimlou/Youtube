@@ -38,7 +38,7 @@
    "id": "R5a",
    "name": "Loudness",
    "ok": true,
-   "value": "-14.2 LUFS",
+   "value": "-14.0 LUFS",
    "target": "-14 +/- 1 LUFS",
    "blocker": true
   },
@@ -46,7 +46,7 @@
    "id": "R5b",
    "name": "True peak",
    "ok": true,
-   "value": "-1.9 dBTP",
+   "value": "-1.7 dBTP",
    "target": "<= -1 dBTP",
    "blocker": true
   },
@@ -62,7 +62,7 @@
    "id": "R7",
    "name": "Measured visual change rate",
    "ok": true,
-   "value": "14.4/min",
+   "value": "14.1/min",
    "target": ">= 12 per minute",
    "blocker": true
   },

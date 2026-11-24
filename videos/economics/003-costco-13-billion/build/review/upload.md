@@ -9,12 +9,12 @@
 | U3 | Title is clean | clean | no < > # |, emoji, '!', clickbait phrases or shouting words (acronyms <= 5 letters are fine) | pass |
 | U4 | Title is our own (not a top-10 copy) | 20% shared with 'Why Is Costco Selling $300 Jackets for $40? The Hi' | <= 60% of title words shared with any top-10 title | pass |
 | U5 | Two alternative titles for Test & Compare | 2 alternatives | 2 distinct, 30-70 chars | pass |
-| U6 | Description size | 4026 bytes | 1-5000 bytes, no < > | pass |
+| U6 | Description size | 4628 bytes | 1-5000 bytes, no < > | pass |
 | U7 | Keyword in the first 150 characters | how costco makes money is not what most shoppers think: on november 10, 2026, it... | every word of 'how costco makes money' (word stems) | pass |
 | U7b | Opening is a hook, not filler or a link | ok | no 'in this video', greetings or links in the first 150 chars | pass |
 | U8 | Chapters valid | 11 chapters, first 0 s | >= 3, first 0:00, ascending, each >= 10 s, labels <= 50 chars | pass |
 | U9 | Sources linked in the description | 10 links after 'Sources' | >= 3 (rest in the pinned comment) | pass |
-| U10 | Every licensed asset credited in the description | 14/14 authors | all (CC BY needs attribution) | pass |
+| U10 | Every licensed asset credited in the description | 19/19 authors | all (CC BY needs attribution) | pass |
 | U10b | Music credited | ok | music licence line in the description | pass |
 | U11 | Subscribe link | present | seo.yaml upload.subscribe in the description | pass |
 | U11b | Watch-next link | missing | publish.json next_video or playlist_url (session time) | warn |

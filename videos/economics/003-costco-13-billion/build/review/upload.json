@@ -62,7 +62,7 @@
    "id": "U6",
    "name": "Description size",
    "ok": true,
-   "value": "4026 bytes",
+   "value": "4628 bytes",
    "target": "1-5000 bytes, no < >",
    "blocker": true
   },
@@ -102,7 +102,7 @@
    "id": "U10",
    "name": "Every licensed asset credited in the description",
    "ok": true,
-   "value": "14/14 authors",
+   "value": "19/19 authors",
    "target": "all (CC BY needs attribution)",
    "blocker": true
   },
