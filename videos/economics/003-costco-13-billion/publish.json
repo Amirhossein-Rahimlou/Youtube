@@ -29,27 +29,79 @@
    "id": "card-not-food",
    "layout": "hero",
    "bg": "teal",
-   "hero": {"img": "@costco-card", "kind": "photo", "pos": "50% 50%"},
+   "hero": {
+    "img": "@costco-card",
+    "kind": "photo",
+    "pos": "50% 50%"
+   },
    "arrow": "up",
-   "lines": [{"t": "$13B", "c": "marker"}, {"t": "FROM THIS", "c": "text"}]
+   "lines": [
+    {
+     "t": "$13B",
+     "c": "marker"
+    },
+    {
+     "t": "FROM",
+     "c": "text"
+    },
+    {
+     "t": "THIS",
+     "c": "text"
+    }
+   ]
   },
   {
    "id": "hot-dog",
    "layout": "hero",
    "bg": "purple",
-   "hero": {"img": "@food-court", "kind": "photo", "pos": "50% 40%"},
-   "lines": [{"t": "$1.50", "c": "marker"}, {"t": "SINCE 1985", "c": "text"}]
+   "hero": {
+    "img": "@food-court",
+    "kind": "photo",
+    "pos": "50% 40%"
+   },
+   "lines": [
+    {
+     "t": "$1.50",
+     "c": "marker"
+    },
+    {
+     "t": "SINCE",
+     "c": "text"
+    },
+    {
+     "t": "1985",
+     "c": "text"
+    }
+   ]
   },
   {
    "id": "half-profit",
    "layout": "hero",
    "bg": "navy",
-   "hero": {"img": "@costco-logo", "kind": "logo"},
-   "lines": [{"t": "HALF", "c": "marker"}, {"t": "THE PROFIT", "c": "text"}]
+   "hero": {
+    "img": "@costco-logo",
+    "kind": "logo"
+   },
+   "lines": [
+    {
+     "t": "HALF",
+     "c": "marker"
+    },
+    {
+     "t": "THE",
+     "c": "text"
+    },
+    {
+     "t": "PROFIT",
+     "c": "text"
+    }
+   ]
   }
  ],
  "thumbnail_pick": "card-not-food",
- "hashtags": ["#costco"],
+ "hashtags": [
+  "#costco"
+ ],
  "playlist": "Business Breakdowns: Why Companies Rise and Fall",
  "next_video": "",
  "altered_content": {

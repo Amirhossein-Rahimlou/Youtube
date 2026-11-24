@@ -29,28 +29,70 @@
    "id": "ads-off",
    "layout": "hero",
    "bg": "navy",
-   "hero": {"img": "@temu-logo", "kind": "logo"},
+   "hero": {
+    "img": "@temu-logo",
+    "kind": "logo"
+   },
    "arrow": "up",
-   "lines": [{"t": "ADS OFF", "c": "text"}, {"t": "+25%", "c": "marker"}]
+   "lines": [
+    {
+     "t": "ADS OFF",
+     "c": "text"
+    },
+    {
+     "t": "+25%",
+     "c": "marker"
+    }
+   ]
   },
   {
    "id": "the-door",
    "layout": "hero",
    "bg": "purple",
-   "hero": {"img": "@temu-package", "kind": "photo", "pos": "50% 50%"},
-   "lines": [{"t": "$800", "c": "marker"}, {"t": "DOOR SHUT", "c": "text"}]
+   "hero": {
+    "img": "@temu-package",
+    "kind": "photo",
+    "pos": "50% 50%"
+   },
+   "lines": [
+    {
+     "t": "$800",
+     "c": "marker"
+    },
+    {
+     "t": "DOOR",
+     "c": "text"
+    },
+    {
+     "t": "SHUT",
+     "c": "red"
+    }
+   ]
   },
   {
    "id": "vs-amazon",
    "layout": "versus",
    "bg": "teal",
-   "hero": {"img": "@temu-logo", "kind": "logo"},
-   "rival": {"img": "@amazon-logo", "kind": "logo"},
-   "lines": [{"t": "WHO PAYS?", "c": "text"}]
+   "hero": {
+    "img": "@temu-logo",
+    "kind": "logo"
+   },
+   "rival": {
+    "img": "@amazon-logo",
+    "kind": "logo"
+   },
+   "lines": [
+    {
+     "t": "WHO PAYS?",
+     "c": "text"
+    }
+   ]
   }
  ],
  "thumbnail_pick": "ads-off",
- "hashtags": ["#temu"],
+ "hashtags": [
+  "#temu"
+ ],
  "playlist": "Business Breakdowns: Why Companies Rise and Fall",
  "next_video": "",
  "altered_content": {
