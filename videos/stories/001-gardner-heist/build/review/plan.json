@@ -131,6 +131,14 @@
    "blocker": true
   },
   {
+   "id": "G3g",
+   "name": "Years print as years",
+   "ok": true,
+   "value": "0 unmarked",
+   "target": "0",
+   "blocker": true
+  },
+  {
    "id": "G3f",
    "name": "No footage repeated within 3 minutes",
    "ok": true,

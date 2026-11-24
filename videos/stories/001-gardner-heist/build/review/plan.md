@@ -18,6 +18,7 @@
 | G3c | Generic stock share | 1% | <= 15% of runtime | pass |
 | G3d | Subject-specific visuals | 84% | >= 65% (real subject or our sourced data) | pass |
 | G3e | Generic only for footage | 0 | 0 | pass |
+| G3g | Years print as years | 0 unmarked | 0 | pass |
 | G3f | No footage repeated within 3 minutes | 0 repeats | 0 | pass |
 | G4a | Every asset licensed for commercial use | 0 problems | 0 | pass |
 | G4b | Sound licenses | 0 problems | 0 | pass |
