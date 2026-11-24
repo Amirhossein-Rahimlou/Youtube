@@ -127,7 +127,7 @@ num("Now the thieves had", 0, "zero alarms", label="alarms triggered", tone="red
 kin("Nobody outside knew", ["Nobody outside", "_knew._"], "no one knew")
 plan("The museum did have", F2, "motion sensors in every gallery", marks=[{"x": 400, "y": 100, "label": "SENSOR"}, {"x": 400, "y": 470, "label": "SENSOR"}, {"x": 1480, "y": 100, "label": "SENSOR"}], floor="2nd floor", sensor="SENSORS")
 kin("But they did record", ["They could not call.", "They could _record._"], "the log")
-num("Every room the thieves", 1990, "every room, every minute", label="motion log, March 18", tone="text")
+num("Every room the thieves", 1990, "every room, every minute", label="motion log, March 18", tone="text", year=True)
 # ---------------- Ch4 ----------------
 chap("At one forty eight", 4, "The Dutch Room")
 s3d("a sensor on the", "3D cutaway: motion in the Dutch Room at 1:48", ["01:45:00", "01:49:00"], C([38, -14, 36], [11, 10, 5], [30, -18, 30], [9, 8, 5], lens=28), {"xray": True, "exterior": False, "levels": ["f2"], "cut": 2.6, "highlight": ["dutchroom"]}, [{"text": "Dutch Room", "sub": "motion 1:48 AM", "room": "dutchroom"}])
@@ -221,7 +221,7 @@ kin("And it said the", ["The suspects?", "*Dead.*"], "suspects dead")
 dock("One name did come", ["UNITED STATES v. ROBERT GENTILE", "D. Conn., 2012-2015", "Search of home, Manchester CT", "Found: list of stolen Gardner works", "with prices next to them"], "court-record summary", stamp="NO ART FOUND")
 ph("Agents searched his house", "fbi-poster2", "FBI poster of the stolen works", style="print")
 kin("He denied knowing anything", ["He denied", "_everything._"], "denial")
-num("He died in twenty", 2021, "Gentile died 2021", label="Gentile dies", tone="text", from_=1990)
+num("He died in twenty", 2021, "Gentile died 2021", label="Gentile dies", tone="text", from_=1990, year=True)
 kin("That is a lead", ["A lead.", "Not an _answer._"], "lead not answer")
 num("Nobody has ever been", 0, "zero charged", label="people charged with the theft", tone="text", reveal=True)
 # ---------------- Ch9 ----------------

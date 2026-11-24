@@ -1848,9 +1848,9 @@
    "shows": "every room, every minute",
    "props": {
     "value": 1990,
-    "year": true,
     "label": "motion log, March 18",
-    "tone": "text"
+    "tone": "text",
+    "year": true
    },
    "src": "sources.md",
    "in": "zoom"
@@ -3630,9 +3630,9 @@
    "shows": "Gentile died 2021",
    "props": {
     "value": 2021,
-    "year": true,
     "label": "Gentile dies",
     "tone": "text",
+    "year": true,
     "from": 1990
    },
    "src": "sources.md"
