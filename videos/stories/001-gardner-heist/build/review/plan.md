@@ -1,4 +1,4 @@
-# Review gates: plan - REJECTED
+# Review gates: plan - PASS
 
 | Gate | Check | Value | Target | Result |
 |---|---|---|---|---|
@@ -30,7 +30,7 @@
 | G6c | Music drops before reveals | 15 | >= 3 | pass |
 | G6d | Chapter breaks | 9 | >= 3 | pass |
 | G8 | Target length 10-16 min | 11.8 min | 10-16 min (script 1,500-2,400 words) | pass |
-| G7 | Design system lint | 1 issues | 0 | FAIL |
+| G7 | Design system lint | 0 issues | 0 | pass |
 | G11a | Every song is licensed, serious, and fits its mood | 0 bad | 0 (no playful or comic songs) | pass |
 | G11b | Opening song is new | crypto | never opened another video | pass |
 | G11e | No song runs too long | longest cue 123 s | <= 150 s | pass |
@@ -43,7 +43,3 @@
 | G13b | Every 3D set is built from named real sources | 1 sets, 0 without sources | 0 | pass |
 | G13c | No 3D set or camera move reused whole | 0 reused, 0 repeated inside this video | 0 | pass |
 | G10 | Story clock moves (minute by minute) | 21 stamps, first at 0s | >= 5, first <= 30 s | pass |
-
-## Forced revisions (all must be fixed, then re-run)
-
-- [G7] Number.tsx: rounded corners '17' (house style is hard edges)

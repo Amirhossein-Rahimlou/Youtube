@@ -1,6 +1,6 @@
 {
  "stage": "plan",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "G9",
@@ -229,8 +229,8 @@
   {
    "id": "G7",
    "name": "Design system lint",
-   "ok": false,
-   "value": "1 issues",
+   "ok": true,
+   "value": "0 issues",
    "target": "0",
    "blocker": true
   },
@@ -331,7 +331,5 @@
    "blocker": true
   }
  ],
- "fixes": [
-  "[G7] Number.tsx: rounded corners '17' (house style is hard edges)"
- ]
+ "fixes": []
 }

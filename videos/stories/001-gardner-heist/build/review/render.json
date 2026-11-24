@@ -1,6 +1,6 @@
 {
  "stage": "render",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "R1",
@@ -21,16 +21,16 @@
   {
    "id": "R3",
    "name": "No frozen picture",
-   "ok": false,
-   "value": "1 freezes",
+   "ok": true,
+   "value": "0 freezes",
    "target": "none >= 1.6 s",
    "blocker": true
   },
   {
    "id": "R4",
    "name": "No black gaps",
-   "ok": false,
-   "value": "2",
+   "ok": true,
+   "value": "0",
    "target": "0",
    "blocker": true
   },
@@ -62,7 +62,7 @@
    "id": "R7",
    "name": "Measured visual change rate",
    "ok": true,
-   "value": "13.1/min",
+   "value": "13.2/min",
    "target": ">= 12 per minute",
    "blocker": true
   },
@@ -108,9 +108,6 @@
   }
  ],
  "fixes": [
-  "[R3] static frame 2.9-6.1 s: add motion",
-  "[R4] black 2.9-6.1 s",
-  "[R4] black 186.2-187.2 s",
   "[R9] Listen to the four clips in build/review/music-*.mp3 yourself"
  ]
 }
