@@ -89,8 +89,8 @@
    "pick": "commons:19729135"
   },
   "poultry-plant": {
-   "need": "v-poultry-farm",
-   "pick": "pixabay:165148"
+   "need": "rotisserie-chicken",
+   "pick": "commons:9961338"
   },
   "parking-2": {
    "need": "costco-exterior",
@@ -102,19 +102,19 @@
   },
   "hotdog": {
    "need": "v-hot-dog",
-   "pick": "pixabay:132536"
+   "pick": "pixabay:221962"
   },
   "hotdog-cart": {
    "need": "v-hot-dog",
    "pick": "pixabay:357406"
   },
   "checkout": {
-   "need": "v-checkout",
-   "pick": "pixabay:20895"
+   "need": "costco-interior",
+   "pick": "commons:156720118"
   },
   "cart": {
-   "need": "v-shopping-cart",
-   "pick": "pixabay:354492"
+   "need": "costco-interior",
+   "pick": "openverse:b475017d-83bd-4e6d-ba2c-28c146244f03"
   },
   "cart-2": {
    "need": "v-checkout",
@@ -185,16 +185,12 @@
    "pick": "pixabay:69279"
   },
   "chicken-roast": {
-   "need": "v-chicken-roast",
-   "pick": "pixabay:1765"
-  },
-  "calendar": {
-   "need": "v-paper-calendar",
-   "pick": "pixabay:370535"
+   "need": "rotisserie-chicken",
+   "pick": "commons:174109292"
   },
   "card-tap": {
-   "need": "v-card-tap",
-   "pick": "pixabay:63843"
+   "need": "costco-card",
+   "pick": "commons:93456616"
   },
   "card-tap-2": {
    "need": "v-card-tap",

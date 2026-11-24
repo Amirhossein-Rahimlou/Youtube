@@ -54,10 +54,11 @@
   {
    "id": "s001",
    "at": "",
-   "kind": "clip",
-   "shows": "a membership card tapped at a warehouse register, close up",
+   "kind": "photo",
+   "shows": "card reader at a Costco register, close up",
    "props": {
-    "video": "@card-tap"
+    "img": "@card-tap",
+    "style": "full"
    },
    "match": "related"
   },
@@ -226,10 +227,11 @@
   {
    "id": "s013",
    "at": "The answer is not in the aisles",
-   "kind": "clip",
-   "shows": "shopping cart rolling past high shelves",
+   "kind": "photo",
+   "shows": "a Costco aisle of high shelves",
    "props": {
-    "video": "@cart"
+    "img": "@cart",
+    "style": "full"
    },
    "match": "related"
   },
@@ -392,10 +394,11 @@
   {
    "id": "s026",
    "at": "It picks loyal, serious buyers",
-   "kind": "clip",
-   "shows": "cashier scanning a full cart",
+   "kind": "photo",
+   "shows": "members lined up at Costco checkout",
    "props": {
-    "video": "@checkout"
+    "img": "@checkout",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1040,12 +1043,14 @@
   {
    "id": "s072",
    "at": "and the price never moved",
-   "kind": "clip",
-   "shows": "calendar pages flipping, years passing",
+   "kind": "kinetic",
+   "shows": "key line: And the price never moved.",
    "props": {
-    "video": "@calendar"
-   },
-   "match": "related"
+    "lines": [
+     "And the price",
+     "*never moved.*"
+    ]
+   }
   },
   {
    "id": "s073",
@@ -1062,10 +1067,11 @@
   {
    "id": "s074",
    "at": "Four ninety nine since 2009",
-   "kind": "clip",
-   "shows": "chickens turning on a rotisserie",
+   "kind": "photo",
+   "shows": "Costco rotisserie oven with chickens",
    "props": {
-    "video": "@chicken-roast"
+    "img": "@chicken-roast",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1117,10 +1123,11 @@
   {
    "id": "s078",
    "at": "It opened in 2019",
-   "kind": "clip",
-   "shows": "chickens on a farm (Costco's Nebraska chicken supply)",
+   "kind": "photo",
+   "shows": "Kirkland rotisserie chicken, the product of the Nebraska plant",
    "props": {
-    "video": "@poultry-plant"
+    "img": "@poultry-plant",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1433,10 +1440,11 @@
   {
    "id": "s101",
    "at": "And the card sells itself",
-   "kind": "clip",
-   "shows": "card tapped at the register",
+   "kind": "photo",
+   "shows": "card reader at the register",
    "props": {
-    "video": "@card-tap"
+    "img": "@card-tap",
+    "style": "full"
    },
    "match": "related"
   },
@@ -1695,10 +1703,11 @@
   {
    "id": "s118",
    "at": "the people at the register know the store",
-   "kind": "clip",
-   "shows": "cashier at a register",
+   "kind": "photo",
+   "shows": "members at the Costco checkout line",
    "props": {
-    "video": "@checkout"
+    "img": "@checkout",
+    "style": "full"
    },
    "match": "related"
   },
