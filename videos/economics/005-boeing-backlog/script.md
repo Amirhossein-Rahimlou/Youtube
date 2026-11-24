@@ -1,6 +1,6 @@
 # 005 - Boeing Has $745 Billion in Orders. It Can't Build Them.
 
-Status: draft, waiting for owner approval (script). Topic picked by the owner 2026-11-23.
+Status: approved by the owner 2026-11-24 (topic 2026-11-23, script 2026-11-24)
 Target: 11 to 12 minutes at about 153 words per minute (measured on 002). Narration only is read by the voice.
 Lines in [brackets] are visual cues for the render stage, not narration. No investment advice.
 Every number has a row in sources.md. Crash victims are never shown. No private person is named.
