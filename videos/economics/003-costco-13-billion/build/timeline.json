@@ -1,0 +1,9004 @@
+{
+ "duration": 651.641,
+ "provider": "gemini",
+ "model": "gemini-2.5-flash-preview-tts",
+ "voice_id": "Kore",
+ "voice_license": "commercial",
+ "tempo": 1.0,
+ "sections": [
+  {
+   "title": "Cold open (0:00)",
+   "start": 0.0,
+   "end": 48.811,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Black. A date types in: Tuesday, November 10, 2026. 4:15 PM. Issaquah, Washington. A press release header: Costco Declares $30 Special Cash Dividend."
+    },
+    {
+     "type": "say",
+     "text": "On November tenth, 2026, Costco sent a short press release. Thirty dollars for every share. About thirteen point three billion dollars, in one payment."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger, two rows stamp in. Special dividend: $13.3B. Net income, full year 2026: $9.2B."
+    },
+    {
+     "type": "say",
+     "text": "Here is the strange part. In its whole last fiscal year, Costco made nine point two billion dollars of profit. So the payout is bigger than a full year of profit."
+    },
+    {
+     "type": "cue",
+     "text": "Photo: inside a Costco warehouse. Price tags: hot dog and soda $1.50. Rotisserie chicken $4.99."
+    },
+    {
+     "type": "say",
+     "text": "And this is the store famous for selling things at almost no profit. A hot dog and a soda for one fifty, the same price since 1985. A whole chicken for four ninety nine."
+    },
+    {
+     "type": "cue",
+     "text": "pause"
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Where does the money come from?"
+    },
+    {
+     "type": "say",
+     "text": "So where does a store that barely marks anything up find thirteen billion dollars? The answer is not in the aisles. It is in your wallet, on a small plastic card."
+    },
+    {
+     "type": "cue",
+     "text": "Title card: Priced In."
+    }
+   ],
+   "words": [
+    {
+     "w": "On",
+     "s": 0.0,
+     "e": 0.48
+    },
+    {
+     "w": "November",
+     "s": 0.48,
+     "e": 0.82
+    },
+    {
+     "w": "tenth,",
+     "s": 1.27,
+     "e": 1.72
+    },
+    {
+     "w": "2026,",
+     "s": 1.72,
+     "e": 2.54
+    },
+    {
+     "w": "Costco",
+     "s": 3.64,
+     "e": 3.69
+    },
+    {
+     "w": "sent",
+     "s": 3.64,
+     "e": 4.0
+    },
+    {
+     "w": "a",
+     "s": 4.0,
+     "e": 4.3
+    },
+    {
+     "w": "short",
+     "s": 4.3,
+     "e": 4.58
+    },
+    {
+     "w": "press",
+     "s": 4.58,
+     "e": 4.92
+    },
+    {
+     "w": "release.",
+     "s": 4.92,
+     "e": 5.32
+    },
+    {
+     "w": "Thirty",
+     "s": 5.747,
+     "e": 6.173
+    },
+    {
+     "w": "dollars",
+     "s": 6.173,
+     "e": 6.6
+    },
+    {
+     "w": "for",
+     "s": 6.6,
+     "e": 7.22
+    },
+    {
+     "w": "every",
+     "s": 7.22,
+     "e": 7.58
+    },
+    {
+     "w": "share.",
+     "s": 7.58,
+     "e": 7.88
+    },
+    {
+     "w": "About",
+     "s": 8.62,
+     "e": 8.9
+    },
+    {
+     "w": "thirteen",
+     "s": 9.245,
+     "e": 9.59
+    },
+    {
+     "w": "point",
+     "s": 9.59,
+     "e": 9.935
+    },
+    {
+     "w": "three",
+     "s": 9.935,
+     "e": 10.28
+    },
+    {
+     "w": "billion",
+     "s": 10.28,
+     "e": 10.56
+    },
+    {
+     "w": "dollars,",
+     "s": 10.56,
+     "e": 10.61
+    },
+    {
+     "w": "in",
+     "s": 10.56,
+     "e": 11.48
+    },
+    {
+     "w": "one",
+     "s": 11.48,
+     "e": 11.82
+    },
+    {
+     "w": "payment.",
+     "s": 11.82,
+     "e": 12.2
+    },
+    {
+     "w": "Here",
+     "s": 13.16,
+     "e": 13.44
+    },
+    {
+     "w": "is",
+     "s": 13.44,
+     "e": 13.6
+    },
+    {
+     "w": "the",
+     "s": 13.6,
+     "e": 13.78
+    },
+    {
+     "w": "strange",
+     "s": 13.78,
+     "e": 14.06
+    },
+    {
+     "w": "part.",
+     "s": 14.06,
+     "e": 14.46
+    },
+    {
+     "w": "In",
+     "s": 15.14,
+     "e": 15.36
+    },
+    {
+     "w": "its",
+     "s": 15.36,
+     "e": 15.5
+    },
+    {
+     "w": "whole",
+     "s": 15.5,
+     "e": 15.82
+    },
+    {
+     "w": "last",
+     "s": 15.82,
+     "e": 16.2
+    },
+    {
+     "w": "fiscal",
+     "s": 16.2,
+     "e": 16.56
+    },
+    {
+     "w": "year,",
+     "s": 16.56,
+     "e": 17.02
+    },
+    {
+     "w": "Costco",
+     "s": 17.66,
+     "e": 17.9
+    },
+    {
+     "w": "made",
+     "s": 17.9,
+     "e": 18.16
+    },
+    {
+     "w": "nine",
+     "s": 18.41,
+     "e": 18.66
+    },
+    {
+     "w": "point",
+     "s": 18.66,
+     "e": 18.91
+    },
+    {
+     "w": "two",
+     "s": 18.91,
+     "e": 19.16
+    },
+    {
+     "w": "billion",
+     "s": 19.16,
+     "e": 19.42
+    },
+    {
+     "w": "dollars",
+     "s": 19.42,
+     "e": 19.47
+    },
+    {
+     "w": "of",
+     "s": 19.42,
+     "e": 19.98
+    },
+    {
+     "w": "profit.",
+     "s": 19.98,
+     "e": 20.38
+    },
+    {
+     "w": "So",
+     "s": 20.94,
+     "e": 21.22
+    },
+    {
+     "w": "the",
+     "s": 21.22,
+     "e": 21.34
+    },
+    {
+     "w": "payout",
+     "s": 21.34,
+     "e": 21.64
+    },
+    {
+     "w": "is",
+     "s": 21.64,
+     "e": 21.96
+    },
+    {
+     "w": "bigger",
+     "s": 21.96,
+     "e": 22.2
+    },
+    {
+     "w": "than",
+     "s": 22.2,
+     "e": 22.5
+    },
+    {
+     "w": "a",
+     "s": 22.5,
+     "e": 22.64
+    },
+    {
+     "w": "full",
+     "s": 22.64,
+     "e": 22.9
+    },
+    {
+     "w": "year",
+     "s": 22.9,
+     "e": 23.22
+    },
+    {
+     "w": "of",
+     "s": 23.22,
+     "e": 23.42
+    },
+    {
+     "w": "profit.",
+     "s": 23.42,
+     "e": 23.78
+    },
+    {
+     "w": "And",
+     "s": 24.4,
+     "e": 24.7
+    },
+    {
+     "w": "this",
+     "s": 24.7,
+     "e": 24.88
+    },
+    {
+     "w": "is",
+     "s": 24.88,
+     "e": 25.02
+    },
+    {
+     "w": "the",
+     "s": 25.02,
+     "e": 25.2
+    },
+    {
+     "w": "store",
+     "s": 25.2,
+     "e": 25.46
+    },
+    {
+     "w": "famous",
+     "s": 25.46,
+     "e": 25.84
+    },
+    {
+     "w": "for",
+     "s": 25.84,
+     "e": 26.26
+    },
+    {
+     "w": "selling",
+     "s": 26.26,
+     "e": 26.54
+    },
+    {
+     "w": "things",
+     "s": 26.54,
+     "e": 26.88
+    },
+    {
+     "w": "at",
+     "s": 26.88,
+     "e": 27.06
+    },
+    {
+     "w": "almost",
+     "s": 27.06,
+     "e": 27.4
+    },
+    {
+     "w": "no",
+     "s": 27.4,
+     "e": 27.74
+    },
+    {
+     "w": "profit.",
+     "s": 27.74,
+     "e": 28.16
+    },
+    {
+     "w": "A",
+     "s": 28.16,
+     "e": 29.06
+    },
+    {
+     "w": "hot",
+     "s": 29.06,
+     "e": 29.32
+    },
+    {
+     "w": "dog",
+     "s": 29.32,
+     "e": 29.54
+    },
+    {
+     "w": "and",
+     "s": 29.54,
+     "e": 29.74
+    },
+    {
+     "w": "a",
+     "s": 29.74,
+     "e": 29.88
+    },
+    {
+     "w": "soda",
+     "s": 29.88,
+     "e": 30.16
+    },
+    {
+     "w": "for",
+     "s": 30.16,
+     "e": 30.46
+    },
+    {
+     "w": "one",
+     "s": 30.84,
+     "e": 31.22
+    },
+    {
+     "w": "fifty,",
+     "s": 31.22,
+     "e": 31.6
+    },
+    {
+     "w": "the",
+     "s": 31.6,
+     "e": 31.82
+    },
+    {
+     "w": "same",
+     "s": 31.82,
+     "e": 32.08
+    },
+    {
+     "w": "price",
+     "s": 32.08,
+     "e": 32.4
+    },
+    {
+     "w": "since",
+     "s": 32.4,
+     "e": 32.74
+    },
+    {
+     "w": "1985.",
+     "s": 32.74,
+     "e": 33.44
+    },
+    {
+     "w": "A",
+     "s": 34.46,
+     "e": 34.64
+    },
+    {
+     "w": "whole",
+     "s": 34.64,
+     "e": 34.86
+    },
+    {
+     "w": "chicken",
+     "s": 34.86,
+     "e": 35.18
+    },
+    {
+     "w": "for",
+     "s": 35.18,
+     "e": 35.54
+    },
+    {
+     "w": "four",
+     "s": 35.95,
+     "e": 36.36
+    },
+    {
+     "w": "ninety",
+     "s": 36.36,
+     "e": 36.77
+    },
+    {
+     "w": "nine.",
+     "s": 36.77,
+     "e": 37.18
+    },
+    {
+     "w": "So",
+     "s": 37.18,
+     "e": 37.48
+    },
+    {
+     "w": "where",
+     "s": 37.48,
+     "e": 37.68
+    },
+    {
+     "w": "does",
+     "s": 37.68,
+     "e": 37.86
+    },
+    {
+     "w": "a",
+     "s": 37.86,
+     "e": 38.06
+    },
+    {
+     "w": "store",
+     "s": 38.06,
+     "e": 38.28
+    },
+    {
+     "w": "that",
+     "s": 38.28,
+     "e": 38.56
+    },
+    {
+     "w": "barely",
+     "s": 38.56,
+     "e": 38.98
+    },
+    {
+     "w": "marks",
+     "s": 38.98,
+     "e": 39.4
+    },
+    {
+     "w": "anything",
+     "s": 39.4,
+     "e": 39.74
+    },
+    {
+     "w": "up",
+     "s": 39.74,
+     "e": 40.12
+    },
+    {
+     "w": "find",
+     "s": 40.12,
+     "e": 40.76
+    },
+    {
+     "w": "thirteen",
+     "s": 41.07,
+     "e": 41.38
+    },
+    {
+     "w": "billion",
+     "s": 41.38,
+     "e": 41.66
+    },
+    {
+     "w": "dollars?",
+     "s": 42.33,
+     "e": 43.0
+    },
+    {
+     "w": "The",
+     "s": 43.0,
+     "e": 43.3
+    },
+    {
+     "w": "answer",
+     "s": 43.3,
+     "e": 43.56
+    },
+    {
+     "w": "is",
+     "s": 43.56,
+     "e": 44.02
+    },
+    {
+     "w": "not",
+     "s": 44.02,
+     "e": 44.28
+    },
+    {
+     "w": "in",
+     "s": 44.28,
+     "e": 44.46
+    },
+    {
+     "w": "the",
+     "s": 44.46,
+     "e": 44.6
+    },
+    {
+     "w": "aisles.",
+     "s": 44.6,
+     "e": 45.0
+    },
+    {
+     "w": "It",
+     "s": 45.64,
+     "e": 45.8
+    },
+    {
+     "w": "is",
+     "s": 45.8,
+     "e": 45.92
+    },
+    {
+     "w": "in",
+     "s": 45.92,
+     "e": 46.06
+    },
+    {
+     "w": "your",
+     "s": 46.06,
+     "e": 46.22
+    },
+    {
+     "w": "wallet,",
+     "s": 46.22,
+     "e": 46.58
+    },
+    {
+     "w": "on",
+     "s": 47.08,
+     "e": 47.22
+    },
+    {
+     "w": "a",
+     "s": 47.22,
+     "e": 47.38
+    },
+    {
+     "w": "small",
+     "s": 47.38,
+     "e": 47.66
+    },
+    {
+     "w": "plastic",
+     "s": 47.66,
+     "e": 48.14
+    },
+    {
+     "w": "card.",
+     "s": 48.14,
+     "e": 48.42
+    }
+   ]
+  },
+  {
+   "title": "Part 1: The man who charged people to shop (0:50)",
+   "start": 49.411,
+   "end": 93.222,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Map: San Diego, California. Pin on Morena Boulevard. Date: July 12, 1976."
+    },
+    {
+     "type": "say",
+     "text": "The idea starts in San Diego, in 1976. A row of old airplane hangars on Morena Boulevard, once owned by Howard Hughes."
+    },
+    {
+     "type": "cue",
+     "text": "Photo: Sol Price. Label: founder, FedMart, then Price Club."
+    },
+    {
+     "type": "say",
+     "text": "Sol Price had just been pushed out of FedMart, the discount chain he built. With his son Robert, he opens a new kind of store. He calls it Price Club."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger: Membership: $25 a year."
+    },
+    {
+     "type": "say",
+     "text": "The store has no decoration. Goods sit on pallets. And to get in, you pay a fee. Twenty five dollars a year."
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Pay to shop?"
+    },
+    {
+     "type": "say",
+     "text": "It sounds backwards. Why would anyone pay to go shopping? But the fee does two things. It picks loyal, serious buyers. And it pays the store before you buy a single thing. Hold on to that second part. It is the whole story."
+    }
+   ],
+   "words": [
+    {
+     "w": "The",
+     "s": 49.411,
+     "e": 49.851
+    },
+    {
+     "w": "idea",
+     "s": 49.851,
+     "e": 50.251
+    },
+    {
+     "w": "starts",
+     "s": 50.251,
+     "e": 50.751
+    },
+    {
+     "w": "in",
+     "s": 50.751,
+     "e": 51.091
+    },
+    {
+     "w": "San",
+     "s": 51.091,
+     "e": 51.351
+    },
+    {
+     "w": "Diego,",
+     "s": 51.351,
+     "e": 51.831
+    },
+    {
+     "w": "in",
+     "s": 51.831,
+     "e": 52.291
+    },
+    {
+     "w": "1976.",
+     "s": 52.291,
+     "e": 53.411
+    },
+    {
+     "w": "A",
+     "s": 54.131,
+     "e": 54.351
+    },
+    {
+     "w": "row",
+     "s": 54.351,
+     "e": 54.591
+    },
+    {
+     "w": "of",
+     "s": 54.591,
+     "e": 54.851
+    },
+    {
+     "w": "old",
+     "s": 54.851,
+     "e": 55.211
+    },
+    {
+     "w": "airplane",
+     "s": 55.211,
+     "e": 55.691
+    },
+    {
+     "w": "hangars",
+     "s": 55.901,
+     "e": 56.111
+    },
+    {
+     "w": "on",
+     "s": 56.111,
+     "e": 56.431
+    },
+    {
+     "w": "Morena",
+     "s": 56.601,
+     "e": 56.771
+    },
+    {
+     "w": "Boulevard,",
+     "s": 56.771,
+     "e": 57.291
+    },
+    {
+     "w": "once",
+     "s": 57.791,
+     "e": 58.071
+    },
+    {
+     "w": "owned",
+     "s": 58.071,
+     "e": 58.371
+    },
+    {
+     "w": "by",
+     "s": 58.371,
+     "e": 58.611
+    },
+    {
+     "w": "Howard",
+     "s": 58.611,
+     "e": 58.871
+    },
+    {
+     "w": "Hughes.",
+     "s": 58.871,
+     "e": 59.251
+    },
+    {
+     "w": "Sol",
+     "s": 59.761,
+     "e": 60.271
+    },
+    {
+     "w": "Price",
+     "s": 60.271,
+     "e": 60.631
+    },
+    {
+     "w": "had",
+     "s": 60.631,
+     "e": 60.971
+    },
+    {
+     "w": "just",
+     "s": 60.971,
+     "e": 61.231
+    },
+    {
+     "w": "been",
+     "s": 61.231,
+     "e": 61.511
+    },
+    {
+     "w": "pushed",
+     "s": 61.511,
+     "e": 61.771
+    },
+    {
+     "w": "out",
+     "s": 61.771,
+     "e": 62.031
+    },
+    {
+     "w": "of",
+     "s": 62.031,
+     "e": 62.211
+    },
+    {
+     "w": "FedMart,",
+     "s": 62.601,
+     "e": 62.991
+    },
+    {
+     "w": "the",
+     "s": 62.991,
+     "e": 63.191
+    },
+    {
+     "w": "discount",
+     "s": 63.191,
+     "e": 63.551
+    },
+    {
+     "w": "chain",
+     "s": 63.551,
+     "e": 63.831
+    },
+    {
+     "w": "he",
+     "s": 63.831,
+     "e": 64.051
+    },
+    {
+     "w": "built.",
+     "s": 64.051,
+     "e": 64.311
+    },
+    {
+     "w": "With",
+     "s": 64.911,
+     "e": 65.111
+    },
+    {
+     "w": "his",
+     "s": 65.111,
+     "e": 65.291
+    },
+    {
+     "w": "son",
+     "s": 65.291,
+     "e": 65.551
+    },
+    {
+     "w": "Robert,",
+     "s": 65.551,
+     "e": 65.911
+    },
+    {
+     "w": "he",
+     "s": 66.291,
+     "e": 66.491
+    },
+    {
+     "w": "opens",
+     "s": 66.491,
+     "e": 66.811
+    },
+    {
+     "w": "a",
+     "s": 66.811,
+     "e": 67.051
+    },
+    {
+     "w": "new",
+     "s": 67.051,
+     "e": 67.271
+    },
+    {
+     "w": "kind",
+     "s": 67.271,
+     "e": 67.491
+    },
+    {
+     "w": "of",
+     "s": 67.491,
+     "e": 67.671
+    },
+    {
+     "w": "store.",
+     "s": 67.671,
+     "e": 67.951
+    },
+    {
+     "w": "He",
+     "s": 68.371,
+     "e": 68.551
+    },
+    {
+     "w": "calls",
+     "s": 68.551,
+     "e": 68.751
+    },
+    {
+     "w": "it",
+     "s": 68.751,
+     "e": 69.091
+    },
+    {
+     "w": "Price",
+     "s": 69.091,
+     "e": 69.371
+    },
+    {
+     "w": "Club.",
+     "s": 69.371,
+     "e": 69.651
+    },
+    {
+     "w": "The",
+     "s": 70.491,
+     "e": 70.591
+    },
+    {
+     "w": "store",
+     "s": 70.591,
+     "e": 70.851
+    },
+    {
+     "w": "has",
+     "s": 70.851,
+     "e": 71.111
+    },
+    {
+     "w": "no",
+     "s": 71.111,
+     "e": 71.431
+    },
+    {
+     "w": "decoration.",
+     "s": 71.431,
+     "e": 71.991
+    },
+    {
+     "w": "Goods",
+     "s": 72.551,
+     "e": 72.871
+    },
+    {
+     "w": "sit",
+     "s": 72.871,
+     "e": 73.171
+    },
+    {
+     "w": "on",
+     "s": 73.171,
+     "e": 73.371
+    },
+    {
+     "w": "pallets.",
+     "s": 73.371,
+     "e": 73.811
+    },
+    {
+     "w": "And",
+     "s": 74.151,
+     "e": 74.371
+    },
+    {
+     "w": "to",
+     "s": 74.371,
+     "e": 74.491
+    },
+    {
+     "w": "get",
+     "s": 74.491,
+     "e": 74.631
+    },
+    {
+     "w": "in,",
+     "s": 74.631,
+     "e": 74.931
+    },
+    {
+     "w": "you",
+     "s": 75.131,
+     "e": 75.291
+    },
+    {
+     "w": "pay",
+     "s": 75.291,
+     "e": 75.471
+    },
+    {
+     "w": "a",
+     "s": 75.471,
+     "e": 75.631
+    },
+    {
+     "w": "fee.",
+     "s": 75.631,
+     "e": 75.811
+    },
+    {
+     "w": "Twenty",
+     "s": 76.051,
+     "e": 76.291
+    },
+    {
+     "w": "five",
+     "s": 76.291,
+     "e": 76.531
+    },
+    {
+     "w": "dollars",
+     "s": 76.531,
+     "e": 76.771
+    },
+    {
+     "w": "a",
+     "s": 76.771,
+     "e": 77.231
+    },
+    {
+     "w": "year.",
+     "s": 77.231,
+     "e": 77.431
+    },
+    {
+     "w": "It",
+     "s": 77.431,
+     "e": 78.231
+    },
+    {
+     "w": "sounds",
+     "s": 78.231,
+     "e": 78.491
+    },
+    {
+     "w": "backwards.",
+     "s": 78.491,
+     "e": 78.971
+    },
+    {
+     "w": "Why",
+     "s": 79.291,
+     "e": 79.611
+    },
+    {
+     "w": "would",
+     "s": 79.611,
+     "e": 79.931
+    },
+    {
+     "w": "anyone",
+     "s": 79.931,
+     "e": 80.331
+    },
+    {
+     "w": "pay",
+     "s": 80.331,
+     "e": 80.631
+    },
+    {
+     "w": "to",
+     "s": 80.631,
+     "e": 80.811
+    },
+    {
+     "w": "go",
+     "s": 80.811,
+     "e": 80.951
+    },
+    {
+     "w": "shopping?",
+     "s": 80.951,
+     "e": 81.331
+    },
+    {
+     "w": "But",
+     "s": 81.971,
+     "e": 82.151
+    },
+    {
+     "w": "the",
+     "s": 82.151,
+     "e": 82.311
+    },
+    {
+     "w": "fee",
+     "s": 82.311,
+     "e": 82.511
+    },
+    {
+     "w": "does",
+     "s": 82.511,
+     "e": 82.771
+    },
+    {
+     "w": "two",
+     "s": 82.771,
+     "e": 83.071
+    },
+    {
+     "w": "things.",
+     "s": 83.071,
+     "e": 83.511
+    },
+    {
+     "w": "It",
+     "s": 84.031,
+     "e": 84.151
+    },
+    {
+     "w": "picks",
+     "s": 84.151,
+     "e": 84.431
+    },
+    {
+     "w": "loyal,",
+     "s": 84.431,
+     "e": 84.811
+    },
+    {
+     "w": "serious",
+     "s": 85.271,
+     "e": 85.491
+    },
+    {
+     "w": "buyers.",
+     "s": 85.491,
+     "e": 85.911
+    },
+    {
+     "w": "And",
+     "s": 86.531,
+     "e": 86.581
+    },
+    {
+     "w": "it",
+     "s": 86.571,
+     "e": 86.691
+    },
+    {
+     "w": "pays",
+     "s": 86.691,
+     "e": 86.931
+    },
+    {
+     "w": "the",
+     "s": 86.931,
+     "e": 87.151
+    },
+    {
+     "w": "store",
+     "s": 87.151,
+     "e": 87.451
+    },
+    {
+     "w": "before",
+     "s": 87.451,
+     "e": 87.971
+    },
+    {
+     "w": "you",
+     "s": 87.971,
+     "e": 88.291
+    },
+    {
+     "w": "buy",
+     "s": 88.291,
+     "e": 88.471
+    },
+    {
+     "w": "a",
+     "s": 88.471,
+     "e": 88.671
+    },
+    {
+     "w": "single",
+     "s": 88.671,
+     "e": 88.891
+    },
+    {
+     "w": "thing.",
+     "s": 88.891,
+     "e": 89.271
+    },
+    {
+     "w": "Hold",
+     "s": 89.991,
+     "e": 90.191
+    },
+    {
+     "w": "on",
+     "s": 90.191,
+     "e": 90.371
+    },
+    {
+     "w": "to",
+     "s": 90.371,
+     "e": 90.511
+    },
+    {
+     "w": "that",
+     "s": 90.511,
+     "e": 90.651
+    },
+    {
+     "w": "second",
+     "s": 90.651,
+     "e": 90.891
+    },
+    {
+     "w": "part.",
+     "s": 90.891,
+     "e": 91.211
+    },
+    {
+     "w": "It",
+     "s": 91.651,
+     "e": 91.751
+    },
+    {
+     "w": "is",
+     "s": 91.751,
+     "e": 91.891
+    },
+    {
+     "w": "the",
+     "s": 91.891,
+     "e": 92.071
+    },
+    {
+     "w": "whole",
+     "s": 92.071,
+     "e": 92.391
+    },
+    {
+     "w": "story.",
+     "s": 92.391,
+     "e": 92.791
+    }
+   ]
+  },
+  {
+   "title": "Part 2: Eight percent over cost (2:00)",
+   "start": 93.822,
+   "end": 180.833,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Photo: Jim Sinegal. Label: started at FedMart as a grocery bagger, 1955."
+    },
+    {
+     "type": "say",
+     "text": "One of the people who learned from Sol Price was Jim Sinegal. He started at FedMart in 1955, bagging groceries. He rose to executive vice president."
+    },
+    {
+     "type": "cue",
+     "text": "Map: Seattle. Pin. Date: September 15, 1983."
+    },
+    {
+     "type": "say",
+     "text": "On September fifteenth, 1983, Sinegal and a Seattle lawyer named Jeffrey Brotman open their own version in Seattle. They call it Costco."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger: Markup over wholesale: 8 to 9%. Typical supermarket: shown as a much taller bar."
+    },
+    {
+     "type": "say",
+     "text": "Costco marks up goods only eight or nine percent over what it pays. A month later, a second store opens in Portland. By December, a third in Spokane."
+    },
+    {
+     "type": "cue",
+     "text": "Rule card, stamped like a law: No regular item marked up more than 14%. Kirkland Signature: no more than 15%."
+    },
+    {
+     "type": "say",
+     "text": "Over time, the habit becomes a rule. No regular item may be marked up more than fourteen percent over cost. No store brand item more than fifteen."
+    },
+    {
+     "type": "cue",
+     "text": "Comparison bars: Costco warehouse: 3,700 products. Walmart Supercenter: about 140,000."
+    },
+    {
+     "type": "say",
+     "text": "And Costco sells very few things. A typical warehouse carries about three thousand seven hundred products. A typical Walmart Supercenter carries about one hundred forty thousand."
+    },
+    {
+     "type": "say",
+     "text": "Fewer products means huge orders of each one. Huge orders mean lower prices from suppliers. Lower prices bring more members. More members mean even bigger orders."
+    },
+    {
+     "type": "cue",
+     "text": "Loop diagram drawn as one moving line: members, volume, low prices, more members."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger: December 1985. NASDAQ IPO at $10 a share. 17 warehouses. 1,950 employees."
+    },
+    {
+     "type": "say",
+     "text": "Two years later, in December 1985, Costco goes public on the NASDAQ at ten dollars a share. It has seventeen warehouses and one thousand nine hundred fifty employees. Most companies that age are still losing money. Costco is already copying itself across the West."
+    },
+    {
+     "type": "say",
+     "text": "That loop is the machine. Now watch what it does to the old rival."
+    }
+   ],
+   "words": [
+    {
+     "w": "One",
+     "s": 93.822,
+     "e": 94.262
+    },
+    {
+     "w": "of",
+     "s": 94.262,
+     "e": 94.402
+    },
+    {
+     "w": "the",
+     "s": 94.402,
+     "e": 94.562
+    },
+    {
+     "w": "people",
+     "s": 94.562,
+     "e": 94.902
+    },
+    {
+     "w": "who",
+     "s": 94.902,
+     "e": 95.222
+    },
+    {
+     "w": "learned",
+     "s": 95.222,
+     "e": 95.522
+    },
+    {
+     "w": "from",
+     "s": 95.522,
+     "e": 95.862
+    },
+    {
+     "w": "Sol",
+     "s": 95.862,
+     "e": 96.082
+    },
+    {
+     "w": "Price",
+     "s": 96.082,
+     "e": 96.482
+    },
+    {
+     "w": "was",
+     "s": 96.482,
+     "e": 97.042
+    },
+    {
+     "w": "Jim",
+     "s": 97.042,
+     "e": 97.382
+    },
+    {
+     "w": "Sinegal.",
+     "s": 97.382,
+     "e": 97.862
+    },
+    {
+     "w": "He",
+     "s": 98.502,
+     "e": 98.702
+    },
+    {
+     "w": "started",
+     "s": 98.702,
+     "e": 99.042
+    },
+    {
+     "w": "at",
+     "s": 99.042,
+     "e": 99.362
+    },
+    {
+     "w": "FedMart",
+     "s": 99.362,
+     "e": 99.802
+    },
+    {
+     "w": "in",
+     "s": 99.802,
+     "e": 100.162
+    },
+    {
+     "w": "1955,",
+     "s": 100.162,
+     "e": 101.202
+    },
+    {
+     "w": "bagging",
+     "s": 101.862,
+     "e": 102.122
+    },
+    {
+     "w": "groceries.",
+     "s": 102.122,
+     "e": 102.502
+    },
+    {
+     "w": "He",
+     "s": 103.142,
+     "e": 103.282
+    },
+    {
+     "w": "rose",
+     "s": 103.282,
+     "e": 103.562
+    },
+    {
+     "w": "to",
+     "s": 103.562,
+     "e": 103.882
+    },
+    {
+     "w": "executive",
+     "s": 103.882,
+     "e": 104.422
+    },
+    {
+     "w": "vice",
+     "s": 104.422,
+     "e": 104.722
+    },
+    {
+     "w": "president.",
+     "s": 104.722,
+     "e": 105.242
+    },
+    {
+     "w": "On",
+     "s": 106.162,
+     "e": 106.322
+    },
+    {
+     "w": "September",
+     "s": 106.322,
+     "e": 106.662
+    },
+    {
+     "w": "fifteenth,",
+     "s": 107.192,
+     "e": 107.722
+    },
+    {
+     "w": "1983,",
+     "s": 107.722,
+     "e": 108.342
+    },
+    {
+     "w": "Sinegal",
+     "s": 109.322,
+     "e": 109.582
+    },
+    {
+     "w": "and",
+     "s": 109.582,
+     "e": 109.962
+    },
+    {
+     "w": "a",
+     "s": 109.962,
+     "e": 110.102
+    },
+    {
+     "w": "Seattle",
+     "s": 110.102,
+     "e": 110.442
+    },
+    {
+     "w": "lawyer",
+     "s": 110.442,
+     "e": 110.862
+    },
+    {
+     "w": "named",
+     "s": 110.862,
+     "e": 111.202
+    },
+    {
+     "w": "Jeffrey",
+     "s": 111.202,
+     "e": 111.602
+    },
+    {
+     "w": "Brotman",
+     "s": 111.602,
+     "e": 112.102
+    },
+    {
+     "w": "open",
+     "s": 112.102,
+     "e": 112.802
+    },
+    {
+     "w": "their",
+     "s": 112.802,
+     "e": 113.022
+    },
+    {
+     "w": "own",
+     "s": 113.022,
+     "e": 113.342
+    },
+    {
+     "w": "version",
+     "s": 113.342,
+     "e": 113.722
+    },
+    {
+     "w": "in",
+     "s": 113.722,
+     "e": 114.002
+    },
+    {
+     "w": "Seattle.",
+     "s": 114.002,
+     "e": 114.402
+    },
+    {
+     "w": "They",
+     "s": 114.862,
+     "e": 115.082
+    },
+    {
+     "w": "call",
+     "s": 115.082,
+     "e": 115.322
+    },
+    {
+     "w": "it",
+     "s": 115.322,
+     "e": 115.622
+    },
+    {
+     "w": "Costco.",
+     "s": 115.622,
+     "e": 115.962
+    },
+    {
+     "w": "Costco",
+     "s": 117.162,
+     "e": 117.502
+    },
+    {
+     "w": "marks",
+     "s": 117.502,
+     "e": 117.822
+    },
+    {
+     "w": "up",
+     "s": 117.822,
+     "e": 118.082
+    },
+    {
+     "w": "goods",
+     "s": 118.082,
+     "e": 118.402
+    },
+    {
+     "w": "only",
+     "s": 118.402,
+     "e": 118.802
+    },
+    {
+     "w": "eight",
+     "s": 119.022,
+     "e": 119.242
+    },
+    {
+     "w": "or",
+     "s": 119.242,
+     "e": 119.422
+    },
+    {
+     "w": "nine",
+     "s": 119.669,
+     "e": 119.915
+    },
+    {
+     "w": "percent",
+     "s": 119.915,
+     "e": 120.162
+    },
+    {
+     "w": "over",
+     "s": 120.162,
+     "e": 120.582
+    },
+    {
+     "w": "what",
+     "s": 120.582,
+     "e": 120.762
+    },
+    {
+     "w": "it",
+     "s": 120.762,
+     "e": 120.882
+    },
+    {
+     "w": "pays.",
+     "s": 120.882,
+     "e": 121.142
+    },
+    {
+     "w": "A",
+     "s": 121.142,
+     "e": 122.082
+    },
+    {
+     "w": "month",
+     "s": 122.082,
+     "e": 122.242
+    },
+    {
+     "w": "later,",
+     "s": 122.242,
+     "e": 122.662
+    },
+    {
+     "w": "a",
+     "s": 122.882,
+     "e": 122.982
+    },
+    {
+     "w": "second",
+     "s": 122.982,
+     "e": 123.262
+    },
+    {
+     "w": "store",
+     "s": 123.262,
+     "e": 123.522
+    },
+    {
+     "w": "opens",
+     "s": 123.522,
+     "e": 123.822
+    },
+    {
+     "w": "in",
+     "s": 123.822,
+     "e": 124.022
+    },
+    {
+     "w": "Portland.",
+     "s": 124.022,
+     "e": 124.382
+    },
+    {
+     "w": "By",
+     "s": 125.042,
+     "e": 125.202
+    },
+    {
+     "w": "December,",
+     "s": 125.202,
+     "e": 125.522
+    },
+    {
+     "w": "a",
+     "s": 125.942,
+     "e": 126.082
+    },
+    {
+     "w": "third",
+     "s": 126.082,
+     "e": 126.302
+    },
+    {
+     "w": "in",
+     "s": 126.302,
+     "e": 126.602
+    },
+    {
+     "w": "Spokane.",
+     "s": 126.602,
+     "e": 126.942
+    },
+    {
+     "w": "Over",
+     "s": 128.022,
+     "e": 128.262
+    },
+    {
+     "w": "time,",
+     "s": 128.262,
+     "e": 128.642
+    },
+    {
+     "w": "the",
+     "s": 128.922,
+     "e": 129.022
+    },
+    {
+     "w": "habit",
+     "s": 129.022,
+     "e": 129.322
+    },
+    {
+     "w": "becomes",
+     "s": 129.322,
+     "e": 129.682
+    },
+    {
+     "w": "a",
+     "s": 129.682,
+     "e": 129.862
+    },
+    {
+     "w": "rule.",
+     "s": 129.862,
+     "e": 130.142
+    },
+    {
+     "w": "No",
+     "s": 130.862,
+     "e": 131.122
+    },
+    {
+     "w": "regular",
+     "s": 131.122,
+     "e": 131.562
+    },
+    {
+     "w": "item",
+     "s": 131.562,
+     "e": 132.002
+    },
+    {
+     "w": "may",
+     "s": 132.002,
+     "e": 132.262
+    },
+    {
+     "w": "be",
+     "s": 132.262,
+     "e": 132.382
+    },
+    {
+     "w": "marked",
+     "s": 132.382,
+     "e": 132.622
+    },
+    {
+     "w": "up",
+     "s": 132.622,
+     "e": 132.842
+    },
+    {
+     "w": "more",
+     "s": 132.842,
+     "e": 133.062
+    },
+    {
+     "w": "than",
+     "s": 133.062,
+     "e": 133.222
+    },
+    {
+     "w": "fourteen",
+     "s": 133.549,
+     "e": 133.875
+    },
+    {
+     "w": "percent",
+     "s": 133.875,
+     "e": 134.202
+    },
+    {
+     "w": "over",
+     "s": 134.202,
+     "e": 134.562
+    },
+    {
+     "w": "cost.",
+     "s": 134.562,
+     "e": 134.842
+    },
+    {
+     "w": "No",
+     "s": 135.462,
+     "e": 135.722
+    },
+    {
+     "w": "store",
+     "s": 135.722,
+     "e": 136.042
+    },
+    {
+     "w": "brand",
+     "s": 136.042,
+     "e": 136.302
+    },
+    {
+     "w": "item",
+     "s": 136.302,
+     "e": 136.662
+    },
+    {
+     "w": "more",
+     "s": 136.662,
+     "e": 136.902
+    },
+    {
+     "w": "than",
+     "s": 136.902,
+     "e": 137.062
+    },
+    {
+     "w": "fifteen.",
+     "s": 137.602,
+     "e": 138.142
+    },
+    {
+     "w": "And",
+     "s": 138.142,
+     "e": 138.522
+    },
+    {
+     "w": "Costco",
+     "s": 138.522,
+     "e": 138.802
+    },
+    {
+     "w": "sells",
+     "s": 138.802,
+     "e": 139.182
+    },
+    {
+     "w": "very",
+     "s": 139.182,
+     "e": 139.562
+    },
+    {
+     "w": "few",
+     "s": 139.562,
+     "e": 139.822
+    },
+    {
+     "w": "things.",
+     "s": 139.822,
+     "e": 140.262
+    },
+    {
+     "w": "A",
+     "s": 140.782,
+     "e": 140.982
+    },
+    {
+     "w": "typical",
+     "s": 140.982,
+     "e": 141.282
+    },
+    {
+     "w": "warehouse",
+     "s": 141.282,
+     "e": 141.762
+    },
+    {
+     "w": "carries",
+     "s": 141.762,
+     "e": 142.222
+    },
+    {
+     "w": "about",
+     "s": 142.222,
+     "e": 142.582
+    },
+    {
+     "w": "three",
+     "s": 142.738,
+     "e": 142.894
+    },
+    {
+     "w": "thousand",
+     "s": 142.894,
+     "e": 143.05
+    },
+    {
+     "w": "seven",
+     "s": 143.05,
+     "e": 143.206
+    },
+    {
+     "w": "hundred",
+     "s": 143.206,
+     "e": 143.362
+    },
+    {
+     "w": "products.",
+     "s": 143.362,
+     "e": 143.982
+    },
+    {
+     "w": "A",
+     "s": 144.502,
+     "e": 144.742
+    },
+    {
+     "w": "typical",
+     "s": 144.742,
+     "e": 145.082
+    },
+    {
+     "w": "Walmart",
+     "s": 145.082,
+     "e": 145.422
+    },
+    {
+     "w": "Supercenter",
+     "s": 145.422,
+     "e": 146.062
+    },
+    {
+     "w": "carries",
+     "s": 146.062,
+     "e": 146.602
+    },
+    {
+     "w": "about",
+     "s": 146.602,
+     "e": 147.022
+    },
+    {
+     "w": "one",
+     "s": 147.334,
+     "e": 147.646
+    },
+    {
+     "w": "hundred",
+     "s": 147.646,
+     "e": 147.958
+    },
+    {
+     "w": "forty",
+     "s": 147.958,
+     "e": 148.27
+    },
+    {
+     "w": "thousand.",
+     "s": 148.27,
+     "e": 148.582
+    },
+    {
+     "w": "Fewer",
+     "s": 148.582,
+     "e": 149.422
+    },
+    {
+     "w": "products",
+     "s": 149.422,
+     "e": 149.882
+    },
+    {
+     "w": "means",
+     "s": 149.882,
+     "e": 150.282
+    },
+    {
+     "w": "huge",
+     "s": 150.282,
+     "e": 150.822
+    },
+    {
+     "w": "orders",
+     "s": 150.822,
+     "e": 151.242
+    },
+    {
+     "w": "of",
+     "s": 151.242,
+     "e": 151.442
+    },
+    {
+     "w": "each",
+     "s": 151.442,
+     "e": 151.582
+    },
+    {
+     "w": "one.",
+     "s": 151.582,
+     "e": 152.022
+    },
+    {
+     "w": "Huge",
+     "s": 152.642,
+     "e": 152.762
+    },
+    {
+     "w": "orders",
+     "s": 152.762,
+     "e": 153.182
+    },
+    {
+     "w": "mean",
+     "s": 153.182,
+     "e": 153.522
+    },
+    {
+     "w": "lower",
+     "s": 153.522,
+     "e": 153.782
+    },
+    {
+     "w": "prices",
+     "s": 153.782,
+     "e": 154.242
+    },
+    {
+     "w": "from",
+     "s": 154.242,
+     "e": 154.502
+    },
+    {
+     "w": "suppliers.",
+     "s": 154.502,
+     "e": 155.002
+    },
+    {
+     "w": "Lower",
+     "s": 155.682,
+     "e": 155.742
+    },
+    {
+     "w": "prices",
+     "s": 155.742,
+     "e": 156.262
+    },
+    {
+     "w": "bring",
+     "s": 156.262,
+     "e": 156.582
+    },
+    {
+     "w": "more",
+     "s": 156.582,
+     "e": 156.762
+    },
+    {
+     "w": "members.",
+     "s": 156.762,
+     "e": 157.242
+    },
+    {
+     "w": "More",
+     "s": 157.682,
+     "e": 157.802
+    },
+    {
+     "w": "members",
+     "s": 157.802,
+     "e": 158.242
+    },
+    {
+     "w": "mean",
+     "s": 158.242,
+     "e": 158.502
+    },
+    {
+     "w": "even",
+     "s": 158.502,
+     "e": 158.842
+    },
+    {
+     "w": "bigger",
+     "s": 158.842,
+     "e": 159.182
+    },
+    {
+     "w": "orders.",
+     "s": 159.182,
+     "e": 159.662
+    },
+    {
+     "w": "Two",
+     "s": 160.362,
+     "e": 160.622
+    },
+    {
+     "w": "years",
+     "s": 160.622,
+     "e": 160.842
+    },
+    {
+     "w": "later,",
+     "s": 160.842,
+     "e": 161.202
+    },
+    {
+     "w": "in",
+     "s": 161.382,
+     "e": 161.482
+    },
+    {
+     "w": "December",
+     "s": 161.482,
+     "e": 161.762
+    },
+    {
+     "w": "1985,",
+     "s": 161.762,
+     "e": 162.622
+    },
+    {
+     "w": "Costco",
+     "s": 163.462,
+     "e": 163.512
+    },
+    {
+     "w": "goes",
+     "s": 163.462,
+     "e": 163.802
+    },
+    {
+     "w": "public",
+     "s": 163.802,
+     "e": 164.182
+    },
+    {
+     "w": "on",
+     "s": 164.182,
+     "e": 164.382
+    },
+    {
+     "w": "the",
+     "s": 164.382,
+     "e": 164.502
+    },
+    {
+     "w": "NASDAQ",
+     "s": 164.502,
+     "e": 164.982
+    },
+    {
+     "w": "at",
+     "s": 164.982,
+     "e": 165.242
+    },
+    {
+     "w": "ten",
+     "s": 165.349,
+     "e": 165.455
+    },
+    {
+     "w": "dollars",
+     "s": 165.455,
+     "e": 165.562
+    },
+    {
+     "w": "a",
+     "s": 165.562,
+     "e": 165.962
+    },
+    {
+     "w": "share.",
+     "s": 165.962,
+     "e": 166.202
+    },
+    {
+     "w": "It",
+     "s": 166.702,
+     "e": 166.942
+    },
+    {
+     "w": "has",
+     "s": 166.942,
+     "e": 167.122
+    },
+    {
+     "w": "seventeen",
+     "s": 167.342,
+     "e": 167.562
+    },
+    {
+     "w": "warehouses",
+     "s": 167.562,
+     "e": 168.042
+    },
+    {
+     "w": "and",
+     "s": 168.042,
+     "e": 168.502
+    },
+    {
+     "w": "one",
+     "s": 168.659,
+     "e": 168.815
+    },
+    {
+     "w": "thousand",
+     "s": 168.815,
+     "e": 168.972
+    },
+    {
+     "w": "nine",
+     "s": 168.972,
+     "e": 169.129
+    },
+    {
+     "w": "hundred",
+     "s": 169.129,
+     "e": 169.285
+    },
+    {
+     "w": "fifty",
+     "s": 169.285,
+     "e": 169.442
+    },
+    {
+     "w": "employees.",
+     "s": 169.442,
+     "e": 170.302
+    },
+    {
+     "w": "Most",
+     "s": 171.002,
+     "e": 171.302
+    },
+    {
+     "w": "companies",
+     "s": 171.302,
+     "e": 171.642
+    },
+    {
+     "w": "that",
+     "s": 171.642,
+     "e": 171.902
+    },
+    {
+     "w": "age",
+     "s": 171.902,
+     "e": 172.102
+    },
+    {
+     "w": "are",
+     "s": 172.102,
+     "e": 172.322
+    },
+    {
+     "w": "still",
+     "s": 172.322,
+     "e": 172.582
+    },
+    {
+     "w": "losing",
+     "s": 172.582,
+     "e": 172.842
+    },
+    {
+     "w": "money.",
+     "s": 172.842,
+     "e": 173.122
+    },
+    {
+     "w": "Costco",
+     "s": 173.742,
+     "e": 173.982
+    },
+    {
+     "w": "is",
+     "s": 173.982,
+     "e": 174.222
+    },
+    {
+     "w": "already",
+     "s": 174.222,
+     "e": 174.562
+    },
+    {
+     "w": "copying",
+     "s": 174.562,
+     "e": 175.022
+    },
+    {
+     "w": "itself",
+     "s": 175.022,
+     "e": 175.382
+    },
+    {
+     "w": "across",
+     "s": 175.382,
+     "e": 175.722
+    },
+    {
+     "w": "the",
+     "s": 175.722,
+     "e": 175.942
+    },
+    {
+     "w": "West.",
+     "s": 175.942,
+     "e": 176.182
+    },
+    {
+     "w": "That",
+     "s": 176.702,
+     "e": 176.982
+    },
+    {
+     "w": "loop",
+     "s": 177.022,
+     "e": 177.262
+    },
+    {
+     "w": "is",
+     "s": 177.262,
+     "e": 177.522
+    },
+    {
+     "w": "the",
+     "s": 177.522,
+     "e": 177.662
+    },
+    {
+     "w": "machine.",
+     "s": 177.662,
+     "e": 178.002
+    },
+    {
+     "w": "Now",
+     "s": 178.742,
+     "e": 178.802
+    },
+    {
+     "w": "watch",
+     "s": 178.802,
+     "e": 179.062
+    },
+    {
+     "w": "what",
+     "s": 179.062,
+     "e": 179.282
+    },
+    {
+     "w": "it",
+     "s": 179.282,
+     "e": 179.402
+    },
+    {
+     "w": "does",
+     "s": 179.402,
+     "e": 179.562
+    },
+    {
+     "w": "to",
+     "s": 179.562,
+     "e": 179.762
+    },
+    {
+     "w": "the",
+     "s": 179.762,
+     "e": 179.882
+    },
+    {
+     "w": "old",
+     "s": 179.882,
+     "e": 180.142
+    },
+    {
+     "w": "rival.",
+     "s": 180.142,
+     "e": 180.362
+    }
+   ]
+  },
+  {
+   "title": "Part 3: The merger (3:15)",
+   "start": 181.433,
+   "end": 218.604,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Two logos side by side: Price Club and Costco. Date: 1993."
+    },
+    {
+     "type": "say",
+     "text": "By the early 1990s, Price Club is struggling. Its profit drops about forty percent. Walmart offers to merge it into Sam's Club. Sol Price says no."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger: PriceCostco. 206 locations. $16 billion in sales."
+    },
+    {
+     "type": "say",
+     "text": "Instead, in 1993, Price Club merges with Costco. The new company is called PriceCostco: two hundred six warehouses and sixteen billion dollars in yearly sales."
+    },
+    {
+     "type": "cue",
+     "text": "Stamp: 1997. Name: Costco Wholesale."
+    },
+    {
+     "type": "say",
+     "text": "A year later, the Price family leaves. By 1997, the Price Club name is gone. Every store is now a Costco. The student had bought the teacher's company."
+    }
+   ],
+   "words": [
+    {
+     "w": "By",
+     "s": 181.433,
+     "e": 181.933
+    },
+    {
+     "w": "the",
+     "s": 181.933,
+     "e": 182.113
+    },
+    {
+     "w": "early",
+     "s": 182.113,
+     "e": 182.513
+    },
+    {
+     "w": "1990s,",
+     "s": 182.513,
+     "e": 183.833
+    },
+    {
+     "w": "Price",
+     "s": 184.053,
+     "e": 184.133
+    },
+    {
+     "w": "Club",
+     "s": 184.133,
+     "e": 184.433
+    },
+    {
+     "w": "is",
+     "s": 184.433,
+     "e": 184.653
+    },
+    {
+     "w": "struggling.",
+     "s": 184.653,
+     "e": 185.073
+    },
+    {
+     "w": "Its",
+     "s": 185.753,
+     "e": 185.873
+    },
+    {
+     "w": "profit",
+     "s": 185.873,
+     "e": 186.273
+    },
+    {
+     "w": "drops",
+     "s": 186.273,
+     "e": 186.673
+    },
+    {
+     "w": "about",
+     "s": 186.673,
+     "e": 187.053
+    },
+    {
+     "w": "forty",
+     "s": 187.486,
+     "e": 187.92
+    },
+    {
+     "w": "percent.",
+     "s": 187.92,
+     "e": 188.353
+    },
+    {
+     "w": "Walmart",
+     "s": 188.353,
+     "e": 189.173
+    },
+    {
+     "w": "offers",
+     "s": 189.173,
+     "e": 189.633
+    },
+    {
+     "w": "to",
+     "s": 189.633,
+     "e": 189.873
+    },
+    {
+     "w": "merge",
+     "s": 189.873,
+     "e": 190.093
+    },
+    {
+     "w": "it",
+     "s": 190.093,
+     "e": 190.293
+    },
+    {
+     "w": "into",
+     "s": 190.293,
+     "e": 190.553
+    },
+    {
+     "w": "Sam's",
+     "s": 190.553,
+     "e": 190.993
+    },
+    {
+     "w": "Club.",
+     "s": 190.993,
+     "e": 191.213
+    },
+    {
+     "w": "Sol",
+     "s": 191.723,
+     "e": 192.233
+    },
+    {
+     "w": "Price",
+     "s": 192.233,
+     "e": 192.553
+    },
+    {
+     "w": "says",
+     "s": 192.553,
+     "e": 192.893
+    },
+    {
+     "w": "no.",
+     "s": 192.893,
+     "e": 193.273
+    },
+    {
+     "w": "Instead,",
+     "s": 194.213,
+     "e": 194.633
+    },
+    {
+     "w": "in",
+     "s": 194.873,
+     "e": 195.013
+    },
+    {
+     "w": "1993,",
+     "s": 195.013,
+     "e": 195.833
+    },
+    {
+     "w": "Price",
+     "s": 196.573,
+     "e": 196.693
+    },
+    {
+     "w": "Club",
+     "s": 196.693,
+     "e": 197.013
+    },
+    {
+     "w": "merges",
+     "s": 197.013,
+     "e": 197.493
+    },
+    {
+     "w": "with",
+     "s": 197.493,
+     "e": 197.733
+    },
+    {
+     "w": "Costco.",
+     "s": 197.733,
+     "e": 198.093
+    },
+    {
+     "w": "The",
+     "s": 198.933,
+     "e": 199.073
+    },
+    {
+     "w": "new",
+     "s": 199.073,
+     "e": 199.253
+    },
+    {
+     "w": "company",
+     "s": 199.253,
+     "e": 199.553
+    },
+    {
+     "w": "is",
+     "s": 199.553,
+     "e": 199.933
+    },
+    {
+     "w": "called",
+     "s": 199.933,
+     "e": 200.293
+    },
+    {
+     "w": "PriceCostco:",
+     "s": 200.717,
+     "e": 201.141
+    },
+    {
+     "w": "two",
+     "s": 201.141,
+     "e": 201.565
+    },
+    {
+     "w": "hundred",
+     "s": 201.565,
+     "e": 201.989
+    },
+    {
+     "w": "six",
+     "s": 201.989,
+     "e": 202.413
+    },
+    {
+     "w": "warehouses",
+     "s": 202.413,
+     "e": 203.193
+    },
+    {
+     "w": "and",
+     "s": 203.193,
+     "e": 204.013
+    },
+    {
+     "w": "sixteen",
+     "s": 204.283,
+     "e": 204.553
+    },
+    {
+     "w": "billion",
+     "s": 204.553,
+     "e": 205.033
+    },
+    {
+     "w": "dollars",
+     "s": 205.033,
+     "e": 205.083
+    },
+    {
+     "w": "in",
+     "s": 205.033,
+     "e": 205.693
+    },
+    {
+     "w": "yearly",
+     "s": 205.693,
+     "e": 205.993
+    },
+    {
+     "w": "sales.",
+     "s": 205.993,
+     "e": 206.373
+    },
+    {
+     "w": "A",
+     "s": 207.273,
+     "e": 207.493
+    },
+    {
+     "w": "year",
+     "s": 207.493,
+     "e": 207.673
+    },
+    {
+     "w": "later,",
+     "s": 207.673,
+     "e": 208.073
+    },
+    {
+     "w": "the",
+     "s": 208.213,
+     "e": 208.373
+    },
+    {
+     "w": "Price",
+     "s": 208.373,
+     "e": 208.593
+    },
+    {
+     "w": "family",
+     "s": 208.593,
+     "e": 208.893
+    },
+    {
+     "w": "leaves.",
+     "s": 208.893,
+     "e": 209.333
+    },
+    {
+     "w": "By",
+     "s": 209.333,
+     "e": 210.173
+    },
+    {
+     "w": "1997,",
+     "s": 210.173,
+     "e": 210.873
+    },
+    {
+     "w": "the",
+     "s": 211.453,
+     "e": 211.503
+    },
+    {
+     "w": "Price",
+     "s": 211.493,
+     "e": 211.733
+    },
+    {
+     "w": "Club",
+     "s": 211.733,
+     "e": 212.013
+    },
+    {
+     "w": "name",
+     "s": 212.013,
+     "e": 212.313
+    },
+    {
+     "w": "is",
+     "s": 212.313,
+     "e": 212.593
+    },
+    {
+     "w": "gone.",
+     "s": 212.593,
+     "e": 212.893
+    },
+    {
+     "w": "Every",
+     "s": 213.613,
+     "e": 213.893
+    },
+    {
+     "w": "store",
+     "s": 213.893,
+     "e": 214.193
+    },
+    {
+     "w": "is",
+     "s": 214.193,
+     "e": 214.533
+    },
+    {
+     "w": "now",
+     "s": 214.533,
+     "e": 214.753
+    },
+    {
+     "w": "a",
+     "s": 214.753,
+     "e": 214.873
+    },
+    {
+     "w": "Costco.",
+     "s": 214.873,
+     "e": 215.213
+    },
+    {
+     "w": "The",
+     "s": 216.113,
+     "e": 216.213
+    },
+    {
+     "w": "student",
+     "s": 216.213,
+     "e": 216.593
+    },
+    {
+     "w": "had",
+     "s": 216.593,
+     "e": 216.973
+    },
+    {
+     "w": "bought",
+     "s": 216.973,
+     "e": 217.173
+    },
+    {
+     "w": "the",
+     "s": 217.173,
+     "e": 217.413
+    },
+    {
+     "w": "teacher's",
+     "s": 217.413,
+     "e": 217.833
+    },
+    {
+     "w": "company.",
+     "s": 217.833,
+     "e": 218.113
+    }
+   ]
+  },
+  {
+   "title": "Part 4: The hot dog decision (4:15)",
+   "start": 219.204,
+   "end": 302.255,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Photo: Costco food court sign. Price: $1.50. Year counter rolling from 1985 to 2026."
+    },
+    {
+     "type": "say",
+     "text": "Here is the decision that tells you how Costco thinks."
+    },
+    {
+     "type": "say",
+     "text": "In 1985, Costco starts selling a hot dog and a soda from a cart in a Seattle warehouse. The price is one dollar fifty."
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: 1985: $1.50. 2026: $1.50."
+    },
+    {
+     "type": "say",
+     "text": "Forty one years later, the price is still one dollar fifty."
+    },
+    {
+     "type": "cue",
+     "text": "Photo: Craig Jelinek. Label: CEO 2012 to 2023."
+    },
+    {
+     "type": "say",
+     "text": "When Craig Jelinek took over as CEO in 2012, he went to Sinegal and said the hot dog price had to go up. Costco was losing money on it."
+    },
+    {
+     "type": "cue",
+     "text": "Quote card, slow type: \"If you raise the effing hot dog, I will kill you. Figure it out.\""
+    },
+    {
+     "type": "say",
+     "text": "Sinegal's answer, as Jelinek later told it: \"If you raise the effing hot dog, I will kill you. Figure it out.\""
+    },
+    {
+     "type": "cue",
+     "text": "pause"
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Figure it out."
+    },
+    {
+     "type": "say",
+     "text": "So they figured it out. In April 2013, Costco switched its sodas from Coke to Pepsi, and the price never moved."
+    },
+    {
+     "type": "cue",
+     "text": "Photo: rotisserie chicken in a clear box. Price tag $4.99."
+    },
+    {
+     "type": "say",
+     "text": "The rotisserie chicken is the same story. Four ninety nine since 2009. In 2015, Costco's finance chief admitted the company took a hit of millions of dollars a year by not raising that price."
+    },
+    {
+     "type": "cue",
+     "text": "Map: Fremont, Nebraska. Photo: poultry plant. Label: about $450 million."
+    },
+    {
+     "type": "say",
+     "text": "To protect it, Costco built its own chicken company in Nebraska. It opened in 2019, at a reported cost of about four hundred fifty million dollars."
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Why lose money on purpose?"
+    },
+    {
+     "type": "say",
+     "text": "Why would a company lose money on purpose? Remember the plastic card. The chicken is not the product. The chicken is the ad."
+    },
+    {
+     "type": "cue",
+     "text": "Photo: one-ounce gold bar. Date: 2023. Label: about 2% over spot price."
+    },
+    {
+     "type": "say",
+     "text": "Costco even does it with gold. In 2023 it started selling one ounce gold bars, at about two percent over the market price. That is almost no profit on a two thousand dollar item. The bars sell out, and only members can buy them. Each one is another reason to keep the card."
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Cheap on purpose."
+    }
+   ],
+   "words": [
+    {
+     "w": "Here",
+     "s": 219.204,
+     "e": 219.804
+    },
+    {
+     "w": "is",
+     "s": 219.804,
+     "e": 220.064
+    },
+    {
+     "w": "the",
+     "s": 220.064,
+     "e": 220.224
+    },
+    {
+     "w": "decision",
+     "s": 220.224,
+     "e": 220.544
+    },
+    {
+     "w": "that",
+     "s": 220.544,
+     "e": 220.824
+    },
+    {
+     "w": "tells",
+     "s": 220.824,
+     "e": 221.024
+    },
+    {
+     "w": "you",
+     "s": 221.024,
+     "e": 221.284
+    },
+    {
+     "w": "how",
+     "s": 221.284,
+     "e": 221.564
+    },
+    {
+     "w": "Costco",
+     "s": 221.564,
+     "e": 221.964
+    },
+    {
+     "w": "thinks.",
+     "s": 221.964,
+     "e": 222.464
+    },
+    {
+     "w": "In",
+     "s": 223.264,
+     "e": 223.314
+    },
+    {
+     "w": "1985,",
+     "s": 223.284,
+     "e": 223.944
+    },
+    {
+     "w": "Costco",
+     "s": 224.764,
+     "e": 224.814
+    },
+    {
+     "w": "starts",
+     "s": 224.764,
+     "e": 225.124
+    },
+    {
+     "w": "selling",
+     "s": 225.124,
+     "e": 225.484
+    },
+    {
+     "w": "a",
+     "s": 225.484,
+     "e": 225.664
+    },
+    {
+     "w": "hot",
+     "s": 225.664,
+     "e": 225.864
+    },
+    {
+     "w": "dog",
+     "s": 225.864,
+     "e": 226.084
+    },
+    {
+     "w": "and",
+     "s": 226.164,
+     "e": 226.244
+    },
+    {
+     "w": "a",
+     "s": 226.244,
+     "e": 226.364
+    },
+    {
+     "w": "soda",
+     "s": 226.364,
+     "e": 226.624
+    },
+    {
+     "w": "from",
+     "s": 226.624,
+     "e": 226.904
+    },
+    {
+     "w": "a",
+     "s": 226.904,
+     "e": 227.044
+    },
+    {
+     "w": "cart",
+     "s": 227.044,
+     "e": 227.224
+    },
+    {
+     "w": "in",
+     "s": 227.224,
+     "e": 227.444
+    },
+    {
+     "w": "a",
+     "s": 227.444,
+     "e": 227.564
+    },
+    {
+     "w": "Seattle",
+     "s": 227.564,
+     "e": 227.804
+    },
+    {
+     "w": "warehouse.",
+     "s": 227.804,
+     "e": 228.284
+    },
+    {
+     "w": "The",
+     "s": 229.044,
+     "e": 229.094
+    },
+    {
+     "w": "price",
+     "s": 229.064,
+     "e": 229.364
+    },
+    {
+     "w": "is",
+     "s": 229.364,
+     "e": 229.624
+    },
+    {
+     "w": "one",
+     "s": 230.019,
+     "e": 230.414
+    },
+    {
+     "w": "dollar",
+     "s": 230.414,
+     "e": 230.809
+    },
+    {
+     "w": "fifty.",
+     "s": 230.809,
+     "e": 231.204
+    },
+    {
+     "w": "Forty",
+     "s": 231.204,
+     "e": 231.544
+    },
+    {
+     "w": "one",
+     "s": 231.544,
+     "e": 231.944
+    },
+    {
+     "w": "years",
+     "s": 231.944,
+     "e": 232.184
+    },
+    {
+     "w": "later,",
+     "s": 232.184,
+     "e": 232.584
+    },
+    {
+     "w": "the",
+     "s": 232.844,
+     "e": 232.964
+    },
+    {
+     "w": "price",
+     "s": 232.964,
+     "e": 233.224
+    },
+    {
+     "w": "is",
+     "s": 233.224,
+     "e": 233.464
+    },
+    {
+     "w": "still",
+     "s": 233.464,
+     "e": 233.804
+    },
+    {
+     "w": "one",
+     "s": 234.269,
+     "e": 234.734
+    },
+    {
+     "w": "dollar",
+     "s": 234.734,
+     "e": 235.199
+    },
+    {
+     "w": "fifty.",
+     "s": 235.199,
+     "e": 235.664
+    },
+    {
+     "w": "When",
+     "s": 235.664,
+     "e": 235.804
+    },
+    {
+     "w": "Craig",
+     "s": 235.804,
+     "e": 236.104
+    },
+    {
+     "w": "Jelinek",
+     "s": 236.104,
+     "e": 236.624
+    },
+    {
+     "w": "took",
+     "s": 236.624,
+     "e": 236.804
+    },
+    {
+     "w": "over",
+     "s": 236.804,
+     "e": 237.084
+    },
+    {
+     "w": "as",
+     "s": 237.084,
+     "e": 237.264
+    },
+    {
+     "w": "CEO",
+     "s": 237.264,
+     "e": 237.564
+    },
+    {
+     "w": "in",
+     "s": 237.564,
+     "e": 237.884
+    },
+    {
+     "w": "2012,",
+     "s": 237.884,
+     "e": 238.424
+    },
+    {
+     "w": "he",
+     "s": 238.884,
+     "e": 239.064
+    },
+    {
+     "w": "went",
+     "s": 239.064,
+     "e": 239.224
+    },
+    {
+     "w": "to",
+     "s": 239.224,
+     "e": 239.444
+    },
+    {
+     "w": "Sinegal",
+     "s": 239.624,
+     "e": 239.804
+    },
+    {
+     "w": "and",
+     "s": 239.804,
+     "e": 240.044
+    },
+    {
+     "w": "said",
+     "s": 240.044,
+     "e": 240.204
+    },
+    {
+     "w": "the",
+     "s": 240.204,
+     "e": 240.364
+    },
+    {
+     "w": "hot",
+     "s": 240.364,
+     "e": 240.544
+    },
+    {
+     "w": "dog",
+     "s": 240.544,
+     "e": 240.764
+    },
+    {
+     "w": "price",
+     "s": 240.764,
+     "e": 240.984
+    },
+    {
+     "w": "had",
+     "s": 240.984,
+     "e": 241.204
+    },
+    {
+     "w": "to",
+     "s": 241.204,
+     "e": 241.344
+    },
+    {
+     "w": "go",
+     "s": 241.344,
+     "e": 241.444
+    },
+    {
+     "w": "up.",
+     "s": 241.444,
+     "e": 241.704
+    },
+    {
+     "w": "Costco",
+     "s": 242.224,
+     "e": 242.424
+    },
+    {
+     "w": "was",
+     "s": 242.424,
+     "e": 242.624
+    },
+    {
+     "w": "losing",
+     "s": 242.624,
+     "e": 242.864
+    },
+    {
+     "w": "money",
+     "s": 242.864,
+     "e": 243.084
+    },
+    {
+     "w": "on",
+     "s": 243.084,
+     "e": 243.304
+    },
+    {
+     "w": "it.",
+     "s": 243.304,
+     "e": 243.524
+    },
+    {
+     "w": "Sinegal's",
+     "s": 244.034,
+     "e": 244.544
+    },
+    {
+     "w": "answer,",
+     "s": 244.544,
+     "e": 244.844
+    },
+    {
+     "w": "as",
+     "s": 245.124,
+     "e": 245.204
+    },
+    {
+     "w": "Jelinek",
+     "s": 245.204,
+     "e": 245.584
+    },
+    {
+     "w": "later",
+     "s": 245.584,
+     "e": 245.744
+    },
+    {
+     "w": "told",
+     "s": 245.744,
+     "e": 246.004
+    },
+    {
+     "w": "it:",
+     "s": 246.004,
+     "e": 246.304
+    },
+    {
+     "w": "\"If",
+     "s": 246.304,
+     "e": 246.864
+    },
+    {
+     "w": "you",
+     "s": 246.864,
+     "e": 247.104
+    },
+    {
+     "w": "raise",
+     "s": 247.104,
+     "e": 247.384
+    },
+    {
+     "w": "the",
+     "s": 247.384,
+     "e": 247.624
+    },
+    {
+     "w": "effing",
+     "s": 247.624,
+     "e": 248.004
+    },
+    {
+     "w": "hot",
+     "s": 248.004,
+     "e": 248.184
+    },
+    {
+     "w": "dog,",
+     "s": 248.184,
+     "e": 248.444
+    },
+    {
+     "w": "I",
+     "s": 248.804,
+     "e": 248.854
+    },
+    {
+     "w": "will",
+     "s": 248.844,
+     "e": 249.064
+    },
+    {
+     "w": "kill",
+     "s": 249.064,
+     "e": 249.304
+    },
+    {
+     "w": "you.",
+     "s": 249.304,
+     "e": 249.584
+    },
+    {
+     "w": "Figure",
+     "s": 249.964,
+     "e": 250.104
+    },
+    {
+     "w": "it",
+     "s": 250.104,
+     "e": 250.344
+    },
+    {
+     "w": "out.\"",
+     "s": 250.344,
+     "e": 251.084
+    },
+    {
+     "w": "So",
+     "s": 251.084,
+     "e": 251.404
+    },
+    {
+     "w": "they",
+     "s": 251.404,
+     "e": 251.584
+    },
+    {
+     "w": "figured",
+     "s": 251.584,
+     "e": 251.844
+    },
+    {
+     "w": "it",
+     "s": 251.844,
+     "e": 252.024
+    },
+    {
+     "w": "out.",
+     "s": 252.024,
+     "e": 252.284
+    },
+    {
+     "w": "In",
+     "s": 252.844,
+     "e": 252.944
+    },
+    {
+     "w": "April",
+     "s": 252.944,
+     "e": 253.224
+    },
+    {
+     "w": "2013,",
+     "s": 253.224,
+     "e": 253.964
+    },
+    {
+     "w": "Costco",
+     "s": 254.404,
+     "e": 254.504
+    },
+    {
+     "w": "switched",
+     "s": 254.504,
+     "e": 254.904
+    },
+    {
+     "w": "its",
+     "s": 254.904,
+     "e": 255.124
+    },
+    {
+     "w": "sodas",
+     "s": 255.124,
+     "e": 255.524
+    },
+    {
+     "w": "from",
+     "s": 255.524,
+     "e": 255.704
+    },
+    {
+     "w": "Coke",
+     "s": 255.704,
+     "e": 255.884
+    },
+    {
+     "w": "to",
+     "s": 255.884,
+     "e": 256.104
+    },
+    {
+     "w": "Pepsi,",
+     "s": 256.104,
+     "e": 256.344
+    },
+    {
+     "w": "and",
+     "s": 256.644,
+     "e": 256.844
+    },
+    {
+     "w": "the",
+     "s": 256.844,
+     "e": 256.964
+    },
+    {
+     "w": "price",
+     "s": 256.964,
+     "e": 257.204
+    },
+    {
+     "w": "never",
+     "s": 257.204,
+     "e": 257.484
+    },
+    {
+     "w": "moved.",
+     "s": 257.484,
+     "e": 257.884
+    },
+    {
+     "w": "The",
+     "s": 258.484,
+     "e": 258.664
+    },
+    {
+     "w": "rotisserie",
+     "s": 258.664,
+     "e": 259.184
+    },
+    {
+     "w": "chicken",
+     "s": 259.184,
+     "e": 259.484
+    },
+    {
+     "w": "is",
+     "s": 259.484,
+     "e": 259.724
+    },
+    {
+     "w": "the",
+     "s": 259.724,
+     "e": 259.904
+    },
+    {
+     "w": "same",
+     "s": 259.904,
+     "e": 260.124
+    },
+    {
+     "w": "story.",
+     "s": 260.124,
+     "e": 260.464
+    },
+    {
+     "w": "Four",
+     "s": 260.799,
+     "e": 261.134
+    },
+    {
+     "w": "ninety",
+     "s": 261.134,
+     "e": 261.469
+    },
+    {
+     "w": "nine",
+     "s": 261.469,
+     "e": 261.804
+    },
+    {
+     "w": "since",
+     "s": 261.804,
+     "e": 262.124
+    },
+    {
+     "w": "2009.",
+     "s": 262.124,
+     "e": 262.884
+    },
+    {
+     "w": "In",
+     "s": 263.604,
+     "e": 263.744
+    },
+    {
+     "w": "2015,",
+     "s": 263.744,
+     "e": 264.304
+    },
+    {
+     "w": "Costco's",
+     "s": 264.884,
+     "e": 265.084
+    },
+    {
+     "w": "finance",
+     "s": 265.084,
+     "e": 265.304
+    },
+    {
+     "w": "chief",
+     "s": 265.304,
+     "e": 265.684
+    },
+    {
+     "w": "admitted",
+     "s": 265.684,
+     "e": 266.104
+    },
+    {
+     "w": "the",
+     "s": 266.104,
+     "e": 266.344
+    },
+    {
+     "w": "company",
+     "s": 266.344,
+     "e": 266.644
+    },
+    {
+     "w": "took",
+     "s": 266.644,
+     "e": 266.864
+    },
+    {
+     "w": "a",
+     "s": 266.864,
+     "e": 267.024
+    },
+    {
+     "w": "hit",
+     "s": 267.024,
+     "e": 267.144
+    },
+    {
+     "w": "of",
+     "s": 267.144,
+     "e": 267.324
+    },
+    {
+     "w": "millions",
+     "s": 267.324,
+     "e": 267.684
+    },
+    {
+     "w": "of",
+     "s": 267.684,
+     "e": 267.964
+    },
+    {
+     "w": "dollars",
+     "s": 267.964,
+     "e": 268.204
+    },
+    {
+     "w": "a",
+     "s": 268.204,
+     "e": 268.404
+    },
+    {
+     "w": "year",
+     "s": 268.404,
+     "e": 268.624
+    },
+    {
+     "w": "by",
+     "s": 268.624,
+     "e": 268.864
+    },
+    {
+     "w": "not",
+     "s": 268.864,
+     "e": 269.044
+    },
+    {
+     "w": "raising",
+     "s": 269.044,
+     "e": 269.304
+    },
+    {
+     "w": "that",
+     "s": 269.304,
+     "e": 269.564
+    },
+    {
+     "w": "price.",
+     "s": 269.564,
+     "e": 269.824
+    },
+    {
+     "w": "To",
+     "s": 270.544,
+     "e": 270.744
+    },
+    {
+     "w": "protect",
+     "s": 270.744,
+     "e": 271.044
+    },
+    {
+     "w": "it,",
+     "s": 271.044,
+     "e": 271.304
+    },
+    {
+     "w": "Costco",
+     "s": 271.764,
+     "e": 271.924
+    },
+    {
+     "w": "built",
+     "s": 271.924,
+     "e": 272.204
+    },
+    {
+     "w": "its",
+     "s": 272.204,
+     "e": 272.424
+    },
+    {
+     "w": "own",
+     "s": 272.424,
+     "e": 272.664
+    },
+    {
+     "w": "chicken",
+     "s": 272.664,
+     "e": 272.924
+    },
+    {
+     "w": "company",
+     "s": 272.924,
+     "e": 273.324
+    },
+    {
+     "w": "in",
+     "s": 273.324,
+     "e": 273.504
+    },
+    {
+     "w": "Nebraska.",
+     "s": 273.504,
+     "e": 273.864
+    },
+    {
+     "w": "It",
+     "s": 273.864,
+     "e": 274.504
+    },
+    {
+     "w": "opened",
+     "s": 274.504,
+     "e": 274.804
+    },
+    {
+     "w": "in",
+     "s": 274.804,
+     "e": 274.964
+    },
+    {
+     "w": "2019,",
+     "s": 274.964,
+     "e": 275.564
+    },
+    {
+     "w": "at",
+     "s": 275.804,
+     "e": 275.984
+    },
+    {
+     "w": "a",
+     "s": 275.984,
+     "e": 276.084
+    },
+    {
+     "w": "reported",
+     "s": 276.084,
+     "e": 276.404
+    },
+    {
+     "w": "cost",
+     "s": 276.404,
+     "e": 276.704
+    },
+    {
+     "w": "of",
+     "s": 276.704,
+     "e": 276.904
+    },
+    {
+     "w": "about",
+     "s": 276.904,
+     "e": 277.124
+    },
+    {
+     "w": "four",
+     "s": 277.269,
+     "e": 277.414
+    },
+    {
+     "w": "hundred",
+     "s": 277.414,
+     "e": 277.559
+    },
+    {
+     "w": "fifty",
+     "s": 277.559,
+     "e": 277.704
+    },
+    {
+     "w": "million",
+     "s": 277.704,
+     "e": 278.224
+    },
+    {
+     "w": "dollars.",
+     "s": 278.674,
+     "e": 279.124
+    },
+    {
+     "w": "Why",
+     "s": 279.124,
+     "e": 279.644
+    },
+    {
+     "w": "would",
+     "s": 279.644,
+     "e": 279.844
+    },
+    {
+     "w": "a",
+     "s": 279.844,
+     "e": 279.964
+    },
+    {
+     "w": "company",
+     "s": 279.964,
+     "e": 280.224
+    },
+    {
+     "w": "lose",
+     "s": 280.224,
+     "e": 280.564
+    },
+    {
+     "w": "money",
+     "s": 280.564,
+     "e": 280.864
+    },
+    {
+     "w": "on",
+     "s": 280.864,
+     "e": 281.124
+    },
+    {
+     "w": "purpose?",
+     "s": 281.124,
+     "e": 281.444
+    },
+    {
+     "w": "Remember",
+     "s": 282.164,
+     "e": 282.504
+    },
+    {
+     "w": "the",
+     "s": 282.504,
+     "e": 282.704
+    },
+    {
+     "w": "plastic",
+     "s": 282.704,
+     "e": 283.064
+    },
+    {
+     "w": "card.",
+     "s": 283.064,
+     "e": 283.324
+    },
+    {
+     "w": "The",
+     "s": 283.864,
+     "e": 284.024
+    },
+    {
+     "w": "chicken",
+     "s": 284.024,
+     "e": 284.204
+    },
+    {
+     "w": "is",
+     "s": 284.204,
+     "e": 284.464
+    },
+    {
+     "w": "not",
+     "s": 284.464,
+     "e": 284.644
+    },
+    {
+     "w": "the",
+     "s": 284.644,
+     "e": 284.804
+    },
+    {
+     "w": "product.",
+     "s": 284.804,
+     "e": 285.084
+    },
+    {
+     "w": "The",
+     "s": 285.404,
+     "e": 285.544
+    },
+    {
+     "w": "chicken",
+     "s": 285.544,
+     "e": 285.724
+    },
+    {
+     "w": "is",
+     "s": 285.724,
+     "e": 285.924
+    },
+    {
+     "w": "the",
+     "s": 285.924,
+     "e": 286.084
+    },
+    {
+     "w": "ad.",
+     "s": 286.084,
+     "e": 286.284
+    },
+    {
+     "w": "Costco",
+     "s": 287.364,
+     "e": 287.414
+    },
+    {
+     "w": "even",
+     "s": 287.364,
+     "e": 287.604
+    },
+    {
+     "w": "does",
+     "s": 287.604,
+     "e": 287.784
+    },
+    {
+     "w": "it",
+     "s": 287.784,
+     "e": 287.924
+    },
+    {
+     "w": "with",
+     "s": 287.924,
+     "e": 288.044
+    },
+    {
+     "w": "gold.",
+     "s": 288.044,
+     "e": 288.304
+    },
+    {
+     "w": "In",
+     "s": 288.844,
+     "e": 288.984
+    },
+    {
+     "w": "2023",
+     "s": 288.984,
+     "e": 289.664
+    },
+    {
+     "w": "it",
+     "s": 289.684,
+     "e": 289.884
+    },
+    {
+     "w": "started",
+     "s": 289.884,
+     "e": 290.144
+    },
+    {
+     "w": "selling",
+     "s": 290.144,
+     "e": 290.464
+    },
+    {
+     "w": "one",
+     "s": 290.464,
+     "e": 290.764
+    },
+    {
+     "w": "ounce",
+     "s": 290.764,
+     "e": 290.944
+    },
+    {
+     "w": "gold",
+     "s": 290.944,
+     "e": 291.244
+    },
+    {
+     "w": "bars,",
+     "s": 291.244,
+     "e": 291.524
+    },
+    {
+     "w": "at",
+     "s": 291.824,
+     "e": 292.064
+    },
+    {
+     "w": "about",
+     "s": 292.064,
+     "e": 292.264
+    },
+    {
+     "w": "two",
+     "s": 292.437,
+     "e": 292.611
+    },
+    {
+     "w": "percent",
+     "s": 292.611,
+     "e": 292.784
+    },
+    {
+     "w": "over",
+     "s": 292.784,
+     "e": 293.044
+    },
+    {
+     "w": "the",
+     "s": 293.044,
+     "e": 293.184
+    },
+    {
+     "w": "market",
+     "s": 293.184,
+     "e": 293.404
+    },
+    {
+     "w": "price.",
+     "s": 293.404,
+     "e": 293.704
+    },
+    {
+     "w": "That",
+     "s": 294.124,
+     "e": 294.384
+    },
+    {
+     "w": "is",
+     "s": 294.384,
+     "e": 294.504
+    },
+    {
+     "w": "almost",
+     "s": 294.504,
+     "e": 294.764
+    },
+    {
+     "w": "no",
+     "s": 294.764,
+     "e": 295.064
+    },
+    {
+     "w": "profit",
+     "s": 295.064,
+     "e": 295.384
+    },
+    {
+     "w": "on",
+     "s": 295.384,
+     "e": 295.604
+    },
+    {
+     "w": "a",
+     "s": 295.604,
+     "e": 295.744
+    },
+    {
+     "w": "two",
+     "s": 295.854,
+     "e": 295.964
+    },
+    {
+     "w": "thousand",
+     "s": 295.964,
+     "e": 296.074
+    },
+    {
+     "w": "dollar",
+     "s": 296.074,
+     "e": 296.184
+    },
+    {
+     "w": "item.",
+     "s": 296.184,
+     "e": 296.664
+    },
+    {
+     "w": "The",
+     "s": 297.184,
+     "e": 297.404
+    },
+    {
+     "w": "bars",
+     "s": 297.404,
+     "e": 297.564
+    },
+    {
+     "w": "sell",
+     "s": 297.564,
+     "e": 297.824
+    },
+    {
+     "w": "out,",
+     "s": 297.824,
+     "e": 298.084
+    },
+    {
+     "w": "and",
+     "s": 298.324,
+     "e": 298.444
+    },
+    {
+     "w": "only",
+     "s": 298.444,
+     "e": 298.684
+    },
+    {
+     "w": "members",
+     "s": 298.684,
+     "e": 298.984
+    },
+    {
+     "w": "can",
+     "s": 298.984,
+     "e": 299.204
+    },
+    {
+     "w": "buy",
+     "s": 299.204,
+     "e": 299.344
+    },
+    {
+     "w": "them.",
+     "s": 299.344,
+     "e": 299.564
+    },
+    {
+     "w": "Each",
+     "s": 299.564,
+     "e": 300.164
+    },
+    {
+     "w": "one",
+     "s": 300.164,
+     "e": 300.424
+    },
+    {
+     "w": "is",
+     "s": 300.424,
+     "e": 300.604
+    },
+    {
+     "w": "another",
+     "s": 300.604,
+     "e": 300.824
+    },
+    {
+     "w": "reason",
+     "s": 300.824,
+     "e": 301.104
+    },
+    {
+     "w": "to",
+     "s": 301.104,
+     "e": 301.364
+    },
+    {
+     "w": "keep",
+     "s": 301.364,
+     "e": 301.484
+    },
+    {
+     "w": "the",
+     "s": 301.484,
+     "e": 301.644
+    },
+    {
+     "w": "card.",
+     "s": 301.644,
+     "e": 301.844
+    }
+   ]
+  },
+  {
+   "title": "Part 5: The real business (5:45)",
+   "start": 302.855,
+   "end": 381.826,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Ledger, fiscal year ended August 30, 2026. Net sales: $297.2 billion. Membership fees: $5.9 billion."
+    },
+    {
+     "type": "say",
+     "text": "Now open the books. In the fiscal year that ended August thirtieth, 2026, Costco sold two hundred ninety seven billion dollars of goods. Membership fees brought in five point nine billion."
+    },
+    {
+     "type": "cue",
+     "text": "Bar: membership fees, a thin sliver of revenue. Under two percent."
+    },
+    {
+     "type": "say",
+     "text": "Fees are less than two percent of the money coming in. A rounding error, it seems."
+    },
+    {
+     "type": "cue",
+     "text": "Same numbers, new view. Operating profit: $11.7 billion. Membership fees: $5.9 billion. The fee block fills half the bar."
+    },
+    {
+     "type": "say",
+     "text": "But look at profit. Costco's operating profit was eleven point seven billion dollars. The fees alone were five point nine. About half of all the profit Costco makes comes from a card that costs almost nothing to print."
+    },
+    {
+     "type": "cue",
+     "text": "pause"
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: The warehouse is the ad. The card is the product."
+    },
+    {
+     "type": "say",
+     "text": "Take the fees away, and Costco sells nearly three hundred billion dollars of goods for a profit of under two cents per dollar. The warehouse is the ad. The card is the product."
+    },
+    {
+     "type": "cue",
+     "text": "Counter: paid members 84.1 million. Cardholders 150.4 million."
+    },
+    {
+     "type": "say",
+     "text": "And the card sells itself. Costco has eighty four point one million paid memberships, and over one hundred fifty million people carry a card."
+    },
+    {
+     "type": "cue",
+     "text": "Ring chart: renewal rate. US and Canada: 92.3%. Worldwide: 89.8%."
+    },
+    {
+     "type": "say",
+     "text": "In the United States and Canada, ninety two point three percent of members renew every year. Most gyms, streaming services and magazines would kill for that number."
+    },
+    {
+     "type": "cue",
+     "text": "Split: Gold Star $65. Executive $130. Executive members: 42.3 million."
+    },
+    {
+     "type": "say",
+     "text": "The basic card is sixty five dollars. The Executive card is one hundred thirty. Forty two point three million households pay for the bigger card, and those members make about three quarters of all sales."
+    }
+   ],
+   "words": [
+    {
+     "w": "Now",
+     "s": 302.855,
+     "e": 303.415
+    },
+    {
+     "w": "open",
+     "s": 303.695,
+     "e": 303.875
+    },
+    {
+     "w": "the",
+     "s": 303.875,
+     "e": 304.015
+    },
+    {
+     "w": "books.",
+     "s": 304.015,
+     "e": 304.395
+    },
+    {
+     "w": "In",
+     "s": 305.135,
+     "e": 305.215
+    },
+    {
+     "w": "the",
+     "s": 305.215,
+     "e": 305.355
+    },
+    {
+     "w": "fiscal",
+     "s": 305.355,
+     "e": 305.695
+    },
+    {
+     "w": "year",
+     "s": 305.695,
+     "e": 306.015
+    },
+    {
+     "w": "that",
+     "s": 306.015,
+     "e": 306.235
+    },
+    {
+     "w": "ended",
+     "s": 306.235,
+     "e": 306.555
+    },
+    {
+     "w": "August",
+     "s": 306.555,
+     "e": 306.855
+    },
+    {
+     "w": "thirtieth,",
+     "s": 307.315,
+     "e": 307.775
+    },
+    {
+     "w": "2026,",
+     "s": 307.775,
+     "e": 308.675
+    },
+    {
+     "w": "Costco",
+     "s": 309.595,
+     "e": 309.645
+    },
+    {
+     "w": "sold",
+     "s": 309.595,
+     "e": 310.095
+    },
+    {
+     "w": "two",
+     "s": 310.347,
+     "e": 310.599
+    },
+    {
+     "w": "hundred",
+     "s": 310.599,
+     "e": 310.851
+    },
+    {
+     "w": "ninety",
+     "s": 310.851,
+     "e": 311.103
+    },
+    {
+     "w": "seven",
+     "s": 311.103,
+     "e": 311.355
+    },
+    {
+     "w": "billion",
+     "s": 311.355,
+     "e": 312.355
+    },
+    {
+     "w": "dollars",
+     "s": 312.355,
+     "e": 312.405
+    },
+    {
+     "w": "of",
+     "s": 312.355,
+     "e": 313.075
+    },
+    {
+     "w": "goods.",
+     "s": 313.075,
+     "e": 313.455
+    },
+    {
+     "w": "Membership",
+     "s": 314.635,
+     "e": 314.685
+    },
+    {
+     "w": "fees",
+     "s": 314.635,
+     "e": 314.955
+    },
+    {
+     "w": "brought",
+     "s": 314.955,
+     "e": 315.355
+    },
+    {
+     "w": "in",
+     "s": 315.355,
+     "e": 315.555
+    },
+    {
+     "w": "five",
+     "s": 315.785,
+     "e": 316.015
+    },
+    {
+     "w": "point",
+     "s": 316.015,
+     "e": 316.245
+    },
+    {
+     "w": "nine",
+     "s": 316.245,
+     "e": 316.475
+    },
+    {
+     "w": "billion.",
+     "s": 316.475,
+     "e": 316.815
+    },
+    {
+     "w": "Fees",
+     "s": 317.795,
+     "e": 317.995
+    },
+    {
+     "w": "are",
+     "s": 317.995,
+     "e": 318.395
+    },
+    {
+     "w": "less",
+     "s": 318.395,
+     "e": 318.615
+    },
+    {
+     "w": "than",
+     "s": 318.615,
+     "e": 318.895
+    },
+    {
+     "w": "two",
+     "s": 319.122,
+     "e": 319.348
+    },
+    {
+     "w": "percent",
+     "s": 319.348,
+     "e": 319.575
+    },
+    {
+     "w": "of",
+     "s": 319.575,
+     "e": 319.815
+    },
+    {
+     "w": "the",
+     "s": 319.815,
+     "e": 319.915
+    },
+    {
+     "w": "money",
+     "s": 319.915,
+     "e": 320.115
+    },
+    {
+     "w": "coming",
+     "s": 320.115,
+     "e": 320.415
+    },
+    {
+     "w": "in.",
+     "s": 320.415,
+     "e": 320.815
+    },
+    {
+     "w": "A",
+     "s": 321.375,
+     "e": 321.455
+    },
+    {
+     "w": "rounding",
+     "s": 321.455,
+     "e": 321.735
+    },
+    {
+     "w": "error,",
+     "s": 321.735,
+     "e": 322.175
+    },
+    {
+     "w": "it",
+     "s": 322.355,
+     "e": 322.435
+    },
+    {
+     "w": "seems.",
+     "s": 322.435,
+     "e": 322.755
+    },
+    {
+     "w": "But",
+     "s": 323.615,
+     "e": 323.775
+    },
+    {
+     "w": "look",
+     "s": 323.775,
+     "e": 323.995
+    },
+    {
+     "w": "at",
+     "s": 323.995,
+     "e": 324.255
+    },
+    {
+     "w": "profit.",
+     "s": 324.255,
+     "e": 324.555
+    },
+    {
+     "w": "Costco's",
+     "s": 325.475,
+     "e": 325.895
+    },
+    {
+     "w": "operating",
+     "s": 325.895,
+     "e": 326.315
+    },
+    {
+     "w": "profit",
+     "s": 326.315,
+     "e": 326.755
+    },
+    {
+     "w": "was",
+     "s": 326.755,
+     "e": 327.035
+    },
+    {
+     "w": "eleven",
+     "s": 327.335,
+     "e": 327.635
+    },
+    {
+     "w": "point",
+     "s": 327.635,
+     "e": 327.935
+    },
+    {
+     "w": "seven",
+     "s": 327.935,
+     "e": 328.235
+    },
+    {
+     "w": "billion",
+     "s": 328.235,
+     "e": 328.595
+    },
+    {
+     "w": "dollars.",
+     "s": 328.915,
+     "e": 329.235
+    },
+    {
+     "w": "The",
+     "s": 329.235,
+     "e": 329.495
+    },
+    {
+     "w": "fees",
+     "s": 329.495,
+     "e": 329.715
+    },
+    {
+     "w": "alone",
+     "s": 329.715,
+     "e": 330.035
+    },
+    {
+     "w": "were",
+     "s": 330.035,
+     "e": 330.335
+    },
+    {
+     "w": "five",
+     "s": 330.555,
+     "e": 330.775
+    },
+    {
+     "w": "point",
+     "s": 330.775,
+     "e": 330.995
+    },
+    {
+     "w": "nine.",
+     "s": 330.995,
+     "e": 331.215
+    },
+    {
+     "w": "About",
+     "s": 331.215,
+     "e": 332.135
+    },
+    {
+     "w": "half",
+     "s": 332.135,
+     "e": 332.555
+    },
+    {
+     "w": "of",
+     "s": 332.555,
+     "e": 332.755
+    },
+    {
+     "w": "all",
+     "s": 332.755,
+     "e": 333.035
+    },
+    {
+     "w": "the",
+     "s": 333.035,
+     "e": 333.195
+    },
+    {
+     "w": "profit",
+     "s": 333.195,
+     "e": 333.635
+    },
+    {
+     "w": "Costco",
+     "s": 333.635,
+     "e": 334.035
+    },
+    {
+     "w": "makes",
+     "s": 334.035,
+     "e": 334.495
+    },
+    {
+     "w": "comes",
+     "s": 334.495,
+     "e": 334.895
+    },
+    {
+     "w": "from",
+     "s": 334.895,
+     "e": 335.155
+    },
+    {
+     "w": "a",
+     "s": 335.155,
+     "e": 335.295
+    },
+    {
+     "w": "card",
+     "s": 335.295,
+     "e": 335.635
+    },
+    {
+     "w": "that",
+     "s": 335.635,
+     "e": 335.855
+    },
+    {
+     "w": "costs",
+     "s": 335.855,
+     "e": 336.215
+    },
+    {
+     "w": "almost",
+     "s": 336.215,
+     "e": 336.575
+    },
+    {
+     "w": "nothing",
+     "s": 336.575,
+     "e": 336.975
+    },
+    {
+     "w": "to",
+     "s": 336.975,
+     "e": 337.215
+    },
+    {
+     "w": "print.",
+     "s": 337.215,
+     "e": 337.515
+    },
+    {
+     "w": "Take",
+     "s": 338.375,
+     "e": 338.495
+    },
+    {
+     "w": "the",
+     "s": 338.495,
+     "e": 338.695
+    },
+    {
+     "w": "fees",
+     "s": 338.695,
+     "e": 338.995
+    },
+    {
+     "w": "away,",
+     "s": 338.995,
+     "e": 339.415
+    },
+    {
+     "w": "and",
+     "s": 339.935,
+     "e": 340.055
+    },
+    {
+     "w": "Costco",
+     "s": 340.055,
+     "e": 340.495
+    },
+    {
+     "w": "sells",
+     "s": 340.495,
+     "e": 340.855
+    },
+    {
+     "w": "nearly",
+     "s": 340.855,
+     "e": 341.295
+    },
+    {
+     "w": "three",
+     "s": 341.568,
+     "e": 341.842
+    },
+    {
+     "w": "hundred",
+     "s": 341.842,
+     "e": 342.115
+    },
+    {
+     "w": "billion",
+     "s": 342.115,
+     "e": 342.595
+    },
+    {
+     "w": "dollars",
+     "s": 342.595,
+     "e": 342.645
+    },
+    {
+     "w": "of",
+     "s": 342.595,
+     "e": 343.195
+    },
+    {
+     "w": "goods",
+     "s": 343.195,
+     "e": 343.475
+    },
+    {
+     "w": "for",
+     "s": 343.475,
+     "e": 344.195
+    },
+    {
+     "w": "a",
+     "s": 344.195,
+     "e": 344.335
+    },
+    {
+     "w": "profit",
+     "s": 344.335,
+     "e": 344.655
+    },
+    {
+     "w": "of",
+     "s": 344.655,
+     "e": 344.875
+    },
+    {
+     "w": "under",
+     "s": 344.875,
+     "e": 345.155
+    },
+    {
+     "w": "two",
+     "s": 345.155,
+     "e": 345.435
+    },
+    {
+     "w": "cents",
+     "s": 345.435,
+     "e": 345.735
+    },
+    {
+     "w": "per",
+     "s": 345.735,
+     "e": 346.015
+    },
+    {
+     "w": "dollar.",
+     "s": 346.015,
+     "e": 346.335
+    },
+    {
+     "w": "The",
+     "s": 347.175,
+     "e": 347.355
+    },
+    {
+     "w": "warehouse",
+     "s": 347.355,
+     "e": 347.795
+    },
+    {
+     "w": "is",
+     "s": 347.795,
+     "e": 348.175
+    },
+    {
+     "w": "the",
+     "s": 348.175,
+     "e": 348.355
+    },
+    {
+     "w": "ad.",
+     "s": 348.355,
+     "e": 348.635
+    },
+    {
+     "w": "The",
+     "s": 349.095,
+     "e": 349.315
+    },
+    {
+     "w": "card",
+     "s": 349.315,
+     "e": 349.675
+    },
+    {
+     "w": "is",
+     "s": 349.675,
+     "e": 349.935
+    },
+    {
+     "w": "the",
+     "s": 349.935,
+     "e": 350.075
+    },
+    {
+     "w": "product.",
+     "s": 350.075,
+     "e": 350.415
+    },
+    {
+     "w": "And",
+     "s": 350.895,
+     "e": 351.115
+    },
+    {
+     "w": "the",
+     "s": 351.115,
+     "e": 351.235
+    },
+    {
+     "w": "card",
+     "s": 351.235,
+     "e": 351.495
+    },
+    {
+     "w": "sells",
+     "s": 351.495,
+     "e": 351.755
+    },
+    {
+     "w": "itself.",
+     "s": 351.755,
+     "e": 352.135
+    },
+    {
+     "w": "Costco",
+     "s": 353.395,
+     "e": 353.445
+    },
+    {
+     "w": "has",
+     "s": 353.395,
+     "e": 353.675
+    },
+    {
+     "w": "eighty",
+     "s": 353.955,
+     "e": 354.235
+    },
+    {
+     "w": "four",
+     "s": 354.235,
+     "e": 354.515
+    },
+    {
+     "w": "point",
+     "s": 354.515,
+     "e": 354.795
+    },
+    {
+     "w": "one",
+     "s": 354.795,
+     "e": 355.075
+    },
+    {
+     "w": "million",
+     "s": 355.075,
+     "e": 355.415
+    },
+    {
+     "w": "paid",
+     "s": 355.415,
+     "e": 355.755
+    },
+    {
+     "w": "memberships,",
+     "s": 355.755,
+     "e": 356.515
+    },
+    {
+     "w": "and",
+     "s": 356.515,
+     "e": 356.995
+    },
+    {
+     "w": "over",
+     "s": 356.995,
+     "e": 357.255
+    },
+    {
+     "w": "one",
+     "s": 357.45,
+     "e": 357.645
+    },
+    {
+     "w": "hundred",
+     "s": 357.645,
+     "e": 357.84
+    },
+    {
+     "w": "fifty",
+     "s": 357.84,
+     "e": 358.035
+    },
+    {
+     "w": "million",
+     "s": 358.035,
+     "e": 358.395
+    },
+    {
+     "w": "people",
+     "s": 358.395,
+     "e": 358.855
+    },
+    {
+     "w": "carry",
+     "s": 358.855,
+     "e": 359.135
+    },
+    {
+     "w": "a",
+     "s": 359.135,
+     "e": 359.335
+    },
+    {
+     "w": "card.",
+     "s": 359.335,
+     "e": 359.635
+    },
+    {
+     "w": "In",
+     "s": 359.635,
+     "e": 360.415
+    },
+    {
+     "w": "the",
+     "s": 360.415,
+     "e": 360.495
+    },
+    {
+     "w": "United",
+     "s": 360.495,
+     "e": 360.735
+    },
+    {
+     "w": "States",
+     "s": 360.735,
+     "e": 361.135
+    },
+    {
+     "w": "and",
+     "s": 361.135,
+     "e": 361.335
+    },
+    {
+     "w": "Canada,",
+     "s": 361.335,
+     "e": 361.775
+    },
+    {
+     "w": "ninety",
+     "s": 362.115,
+     "e": 362.455
+    },
+    {
+     "w": "two",
+     "s": 362.455,
+     "e": 362.795
+    },
+    {
+     "w": "point",
+     "s": 362.795,
+     "e": 363.135
+    },
+    {
+     "w": "three",
+     "s": 363.135,
+     "e": 363.475
+    },
+    {
+     "w": "percent",
+     "s": 363.475,
+     "e": 363.815
+    },
+    {
+     "w": "of",
+     "s": 363.815,
+     "e": 363.995
+    },
+    {
+     "w": "members",
+     "s": 363.995,
+     "e": 364.235
+    },
+    {
+     "w": "renew",
+     "s": 364.235,
+     "e": 364.675
+    },
+    {
+     "w": "every",
+     "s": 364.675,
+     "e": 365.035
+    },
+    {
+     "w": "year.",
+     "s": 365.035,
+     "e": 365.335
+    },
+    {
+     "w": "Most",
+     "s": 366.095,
+     "e": 366.335
+    },
+    {
+     "w": "gyms,",
+     "s": 366.335,
+     "e": 366.755
+    },
+    {
+     "w": "streaming",
+     "s": 366.895,
+     "e": 367.155
+    },
+    {
+     "w": "services",
+     "s": 367.155,
+     "e": 367.695
+    },
+    {
+     "w": "and",
+     "s": 367.935,
+     "e": 367.985
+    },
+    {
+     "w": "magazines",
+     "s": 367.975,
+     "e": 368.395
+    },
+    {
+     "w": "would",
+     "s": 368.395,
+     "e": 368.715
+    },
+    {
+     "w": "kill",
+     "s": 368.715,
+     "e": 368.955
+    },
+    {
+     "w": "for",
+     "s": 368.955,
+     "e": 369.175
+    },
+    {
+     "w": "that",
+     "s": 369.175,
+     "e": 369.355
+    },
+    {
+     "w": "number.",
+     "s": 369.355,
+     "e": 369.655
+    },
+    {
+     "w": "The",
+     "s": 370.455,
+     "e": 370.595
+    },
+    {
+     "w": "basic",
+     "s": 370.595,
+     "e": 370.895
+    },
+    {
+     "w": "card",
+     "s": 370.895,
+     "e": 371.195
+    },
+    {
+     "w": "is",
+     "s": 371.195,
+     "e": 371.375
+    },
+    {
+     "w": "sixty",
+     "s": 371.67,
+     "e": 371.965
+    },
+    {
+     "w": "five",
+     "s": 371.965,
+     "e": 372.26
+    },
+    {
+     "w": "dollars.",
+     "s": 372.26,
+     "e": 372.555
+    },
+    {
+     "w": "The",
+     "s": 372.555,
+     "e": 372.855
+    },
+    {
+     "w": "Executive",
+     "s": 372.855,
+     "e": 373.215
+    },
+    {
+     "w": "card",
+     "s": 373.215,
+     "e": 373.555
+    },
+    {
+     "w": "is",
+     "s": 373.555,
+     "e": 373.735
+    },
+    {
+     "w": "one",
+     "s": 374.07,
+     "e": 374.405
+    },
+    {
+     "w": "hundred",
+     "s": 374.405,
+     "e": 374.74
+    },
+    {
+     "w": "thirty.",
+     "s": 374.74,
+     "e": 375.075
+    },
+    {
+     "w": "Forty",
+     "s": 375.075,
+     "e": 375.41
+    },
+    {
+     "w": "two",
+     "s": 375.41,
+     "e": 375.745
+    },
+    {
+     "w": "point",
+     "s": 375.745,
+     "e": 376.08
+    },
+    {
+     "w": "three",
+     "s": 376.08,
+     "e": 376.415
+    },
+    {
+     "w": "million",
+     "s": 376.415,
+     "e": 376.635
+    },
+    {
+     "w": "households",
+     "s": 376.635,
+     "e": 377.215
+    },
+    {
+     "w": "pay",
+     "s": 377.215,
+     "e": 377.575
+    },
+    {
+     "w": "for",
+     "s": 377.575,
+     "e": 377.755
+    },
+    {
+     "w": "the",
+     "s": 377.755,
+     "e": 377.855
+    },
+    {
+     "w": "bigger",
+     "s": 377.855,
+     "e": 378.075
+    },
+    {
+     "w": "card,",
+     "s": 378.075,
+     "e": 378.395
+    },
+    {
+     "w": "and",
+     "s": 378.755,
+     "e": 378.935
+    },
+    {
+     "w": "those",
+     "s": 378.935,
+     "e": 379.155
+    },
+    {
+     "w": "members",
+     "s": 379.155,
+     "e": 379.475
+    },
+    {
+     "w": "make",
+     "s": 379.475,
+     "e": 379.735
+    },
+    {
+     "w": "about",
+     "s": 379.735,
+     "e": 379.975
+    },
+    {
+     "w": "three",
+     "s": 379.975,
+     "e": 380.295
+    },
+    {
+     "w": "quarters",
+     "s": 380.295,
+     "e": 380.575
+    },
+    {
+     "w": "of",
+     "s": 380.575,
+     "e": 380.855
+    },
+    {
+     "w": "all",
+     "s": 380.855,
+     "e": 381.015
+    },
+    {
+     "w": "sales.",
+     "s": 381.015,
+     "e": 381.275
+    }
+   ]
+  },
+  {
+   "title": "Part 6: The expensive part (7:30)",
+   "start": 382.426,
+   "end": 429.317,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Ledger: Employees: about 341,000. Starting pay US, 2021: $16 an hour."
+    },
+    {
+     "type": "say",
+     "text": "Here is something that does not fit the cheap store picture. Costco pays its workers well. It raised starting pay to fourteen dollars in 2018, fifteen in 2019, and sixteen in 2021, years before many rivals."
+    },
+    {
+     "type": "cue",
+     "text": "Comparison bars: health insurance eligibility. Costco: over 90% of staff. US retail average: just under 60%."
+    },
+    {
+     "type": "say",
+     "text": "More than ninety percent of Costco staff qualify for company health insurance. In US retail as a whole, it is just under sixty percent."
+    },
+    {
+     "type": "cue",
+     "text": "Counter: staff turnover after one year: 6%."
+    },
+    {
+     "type": "say",
+     "text": "Wall Street used to complain about it. Sinegal did not care. In 2006, Costco's turnover was seventeen percent overall, and only six percent after one year. Fewer people quit, so fewer people need training, and the people at the register know the store. Members feel that. And members who feel it renew."
+    }
+   ],
+   "words": [
+    {
+     "w": "Here",
+     "s": 382.426,
+     "e": 382.834
+    },
+    {
+     "w": "is",
+     "s": 382.834,
+     "e": 383.106
+    },
+    {
+     "w": "something",
+     "s": 383.106,
+     "e": 383.406
+    },
+    {
+     "w": "that",
+     "s": 383.406,
+     "e": 383.786
+    },
+    {
+     "w": "does",
+     "s": 383.786,
+     "e": 383.966
+    },
+    {
+     "w": "not",
+     "s": 383.966,
+     "e": 384.326
+    },
+    {
+     "w": "fit",
+     "s": 384.326,
+     "e": 384.666
+    },
+    {
+     "w": "the",
+     "s": 384.666,
+     "e": 384.966
+    },
+    {
+     "w": "cheap",
+     "s": 384.966,
+     "e": 385.166
+    },
+    {
+     "w": "store",
+     "s": 385.166,
+     "e": 385.486
+    },
+    {
+     "w": "picture.",
+     "s": 385.486,
+     "e": 385.906
+    },
+    {
+     "w": "Costco",
+     "s": 387.086,
+     "e": 387.136
+    },
+    {
+     "w": "pays",
+     "s": 387.086,
+     "e": 387.486
+    },
+    {
+     "w": "its",
+     "s": 387.486,
+     "e": 387.746
+    },
+    {
+     "w": "workers",
+     "s": 387.746,
+     "e": 388.026
+    },
+    {
+     "w": "well.",
+     "s": 388.026,
+     "e": 388.386
+    },
+    {
+     "w": "It",
+     "s": 388.966,
+     "e": 389.106
+    },
+    {
+     "w": "raised",
+     "s": 389.106,
+     "e": 389.426
+    },
+    {
+     "w": "starting",
+     "s": 389.426,
+     "e": 389.886
+    },
+    {
+     "w": "pay",
+     "s": 389.886,
+     "e": 390.146
+    },
+    {
+     "w": "to",
+     "s": 390.146,
+     "e": 390.366
+    },
+    {
+     "w": "fourteen",
+     "s": 390.526,
+     "e": 390.686
+    },
+    {
+     "w": "dollars",
+     "s": 390.686,
+     "e": 390.846
+    },
+    {
+     "w": "in",
+     "s": 390.846,
+     "e": 391.426
+    },
+    {
+     "w": "2018,",
+     "s": 391.426,
+     "e": 392.066
+    },
+    {
+     "w": "fifteen",
+     "s": 392.596,
+     "e": 393.126
+    },
+    {
+     "w": "in",
+     "s": 393.126,
+     "e": 393.506
+    },
+    {
+     "w": "2019,",
+     "s": 393.506,
+     "e": 394.046
+    },
+    {
+     "w": "and",
+     "s": 394.446,
+     "e": 394.866
+    },
+    {
+     "w": "sixteen",
+     "s": 395.076,
+     "e": 395.286
+    },
+    {
+     "w": "in",
+     "s": 395.286,
+     "e": 395.746
+    },
+    {
+     "w": "2021,",
+     "s": 395.746,
+     "e": 396.546
+    },
+    {
+     "w": "years",
+     "s": 397.166,
+     "e": 397.386
+    },
+    {
+     "w": "before",
+     "s": 397.386,
+     "e": 397.806
+    },
+    {
+     "w": "many",
+     "s": 397.806,
+     "e": 398.046
+    },
+    {
+     "w": "rivals.",
+     "s": 398.046,
+     "e": 398.446
+    },
+    {
+     "w": "More",
+     "s": 399.466,
+     "e": 399.686
+    },
+    {
+     "w": "than",
+     "s": 399.686,
+     "e": 399.906
+    },
+    {
+     "w": "ninety",
+     "s": 400.136,
+     "e": 400.366
+    },
+    {
+     "w": "percent",
+     "s": 400.366,
+     "e": 400.826
+    },
+    {
+     "w": "of",
+     "s": 400.826,
+     "e": 401.146
+    },
+    {
+     "w": "Costco",
+     "s": 401.146,
+     "e": 401.526
+    },
+    {
+     "w": "staff",
+     "s": 401.526,
+     "e": 401.906
+    },
+    {
+     "w": "qualify",
+     "s": 401.906,
+     "e": 402.446
+    },
+    {
+     "w": "for",
+     "s": 402.446,
+     "e": 402.846
+    },
+    {
+     "w": "company",
+     "s": 402.846,
+     "e": 403.186
+    },
+    {
+     "w": "health",
+     "s": 403.186,
+     "e": 403.426
+    },
+    {
+     "w": "insurance.",
+     "s": 403.426,
+     "e": 403.946
+    },
+    {
+     "w": "In",
+     "s": 404.446,
+     "e": 404.706
+    },
+    {
+     "w": "US",
+     "s": 404.886,
+     "e": 405.066
+    },
+    {
+     "w": "retail",
+     "s": 405.066,
+     "e": 405.386
+    },
+    {
+     "w": "as",
+     "s": 405.386,
+     "e": 405.586
+    },
+    {
+     "w": "a",
+     "s": 405.586,
+     "e": 405.746
+    },
+    {
+     "w": "whole,",
+     "s": 405.746,
+     "e": 405.926
+    },
+    {
+     "w": "it",
+     "s": 406.126,
+     "e": 406.286
+    },
+    {
+     "w": "is",
+     "s": 406.286,
+     "e": 406.446
+    },
+    {
+     "w": "just",
+     "s": 406.446,
+     "e": 406.706
+    },
+    {
+     "w": "under",
+     "s": 406.706,
+     "e": 407.066
+    },
+    {
+     "w": "sixty",
+     "s": 407.276,
+     "e": 407.486
+    },
+    {
+     "w": "percent.",
+     "s": 407.486,
+     "e": 407.886
+    },
+    {
+     "w": "Wall",
+     "s": 407.886,
+     "e": 408.986
+    },
+    {
+     "w": "Street",
+     "s": 408.986,
+     "e": 409.266
+    },
+    {
+     "w": "used",
+     "s": 409.266,
+     "e": 409.606
+    },
+    {
+     "w": "to",
+     "s": 409.606,
+     "e": 409.846
+    },
+    {
+     "w": "complain",
+     "s": 409.846,
+     "e": 410.166
+    },
+    {
+     "w": "about",
+     "s": 410.166,
+     "e": 410.426
+    },
+    {
+     "w": "it.",
+     "s": 410.426,
+     "e": 410.746
+    },
+    {
+     "w": "Sinegal",
+     "s": 411.076,
+     "e": 411.406
+    },
+    {
+     "w": "did",
+     "s": 411.406,
+     "e": 411.766
+    },
+    {
+     "w": "not",
+     "s": 411.766,
+     "e": 412.006
+    },
+    {
+     "w": "care.",
+     "s": 412.006,
+     "e": 412.286
+    },
+    {
+     "w": "In",
+     "s": 412.886,
+     "e": 413.026
+    },
+    {
+     "w": "2006,",
+     "s": 413.026,
+     "e": 413.786
+    },
+    {
+     "w": "Costco's",
+     "s": 414.306,
+     "e": 414.686
+    },
+    {
+     "w": "turnover",
+     "s": 414.686,
+     "e": 415.006
+    },
+    {
+     "w": "was",
+     "s": 415.006,
+     "e": 415.346
+    },
+    {
+     "w": "seventeen",
+     "s": 415.659,
+     "e": 415.973
+    },
+    {
+     "w": "percent",
+     "s": 415.973,
+     "e": 416.286
+    },
+    {
+     "w": "overall,",
+     "s": 416.286,
+     "e": 416.706
+    },
+    {
+     "w": "and",
+     "s": 417.226,
+     "e": 417.406
+    },
+    {
+     "w": "only",
+     "s": 417.406,
+     "e": 417.666
+    },
+    {
+     "w": "six",
+     "s": 417.926,
+     "e": 418.186
+    },
+    {
+     "w": "percent",
+     "s": 418.186,
+     "e": 418.446
+    },
+    {
+     "w": "after",
+     "s": 418.446,
+     "e": 418.746
+    },
+    {
+     "w": "one",
+     "s": 418.746,
+     "e": 419.026
+    },
+    {
+     "w": "year.",
+     "s": 419.026,
+     "e": 419.326
+    },
+    {
+     "w": "Fewer",
+     "s": 420.066,
+     "e": 420.366
+    },
+    {
+     "w": "people",
+     "s": 420.366,
+     "e": 420.546
+    },
+    {
+     "w": "quit,",
+     "s": 420.546,
+     "e": 420.906
+    },
+    {
+     "w": "so",
+     "s": 421.346,
+     "e": 421.486
+    },
+    {
+     "w": "fewer",
+     "s": 421.486,
+     "e": 421.786
+    },
+    {
+     "w": "people",
+     "s": 421.786,
+     "e": 422.226
+    },
+    {
+     "w": "need",
+     "s": 422.226,
+     "e": 422.466
+    },
+    {
+     "w": "training,",
+     "s": 422.466,
+     "e": 422.786
+    },
+    {
+     "w": "and",
+     "s": 423.186,
+     "e": 423.386
+    },
+    {
+     "w": "the",
+     "s": 423.386,
+     "e": 423.466
+    },
+    {
+     "w": "people",
+     "s": 423.466,
+     "e": 423.746
+    },
+    {
+     "w": "at",
+     "s": 423.746,
+     "e": 423.926
+    },
+    {
+     "w": "the",
+     "s": 423.926,
+     "e": 424.046
+    },
+    {
+     "w": "register",
+     "s": 424.046,
+     "e": 424.446
+    },
+    {
+     "w": "know",
+     "s": 424.446,
+     "e": 424.846
+    },
+    {
+     "w": "the",
+     "s": 424.846,
+     "e": 425.046
+    },
+    {
+     "w": "store.",
+     "s": 425.046,
+     "e": 425.366
+    },
+    {
+     "w": "Members",
+     "s": 426.386,
+     "e": 426.436
+    },
+    {
+     "w": "feel",
+     "s": 426.386,
+     "e": 426.606
+    },
+    {
+     "w": "that.",
+     "s": 426.606,
+     "e": 426.866
+    },
+    {
+     "w": "And",
+     "s": 427.326,
+     "e": 427.486
+    },
+    {
+     "w": "members",
+     "s": 427.486,
+     "e": 427.746
+    },
+    {
+     "w": "who",
+     "s": 427.746,
+     "e": 427.986
+    },
+    {
+     "w": "feel",
+     "s": 427.986,
+     "e": 428.186
+    },
+    {
+     "w": "it",
+     "s": 428.186,
+     "e": 428.546
+    },
+    {
+     "w": "renew.",
+     "s": 428.546,
+     "e": 428.846
+    }
+   ]
+  },
+  {
+   "title": "Part 7: The store brand that is bigger than most stores (8:30)",
+   "start": 429.917,
+   "end": 467.968,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Map: Kirkland, Washington. Pin. Label: Costco head office, 1987 to 1996."
+    },
+    {
+     "type": "say",
+     "text": "There is a second engine. In 1995, Costco launches its own brand. It names it after the town where its head office was: Kirkland, Washington."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger: Kirkland Signature sales, 2024: $86 billion. Label: about one third of Costco sales."
+    },
+    {
+     "type": "say",
+     "text": "By 2024, Kirkland Signature sold about eighty six billion dollars of goods. That is about one third of everything Costco sells. On its own, Kirkland would be bigger than most retail chains in America."
+    },
+    {
+     "type": "cue",
+     "text": "Rule card returns: 15% cap."
+    },
+    {
+     "type": "say",
+     "text": "The store brand follows the same rule: no more than fifteen percent over cost. It makes members trust the label. Trust makes them renew the card. And the card, as we saw, is where the profit is."
+    }
+   ],
+   "words": [
+    {
+     "w": "There",
+     "s": 429.917,
+     "e": 430.477
+    },
+    {
+     "w": "is",
+     "s": 430.477,
+     "e": 430.797
+    },
+    {
+     "w": "a",
+     "s": 430.797,
+     "e": 431.057
+    },
+    {
+     "w": "second",
+     "s": 431.057,
+     "e": 431.377
+    },
+    {
+     "w": "engine.",
+     "s": 431.377,
+     "e": 431.857
+    },
+    {
+     "w": "In",
+     "s": 432.497,
+     "e": 432.597
+    },
+    {
+     "w": "1995,",
+     "s": 432.597,
+     "e": 433.517
+    },
+    {
+     "w": "Costco",
+     "s": 434.157,
+     "e": 434.277
+    },
+    {
+     "w": "launches",
+     "s": 434.277,
+     "e": 434.757
+    },
+    {
+     "w": "its",
+     "s": 434.757,
+     "e": 435.037
+    },
+    {
+     "w": "own",
+     "s": 435.037,
+     "e": 435.277
+    },
+    {
+     "w": "brand.",
+     "s": 435.277,
+     "e": 435.617
+    },
+    {
+     "w": "It",
+     "s": 436.117,
+     "e": 436.277
+    },
+    {
+     "w": "names",
+     "s": 436.277,
+     "e": 436.517
+    },
+    {
+     "w": "it",
+     "s": 436.517,
+     "e": 436.717
+    },
+    {
+     "w": "after",
+     "s": 436.717,
+     "e": 437.017
+    },
+    {
+     "w": "the",
+     "s": 437.017,
+     "e": 437.197
+    },
+    {
+     "w": "town",
+     "s": 437.197,
+     "e": 437.437
+    },
+    {
+     "w": "where",
+     "s": 437.437,
+     "e": 437.677
+    },
+    {
+     "w": "its",
+     "s": 437.677,
+     "e": 437.817
+    },
+    {
+     "w": "head",
+     "s": 437.817,
+     "e": 437.957
+    },
+    {
+     "w": "office",
+     "s": 437.957,
+     "e": 438.197
+    },
+    {
+     "w": "was:",
+     "s": 438.197,
+     "e": 438.597
+    },
+    {
+     "w": "Kirkland,",
+     "s": 439.157,
+     "e": 439.417
+    },
+    {
+     "w": "Washington.",
+     "s": 439.577,
+     "e": 439.937
+    },
+    {
+     "w": "By",
+     "s": 440.777,
+     "e": 440.917
+    },
+    {
+     "w": "2024,",
+     "s": 440.917,
+     "e": 441.617
+    },
+    {
+     "w": "Kirkland",
+     "s": 442.477,
+     "e": 442.717
+    },
+    {
+     "w": "Signature",
+     "s": 442.717,
+     "e": 443.137
+    },
+    {
+     "w": "sold",
+     "s": 443.137,
+     "e": 443.517
+    },
+    {
+     "w": "about",
+     "s": 443.517,
+     "e": 443.817
+    },
+    {
+     "w": "eighty",
+     "s": 444.057,
+     "e": 444.297
+    },
+    {
+     "w": "six",
+     "s": 444.297,
+     "e": 444.537
+    },
+    {
+     "w": "billion",
+     "s": 444.537,
+     "e": 444.997
+    },
+    {
+     "w": "dollars",
+     "s": 444.997,
+     "e": 445.047
+    },
+    {
+     "w": "of",
+     "s": 444.997,
+     "e": 445.677
+    },
+    {
+     "w": "goods.",
+     "s": 445.677,
+     "e": 445.917
+    },
+    {
+     "w": "That",
+     "s": 446.517,
+     "e": 446.737
+    },
+    {
+     "w": "is",
+     "s": 446.737,
+     "e": 446.877
+    },
+    {
+     "w": "about",
+     "s": 446.877,
+     "e": 447.137
+    },
+    {
+     "w": "one",
+     "s": 447.137,
+     "e": 447.557
+    },
+    {
+     "w": "third",
+     "s": 447.557,
+     "e": 447.777
+    },
+    {
+     "w": "of",
+     "s": 447.777,
+     "e": 447.997
+    },
+    {
+     "w": "everything",
+     "s": 447.997,
+     "e": 448.517
+    },
+    {
+     "w": "Costco",
+     "s": 448.517,
+     "e": 448.957
+    },
+    {
+     "w": "sells.",
+     "s": 448.957,
+     "e": 449.337
+    },
+    {
+     "w": "On",
+     "s": 450.057,
+     "e": 450.197
+    },
+    {
+     "w": "its",
+     "s": 450.197,
+     "e": 450.377
+    },
+    {
+     "w": "own,",
+     "s": 450.377,
+     "e": 450.717
+    },
+    {
+     "w": "Kirkland",
+     "s": 451.297,
+     "e": 451.557
+    },
+    {
+     "w": "would",
+     "s": 451.557,
+     "e": 451.717
+    },
+    {
+     "w": "be",
+     "s": 451.717,
+     "e": 451.897
+    },
+    {
+     "w": "bigger",
+     "s": 451.897,
+     "e": 452.117
+    },
+    {
+     "w": "than",
+     "s": 452.117,
+     "e": 452.397
+    },
+    {
+     "w": "most",
+     "s": 452.397,
+     "e": 452.737
+    },
+    {
+     "w": "retail",
+     "s": 452.737,
+     "e": 453.137
+    },
+    {
+     "w": "chains",
+     "s": 453.137,
+     "e": 453.437
+    },
+    {
+     "w": "in",
+     "s": 453.437,
+     "e": 453.597
+    },
+    {
+     "w": "America.",
+     "s": 453.597,
+     "e": 453.917
+    },
+    {
+     "w": "The",
+     "s": 454.677,
+     "e": 454.957
+    },
+    {
+     "w": "store",
+     "s": 454.957,
+     "e": 455.177
+    },
+    {
+     "w": "brand",
+     "s": 455.177,
+     "e": 455.497
+    },
+    {
+     "w": "follows",
+     "s": 455.497,
+     "e": 455.837
+    },
+    {
+     "w": "the",
+     "s": 455.837,
+     "e": 456.097
+    },
+    {
+     "w": "same",
+     "s": 456.097,
+     "e": 456.297
+    },
+    {
+     "w": "rule:",
+     "s": 456.297,
+     "e": 456.557
+    },
+    {
+     "w": "no",
+     "s": 457.077,
+     "e": 457.317
+    },
+    {
+     "w": "more",
+     "s": 457.317,
+     "e": 457.577
+    },
+    {
+     "w": "than",
+     "s": 457.577,
+     "e": 457.797
+    },
+    {
+     "w": "fifteen",
+     "s": 458.09,
+     "e": 458.384
+    },
+    {
+     "w": "percent",
+     "s": 458.384,
+     "e": 458.677
+    },
+    {
+     "w": "over",
+     "s": 458.677,
+     "e": 459.097
+    },
+    {
+     "w": "cost.",
+     "s": 459.097,
+     "e": 459.377
+    },
+    {
+     "w": "It",
+     "s": 459.377,
+     "e": 460.137
+    },
+    {
+     "w": "makes",
+     "s": 460.137,
+     "e": 460.437
+    },
+    {
+     "w": "members",
+     "s": 460.437,
+     "e": 460.877
+    },
+    {
+     "w": "trust",
+     "s": 460.877,
+     "e": 461.237
+    },
+    {
+     "w": "the",
+     "s": 461.237,
+     "e": 461.557
+    },
+    {
+     "w": "label.",
+     "s": 461.557,
+     "e": 461.857
+    },
+    {
+     "w": "Trust",
+     "s": 462.877,
+     "e": 462.927
+    },
+    {
+     "w": "makes",
+     "s": 462.877,
+     "e": 463.217
+    },
+    {
+     "w": "them",
+     "s": 463.217,
+     "e": 463.457
+    },
+    {
+     "w": "renew",
+     "s": 463.457,
+     "e": 463.717
+    },
+    {
+     "w": "the",
+     "s": 463.717,
+     "e": 463.897
+    },
+    {
+     "w": "card.",
+     "s": 463.897,
+     "e": 464.197
+    },
+    {
+     "w": "And",
+     "s": 464.537,
+     "e": 464.797
+    },
+    {
+     "w": "the",
+     "s": 464.797,
+     "e": 464.937
+    },
+    {
+     "w": "card,",
+     "s": 464.937,
+     "e": 465.257
+    },
+    {
+     "w": "as",
+     "s": 465.517,
+     "e": 465.697
+    },
+    {
+     "w": "we",
+     "s": 465.697,
+     "e": 465.837
+    },
+    {
+     "w": "saw,",
+     "s": 465.837,
+     "e": 466.137
+    },
+    {
+     "w": "is",
+     "s": 466.517,
+     "e": 466.717
+    },
+    {
+     "w": "where",
+     "s": 466.717,
+     "e": 466.917
+    },
+    {
+     "w": "the",
+     "s": 466.917,
+     "e": 467.097
+    },
+    {
+     "w": "profit",
+     "s": 467.097,
+     "e": 467.337
+    },
+    {
+     "w": "is.",
+     "s": 467.337,
+     "e": 467.657
+    }
+   ]
+  },
+  {
+   "title": "Part 8: The price of the card (9:30)",
+   "start": 468.568,
+   "end": 517.579,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Timeline of fees: 1976 Price Club $25. 2017: $55 to $60. September 2024: $60 to $65. Executive $120 to $130."
+    },
+    {
+     "type": "say",
+     "text": "So what happens when Costco raises the price of the card itself?"
+    },
+    {
+     "type": "say",
+     "text": "In June 2017, the fee went from fifty five dollars to sixty. In September 2024, from sixty to sixty five. The Executive card went from one hundred twenty to one hundred thirty. About fifty two million members were affected."
+    },
+    {
+     "type": "cue",
+     "text": "Line chart: membership fee growth by quarter. About 14% in early fiscal 2026. 10.7% in Q3. 7.3% in Q4."
+    },
+    {
+     "type": "say",
+     "text": "You can see the hike in the numbers. In the first half of fiscal 2026, fee income grew about fourteen percent. By the last quarter, as the hike was fully counted, growth slowed to seven point three percent."
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Renewals still went up. 92.2% to 92.3%."
+    },
+    {
+     "type": "say",
+     "text": "And the members did not leave. The renewal rate actually went up, from ninety two point two to ninety two point three percent. Five dollars more, and almost nobody walked away."
+    },
+    {
+     "type": "cue",
+     "text": "pause"
+    },
+    {
+     "type": "say",
+     "text": "That is pricing power. And it is the reason Costco had too much cash."
+    }
+   ],
+   "words": [
+    {
+     "w": "So",
+     "s": 468.568,
+     "e": 469.068
+    },
+    {
+     "w": "what",
+     "s": 469.288,
+     "e": 469.428
+    },
+    {
+     "w": "happens",
+     "s": 469.428,
+     "e": 469.848
+    },
+    {
+     "w": "when",
+     "s": 469.848,
+     "e": 470.188
+    },
+    {
+     "w": "Costco",
+     "s": 470.188,
+     "e": 470.628
+    },
+    {
+     "w": "raises",
+     "s": 470.628,
+     "e": 471.068
+    },
+    {
+     "w": "the",
+     "s": 471.068,
+     "e": 471.348
+    },
+    {
+     "w": "price",
+     "s": 471.348,
+     "e": 471.548
+    },
+    {
+     "w": "of",
+     "s": 471.548,
+     "e": 471.748
+    },
+    {
+     "w": "the",
+     "s": 471.748,
+     "e": 471.868
+    },
+    {
+     "w": "card",
+     "s": 471.868,
+     "e": 472.048
+    },
+    {
+     "w": "itself?",
+     "s": 472.048,
+     "e": 472.388
+    },
+    {
+     "w": "In",
+     "s": 473.168,
+     "e": 473.348
+    },
+    {
+     "w": "June",
+     "s": 473.348,
+     "e": 473.588
+    },
+    {
+     "w": "2017,",
+     "s": 473.588,
+     "e": 474.508
+    },
+    {
+     "w": "the",
+     "s": 474.988,
+     "e": 475.038
+    },
+    {
+     "w": "fee",
+     "s": 474.988,
+     "e": 475.148
+    },
+    {
+     "w": "went",
+     "s": 475.148,
+     "e": 475.368
+    },
+    {
+     "w": "from",
+     "s": 475.368,
+     "e": 475.588
+    },
+    {
+     "w": "fifty",
+     "s": 475.743,
+     "e": 475.898
+    },
+    {
+     "w": "five",
+     "s": 475.898,
+     "e": 476.053
+    },
+    {
+     "w": "dollars",
+     "s": 476.053,
+     "e": 476.208
+    },
+    {
+     "w": "to",
+     "s": 476.208,
+     "e": 476.828
+    },
+    {
+     "w": "sixty.",
+     "s": 477.338,
+     "e": 477.848
+    },
+    {
+     "w": "In",
+     "s": 477.848,
+     "e": 478.068
+    },
+    {
+     "w": "September",
+     "s": 478.068,
+     "e": 478.448
+    },
+    {
+     "w": "2024,",
+     "s": 478.448,
+     "e": 479.208
+    },
+    {
+     "w": "from",
+     "s": 480.008,
+     "e": 480.058
+    },
+    {
+     "w": "sixty",
+     "s": 480.288,
+     "e": 480.528
+    },
+    {
+     "w": "to",
+     "s": 480.528,
+     "e": 480.828
+    },
+    {
+     "w": "sixty",
+     "s": 481.235,
+     "e": 481.641
+    },
+    {
+     "w": "five.",
+     "s": 481.641,
+     "e": 482.048
+    },
+    {
+     "w": "The",
+     "s": 482.048,
+     "e": 482.328
+    },
+    {
+     "w": "Executive",
+     "s": 482.328,
+     "e": 482.728
+    },
+    {
+     "w": "card",
+     "s": 482.728,
+     "e": 483.128
+    },
+    {
+     "w": "went",
+     "s": 483.128,
+     "e": 483.348
+    },
+    {
+     "w": "from",
+     "s": 483.348,
+     "e": 483.548
+    },
+    {
+     "w": "one",
+     "s": 483.723,
+     "e": 483.898
+    },
+    {
+     "w": "hundred",
+     "s": 483.898,
+     "e": 484.073
+    },
+    {
+     "w": "twenty",
+     "s": 484.073,
+     "e": 484.248
+    },
+    {
+     "w": "to",
+     "s": 484.248,
+     "e": 484.628
+    },
+    {
+     "w": "one",
+     "s": 484.963,
+     "e": 485.298
+    },
+    {
+     "w": "hundred",
+     "s": 485.298,
+     "e": 485.633
+    },
+    {
+     "w": "thirty.",
+     "s": 485.633,
+     "e": 485.968
+    },
+    {
+     "w": "About",
+     "s": 485.968,
+     "e": 486.228
+    },
+    {
+     "w": "fifty",
+     "s": 486.401,
+     "e": 486.575
+    },
+    {
+     "w": "two",
+     "s": 486.575,
+     "e": 486.748
+    },
+    {
+     "w": "million",
+     "s": 486.748,
+     "e": 487.008
+    },
+    {
+     "w": "members",
+     "s": 487.008,
+     "e": 487.468
+    },
+    {
+     "w": "were",
+     "s": 487.468,
+     "e": 487.708
+    },
+    {
+     "w": "affected.",
+     "s": 487.708,
+     "e": 488.048
+    },
+    {
+     "w": "You",
+     "s": 488.808,
+     "e": 488.968
+    },
+    {
+     "w": "can",
+     "s": 488.968,
+     "e": 489.128
+    },
+    {
+     "w": "see",
+     "s": 489.128,
+     "e": 489.328
+    },
+    {
+     "w": "the",
+     "s": 489.328,
+     "e": 489.468
+    },
+    {
+     "w": "hike",
+     "s": 489.468,
+     "e": 489.688
+    },
+    {
+     "w": "in",
+     "s": 489.688,
+     "e": 489.868
+    },
+    {
+     "w": "the",
+     "s": 489.868,
+     "e": 489.968
+    },
+    {
+     "w": "numbers.",
+     "s": 489.968,
+     "e": 490.268
+    },
+    {
+     "w": "In",
+     "s": 490.968,
+     "e": 491.128
+    },
+    {
+     "w": "the",
+     "s": 491.128,
+     "e": 491.228
+    },
+    {
+     "w": "first",
+     "s": 491.228,
+     "e": 491.448
+    },
+    {
+     "w": "half",
+     "s": 491.448,
+     "e": 491.728
+    },
+    {
+     "w": "of",
+     "s": 491.728,
+     "e": 491.988
+    },
+    {
+     "w": "fiscal",
+     "s": 491.988,
+     "e": 492.188
+    },
+    {
+     "w": "2026,",
+     "s": 492.188,
+     "e": 493.228
+    },
+    {
+     "w": "fee",
+     "s": 493.828,
+     "e": 494.008
+    },
+    {
+     "w": "income",
+     "s": 494.008,
+     "e": 494.368
+    },
+    {
+     "w": "grew",
+     "s": 494.368,
+     "e": 494.648
+    },
+    {
+     "w": "about",
+     "s": 494.648,
+     "e": 495.008
+    },
+    {
+     "w": "fourteen",
+     "s": 495.395,
+     "e": 495.781
+    },
+    {
+     "w": "percent.",
+     "s": 495.781,
+     "e": 496.168
+    },
+    {
+     "w": "By",
+     "s": 496.168,
+     "e": 496.728
+    },
+    {
+     "w": "the",
+     "s": 496.728,
+     "e": 496.868
+    },
+    {
+     "w": "last",
+     "s": 496.868,
+     "e": 497.128
+    },
+    {
+     "w": "quarter,",
+     "s": 497.128,
+     "e": 497.448
+    },
+    {
+     "w": "as",
+     "s": 497.668,
+     "e": 497.768
+    },
+    {
+     "w": "the",
+     "s": 497.768,
+     "e": 497.908
+    },
+    {
+     "w": "hike",
+     "s": 497.908,
+     "e": 498.068
+    },
+    {
+     "w": "was",
+     "s": 498.068,
+     "e": 498.248
+    },
+    {
+     "w": "fully",
+     "s": 498.248,
+     "e": 498.528
+    },
+    {
+     "w": "counted,",
+     "s": 498.528,
+     "e": 498.948
+    },
+    {
+     "w": "growth",
+     "s": 499.568,
+     "e": 499.628
+    },
+    {
+     "w": "slowed",
+     "s": 499.628,
+     "e": 500.008
+    },
+    {
+     "w": "to",
+     "s": 500.008,
+     "e": 500.248
+    },
+    {
+     "w": "seven",
+     "s": 500.464,
+     "e": 500.68
+    },
+    {
+     "w": "point",
+     "s": 500.68,
+     "e": 500.896
+    },
+    {
+     "w": "three",
+     "s": 500.896,
+     "e": 501.112
+    },
+    {
+     "w": "percent.",
+     "s": 501.112,
+     "e": 501.328
+    },
+    {
+     "w": "And",
+     "s": 501.328,
+     "e": 502.188
+    },
+    {
+     "w": "the",
+     "s": 502.188,
+     "e": 502.308
+    },
+    {
+     "w": "members",
+     "s": 502.308,
+     "e": 502.648
+    },
+    {
+     "w": "did",
+     "s": 502.648,
+     "e": 502.908
+    },
+    {
+     "w": "not",
+     "s": 502.908,
+     "e": 503.108
+    },
+    {
+     "w": "leave.",
+     "s": 503.108,
+     "e": 503.408
+    },
+    {
+     "w": "The",
+     "s": 504.048,
+     "e": 504.228
+    },
+    {
+     "w": "renewal",
+     "s": 504.228,
+     "e": 504.548
+    },
+    {
+     "w": "rate",
+     "s": 504.548,
+     "e": 504.888
+    },
+    {
+     "w": "actually",
+     "s": 504.888,
+     "e": 505.288
+    },
+    {
+     "w": "went",
+     "s": 505.288,
+     "e": 505.488
+    },
+    {
+     "w": "up,",
+     "s": 505.488,
+     "e": 505.808
+    },
+    {
+     "w": "from",
+     "s": 506.168,
+     "e": 506.348
+    },
+    {
+     "w": "ninety",
+     "s": 506.564,
+     "e": 506.78
+    },
+    {
+     "w": "two",
+     "s": 506.78,
+     "e": 506.996
+    },
+    {
+     "w": "point",
+     "s": 506.996,
+     "e": 507.212
+    },
+    {
+     "w": "two",
+     "s": 507.212,
+     "e": 507.428
+    },
+    {
+     "w": "to",
+     "s": 507.428,
+     "e": 507.768
+    },
+    {
+     "w": "ninety",
+     "s": 508.088,
+     "e": 508.408
+    },
+    {
+     "w": "two",
+     "s": 508.408,
+     "e": 508.728
+    },
+    {
+     "w": "point",
+     "s": 508.728,
+     "e": 509.048
+    },
+    {
+     "w": "three",
+     "s": 509.048,
+     "e": 509.368
+    },
+    {
+     "w": "percent.",
+     "s": 509.368,
+     "e": 509.688
+    },
+    {
+     "w": "Five",
+     "s": 509.688,
+     "e": 510.008
+    },
+    {
+     "w": "dollars",
+     "s": 510.008,
+     "e": 510.308
+    },
+    {
+     "w": "more,",
+     "s": 510.308,
+     "e": 510.588
+    },
+    {
+     "w": "and",
+     "s": 510.888,
+     "e": 511.008
+    },
+    {
+     "w": "almost",
+     "s": 511.008,
+     "e": 511.328
+    },
+    {
+     "w": "nobody",
+     "s": 511.328,
+     "e": 511.708
+    },
+    {
+     "w": "walked",
+     "s": 511.708,
+     "e": 512.028
+    },
+    {
+     "w": "away.",
+     "s": 512.028,
+     "e": 512.328
+    },
+    {
+     "w": "That",
+     "s": 513.008,
+     "e": 513.308
+    },
+    {
+     "w": "is",
+     "s": 513.308,
+     "e": 513.568
+    },
+    {
+     "w": "pricing",
+     "s": 513.568,
+     "e": 513.848
+    },
+    {
+     "w": "power.",
+     "s": 513.848,
+     "e": 514.208
+    },
+    {
+     "w": "And",
+     "s": 514.628,
+     "e": 515.028
+    },
+    {
+     "w": "it",
+     "s": 515.028,
+     "e": 515.188
+    },
+    {
+     "w": "is",
+     "s": 515.188,
+     "e": 515.348
+    },
+    {
+     "w": "the",
+     "s": 515.348,
+     "e": 515.508
+    },
+    {
+     "w": "reason",
+     "s": 515.508,
+     "e": 515.748
+    },
+    {
+     "w": "Costco",
+     "s": 515.748,
+     "e": 516.168
+    },
+    {
+     "w": "had",
+     "s": 516.168,
+     "e": 516.508
+    },
+    {
+     "w": "too",
+     "s": 516.508,
+     "e": 516.688
+    },
+    {
+     "w": "much",
+     "s": 516.688,
+     "e": 516.848
+    },
+    {
+     "w": "cash.",
+     "s": 516.848,
+     "e": 517.108
+    }
+   ]
+  },
+  {
+   "title": "Part 9: Why $13 billion, and why now (10:30)",
+   "start": 518.179,
+   "end": 592.03,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Ledger: Cash, August 31, 2025: $14.2 billion. August 30, 2026: $20.2 billion."
+    },
+    {
+     "type": "say",
+     "text": "At the end of fiscal 2026, Costco had twenty point two billion dollars in cash. A year before, it had fourteen point two. Six billion more in twelve months."
+    },
+    {
+     "type": "cue",
+     "text": "Bar: the $13.3B payout takes about two thirds of the cash bar."
+    },
+    {
+     "type": "say",
+     "text": "The special dividend takes about two thirds of that pile. On top of it, the board renewed a four billion dollar share buyback, running to November 2030."
+    },
+    {
+     "type": "cue",
+     "text": "Timeline dots: 2012, ..., December 2023 ($15 a share, about $6.7 billion), November 2026 ($30 a share, $13.3 billion). Label: sixth special since 2012."
+    },
+    {
+     "type": "say",
+     "text": "This is not the first time. It is Costco's sixth special dividend since 2012. The last one, in December 2023, was fifteen dollars a share, about six point seven billion dollars. This one is double."
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Cash it cannot spend fast enough."
+    },
+    {
+     "type": "say",
+     "text": "The message is simple. Costco makes more cash than it can spend on new warehouses. It runs nine hundred thirty nine of them, and it still cannot use it all."
+    },
+    {
+     "type": "cue",
+     "text": "Ledger: Stock price to expected profit: about 40x. Stock: about 17% below its May peak."
+    },
+    {
+     "type": "say",
+     "text": "Investors pay for that. In September, the stock traded at about forty times next year's expected profit, even after falling about seventeen percent from its May peak. Nvidia, in mid November, was about twelve times. Investors paid more for each dollar of warehouse club profit than for each dollar of AI chip profit."
+    },
+    {
+     "type": "cue",
+     "text": "Disclaimer strip: Education only. Not financial advice."
+    },
+    {
+     "type": "say",
+     "text": "Whether that price is too high is not something this video can tell you. But it tells you how much the market trusts the card."
+    }
+   ],
+   "words": [
+    {
+     "w": "At",
+     "s": 518.179,
+     "e": 518.619
+    },
+    {
+     "w": "the",
+     "s": 518.619,
+     "e": 518.759
+    },
+    {
+     "w": "end",
+     "s": 518.759,
+     "e": 519.019
+    },
+    {
+     "w": "of",
+     "s": 519.019,
+     "e": 519.199
+    },
+    {
+     "w": "fiscal",
+     "s": 519.199,
+     "e": 519.499
+    },
+    {
+     "w": "2026,",
+     "s": 519.499,
+     "e": 520.759
+    },
+    {
+     "w": "Costco",
+     "s": 521.299,
+     "e": 521.579
+    },
+    {
+     "w": "had",
+     "s": 521.579,
+     "e": 521.959
+    },
+    {
+     "w": "twenty",
+     "s": 522.234,
+     "e": 522.509
+    },
+    {
+     "w": "point",
+     "s": 522.509,
+     "e": 522.784
+    },
+    {
+     "w": "two",
+     "s": 522.784,
+     "e": 523.059
+    },
+    {
+     "w": "billion",
+     "s": 523.059,
+     "e": 523.519
+    },
+    {
+     "w": "dollars",
+     "s": 523.519,
+     "e": 523.569
+    },
+    {
+     "w": "in",
+     "s": 523.519,
+     "e": 524.239
+    },
+    {
+     "w": "cash.",
+     "s": 524.239,
+     "e": 524.619
+    },
+    {
+     "w": "A",
+     "s": 525.139,
+     "e": 525.419
+    },
+    {
+     "w": "year",
+     "s": 525.419,
+     "e": 525.579
+    },
+    {
+     "w": "before,",
+     "s": 525.579,
+     "e": 525.999
+    },
+    {
+     "w": "it",
+     "s": 526.239,
+     "e": 526.339
+    },
+    {
+     "w": "had",
+     "s": 526.339,
+     "e": 526.539
+    },
+    {
+     "w": "fourteen",
+     "s": 526.903,
+     "e": 527.267
+    },
+    {
+     "w": "point",
+     "s": 527.267,
+     "e": 527.631
+    },
+    {
+     "w": "two.",
+     "s": 527.631,
+     "e": 527.995
+    },
+    {
+     "w": "Six",
+     "s": 527.995,
+     "e": 528.359
+    },
+    {
+     "w": "billion",
+     "s": 528.359,
+     "e": 528.759
+    },
+    {
+     "w": "more",
+     "s": 528.759,
+     "e": 529.199
+    },
+    {
+     "w": "in",
+     "s": 529.199,
+     "e": 529.479
+    },
+    {
+     "w": "twelve",
+     "s": 529.619,
+     "e": 529.759
+    },
+    {
+     "w": "months.",
+     "s": 529.759,
+     "e": 530.099
+    },
+    {
+     "w": "The",
+     "s": 530.879,
+     "e": 531.159
+    },
+    {
+     "w": "special",
+     "s": 531.159,
+     "e": 531.519
+    },
+    {
+     "w": "dividend",
+     "s": 531.519,
+     "e": 531.959
+    },
+    {
+     "w": "takes",
+     "s": 531.959,
+     "e": 532.279
+    },
+    {
+     "w": "about",
+     "s": 532.279,
+     "e": 532.619
+    },
+    {
+     "w": "two",
+     "s": 532.619,
+     "e": 532.979
+    },
+    {
+     "w": "thirds",
+     "s": 532.979,
+     "e": 533.219
+    },
+    {
+     "w": "of",
+     "s": 533.219,
+     "e": 533.439
+    },
+    {
+     "w": "that",
+     "s": 533.439,
+     "e": 533.619
+    },
+    {
+     "w": "pile.",
+     "s": 533.619,
+     "e": 533.919
+    },
+    {
+     "w": "On",
+     "s": 534.479,
+     "e": 534.679
+    },
+    {
+     "w": "top",
+     "s": 534.679,
+     "e": 534.859
+    },
+    {
+     "w": "of",
+     "s": 534.859,
+     "e": 535.019
+    },
+    {
+     "w": "it,",
+     "s": 535.019,
+     "e": 535.199
+    },
+    {
+     "w": "the",
+     "s": 535.499,
+     "e": 535.619
+    },
+    {
+     "w": "board",
+     "s": 535.619,
+     "e": 535.859
+    },
+    {
+     "w": "renewed",
+     "s": 535.859,
+     "e": 536.259
+    },
+    {
+     "w": "a",
+     "s": 536.259,
+     "e": 536.499
+    },
+    {
+     "w": "four",
+     "s": 536.669,
+     "e": 536.839
+    },
+    {
+     "w": "billion",
+     "s": 536.839,
+     "e": 537.259
+    },
+    {
+     "w": "dollar",
+     "s": 537.259,
+     "e": 537.309
+    },
+    {
+     "w": "share",
+     "s": 537.259,
+     "e": 537.799
+    },
+    {
+     "w": "buyback,",
+     "s": 537.799,
+     "e": 538.359
+    },
+    {
+     "w": "running",
+     "s": 538.579,
+     "e": 538.859
+    },
+    {
+     "w": "to",
+     "s": 538.859,
+     "e": 539.179
+    },
+    {
+     "w": "November",
+     "s": 539.179,
+     "e": 539.519
+    },
+    {
+     "w": "2030.",
+     "s": 539.519,
+     "e": 540.179
+    },
+    {
+     "w": "This",
+     "s": 540.959,
+     "e": 541.139
+    },
+    {
+     "w": "is",
+     "s": 541.139,
+     "e": 541.279
+    },
+    {
+     "w": "not",
+     "s": 541.279,
+     "e": 541.499
+    },
+    {
+     "w": "the",
+     "s": 541.499,
+     "e": 541.699
+    },
+    {
+     "w": "first",
+     "s": 541.699,
+     "e": 541.919
+    },
+    {
+     "w": "time.",
+     "s": 541.919,
+     "e": 542.259
+    },
+    {
+     "w": "It",
+     "s": 542.619,
+     "e": 542.859
+    },
+    {
+     "w": "is",
+     "s": 542.859,
+     "e": 543.039
+    },
+    {
+     "w": "Costco's",
+     "s": 543.039,
+     "e": 543.659
+    },
+    {
+     "w": "sixth",
+     "s": 543.659,
+     "e": 544.239
+    },
+    {
+     "w": "special",
+     "s": 544.239,
+     "e": 544.839
+    },
+    {
+     "w": "dividend",
+     "s": 544.839,
+     "e": 545.239
+    },
+    {
+     "w": "since",
+     "s": 545.239,
+     "e": 545.619
+    },
+    {
+     "w": "2012.",
+     "s": 545.619,
+     "e": 546.219
+    },
+    {
+     "w": "The",
+     "s": 546.219,
+     "e": 547.099
+    },
+    {
+     "w": "last",
+     "s": 547.099,
+     "e": 547.339
+    },
+    {
+     "w": "one,",
+     "s": 547.339,
+     "e": 547.599
+    },
+    {
+     "w": "in",
+     "s": 547.719,
+     "e": 547.879
+    },
+    {
+     "w": "December",
+     "s": 547.879,
+     "e": 548.179
+    },
+    {
+     "w": "2023,",
+     "s": 548.179,
+     "e": 549.159
+    },
+    {
+     "w": "was",
+     "s": 549.519,
+     "e": 549.699
+    },
+    {
+     "w": "fifteen",
+     "s": 549.879,
+     "e": 550.059
+    },
+    {
+     "w": "dollars",
+     "s": 550.059,
+     "e": 550.239
+    },
+    {
+     "w": "a",
+     "s": 550.239,
+     "e": 550.719
+    },
+    {
+     "w": "share,",
+     "s": 550.719,
+     "e": 550.959
+    },
+    {
+     "w": "about",
+     "s": 551.379,
+     "e": 551.659
+    },
+    {
+     "w": "six",
+     "s": 551.914,
+     "e": 552.169
+    },
+    {
+     "w": "point",
+     "s": 552.169,
+     "e": 552.424
+    },
+    {
+     "w": "seven",
+     "s": 552.424,
+     "e": 552.679
+    },
+    {
+     "w": "billion",
+     "s": 552.679,
+     "e": 552.919
+    },
+    {
+     "w": "dollars.",
+     "s": 553.319,
+     "e": 553.719
+    },
+    {
+     "w": "This",
+     "s": 553.719,
+     "e": 554.219
+    },
+    {
+     "w": "one",
+     "s": 554.219,
+     "e": 554.439
+    },
+    {
+     "w": "is",
+     "s": 554.439,
+     "e": 554.699
+    },
+    {
+     "w": "double.",
+     "s": 554.699,
+     "e": 554.899
+    },
+    {
+     "w": "The",
+     "s": 555.659,
+     "e": 555.819
+    },
+    {
+     "w": "message",
+     "s": 555.819,
+     "e": 556.159
+    },
+    {
+     "w": "is",
+     "s": 556.159,
+     "e": 556.399
+    },
+    {
+     "w": "simple.",
+     "s": 556.399,
+     "e": 556.739
+    },
+    {
+     "w": "Costco",
+     "s": 557.399,
+     "e": 557.739
+    },
+    {
+     "w": "makes",
+     "s": 557.739,
+     "e": 558.019
+    },
+    {
+     "w": "more",
+     "s": 558.019,
+     "e": 558.359
+    },
+    {
+     "w": "cash",
+     "s": 558.359,
+     "e": 558.719
+    },
+    {
+     "w": "than",
+     "s": 558.719,
+     "e": 558.999
+    },
+    {
+     "w": "it",
+     "s": 558.999,
+     "e": 559.099
+    },
+    {
+     "w": "can",
+     "s": 559.099,
+     "e": 559.259
+    },
+    {
+     "w": "spend",
+     "s": 559.259,
+     "e": 559.559
+    },
+    {
+     "w": "on",
+     "s": 559.559,
+     "e": 559.859
+    },
+    {
+     "w": "new",
+     "s": 559.859,
+     "e": 560.059
+    },
+    {
+     "w": "warehouses.",
+     "s": 560.059,
+     "e": 560.499
+    },
+    {
+     "w": "It",
+     "s": 561.159,
+     "e": 561.339
+    },
+    {
+     "w": "runs",
+     "s": 561.339,
+     "e": 561.679
+    },
+    {
+     "w": "nine",
+     "s": 561.871,
+     "e": 562.063
+    },
+    {
+     "w": "hundred",
+     "s": 562.063,
+     "e": 562.255
+    },
+    {
+     "w": "thirty",
+     "s": 562.255,
+     "e": 562.447
+    },
+    {
+     "w": "nine",
+     "s": 562.447,
+     "e": 562.639
+    },
+    {
+     "w": "of",
+     "s": 562.639,
+     "e": 562.979
+    },
+    {
+     "w": "them,",
+     "s": 562.979,
+     "e": 563.159
+    },
+    {
+     "w": "and",
+     "s": 563.479,
+     "e": 563.739
+    },
+    {
+     "w": "it",
+     "s": 563.739,
+     "e": 563.879
+    },
+    {
+     "w": "still",
+     "s": 563.879,
+     "e": 564.159
+    },
+    {
+     "w": "cannot",
+     "s": 564.159,
+     "e": 564.439
+    },
+    {
+     "w": "use",
+     "s": 564.439,
+     "e": 564.739
+    },
+    {
+     "w": "it",
+     "s": 564.739,
+     "e": 564.859
+    },
+    {
+     "w": "all.",
+     "s": 564.859,
+     "e": 565.099
+    },
+    {
+     "w": "Investors",
+     "s": 566.039,
+     "e": 566.089
+    },
+    {
+     "w": "pay",
+     "s": 566.039,
+     "e": 566.359
+    },
+    {
+     "w": "for",
+     "s": 566.359,
+     "e": 566.559
+    },
+    {
+     "w": "that.",
+     "s": 566.559,
+     "e": 566.779
+    },
+    {
+     "w": "In",
+     "s": 567.299,
+     "e": 567.519
+    },
+    {
+     "w": "September,",
+     "s": 567.519,
+     "e": 567.939
+    },
+    {
+     "w": "the",
+     "s": 568.179,
+     "e": 568.299
+    },
+    {
+     "w": "stock",
+     "s": 568.299,
+     "e": 568.559
+    },
+    {
+     "w": "traded",
+     "s": 568.559,
+     "e": 568.939
+    },
+    {
+     "w": "at",
+     "s": 568.939,
+     "e": 569.159
+    },
+    {
+     "w": "about",
+     "s": 569.159,
+     "e": 569.399
+    },
+    {
+     "w": "forty",
+     "s": 569.619,
+     "e": 569.839
+    },
+    {
+     "w": "times",
+     "s": 569.839,
+     "e": 570.299
+    },
+    {
+     "w": "next",
+     "s": 570.299,
+     "e": 570.639
+    },
+    {
+     "w": "year's",
+     "s": 570.639,
+     "e": 571.039
+    },
+    {
+     "w": "expected",
+     "s": 571.039,
+     "e": 571.379
+    },
+    {
+     "w": "profit,",
+     "s": 571.379,
+     "e": 571.819
+    },
+    {
+     "w": "even",
+     "s": 572.299,
+     "e": 572.599
+    },
+    {
+     "w": "after",
+     "s": 572.659,
+     "e": 572.939
+    },
+    {
+     "w": "falling",
+     "s": 572.939,
+     "e": 573.299
+    },
+    {
+     "w": "about",
+     "s": 573.299,
+     "e": 573.599
+    },
+    {
+     "w": "seventeen",
+     "s": 573.912,
+     "e": 574.226
+    },
+    {
+     "w": "percent",
+     "s": 574.226,
+     "e": 574.539
+    },
+    {
+     "w": "from",
+     "s": 574.539,
+     "e": 574.839
+    },
+    {
+     "w": "its",
+     "s": 574.839,
+     "e": 574.999
+    },
+    {
+     "w": "May",
+     "s": 574.999,
+     "e": 575.219
+    },
+    {
+     "w": "peak.",
+     "s": 575.219,
+     "e": 575.519
+    },
+    {
+     "w": "Nvidia,",
+     "s": 576.539,
+     "e": 576.589
+    },
+    {
+     "w": "in",
+     "s": 576.539,
+     "e": 576.979
+    },
+    {
+     "w": "mid",
+     "s": 576.979,
+     "e": 577.139
+    },
+    {
+     "w": "November,",
+     "s": 577.139,
+     "e": 577.499
+    },
+    {
+     "w": "was",
+     "s": 577.499,
+     "e": 577.859
+    },
+    {
+     "w": "about",
+     "s": 577.859,
+     "e": 578.119
+    },
+    {
+     "w": "twelve",
+     "s": 578.239,
+     "e": 578.359
+    },
+    {
+     "w": "times.",
+     "s": 578.359,
+     "e": 578.719
+    },
+    {
+     "w": "Investors",
+     "s": 579.319,
+     "e": 579.699
+    },
+    {
+     "w": "paid",
+     "s": 579.699,
+     "e": 580.039
+    },
+    {
+     "w": "more",
+     "s": 580.039,
+     "e": 580.359
+    },
+    {
+     "w": "for",
+     "s": 580.359,
+     "e": 580.559
+    },
+    {
+     "w": "each",
+     "s": 580.559,
+     "e": 580.819
+    },
+    {
+     "w": "dollar",
+     "s": 580.819,
+     "e": 581.079
+    },
+    {
+     "w": "of",
+     "s": 581.079,
+     "e": 581.299
+    },
+    {
+     "w": "warehouse",
+     "s": 581.299,
+     "e": 581.659
+    },
+    {
+     "w": "club",
+     "s": 581.659,
+     "e": 581.959
+    },
+    {
+     "w": "profit",
+     "s": 581.959,
+     "e": 582.359
+    },
+    {
+     "w": "than",
+     "s": 582.359,
+     "e": 582.859
+    },
+    {
+     "w": "for",
+     "s": 582.859,
+     "e": 583.039
+    },
+    {
+     "w": "each",
+     "s": 583.039,
+     "e": 583.319
+    },
+    {
+     "w": "dollar",
+     "s": 583.319,
+     "e": 583.619
+    },
+    {
+     "w": "of",
+     "s": 583.619,
+     "e": 583.819
+    },
+    {
+     "w": "AI",
+     "s": 583.819,
+     "e": 584.099
+    },
+    {
+     "w": "chip",
+     "s": 584.099,
+     "e": 584.359
+    },
+    {
+     "w": "profit.",
+     "s": 584.359,
+     "e": 584.739
+    },
+    {
+     "w": "Whether",
+     "s": 585.379,
+     "e": 585.619
+    },
+    {
+     "w": "that",
+     "s": 585.619,
+     "e": 585.839
+    },
+    {
+     "w": "price",
+     "s": 585.839,
+     "e": 586.039
+    },
+    {
+     "w": "is",
+     "s": 586.039,
+     "e": 586.239
+    },
+    {
+     "w": "too",
+     "s": 586.239,
+     "e": 586.379
+    },
+    {
+     "w": "high",
+     "s": 586.379,
+     "e": 586.679
+    },
+    {
+     "w": "is",
+     "s": 586.679,
+     "e": 586.939
+    },
+    {
+     "w": "not",
+     "s": 586.939,
+     "e": 587.139
+    },
+    {
+     "w": "something",
+     "s": 587.139,
+     "e": 587.479
+    },
+    {
+     "w": "this",
+     "s": 587.479,
+     "e": 587.699
+    },
+    {
+     "w": "video",
+     "s": 587.699,
+     "e": 587.979
+    },
+    {
+     "w": "can",
+     "s": 587.979,
+     "e": 588.219
+    },
+    {
+     "w": "tell",
+     "s": 588.219,
+     "e": 588.379
+    },
+    {
+     "w": "you.",
+     "s": 588.379,
+     "e": 588.679
+    },
+    {
+     "w": "But",
+     "s": 588.999,
+     "e": 589.319
+    },
+    {
+     "w": "it",
+     "s": 589.319,
+     "e": 589.459
+    },
+    {
+     "w": "tells",
+     "s": 589.459,
+     "e": 589.639
+    },
+    {
+     "w": "you",
+     "s": 589.639,
+     "e": 589.879
+    },
+    {
+     "w": "how",
+     "s": 589.879,
+     "e": 590.099
+    },
+    {
+     "w": "much",
+     "s": 590.099,
+     "e": 590.319
+    },
+    {
+     "w": "the",
+     "s": 590.319,
+     "e": 590.559
+    },
+    {
+     "w": "market",
+     "s": 590.559,
+     "e": 590.839
+    },
+    {
+     "w": "trusts",
+     "s": 590.839,
+     "e": 591.319
+    },
+    {
+     "w": "the",
+     "s": 591.319,
+     "e": 591.579
+    },
+    {
+     "w": "card.",
+     "s": 591.579,
+     "e": 591.779
+    }
+   ]
+  },
+  {
+   "title": "Part 10: The lesson (12:00)",
+   "start": 592.63,
+   "end": 651.641,
+   "items": [
+    {
+     "type": "cue",
+     "text": "Split screen: the hot dog at $1.50 on the left, the $13.3 billion check on the right."
+    },
+    {
+     "type": "say",
+     "text": "Go back to the two numbers from the start. A hot dog that has not changed price in forty one years. And a thirteen billion dollar check."
+    },
+    {
+     "type": "say",
+     "text": "They are not opposites. They are the same plan."
+    },
+    {
+     "type": "cue",
+     "text": "Loop diagram returns, now labeled with real numbers: 84.1M members, $297B sales, 14% cap, 92.3% renewal, $5.9B fees."
+    },
+    {
+     "type": "say",
+     "text": "Sell goods almost at cost, so people trust the prices. Trust makes ninety two percent of members renew. Renewals bring nearly six billion dollars a year in fees that cost almost nothing to collect. And that money piles up until the only thing left to do is hand it back."
+    },
+    {
+     "type": "cue",
+     "text": "Photo: Jim Sinegal. Quote card: \"We want to build a company that will still be here 50 and 60 years from now.\""
+    },
+    {
+     "type": "say",
+     "text": "Jim Sinegal once said he wanted to build a company that would still be here fifty or sixty years later. It has been forty three years. The hot dog is still a dollar fifty."
+    },
+    {
+     "type": "cue",
+     "text": "pause"
+    },
+    {
+     "type": "cue",
+     "text": "Kinetic text: Costco is not a store that sells memberships. It is a membership that runs a store."
+    },
+    {
+     "type": "say",
+     "text": "Costco is not a store that sells memberships. It is a membership that happens to run a store."
+    },
+    {
+     "type": "cue",
+     "text": "End card: next video."
+    },
+    {
+     "type": "say",
+     "text": "Costco's value rests on a plastic card. Nvidia's rested on one man. Watch what happened when he left, next."
+    }
+   ],
+   "words": [
+    {
+     "w": "Go",
+     "s": 592.63,
+     "e": 593.05
+    },
+    {
+     "w": "back",
+     "s": 593.05,
+     "e": 593.37
+    },
+    {
+     "w": "to",
+     "s": 593.37,
+     "e": 593.65
+    },
+    {
+     "w": "the",
+     "s": 593.65,
+     "e": 593.77
+    },
+    {
+     "w": "two",
+     "s": 593.77,
+     "e": 594.05
+    },
+    {
+     "w": "numbers",
+     "s": 594.05,
+     "e": 594.47
+    },
+    {
+     "w": "from",
+     "s": 594.47,
+     "e": 594.79
+    },
+    {
+     "w": "the",
+     "s": 594.79,
+     "e": 594.97
+    },
+    {
+     "w": "start.",
+     "s": 594.97,
+     "e": 595.29
+    },
+    {
+     "w": "A",
+     "s": 595.95,
+     "e": 596.09
+    },
+    {
+     "w": "hot",
+     "s": 596.09,
+     "e": 596.31
+    },
+    {
+     "w": "dog",
+     "s": 596.31,
+     "e": 596.55
+    },
+    {
+     "w": "that",
+     "s": 596.55,
+     "e": 596.79
+    },
+    {
+     "w": "has",
+     "s": 596.79,
+     "e": 596.97
+    },
+    {
+     "w": "not",
+     "s": 596.97,
+     "e": 597.31
+    },
+    {
+     "w": "changed",
+     "s": 597.31,
+     "e": 597.65
+    },
+    {
+     "w": "price",
+     "s": 597.65,
+     "e": 598.07
+    },
+    {
+     "w": "in",
+     "s": 598.07,
+     "e": 598.43
+    },
+    {
+     "w": "forty",
+     "s": 598.597,
+     "e": 598.763
+    },
+    {
+     "w": "one",
+     "s": 598.763,
+     "e": 598.93
+    },
+    {
+     "w": "years.",
+     "s": 598.93,
+     "e": 599.51
+    },
+    {
+     "w": "And",
+     "s": 600.05,
+     "e": 600.35
+    },
+    {
+     "w": "a",
+     "s": 600.35,
+     "e": 600.51
+    },
+    {
+     "w": "thirteen",
+     "s": 600.8,
+     "e": 601.09
+    },
+    {
+     "w": "billion",
+     "s": 601.09,
+     "e": 601.69
+    },
+    {
+     "w": "dollar",
+     "s": 601.69,
+     "e": 601.74
+    },
+    {
+     "w": "check.",
+     "s": 601.69,
+     "e": 602.35
+    },
+    {
+     "w": "They",
+     "s": 603.03,
+     "e": 603.23
+    },
+    {
+     "w": "are",
+     "s": 603.23,
+     "e": 603.35
+    },
+    {
+     "w": "not",
+     "s": 603.35,
+     "e": 603.61
+    },
+    {
+     "w": "opposites.",
+     "s": 603.61,
+     "e": 604.29
+    },
+    {
+     "w": "They",
+     "s": 604.77,
+     "e": 604.93
+    },
+    {
+     "w": "are",
+     "s": 604.93,
+     "e": 605.07
+    },
+    {
+     "w": "the",
+     "s": 605.07,
+     "e": 605.23
+    },
+    {
+     "w": "same",
+     "s": 605.23,
+     "e": 605.55
+    },
+    {
+     "w": "plan.",
+     "s": 605.55,
+     "e": 605.97
+    },
+    {
+     "w": "Sell",
+     "s": 606.93,
+     "e": 607.07
+    },
+    {
+     "w": "goods",
+     "s": 607.07,
+     "e": 607.51
+    },
+    {
+     "w": "almost",
+     "s": 607.51,
+     "e": 608.01
+    },
+    {
+     "w": "at",
+     "s": 608.01,
+     "e": 608.37
+    },
+    {
+     "w": "cost,",
+     "s": 608.37,
+     "e": 608.77
+    },
+    {
+     "w": "so",
+     "s": 609.21,
+     "e": 609.39
+    },
+    {
+     "w": "people",
+     "s": 609.39,
+     "e": 609.71
+    },
+    {
+     "w": "trust",
+     "s": 609.71,
+     "e": 610.07
+    },
+    {
+     "w": "the",
+     "s": 610.07,
+     "e": 610.35
+    },
+    {
+     "w": "prices.",
+     "s": 610.35,
+     "e": 610.73
+    },
+    {
+     "w": "Trust",
+     "s": 611.73,
+     "e": 611.91
+    },
+    {
+     "w": "makes",
+     "s": 611.91,
+     "e": 612.31
+    },
+    {
+     "w": "ninety",
+     "s": 612.595,
+     "e": 612.88
+    },
+    {
+     "w": "two",
+     "s": 612.88,
+     "e": 613.165
+    },
+    {
+     "w": "percent",
+     "s": 613.165,
+     "e": 613.45
+    },
+    {
+     "w": "of",
+     "s": 613.45,
+     "e": 613.69
+    },
+    {
+     "w": "members",
+     "s": 613.69,
+     "e": 614.03
+    },
+    {
+     "w": "renew.",
+     "s": 614.03,
+     "e": 614.41
+    },
+    {
+     "w": "Renewals",
+     "s": 615.39,
+     "e": 615.69
+    },
+    {
+     "w": "bring",
+     "s": 615.69,
+     "e": 615.91
+    },
+    {
+     "w": "nearly",
+     "s": 615.91,
+     "e": 616.25
+    },
+    {
+     "w": "six",
+     "s": 616.48,
+     "e": 616.71
+    },
+    {
+     "w": "billion",
+     "s": 616.71,
+     "e": 617.17
+    },
+    {
+     "w": "dollars",
+     "s": 617.17,
+     "e": 617.22
+    },
+    {
+     "w": "a",
+     "s": 617.17,
+     "e": 617.69
+    },
+    {
+     "w": "year",
+     "s": 617.69,
+     "e": 617.91
+    },
+    {
+     "w": "in",
+     "s": 617.91,
+     "e": 618.17
+    },
+    {
+     "w": "fees",
+     "s": 618.17,
+     "e": 618.51
+    },
+    {
+     "w": "that",
+     "s": 618.51,
+     "e": 619.13
+    },
+    {
+     "w": "cost",
+     "s": 619.13,
+     "e": 619.37
+    },
+    {
+     "w": "almost",
+     "s": 619.37,
+     "e": 619.77
+    },
+    {
+     "w": "nothing",
+     "s": 619.77,
+     "e": 620.17
+    },
+    {
+     "w": "to",
+     "s": 620.17,
+     "e": 620.49
+    },
+    {
+     "w": "collect.",
+     "s": 620.49,
+     "e": 620.83
+    },
+    {
+     "w": "And",
+     "s": 620.83,
+     "e": 621.63
+    },
+    {
+     "w": "that",
+     "s": 621.63,
+     "e": 621.85
+    },
+    {
+     "w": "money",
+     "s": 621.85,
+     "e": 622.17
+    },
+    {
+     "w": "piles",
+     "s": 622.17,
+     "e": 622.55
+    },
+    {
+     "w": "up",
+     "s": 622.55,
+     "e": 622.93
+    },
+    {
+     "w": "until",
+     "s": 622.93,
+     "e": 623.61
+    },
+    {
+     "w": "the",
+     "s": 623.61,
+     "e": 623.79
+    },
+    {
+     "w": "only",
+     "s": 623.79,
+     "e": 624.05
+    },
+    {
+     "w": "thing",
+     "s": 624.05,
+     "e": 624.37
+    },
+    {
+     "w": "left",
+     "s": 624.37,
+     "e": 624.59
+    },
+    {
+     "w": "to",
+     "s": 624.59,
+     "e": 624.81
+    },
+    {
+     "w": "do",
+     "s": 624.81,
+     "e": 625.17
+    },
+    {
+     "w": "is",
+     "s": 625.17,
+     "e": 625.59
+    },
+    {
+     "w": "hand",
+     "s": 625.59,
+     "e": 625.81
+    },
+    {
+     "w": "it",
+     "s": 625.81,
+     "e": 625.97
+    },
+    {
+     "w": "back.",
+     "s": 625.97,
+     "e": 626.47
+    },
+    {
+     "w": "Jim",
+     "s": 627.21,
+     "e": 627.31
+    },
+    {
+     "w": "Sinegal",
+     "s": 627.31,
+     "e": 627.87
+    },
+    {
+     "w": "once",
+     "s": 627.87,
+     "e": 628.19
+    },
+    {
+     "w": "said",
+     "s": 628.19,
+     "e": 628.51
+    },
+    {
+     "w": "he",
+     "s": 628.51,
+     "e": 628.75
+    },
+    {
+     "w": "wanted",
+     "s": 628.75,
+     "e": 628.99
+    },
+    {
+     "w": "to",
+     "s": 628.99,
+     "e": 629.21
+    },
+    {
+     "w": "build",
+     "s": 629.21,
+     "e": 629.37
+    },
+    {
+     "w": "a",
+     "s": 629.37,
+     "e": 629.57
+    },
+    {
+     "w": "company",
+     "s": 629.57,
+     "e": 629.89
+    },
+    {
+     "w": "that",
+     "s": 629.89,
+     "e": 630.17
+    },
+    {
+     "w": "would",
+     "s": 630.17,
+     "e": 630.29
+    },
+    {
+     "w": "still",
+     "s": 630.29,
+     "e": 630.61
+    },
+    {
+     "w": "be",
+     "s": 630.61,
+     "e": 630.85
+    },
+    {
+     "w": "here",
+     "s": 630.85,
+     "e": 631.15
+    },
+    {
+     "w": "fifty",
+     "s": 631.38,
+     "e": 631.61
+    },
+    {
+     "w": "or",
+     "s": 631.61,
+     "e": 631.87
+    },
+    {
+     "w": "sixty",
+     "s": 632.07,
+     "e": 632.27
+    },
+    {
+     "w": "years",
+     "s": 632.27,
+     "e": 632.57
+    },
+    {
+     "w": "later.",
+     "s": 632.57,
+     "e": 632.99
+    },
+    {
+     "w": "It",
+     "s": 633.61,
+     "e": 633.75
+    },
+    {
+     "w": "has",
+     "s": 633.75,
+     "e": 633.91
+    },
+    {
+     "w": "been",
+     "s": 633.91,
+     "e": 634.19
+    },
+    {
+     "w": "forty",
+     "s": 634.33,
+     "e": 634.47
+    },
+    {
+     "w": "three",
+     "s": 634.47,
+     "e": 634.61
+    },
+    {
+     "w": "years.",
+     "s": 634.61,
+     "e": 635.13
+    },
+    {
+     "w": "The",
+     "s": 635.57,
+     "e": 635.75
+    },
+    {
+     "w": "hot",
+     "s": 635.75,
+     "e": 635.95
+    },
+    {
+     "w": "dog",
+     "s": 635.95,
+     "e": 636.17
+    },
+    {
+     "w": "is",
+     "s": 636.17,
+     "e": 636.35
+    },
+    {
+     "w": "still",
+     "s": 636.35,
+     "e": 636.61
+    },
+    {
+     "w": "a",
+     "s": 637.1,
+     "e": 637.59
+    },
+    {
+     "w": "dollar",
+     "s": 637.59,
+     "e": 638.08
+    },
+    {
+     "w": "fifty.",
+     "s": 638.08,
+     "e": 638.57
+    },
+    {
+     "w": "Costco",
+     "s": 638.57,
+     "e": 638.62
+    },
+    {
+     "w": "is",
+     "s": 638.57,
+     "e": 638.85
+    },
+    {
+     "w": "not",
+     "s": 638.85,
+     "e": 639.11
+    },
+    {
+     "w": "a",
+     "s": 639.11,
+     "e": 639.33
+    },
+    {
+     "w": "store",
+     "s": 639.33,
+     "e": 639.59
+    },
+    {
+     "w": "that",
+     "s": 639.59,
+     "e": 639.85
+    },
+    {
+     "w": "sells",
+     "s": 639.85,
+     "e": 640.17
+    },
+    {
+     "w": "memberships.",
+     "s": 640.17,
+     "e": 640.87
+    },
+    {
+     "w": "It",
+     "s": 641.31,
+     "e": 641.41
+    },
+    {
+     "w": "is",
+     "s": 641.41,
+     "e": 641.53
+    },
+    {
+     "w": "a",
+     "s": 641.53,
+     "e": 641.67
+    },
+    {
+     "w": "membership",
+     "s": 641.67,
+     "e": 642.03
+    },
+    {
+     "w": "that",
+     "s": 642.03,
+     "e": 642.39
+    },
+    {
+     "w": "happens",
+     "s": 642.39,
+     "e": 642.71
+    },
+    {
+     "w": "to",
+     "s": 642.71,
+     "e": 642.97
+    },
+    {
+     "w": "run",
+     "s": 642.97,
+     "e": 643.11
+    },
+    {
+     "w": "a",
+     "s": 643.11,
+     "e": 643.25
+    },
+    {
+     "w": "store.",
+     "s": 643.25,
+     "e": 643.51
+    },
+    {
+     "w": "Costco's",
+     "s": 644.43,
+     "e": 644.73
+    },
+    {
+     "w": "value",
+     "s": 644.73,
+     "e": 645.05
+    },
+    {
+     "w": "rests",
+     "s": 645.05,
+     "e": 645.43
+    },
+    {
+     "w": "on",
+     "s": 645.43,
+     "e": 645.69
+    },
+    {
+     "w": "a",
+     "s": 645.69,
+     "e": 645.81
+    },
+    {
+     "w": "plastic",
+     "s": 645.81,
+     "e": 646.13
+    },
+    {
+     "w": "card.",
+     "s": 646.13,
+     "e": 646.51
+    },
+    {
+     "w": "Nvidia's",
+     "s": 647.09,
+     "e": 647.63
+    },
+    {
+     "w": "rested",
+     "s": 647.63,
+     "e": 647.93
+    },
+    {
+     "w": "on",
+     "s": 647.93,
+     "e": 648.25
+    },
+    {
+     "w": "one",
+     "s": 648.25,
+     "e": 648.45
+    },
+    {
+     "w": "man.",
+     "s": 648.45,
+     "e": 648.77
+    },
+    {
+     "w": "Watch",
+     "s": 649.41,
+     "e": 649.53
+    },
+    {
+     "w": "what",
+     "s": 649.53,
+     "e": 649.75
+    },
+    {
+     "w": "happened",
+     "s": 649.75,
+     "e": 650.05
+    },
+    {
+     "w": "when",
+     "s": 650.05,
+     "e": 650.29
+    },
+    {
+     "w": "he",
+     "s": 650.29,
+     "e": 650.45
+    },
+    {
+     "w": "left,",
+     "s": 650.45,
+     "e": 650.73
+    },
+    {
+     "w": "next.",
+     "s": 650.73,
+     "e": 651.27
+    }
+   ]
+  }
+ ]
+}

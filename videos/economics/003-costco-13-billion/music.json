@@ -1,0 +1,113 @@
+{
+ "previous": "002-nvidia-without-jensen",
+ "cues": [
+  {
+   "at": "",
+   "mood": "pulse",
+   "role": "hook",
+   "song": "gustav-sting",
+   "title": "Gustav Sting",
+   "energy": 4,
+   "offset": 2.0,
+   "seg_lufs": -17.7,
+   "span": 49.3,
+   "measured": true
+  },
+  {
+   "at": "The idea starts in San Diego",
+   "mood": "warm",
+   "role": "bed",
+   "song": "dark-times",
+   "title": "Dark Times",
+   "energy": 2,
+   "offset": 76.0,
+   "seg_lufs": -19.6,
+   "span": 44.4,
+   "measured": true
+  },
+  {
+   "at": "One of the people who learned",
+   "mood": "rise",
+   "role": "bed",
+   "song": "gnarled-situation",
+   "title": "Gnarled Situation",
+   "energy": 2,
+   "offset": 2.0,
+   "seg_lufs": -18.2,
+   "span": 125.4,
+   "measured": true
+  },
+  {
+   "at": "Here is the decision",
+   "mood": "tension",
+   "role": "bed",
+   "song": "dreamlike",
+   "title": "Dreamlike",
+   "energy": 2,
+   "offset": 2.0,
+   "seg_lufs": -15.8,
+   "span": 83.7,
+   "measured": true
+  },
+  {
+   "at": "Now open the books",
+   "mood": "pulse",
+   "role": "bed",
+   "song": "expeditionary",
+   "title": "Expeditionary",
+   "energy": 2,
+   "offset": 100.0,
+   "seg_lufs": -17.2,
+   "span": 79.6,
+   "measured": true
+  },
+  {
+   "at": "Here is something that does not fit",
+   "mood": "warm",
+   "role": "build",
+   "song": "earth-prelude",
+   "title": "Earth Prelude",
+   "energy": 2,
+   "offset": 0.0,
+   "seg_lufs": -16.1,
+   "span": 86.1,
+   "measured": true
+  },
+  {
+   "at": "So what happens when Costco raises",
+   "mood": "rise",
+   "role": "peak",
+   "song": "fire-prelude",
+   "title": "Fire Prelude",
+   "energy": 3,
+   "offset": 0.0,
+   "seg_lufs": -15.6,
+   "span": 49.6,
+   "measured": true
+  },
+  {
+   "at": "At the end of fiscal 2026",
+   "mood": "tension",
+   "role": "bed",
+   "song": "air-prelude",
+   "title": "Air Prelude",
+   "energy": 2,
+   "offset": 2.0,
+   "seg_lufs": -16.0,
+   "span": 74.5,
+   "measured": true
+  },
+  {
+   "at": "Go back to the two numbers",
+   "mood": "resolve",
+   "role": "outro",
+   "song": "blue-feather",
+   "title": "Blue Feather",
+   "energy": 1,
+   "offset": 200.0,
+   "seg_lufs": -16.2,
+   "span": 77.1,
+   "measured": true
+  }
+ ]
+}
