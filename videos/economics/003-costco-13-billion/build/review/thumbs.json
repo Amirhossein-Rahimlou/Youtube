@@ -1,16 +1,16 @@
 {
  "pick": "card-not-food",
- "pass": false,
+ "pass": true,
  "variants": [
   {
    "id": "card-not-food",
-   "pass": false,
+   "pass": true,
    "checks": [
     {
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1114 KB",
+     "value": "1280x720, 1062 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -37,8 +37,8 @@
     {
      "id": "T5",
      "name": "Readable on a phone",
-     "ok": false,
-     "value": "smallest line 86 px",
+     "ok": true,
+     "value": "smallest line 165 px",
      "target": ">= 110 px at 1280 wide"
     },
     {
@@ -59,21 +59,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.28",
+     "value": "RMS contrast 0.31",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 68",
+     "value": "colourfulness 62",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "12% of pixels",
+     "value": "18% of pixels",
      "target": "<= 35%"
     },
     {
@@ -94,13 +94,13 @@
   },
   {
    "id": "hot-dog",
-   "pass": false,
+   "pass": true,
    "checks": [
     {
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1163 KB",
+     "value": "1280x720, 1095 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -127,8 +127,8 @@
     {
      "id": "T5",
      "name": "Readable on a phone",
-     "ok": false,
-     "value": "smallest line 77 px",
+     "ok": true,
+     "value": "smallest line 155 px",
      "target": ">= 110 px at 1280 wide"
     },
     {
@@ -149,21 +149,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.32",
+     "value": "RMS contrast 0.35",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 50",
+     "value": "colourfulness 49",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "16% of pixels",
+     "value": "24% of pixels",
      "target": "<= 35%"
     },
     {
@@ -184,13 +184,13 @@
   },
   {
    "id": "half-profit",
-   "pass": false,
+   "pass": true,
    "checks": [
     {
      "id": "T1",
      "name": "Size and format",
      "ok": true,
-     "value": "1280x720, 1041 KB",
+     "value": "1280x720, 1001 KB",
      "target": "1280x720 PNG under 2 MB"
     },
     {
@@ -217,8 +217,8 @@
     {
      "id": "T5",
      "name": "Readable on a phone",
-     "ok": false,
-     "value": "smallest line 77 px",
+     "ok": true,
+     "value": "smallest line 129 px",
      "target": ">= 110 px at 1280 wide"
     },
     {
@@ -239,21 +239,21 @@
      "id": "T8",
      "name": "Strong light/dark contrast (grayscale test)",
      "ok": true,
-     "value": "RMS contrast 0.21",
+     "value": "RMS contrast 0.25",
      "target": ">= 0.18"
     },
     {
      "id": "T9",
      "name": "Saturated, not grey",
      "ok": true,
-     "value": "colourfulness 82",
+     "value": "colourfulness 78",
      "target": ">= 40 (Hasler-Suesstrunk)"
     },
     {
      "id": "T10",
      "name": "Stands out from YouTube's red/white/black interface",
      "ok": true,
-     "value": "15% of pixels",
+     "value": "19% of pixels",
      "target": "<= 35%"
     },
     {
