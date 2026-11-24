@@ -125,6 +125,14 @@ def plan_gates(vdir, pub):
     R.gate("G3d", "Subject-specific visuals", specific / runtime >= 0.65, f"{specific / runtime * 100:.0f}%", ">= 65% (real subject or our sourced data)")
     gen_named = [s["id"] for s in media if s.get("match") == "generic" and s["kind"] != "clip"]
     R.gate("G3e", "Generic only for footage", not gen_named, f"{len(gen_named)}", "0", [f"{i}: a photo/logo must be the exact subject" for i in gen_named])
+    # A year on a number card must not get a thousands comma ("2,021" looked wrong on 001, review 2026-11-24).
+    def _yr(pr):
+        v = pr.get("value")
+        return (isinstance(v, (int, float)) and 1800 <= v <= 2100 and float(v).is_integer() and not pr.get("decimals")
+                and not pr.get("prefix") and not pr.get("suffix") and "year" not in pr)
+    yrs = [i for i, e in src_by_id.items() if e.get("kind") == "number" and _yr(e.get("props") or {})]
+    R.gate("G3g", "Years print as years", not yrs, f"{len(yrs)} unmarked", "0",
+           [f"{i}: value looks like a year; set props.year true (prints 2021) or false (prints 2,021 for a count)" for i in yrs])
     # G3f no repeated footage: the same photo or clip twice within 3 minutes reads as filler (owner, 2026-11-20:
     # nothing may feel repeated). Logos and "@" assets inside data graphics are exempt.
     seen, rep = {}, []
