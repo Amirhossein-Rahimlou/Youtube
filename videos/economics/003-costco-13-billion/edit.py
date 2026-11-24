@@ -19,6 +19,7 @@ def row(label, detail, stamp, tone="ink", at=None):
 
 # Cold open
 clip("", "card-tap", "a membership card tapped at a warehouse register, close up")
+kin("tenth, 2026", ["November 10, 2026.", "*4:15 PM.*"])
 sh("Costco sent a short press release", "docket", "Costco press release: special dividend", {"lines": ["COSTCO WHOLESALE CORPORATION", "Issaquah, Wash. · Nov 10, 2026 · 4:15 PM", "", "Costco Declares $30 Special", "Cash Dividend", "", "Payable December 4 to holders of record", "on November 24, 2026."], "stamp": "$30 a share", "stampAt": 120, "focusLine": 3, "cps": 2.6}, src="Special dividend")
 num("About thirteen point three billion", 13.3, "special dividend $13.3B", "Special dividend", prefix="$", suffix="B", decimals=1, kicker="One payment · Dec 4, 2026", **{"in": "zoom"})
 photo("Here is the strange part", "costco-exterior", "Costco warehouse from outside", style="full", kicker="Issaquah, Washington")
@@ -41,6 +42,7 @@ photo("The store has no decoration", "price-club-store", "a warehouse club floor
 clip("Goods sit on pallets", "forklift", "forklift moving pallets in a warehouse")
 num("Twenty five dollars a year", 25, "membership fee $25 a year", "Price Club", prefix="$", kicker="Price Club membership · per year", decimals=0)
 kin("It sounds backwards", ["Pay", "*to shop?*"], **{"in": "whip"})
+num("But the fee does two things", 2, "the fee does two things", "Membership", kicker="Things the fee does", decimals=0)
 clip("It picks loyal, serious buyers", "checkout", "cashier scanning a full cart")
 kin("And it pays the store before", ["Paid", "*before you buy* anything."])
 kin("Hold on to that second part", ["Hold on to that.", "*It is the whole story.*"])
@@ -57,6 +59,7 @@ num("No store brand item more than fifteen", 15, "Kirkland cap 15%", "Markup cap
 bars("And Costco sells very few things", "Products in one store", [{"label": "Costco warehouse", "value": 3700, "tone": "marker"}, {"label": "Walmart Supercenter", "value": 140000, "tone": "ink"}], "3,700 vs 140,000 products", "Products", decimals=0)
 photo("A typical Walmart Supercenter carries", "walmart-supercenter", "Walmart Supercenter aisles", match="related", tag="Walmart Supercenter · about 140,000 products")
 clip("Fewer products means huge orders", "trucks", "trucks leaving a distribution center")
+kin("Huge orders mean lower prices", ["Huge orders.", "*Lower prices.*"])
 kin("Lower prices bring more members", ["More members.", "Bigger orders.", "*Lower prices.*"])
 clip("More members mean even bigger orders", "parking", "full warehouse-store parking lot from above")
 ledger("Two years later, in December 1985", "Costco IPO · December 1985", [row("Exchange", "Nasdaq", "Listed", "ink", 20), row("Price", "per share", "$10", "ink", 60), row("Warehouses", "", "17", "ink", 100), row("Employees", "", "1,950", "ink", 140)], "IPO ledger", "IPO")
@@ -73,6 +76,7 @@ ledger("Instead, in 1993, Price Club merges", "PriceCostco · 1993", [row("Wareh
 clip("two hundred six warehouses", "trucks-2", "trucks at a distribution yard")
 kin("A year later, the Price family leaves", ["The Price family", "*walks away.*"])
 num("By 1997, the Price Club name is gone", 1997, "renamed Costco 1997", "Merger", kicker="Every store: Costco", decimals=0, year=True)
+logo("Every store is now a Costco", "costco-logo", "Costco logo", label="Costco", sub="Every store, 1997")
 kin("The student had bought", ["The student bought", "*the teacher's company.*"])
 chapter("Here is the decision", 4, "The hot dog decision", "1985 – 2026")
 clip("In 1985, Costco starts selling", "hotdog-cart", "hot dogs turning on a grill")
@@ -139,7 +143,6 @@ logo("Kirkland, Washington", "kirkland-logo", "Kirkland Signature logo", label="
 photo("By 2024, Kirkland Signature sold", "kirkland-products", "Kirkland Signature products on shelves", tag="Kirkland Signature")
 num("about eighty six billion dollars", 86, "Kirkland $86B in 2024", "Kirkland Signature", prefix="$", suffix="B", kicker="Kirkland Signature sales · 2024")
 kin("That is about one third", ["One third", "*of everything Costco sells.*"])
-clip("one third of everything Costco sells", "cart-3", "carts full of goods", match="related")
 clip("On its own, Kirkland would be bigger", "aisle-3", "shelves of store-brand goods")
 kin("bigger than most retail chains", ["Bigger than most", "*retail chains.*"])
 num("no more than fifteen percent over cost", 15, "15% cap returns", "Markup cap", suffix="%", kicker="Kirkland cap", decimals=0)
@@ -166,6 +169,7 @@ num("running to November 2030", 2030, "buyback runs to 2030", "Buyback", kicker=
 sh("It is Costco's sixth special dividend", "timeline", "special dividends since 2012", {"title": "Costco special dividends", "events": [{"year": "2012", "label": "first of six"}, {"year": "2023", "label": "$15 a share · $6.7B"}, {"year": "2026", "label": "$30 a share · $13.3B"}]}, src="Prior special")
 kin("dividend since 2012", ["Sixth special", "*since 2012.*"])
 num("The last one, in December 2023", 15, "$15 a share 2023", "Prior special", prefix="$", kicker="Per share · December 2023", decimals=0)
+num("about six point seven billion dollars", 6.7, "$6.7B special dividend 2023", "Prior special", prefix="$", suffix="B", decimals=1, kicker="Paid out · December 2023")
 kin("This one is double", ["This one", "*is double.*"])
 kin("The message is simple", ["Cash it cannot", "*spend fast enough.*"])
 num("It runs nine hundred thirty nine", 939, "939 warehouses", "Warehouses", kicker="Warehouses worldwide", decimals=0)
@@ -196,7 +200,7 @@ sh("Watch what happened when he left", "endcard", "end card: next video Nvidia",
 look = {"accent": "orange", "paper": "kraft", "chapter": "numeral", "ledger": "stamps", "number": "center", "kinetic": "focus", "photo": "print", "grade": "warm"}
 music = [
     {"at": "", "track": "pulse"},
-    {"at": "The idea starts in San Diego", "track": "warm"},
+    {"at": "The answer is not in the aisles", "track": "warm"},
     {"at": "One of the people who learned", "track": "rise"},
     {"at": "Here is the decision", "track": "tension"},
     {"at": "Now open the books", "track": "pulse"},

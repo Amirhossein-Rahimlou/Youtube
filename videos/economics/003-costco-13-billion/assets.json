@@ -120,10 +120,6 @@
    "need": "v-checkout",
    "pick": "pixabay:20910"
   },
-  "cart-3": {
-   "need": "v-checkout",
-   "pick": "pixabay:47601"
-  },
   "aisle": {
    "need": "v-forklift",
    "pick": "pixabay:208160"
