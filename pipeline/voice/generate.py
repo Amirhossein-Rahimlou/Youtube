@@ -161,7 +161,7 @@ def align(script_words, heard):
     return [{"w": w, "s": round(t[0], 3), "e": round(max(t[1], t[0] + 0.05), 3)} for w, t in zip(script_words, times)]
 
 
-def tts_gemini(cfg, text, part):
+def tts_gemini(cfg, text, part, retry=True):
     from faster_whisper import WhisperModel
     import hashlib
     import shutil
@@ -195,6 +195,16 @@ def tts_gemini(cfg, text, part):
     import difflib
     hit = sum(b.size for b in difflib.SequenceMatcher(None, [norm(w) for w in text.split()], [norm(h["w"]) for h in heard], autojunk=False).get_matching_blocks())
     print(f"  heard {hit} of {len(text.split())} script words", flush=True)
+    # Gemini sometimes stops reading early (004 Part 3: 155 words in 33.5 s, 70 heard). A section that is far too
+    # short for its words, or mostly unheard, is dropped from the cache and generated once more; then the run stops.
+    n, secs = len(text.split()), len(pcm) / 16000
+    if hit < 0.6 * n or secs < n / 3.6:
+        hit_file = cache / f"gemini-{key}.wav"
+        hit_file.unlink(missing_ok=True)
+        if retry:
+            print(f"  cut-off voice ({secs:.1f} s for {n} words, {hit} heard): generating this section again", flush=True)
+            return tts_gemini(cfg, text, part, retry=False)
+        raise SystemExit(f"voice cut off twice ({secs:.1f} s for {n} words): run again after the quota resets")
     # Cut anything spoken before the first script word (the model sometimes reads the instruction).
     cut = max(0.0, words[0]["s"] - 0.15) if words[0]["s"] > 1.5 else 0.0
     if cut:
