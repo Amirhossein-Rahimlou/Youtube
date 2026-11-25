@@ -1,0 +1,22 @@
+{
+ "video_id": "uIOgzrqv8Xc",
+ "url": "https://youtu.be/uIOgzrqv8Xc",
+ "privacy": "private",
+ "render": "render-001-gardner-heist-50",
+ "title": "81 Minutes Inside the Biggest Art Heist in History",
+ "uploaded_at": "2026-11-25T07:37:12+00:00",
+ "notes": [
+  "thumbnail set",
+  "captions uploaded",
+  "added to playlist 'Heists, Minute by Minute'"
+ ],
+ "publish_at": "",
+ "playlist": "Heists, Minute by Minute",
+ "manual": {
+  "checks_clear": false,
+  "end_screen": false,
+  "cards": false,
+  "test_compare": false,
+  "pinned_comment": false
+ }
+}
