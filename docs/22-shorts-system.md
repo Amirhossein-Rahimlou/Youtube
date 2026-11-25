@@ -49,6 +49,10 @@ used as ranges, and our own measurements in `research/shorts/<channel>/report.md
   Universe" (space) wins with everyday "why" questions ("Why astronauts don't exit immediately", 485k) and one look;
   Knowledgia and History Matters (history/maps) win with "why is X like this" and animated maps; podcast channels cut
   about 6 clips per episode and link each to the episode (vidIQ Podcasts).
+- **Our own measurement wins over vendor ranges** (Research mode `shorts`, 2026-11-25, 612 Shorts of 17 rival
+  channels): in both live niches the 2-3 minute Shorts had the best outlier score (economics 121-180 s: 1.21x the
+  channel median; stories: 1.15x), 36-50 s the worst. MrBallen's top Shorts run 170-180 s with 2-8M views. So the
+  length bands are economics 30-120 s and Minute Zero 45-170 s, re-measured every month.
 - Hashtags cost about 10% of views on Shorts (Metricool): one topic tag only.
 - Shorts are posted most at 2-6 pm US time; consistency matters more than the hour.
 
@@ -119,8 +123,8 @@ share, cadence and slots, voice line, hashtag and playlist. Summary:
 
 | Channel | Formats (rotate, never twice in a row) | Length | Cadence | Benchmark Shorts channels (measured monthly) |
 |---|---|---|---|---|
-| Priced In | one-number, price-why, versus, collapse, pop-economics | 25-50 s | 4-8 / month, <= 50% of uploads; Mon/Wed 20:00, Sun 19:00 UTC | How Money Works, Magnates, Modern MBA, Business Casual, Logically Answered, Company Man, Economics Explained, CNBC Make It, CNBC, WSJ, Business Insider, Market Power |
-| Minute Zero | last-minute (clock countdown), one-detail, walkthrough (3D), open-question | 30-58 s | 3-6 / month, <= 55%; Tue/Sun 21:00 UTC | MrBallen (+ Shorts feed), Nexpo, Fern, Plainly Difficult, Barely Sociable, LEMMiNO, Coffeehouse Crime, Bedtime Stories, JCS |
+| Priced In | one-number, price-why, versus, collapse, pop-economics | 30-120 s | 4-8 / month, <= 50% of uploads; Mon/Wed 20:00, Sun 19:00 UTC | How Money Works, Magnates, Modern MBA, Business Casual, Logically Answered, Company Man, Economics Explained, CNBC Make It, CNBC, WSJ, Business Insider, Market Power |
+| Minute Zero | last-minute (clock countdown), one-detail, walkthrough (3D), open-question | 45-170 s | 3-6 / month, <= 55%; Tue/Sun 21:00 UTC | MrBallen (+ Shorts feed), Nexpo, Fern, Plainly Difficult, Barely Sociable, LEMMiNO, Coffeehouse Crime, Bedtime Stories, JCS |
 | History and maps (to launch) | border-change, why-here, empire-minute, what-if | 25-55 s | 4-8 / month | History Matters, Knowledgia, Kings and Generals, EmperorTigerstar, Mapmen, RealLifeLore, Armchair Historian, Epic History |
 | Tech podcast (to launch) | clip (best 30-45 s exchange, 6 cut, 2 strongest posted), myth, in-60 | 25-55 s | 6-10 / month | Fireship, MKBHD, Mrwhosetheboss, Cleo Abram, Lex Clips, ColdFusion, The Verge |
 | Space and physics (to launch) | everyday-why, scale (3D), what-if-space | 25-50 s | 4-8 / month (science gains least from Shorts) | StarTalk, Kurzgesagt, Astrum, NASA, Cool Worlds, Dr Becky |

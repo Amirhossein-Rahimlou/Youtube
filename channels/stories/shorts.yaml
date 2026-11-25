@@ -8,7 +8,6 @@ benchmark:
   - "@BarelySociable"
   - "@LEMMiNO"
   - "@CoffeehouseCrime"
-  - "@BedtimeStories"
   - "@JCSCriminalPsychology"
   - "@ThatChapter"
   - "@MrBallenShorts"
@@ -21,7 +20,7 @@ cadence:
   max_share: 0.55
   slots_utc: ["Tue 21:00", "Sun 21:00"]   # not on long-video days (Thu/Sat)
   min_gap_hours: 20
-length_s: [30, 58]           # story Shorts need 30-50 s for setup, turn and cliffhanger
+length_s: [45, 170]          # measured 2026-11-25 (research/shorts/stories): 121-180 s Shorts win (MrBallen 2-8M views at 170-180 s); 45-60 s for a single detail
 real_share: 0.6              # archive photos, documents, maps and 3D carry the Short
 playlist: "Minute Zero Shorts"
 # The channel's film mode (channel.yaml edit, G15) carries into Shorts, a little looser: a Short is one moment of the

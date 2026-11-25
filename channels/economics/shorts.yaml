@@ -9,13 +9,12 @@ benchmark:
   - "@ModernMBA"
   - "@BusinessCasual"
   - "@LogicallyAnswered"
-  - "@companyman"
   - "@EconomicsExplained"
   - "@CNBCMakeIt"
   - "@CNBC"
   - "@WSJ"
   - "@BusinessInsider"
-  - "@MarketPower"          # Craig Palsson: Harry Potter economics Shorts 2.8M and 1.8M vs ~3k for the same ideas long-form
+  # Market Power (Craig Palsson): handle not found 2026-11-25, add the right one when known.: Harry Potter economics Shorts 2.8M and 1.8M vs ~3k for the same ideas long-form
   - "@CasuallyFinance"
 
 # Money role: the Short is a trailer for a long video (long-form pays 7-33x more per view, AIR 2026). Each Short shows
@@ -27,7 +26,7 @@ cadence:
   max_share: 0.5             # Shorts share of all uploads in 30 days (AIR 2026: > 55% hurts long-form)
   slots_utc: ["Mon 20:00", "Wed 20:00", "Sun 19:00"]   # never on a long-video day (Tue/Fri); 2-6 pm US Eastern
   min_gap_hours: 20
-length_s: [25, 50]           # one number explained; story Shorts may use the upper end
+length_s: [30, 120]          # measured 2026-11-25 (research/shorts/economics): 121-180 s and 51-65 s Shorts beat 36-50 s in our niche; short facts 30-60 s, stories up to 2 min
 real_share: 0.45             # data graphics carry part of an economics Short; real photos and footage the rest
 playlist: "Priced In Shorts"
 hashtags: ["#economics"]     # one topic tag; SU5 allows 1-2
