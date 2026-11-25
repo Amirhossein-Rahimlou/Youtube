@@ -404,7 +404,7 @@ def apply_fx(setj, look, coll, frames, fps=30):
                 g.scale = tuple(v * (0.8 if f == 0 else 1.15) for v in e.get("size", [20, 20, 2]))
                 g.keyframe_insert("scale", frame=f + 1)
     if fx == "mud":  # mud blasting up out of the drill floor and through the derrick
-        mud = mat("mud", (0.34, 0.23, 0.12), 0.15)  # wet drilling mud, light enough to read at night
+        mud = mat("mud", (0.42, 0.3, 0.17), 0.15)  # wet drilling mud, light enough to read at night
         for i, e in enumerate(src.get("mud", [])):
             for k in range(7):
                 bpy.ops.mesh.primitive_cylinder_add(radius=0.6 + 0.25 * k, depth=1.0, location=(e["at"][0], e["at"][1], z0(e)), vertices=16)
@@ -420,6 +420,15 @@ def apply_fx(setj, look, coll, frames, fps=30):
                     c3.location = (e["at"][0], e["at"][1], z0(e) + top * u / 2)
                     c3.keyframe_insert("scale", frame=f + 1)
                     c3.keyframe_insert("location", frame=f + 1)
+            for j, (dz, en) in enumerate(((1.5, 60000), (e.get("h", 60.0) * 0.45, 90000))):
+                # the floor's sodium floods catch the column: a warm key low and one halfway up
+                l = bpy.data.lights.new(f"mudlight-{i}-{j}", "POINT")
+                l.color = (1.0, 0.72, 0.4)
+                l.energy = en
+                l.shadow_soft_size = 3.0
+                lo = bpy.data.objects.new(l.name, l)
+                lo.location = (e["at"][0] - 6, e["at"][1] - 6, z0(e) + dz)
+                coll.objects.link(lo)
     if fx == "slick":
         sl = mat("slick", (0.006, 0.005, 0.004), 0.05)
         for e in src.get("slick", []):

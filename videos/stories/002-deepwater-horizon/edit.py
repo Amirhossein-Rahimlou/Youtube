@@ -22,6 +22,7 @@ PLACES = {
     "rig": ([0, 0, 25], -135, OUT),
     "rigside": ([10, -20, 22], -100, OUT),
     "derrick": ([-7, 0, 50], -150, OUT),
+    "blowout": ([-7, 0, DRILL + 16], -150, OUT, 4),  # from the deck edge looking up the derrick
     "deck": ([-10, -10, MAIN + 1], -120, OUT),
     "mudpits": ([-13, 26, MAIN + 1], 150, OUT),
     "separator": ([-3, 16, MAIN + 2], -60, OUT),
@@ -56,11 +57,11 @@ uses = {}
 
 def cam(place, scale, move="push"):
     """A moving camera on the place's side of the action, never the same move twice (G13c, G16a-d)."""
-    t, base, _ = PLACES[place]
+    t, base, _ = PLACES[place][:3]
     k = uses.get(place, 0)
     uses[place] = k + 1
     yaw = math.radians(base + OFFS[k % len(OFFS)] + 3 * (k // len(OFFS)))
-    el = math.radians(ELEV[scale] + (k % 3) * 4)
+    el = math.radians((PLACES[place][3] if len(PLACES[place]) > 3 else ELEV[scale]) + (k % 3) * 4)
     d = DIST[scale] * (1 + 0.06 * (k % 4))
     if PLACES[place][2] is SEA and scale != "close":
         el = math.radians(-6 + (k % 3) * 6)  # underwater: look across, not down into black
@@ -216,7 +217,7 @@ s3d("And as it rose", "close: the shimmer swelling inside the riser", "riser", "
 
 # ---------------- 9:40 PM: blowout ----------------
 chap("At around nine forty", 5, "Blowout", "9:40 PM")
-s3d("Then it shot up", "wide: mud bursts out of the floor and up the derrick", "derrick", "wide", "21:40:20", "pull", fx="mud")
+s3d("Then it shot up", "wide: mud bursts out of the floor and up the derrick", "blowout", "wide", "21:40:20", "pull", fx="mud")
 s3d("Out of the floor", "medium: mud raining on the deck, workers run", "floor", "medium", "21:40:25", fx="mud")
 s3d("The crew tried to", "close: hands on the driller's controls", "shack", "close", "21:41:00", fx="alarm")
 s3d("They closed valves in", "underwater: rams in the blowout preventer start to close", "bop", "medium", "21:41:10")
