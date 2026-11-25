@@ -191,6 +191,26 @@ def plan_gates(vdir, pub):
     R.gate("G6e", "SFX are short, never looped or stacked", not long_fx and not stacked,
            f"{len(long_fx)} too long, {stacked} stacked" + (f": {', '.join(long_fx[:4])}" if long_fx else ""),
            "<= 1.5 s each (risers 2.5 s), no repeats within 0.3 s")
+    # G6f effects never sound repeated (owner feedback 2026-11-25: "the same transition sound again and again").
+    # Each effect id has several takes (pipeline/audio/library.py VARIANTS); prepare_film.mjs rotates them.
+    fx = sorted(plan["sfx"], key=lambda x: x["at"])
+    seen, rep = {}, []
+    for x in fx:
+        key = f"{x['id']}-{x.get('v', 0)}"
+        if x["at"] - seen.get(key, -99) < 20:
+            rep.append(f"{key}@{x['at']:.1f}s")
+        seen[key] = x["at"]
+    from collections import Counter
+    takes = Counter(f"{x['id']}-{x.get('v', 0)}" for x in fx)
+    top_take, top_n = takes.most_common(1)[0] if takes else ("-", 0)
+    ids = Counter(x["id"] for x in fx)
+    few = [f"{i} ({n} uses, {len({x.get('v', 0) for x in fx if x['id'] == i})} takes)" for i, n in ids.items()
+           if n >= 5 and len({x.get("v", 0) for x in fx if x["id"] == i}) < 3]
+    share = top_n / max(1, len(fx))
+    R.gate("G6f", "Effects never sound repeated", not rep and not few and share <= 0.12,
+           f"{len(rep)} takes repeat within 20 s; most used take {top_take} {share * 100:.0f}%; {len(few)} ids with < 3 takes",
+           "0 repeats within 20 s, no take > 12% of effects, >= 3 takes for any id used 5+ times",
+           rep[:6] + few + ["Run the Sound library workflow (scout keeps 5 takes per id), then re-run produce"])
     R.gate("G6b", "Music changes with the story", len(plan["music"]) >= (4 if mins > 6 else 2), f"{len(plan['music'])} cues", ">= 4 cues (> 6 min)")
     R.gate("G6c", "Music drops before reveals", len(plan["drops"]) >= 3, f"{len(plan['drops'])}", ">= 3")
     chapters = kinds.count("chapter")
@@ -373,6 +393,50 @@ def mix_gates(R, vdir, pub, stem):
            ["Check the cue roles in music.json and the LEVEL table in prepare_film.mjs"])
 
 
+def sfx_gates(R, vdir, pub, stem):
+    """R10 effects sit under the voice but stay audible (owner feedback 2026-11-25: transitions too "bold", the
+    content got lost under them). Measured: the effects stem against the narration file, momentary loudness."""
+    narr = vdir / "build/narration.mp3"
+    if not stem.exists() or not narr.exists():
+        R.gate("R10a", "Effects stem measured", False, "no effects stem", "out/sfx.wav", ["Render the effects stem (props-sfx.json)"])
+        return
+    plan = json.loads((pub / "plan.json").read_text())
+    import music as M  # noqa: E402
+    words, _ = M.words_of(vdir)
+    import bisect
+    starts = [w["s"] for w in words]
+
+    def speaking(t):
+        x = t - 0.2
+        i = bisect.bisect_right(starts, x) - 1
+        return i >= 0 and words[i]["s"] <= x <= words[i]["e"]
+    v = dict((round(t, 1), m) for t, m in ebu_series(narr))
+    sx = [(round(t, 1), m) for t, m in ebu_series(stem)]
+    vI = plan.get("voiceLufs", -16)
+    over = []  # voice minus effect, while a word is spoken and an effect is sounding
+    for t, m in sx:
+        if t >= plan["narrationEnd"] or m < -60:
+            continue
+        vm = v.get(t)
+        if vm is not None and speaking(t) and vm > vI - 10:
+            over.append(vm - m)
+    over.sort()
+    p5 = over[len(over) // 20] if over else 99
+    worst = over[0] if over else 99
+    R.gate("R10a", "Effects never cover a word", p5 >= 6 and worst >= 3,
+           f"{p5:.1f} LU under the voice (5th percentile), closest {worst:.1f} LU", ">= 6 LU (5th pct), never closer than 3 LU",
+           ["Lower SFX_LU in prepare_film.mjs for the loud ids, or move the effect into a pause"])
+    # Presence: each effect's loudest momentary value; the median effect must still be heard.
+    peaks = []
+    for x in plan["sfx"]:
+        ms = [m for t, m in sx if x["at"] <= t <= x["at"] + max(0.4, x.get("len", 1)) + 0.4]
+        if ms:
+            peaks.append(max(ms))
+    med = st.median(peaks) if peaks else -99
+    R.gate("R10b", "Effects are audible", med >= vI - 22, f"median effect {med:.1f} LUFS vs voice {vI:.1f}", ">= voice - 22 LU",
+           ["Raise SFX_LU in prepare_film.mjs: effects must be felt on every transition, number and stamp"])
+
+
 def judge_gate(R, vdir, pub, mp4):
     """R9 listening review of the music by Gemini (audio in, scores out). Blocks below 8/10; warns if unavailable."""
     sys.path.insert(0, str(ROOT / "pipeline/review"))
@@ -513,6 +577,7 @@ def render_gates(vdir, pub, mp4):
     R.gate("R7", "Measured visual change rate", cuts / (end / 60) >= 12, f"{cuts / (end / 60):.1f}/min", ">= 12 per minute")
     sys.path.insert(0, str(ROOT / "pipeline/audio"))
     mix_gates(R, vdir, pub, mp4.parent / "music.wav")
+    sfx_gates(R, vdir, pub, mp4.parent / "sfx.wav")
     judge_gate(R, vdir, pub, mp4)
     sheets(vdir, plan, mp4)
     return R

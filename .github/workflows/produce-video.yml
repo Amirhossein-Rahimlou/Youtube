@@ -175,6 +175,8 @@ jobs:
           done
           # Music stem (no voice, no effects) for the measured music-under-voice gates (R8).
           npx remotion render src/index.ts Film out/music.wav --props=public/props-music.json --codec=wav --log=warn || echo "::warning::music stem render failed; R8 will block"
+          # Effects stem (no voice, no music) for the measured effects-under-voice gate (R10).
+          npx remotion render src/index.ts Film out/sfx.wav --props=public/props-sfx.json --codec=wav --log=warn || echo "::warning::effects stem render failed; R10 will block"
           bash thumbs.sh "$V"
           python ../publish/describe.py "../../$V" public/plan.json
           # Upload gates U1-U22 (docs/21) run here as a warning, so the owner sees metadata problems with the video;

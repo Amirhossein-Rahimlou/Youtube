@@ -27,7 +27,7 @@ export const KINDS: Record<string, React.FC<any>> = {
 };
 
 export type Shot = { id: string; from: number; to: number; kind: string; props: any; in?: string };
-export type Sfx = { id: string; at: number; vol: number; len?: number };
+export type Sfx = { id: string; at: number; vol: number; len?: number; v?: number; rate?: number };
 // Music cue (prepare_film.mjs): gain = level under speech, cap = loudest allowed (voice - 6 LU), fin/fout = crossfade
 // seconds in and out, offset = where in the song to start (music.py picks the calm part, the peak, or back-times the end).
 export type Cue = { track: string; from: number; to: number; gain: number; cap?: number; fin?: number; fout?: number; offset?: number; role?: string };
@@ -147,8 +147,8 @@ export const Film: React.FC<FilmProps> = ({ voice, shots, sfx, music, duck, cloc
         );
       })}
       {sfx.map((s, i) => (
-        <Sequence key={`x${i}`} from={Math.max(0, Math.round(s.at * fps))} durationInFrames={Math.max(1, Math.ceil((s.len ?? 1) * fps))} name={`sfx ${s.id}`}>
-          <Audio src={staticFile(`sfx/${s.id}.mp3`)} volume={s.vol} />
+        <Sequence key={`x${i}`} from={Math.max(0, Math.round(s.at * fps))} durationInFrames={Math.max(1, Math.ceil(((s.len ?? 1) / (s.rate ?? 1)) * fps))} name={`sfx ${s.id}`}>
+          <Audio src={staticFile(s.v === undefined ? `sfx/${s.id}.mp3` : `sfx/${s.id}-${s.v}.mp3`)} volume={s.vol} playbackRate={s.rate ?? 1} />
         </Sequence>
       ))}
     </AbsoluteFill>

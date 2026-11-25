@@ -217,13 +217,45 @@ for (let f = 0; f < N; f++) {
   duck[f] = Math.round(g * 1000) / 1000;
 }
 
-// Play length of each effect = its trimmed file length (pipeline/audio/library.py PLAY caps).
+// ---------- effect takes and levels (owner feedback 2026-11-25: transitions too "bold" and too repetitive) ----------
+// Every take is normalized to -20 LUFS (pipeline/audio/library.py SFX_LUFS). The level of an effect is set relative
+// to the measured narration, like the music: transitions are felt, not heard over the voice; accents (a number
+// landing, a stamp) are clearly audible but still under the voice. Under a word every effect drops UNDER_WORD more.
+// The `vol` a shot asks for (0.2-0.6 in the old fixed table) now only nudges the level by up to +-3 dB.
+const SFX_FILE_LUFS = -20;
+const SFX_LU = { whoosh: -12, whoosh2: -13, whip: -12, riser: -12, boom: -10, impact: -8, hit: -9, stamp: -7, gavel: -8,
+  paper: -11, page: -11, typewriter: -13, shutter: -10, click: -12, pop: -11, tick: -14, cash: -9, coins: -10,
+  glitch: -11, static: -14, fire: -14, phone: -8, notify: -10 }; // LU relative to the narration (R10 checks the result)
+const UNDER_WORD = -4;
+const REUSE_GAP = 20; // seconds before the same take may play again (gate G6f)
 const alock = fs.existsSync(path.join(pub, "audio.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "audio.lock.json"), "utf8")) : { sfx: {} };
-for (const x of sfx) x.len = alock.sfx?.[x.id]?.seconds ?? 1.0;
+const lastUse = {}; // "id-k" -> last time
+let seed = 7;
+const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646; // deterministic: same plan, same mix
+sfx.sort((a, b) => a.at - b.at);
+for (const x of sfx) {
+  const it = alock.sfx?.[x.id] || {};
+  const n = Math.max(1, it.n || (it.variants || []).length || 1);
+  // Least recently used take; ties broken by the seeded random so the order never becomes a fixed cycle.
+  const ks = [...Array(n).keys()].sort((a, b) => ((lastUse[`${x.id}-${a}`] ?? -1e9) - (lastUse[`${x.id}-${b}`] ?? -1e9)) || rnd() - 0.5);
+  const k = ks[0];
+  lastUse[`${x.id}-${k}`] = x.at;
+  x.v = n > 1 || it.n ? k : undefined;
+  x.len = (it.variants?.[k]?.seconds ?? it.seconds) ?? 1.0;
+  // Small pitch and level variation per hit (+-1 semitone, +-1.5 dB): the same take never sounds identical twice.
+  x.rate = +(Math.pow(2, (rnd() * 2 - 1) / 12)).toFixed(3);
+  const f = Math.round(x.at * FPS);
+  const under = f >= 0 && f < N && rawSpeech[f] ? UNDER_WORD : 0;
+  const nudge = Math.max(-3, Math.min(3, 20 * Math.log10((x.vol || 0.5) / 0.45)));
+  const db = voiceLufs + (SFX_LU[x.id] ?? -18) - SFX_FILE_LUFS + under + nudge + (rnd() * 3 - 1.5);
+  x.vol = +Math.min(1, Math.pow(10, db / 20)).toFixed(4);
+}
 const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops, clock };
 // Music stem (no voice, no effects): the render gates measure it against the narration (R8) after the render.
 fs.mkdirSync(pub, { recursive: true });
 fs.writeFileSync(path.join(pub, "props-music.json"), JSON.stringify({ ...props, voice: null, sfx: [] }));
+// Effects stem (no voice, no music): R10 measures the effects against the narration.
+fs.writeFileSync(path.join(pub, "props-sfx.json"), JSON.stringify({ ...props, voice: null, music: [] }));
 fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));
 fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, firstWord, voiceLufs, theme, shots, sfx, music, drops, clock, assetsUsed: [...used] }, null, 1));
 if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(pub, "narration.mp3"));

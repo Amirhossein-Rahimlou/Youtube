@@ -26,18 +26,21 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) PricedInPipeline/2.0"
 
 # id -> (mixkit category slugs, preferred title keywords in order, max seconds)
 SFX = {
-    "whoosh":     (["whoosh", "transition"], ["cinematic whoosh fast transition", "fast whoosh transition", "whoosh"], 2.5),
-    "whoosh2":    (["whoosh", "transition"], ["air woosh", "arrow whoosh", "swoosh", "whoosh"], 2.5),
-    "whip":       (["swoosh", "whoosh"], ["fast", "swoosh", "whip"], 1.5),
-    "impact":     (["impact", "cinematic"], ["cinematic impact", "deep impact", "boom", "impact"], 4),
-    "hit":        (["hit", "impact"], ["punch", "hit", "thud"], 2),
+    # Owner feedback 2026-11-25: transitions sounded "bold" and the same sample played again and again. Keywords now
+    # prefer soft/light takes, AVOID drops trailer-style hits from transition and texture ids, and scout keeps up to
+    # VARIANTS takes per id so prepare_film.mjs can rotate them (gate G6f).
+    "whoosh":     (["whoosh", "transition"], ["soft whoosh", "light whoosh", "quick whoosh", "air", "swoosh", "whoosh"], 2.5),
+    "whoosh2":    (["whoosh", "transition"], ["air woosh", "soft", "gentle", "light", "swoosh", "whoosh"], 2.5),
+    "whip":       (["swoosh", "whoosh"], ["small", "quick", "fast", "swoosh", "whip"], 1.5),
+    "impact":     (["impact", "cinematic"], ["soft impact", "low", "thud", "deep impact", "impact"], 4),
+    "hit":        (["hit", "impact"], ["soft", "thud", "knock", "hit", "punch"], 2),
     "riser":      (["cinematic", "transition", "suspense"], ["riser", "rising", "tension", "build"], 6),
     "stamp":      (["office", "hit", "paper"], ["stamp", "stapler", "thud", "hit"], 2),
     "paper":      (["paper"], ["paper slide", "paper", "page turn", "sheet"], 2.5),
     "page":       (["paper", "book"], ["page turn", "book page", "page"], 2.5),
     "typewriter": (["typewriter", "keyboard"], ["typewriter", "typing", "keyboard"], 4),
     "click":      (["click", "interface"], ["click", "select", "tap"], 1),
-    "pop":        (["pop", "interface"], ["pop", "bubble", "light pop"], 1),
+    "pop":        (["pop", "interface"], ["soft pop", "light pop", "pop", "bubble"], 1),
     "shutter":    (["camera"], ["camera shutter", "shutter", "camera"], 1.5),
     "cash":       (["cash-register", "money", "coins"], ["cash register", "register", "coins"], 3),
     "coins":      (["coins", "money"], ["coins", "coin"], 3),
@@ -48,8 +51,13 @@ SFX = {
     "fire":       (["fire"], ["fire", "flame"], 6),
     "phone":      (["phone", "ringtone"], ["phone ring", "old phone", "ring"], 4),
     "notify":     (["notification", "interface"], ["notification", "alert"], 2),
-    "boom":       (["cinematic", "impact", "explosion"], ["trailer", "boom", "bass"], 5),
+    "boom":       (["cinematic", "impact", "explosion"], ["low boom", "deep", "bass", "boom"], 5),
 }
+VARIANTS = 5  # takes kept per effect id; the renderer rotates them so no take repeats within 20 s (G6f)
+# Words that mark a trailer-style, attention-grabbing take. Allowed only for riser/boom/impact, never for the
+# everyday transition and texture ids that fire dozens of times per video.
+AVOID = ("trailer", "epic", "big ", "huge", "massive", "explosion", "heartbeat", "horror", "scream")
+LOUD_OK = {"riser", "boom", "impact"}
 
 # Music: a pool of several songs per mood, so no two videos open with the same song or share most of their
 # soundtrack (owner feedback 2026-11-20: video 002 opened with the same song, same length, same feel as 001, and
@@ -195,19 +203,22 @@ def scout():
             if s not in cache:
                 cache[s] = mixkit_page(s)
             pool += cache[s]
-        pick = None
+        picks = []
         for k in keys:
             for it in pool:
-                if k.lower() in it["title"].lower() and (not it["seconds"] or it["seconds"] <= maxs) and it["url"] not in used:
-                    pick = it
+                t = it["title"].lower()
+                if len(picks) >= VARIANTS:
                     break
-            if pick:
-                break
-        if pick:
-            used.add(pick["url"])
+                if (k.lower() in t and (not it["seconds"] or it["seconds"] <= maxs) and it["url"] not in used
+                        and (sid in LOUD_OK or not any(a in t for a in AVOID))):
+                    picks.append(it)
+                    used.add(it["url"])
+        if picks:
+            pick = picks[0]
             lock["sfx"][sid] = {"url": pick["url"], "title": pick["title"], "source": "mixkit",
                                 "page": f"https://mixkit.co/free-sound-effects/{slugs[0]}/",
-                                "license": "Mixkit Sound Effects Free License", "license_url": "https://mixkit.co/license/#sfxFree"}
+                                "license": "Mixkit Sound Effects Free License", "license_url": "https://mixkit.co/license/#sfxFree",
+                                "variants": [{"url": x["url"], "title": x["title"]} for x in picks]}
         else:
             lock["sfx"][sid] = {"source": "synth", "license": "own", "title": f"synthesized {sid}"}
         print(f"sfx {sid}: {lock['sfx'][sid].get('title')}")
@@ -294,7 +305,10 @@ PLAY = {"tick": 0.18, "click": 0.2, "pop": 0.35, "shutter": 0.5, "whip": 0.6, "s
         "notify": 0.8, "glitch": 0.8, "paper": 0.9, "page": 0.9, "whoosh": 1.0, "whoosh2": 1.0, "static": 1.0,
         "gavel": 1.0, "typewriter": 1.2, "cash": 1.2, "coins": 1.2, "impact": 1.5, "phone": 1.5, "riser": 1.8,
         "fire": 2.0, "boom": 2.5}
-SFX_PEAK_DB = -3.0  # every effect normalized to the same peak, so no single file jumps out of the mix
+# Every take is normalized to the same loudness (not the same peak): a whoosh and a thud then mean the same thing at
+# the same gain, and prepare_film.mjs sets each effect's level relative to the measured narration (SFX_LU there).
+SFX_LUFS = -20.0
+SFX_PEAK_DB = -3.0  # ceiling after loudness normalization
 
 
 def trim(path, sid):
@@ -306,7 +320,14 @@ def trim(path, sid):
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(path), "-af", af, "-ar", "44100", str(tmp)], check=True)
     peak = re.search(r"max_volume: (-?[\d.]+) dB", subprocess.run(
         ["ffmpeg", "-i", str(tmp), "-af", "volumedetect", "-f", "null", "-"], capture_output=True, text=True).stderr)
-    gain = SFX_PEAK_DB - float(peak.group(1)) if peak else 0.0
+    I = re.findall(r"I:\s+(-?[\d.]+) LUFS", subprocess.run(  # last match = the summary, not a running value
+        ["ffmpeg", "-i", str(tmp), "-af", "apad=pad_dur=0.5,ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr)
+    if I and float(I[-1]) > -70:
+        gain = SFX_LUFS - float(I[-1])
+        if peak:
+            gain = min(gain, SFX_PEAK_DB - float(peak.group(1)))
+    else:
+        gain = SFX_PEAK_DB - float(peak.group(1)) if peak else 0.0
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(tmp), "-af", f"volume={gain:.2f}dB", str(path)], check=True)
     tmp.unlink()
     out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
@@ -429,6 +450,20 @@ def fetch(out):
             synth(sid, dest)
         it["seconds"] = trim(dest, sid)
         print(f"sfx {sid}: {it['seconds']} s")
+        # Extra takes: sfx/<id>-<k>.mp3, k = 0..n-1 (take 0 is the file above). The renderer rotates them.
+        vs = it.get("variants") or []
+        for k, vv in enumerate(vs):
+            vd = out / "sfx" / f"{sid}-{k}.mp3"
+            try:
+                vd.write_bytes(get(vv["url"]))
+                vv["seconds"] = trim(vd, sid)
+            except Exception as e:
+                print(f"sfx {sid}-{k} failed ({e}); using take 0")
+                vd.write_bytes(dest.read_bytes())
+                vv["seconds"] = it["seconds"]
+        it["n"] = max(1, len(vs))
+        if not vs:
+            (out / "sfx" / f"{sid}-0.mp3").write_bytes(dest.read_bytes())
     # Only the songs this video uses (music.json from pipeline/audio/music.py), cached on the runner.
     want = None
     if len(sys.argv) > 3:

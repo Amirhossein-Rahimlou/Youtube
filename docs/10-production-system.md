@@ -155,8 +155,17 @@ On-screen text is reserved for numbers, names, dates and the one key line per be
 - Music cue per story beat: a mood for colour (`tension`, `pulse`, `rise`, `dark`, `warm`, `resolve`) and a role
   for energy and level (section 5d). Crossfades by role: peak hits in 0.35 s, bed 2 s, outro 2.5 s.
 - `reveal: true` on a shot: riser 1.6 s before, music cut to silence 0.75 s before, impact on the cut.
-- Effects are trimmed at fetch (`library.py` PLAY caps), peak-normalized to -3 dBFS, and play only for their
-  trimmed length. One hit per number: no ticking, counting or beeping under numbers (owner feedback on 001).
+- Effects are trimmed at fetch (`library.py` PLAY caps), loudness-normalized to -20 LUFS (peak ceiling -3 dBFS), and
+  play only for their trimmed length. One hit per number: no ticking, counting or beeping under numbers (owner feedback on 001).
+- Effects are felt, never louder than the content (owner feedback 2026-11-25: transitions too "bold" and repetitive).
+  Level per id is relative to the measured narration (`prepare_film.mjs` SFX_LU): transitions 12-13 LU under the
+  voice, textures 11-14 LU, accents (number lands, stamps) 7-9 LU, and 4 dB less when a word is being spoken.
+  Gate R10 measures the effects stem: >= 6 LU under the voice during speech (5th percentile), never closer than
+  3 LU, and the median effect no quieter than voice -22 LU.
+- No effect sounds repeated (gate G6f): `library.py scout` keeps 5 takes per id (soft takes first; trailer-style
+  takes banned except riser/boom/impact); `prepare_film.mjs` plays the least recently used take, never the same take
+  within 20 s, with +-1 semitone pitch and +-1.5 dB level variation per hit (game-audio practice against
+  repetition). No single take may be more than 12% of a video's effects.
 - Per shot type: impact on numbers landing, typewriter + stamp hit on dockets, paper on headlines,
   whoosh/whip on motion transitions, ticks on timelines, pops on map pins.
 - Final loudness -14 LUFS integrated, true peak <= -1 dBTP (R5).
