@@ -214,7 +214,7 @@ published.json `manual` (golive.py refuses to publish until the ones marked * ar
 2. * end_screen: Editor > End screen: "Best for viewer" video element + Subscribe element, over the last 15-20 s
    (the end card in our render leaves that space free). Use the template "Ours" after the first time.
 3. * cards: Editor > Cards: 1-2 cards at the re-hook moments ({cards}) to {next}. Never in the first 30 s.
-4. * test_compare: Details > Thumbnail > Test & Compare: upload the 3 thumbnail variants (build thumbs/), and the
+4. * test_compare (write "unavailable <date>" while Studio says the channel needs more history): Details > Thumbnail > Test & Compare: upload the 3 thumbnail variants (build thumbs/), and the
    2 alternative titles if title testing is offered: {alts}.
 5. pinned_comment: after golive.py posts the comment, open Comments, find it, three dots > Pin.
 6. ad_breaks (only once the channel is in YPP): Details > Monetization > Ad breaks: mid-rolls at the chapter

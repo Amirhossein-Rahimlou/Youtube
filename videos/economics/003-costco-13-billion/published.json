@@ -17,7 +17,7 @@
   "checks_clear": true,
   "end_screen": true,
   "cards": true,
-  "test_compare": false,
+  "test_compare": "unavailable 2026-11-25: Studio says 'You need more history to access this feature'",
   "pinned_comment": false
  }
 }

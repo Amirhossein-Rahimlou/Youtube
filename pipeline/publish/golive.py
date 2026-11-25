@@ -82,7 +82,10 @@ def main():
         if not it or it[0]["status"]["privacyStatus"] != "public":
             problems.append(f"publish.json next_video {nv[1]} is not public: viewers would hit a dead link")
     man = rec.get("manual", {})
-    problems += [f"Studio step not ticked: published.json manual.{k} (build/upload-checklist.md)" for k in REQUIRED if man.get(k) is not True]
+    # Test & Compare is locked on new channels ("You need more history to access this feature"): record that as
+    # "unavailable" (with the date seen) instead of ticking a step that was never done.
+    ok = lambda k: man.get(k) is True or (k == "test_compare" and str(man.get(k, "")).startswith("unavailable"))
+    problems += [f"Studio step not ticked: published.json manual.{k} (build/upload-checklist.md)" for k in REQUIRED if not ok(k)]
     R, meta, pub, up = metadata.check(vdir)
     R.write(vdir)
     if not R.passed:
