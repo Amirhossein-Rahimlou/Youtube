@@ -1,6 +1,6 @@
 {
  "stage": "plan",
- "pass": false,
+ "pass": true,
  "gates": [
   {
    "id": "G2b",
@@ -126,7 +126,7 @@
    "id": "G11e",
    "name": "No song runs too long",
    "ok": true,
-   "value": "longest cue 25 s",
+   "value": "longest cue 26 s",
    "target": "<= 150 s",
    "blocker": true
   },
@@ -149,8 +149,8 @@
   {
    "id": "G14c",
    "name": "Music changes land in pauses",
-   "ok": false,
-   "value": "1 cue changes mid-word",
+   "ok": true,
+   "value": "0 cue changes mid-word",
    "target": "0",
    "blocker": true
   },
@@ -222,7 +222,7 @@
    "id": "S2e",
    "name": "First visual change",
    "ok": true,
-   "value": "1.1 s",
+   "value": "1.2 s",
    "target": "<= 1.6 s",
    "blocker": true
   },
@@ -230,7 +230,7 @@
    "id": "S3a",
    "name": "Median shot length",
    "ok": true,
-   "value": "2.16 s",
+   "value": "2.10 s",
    "target": "0.9-2.6 s",
    "blocker": true
   },
@@ -326,7 +326,7 @@
    "id": "S6c",
    "name": "Fast ending",
    "ok": true,
-   "value": "last shot 2.2 s",
+   "value": "last shot 2.1 s",
    "target": "<= 3 s",
    "blocker": true
   },
@@ -363,7 +363,5 @@
    "blocker": true
   }
  ],
- "fixes": [
-  "[G14c] controlled-chaos at 25.1 s starts inside a word: move the cue anchor to a sentence start"
- ]
+ "fixes": []
 }

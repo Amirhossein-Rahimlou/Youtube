@@ -1,0 +1,111 @@
+{
+ "stage": "upload",
+ "pass": true,
+ "gates": [
+  {
+   "id": "SU1",
+   "name": "Title length",
+   "ok": true,
+   "value": "45 chars",
+   "target": "15-60 (shows in full over the Short)",
+   "blocker": true
+  },
+  {
+   "id": "SU2",
+   "name": "Keyword in the title",
+   "ok": true,
+   "value": "costco hot dog",
+   "target": "publish.json keyword, its main word in the title",
+   "blocker": true
+  },
+  {
+   "id": "SU3",
+   "name": "Title is clean",
+   "ok": true,
+   "value": "clean",
+   "target": "no < > | !, no shouting words",
+   "blocker": true
+  },
+  {
+   "id": "SU3b",
+   "name": "Title adds to the hook line",
+   "ok": true,
+   "value": "different",
+   "target": "the title is not a copy of the on-screen hook (two chances to stop the scroll)",
+   "blocker": true
+  },
+  {
+   "id": "SU4",
+   "name": "Title not a template of recent Shorts",
+   "ok": true,
+   "value": "0% shared with ''",
+   "target": "<= 50% words shared with the last 10 Shorts",
+   "blocker": true
+  },
+  {
+   "id": "SU5",
+   "name": "Hashtags",
+   "ok": true,
+   "value": "#costco",
+   "target": "1-2 topic hashtags (Metricool 2026: Shorts with hashtags got ~10% fewer views; one topic tag keeps search)",
+   "blocker": true
+  },
+  {
+   "id": "SU6",
+   "name": "Description opens with the keyword",
+   "ok": true,
+   "value": "The Costco hot dog has cost $1.50 since 1985. Here is the bu",
+   "target": "publish.json description: 1-2 sentences, keyword first 150 chars",
+   "blocker": true
+  },
+  {
+   "id": "SU7",
+   "name": "Altered or synthetic content decided",
+   "ok": true,
+   "value": "{\"value\": false, \"reason\": \"real photos, footage and charts; nothing could be taken for real footage of an event\"}",
+   "target": "publish.json altered_content {value, reason}",
+   "blocker": true
+  },
+  {
+   "id": "SU8",
+   "name": "Sources",
+   "ok": true,
+   "value": "4 links",
+   "target": ">= 1 link in sources.md",
+   "blocker": true
+  },
+  {
+   "id": "SU9",
+   "name": "Related video is a public long video",
+   "ok": true,
+   "value": "https://youtu.be/Rw4M4F5GlWg",
+   "target": "parent published (public or scheduled); set as Related video in Studio",
+   "blocker": true
+  },
+  {
+   "id": "SU10",
+   "name": "Cadence: not too many Shorts",
+   "ok": true,
+   "value": "1 Shorts / 3 long in 30 days (25%)",
+   "target": "<= 8 a month and <= 50% of uploads (AIR 2026: > 55% hurts long-form)",
+   "blocker": true
+  },
+  {
+   "id": "SU11",
+   "name": "Caption file",
+   "ok": true,
+   "value": "19 cues",
+   "target": ">= 3",
+   "blocker": true
+  },
+  {
+   "id": "SU12",
+   "name": "Description size",
+   "ok": true,
+   "value": "2381 bytes",
+   "target": "1-5000 bytes",
+   "blocker": true
+  }
+ ],
+ "fixes": []
+}
