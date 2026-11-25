@@ -388,15 +388,12 @@
   {
    "id": "s025",
    "at": "Shoppers do the advertising",
-   "kind": "kinetic",
-   "shows": "key line: Shoppers do the advertising for free.",
+   "kind": "clip",
+   "shows": "shoppers passing a deal along in a social feed",
    "props": {
-    "lines": [
-     "Shoppers do the",
-     "*advertising for free.*"
-    ]
+    "video": "@social-feed-2"
    },
-   "in": "flash"
+   "match": "related"
   },
   {
    "id": "s026",
@@ -577,7 +574,7 @@
      "*the rest of the world.*"
     ]
    },
-   "in": "push"
+   "in": "flash"
   },
   {
    "id": "s036",
@@ -626,7 +623,7 @@
     "decimals": 0
    },
    "src": "Top app",
-   "in": "zoom"
+   "in": "push"
   },
   {
    "id": "s040",
@@ -674,7 +671,7 @@
     "decimals": 0
    },
    "src": "Super Bowl",
-   "in": "whip"
+   "in": "zoom"
   },
   {
    "id": "s044",
@@ -794,7 +791,7 @@
      "A phone case: *less than shipping.*"
     ]
    },
-   "in": "flash"
+   "in": "whip"
   },
   {
    "id": "s052",
@@ -822,7 +819,7 @@
     "tone": "red"
    },
    "src": "Losses 2024",
-   "in": "push"
+   "in": "flash"
   },
   {
    "id": "s054",
@@ -1098,7 +1095,7 @@
     "decimals": 0
    },
    "src": "US ad share",
-   "in": "zoom"
+   "in": "push"
   },
   {
    "id": "s072",
@@ -1171,7 +1168,7 @@
     "tone": "red"
    },
    "src": "Apparel duties",
-   "in": "whip"
+   "in": "zoom"
   },
   {
    "id": "s076",
@@ -1197,7 +1194,7 @@
     "decimals": 0
    },
    "src": "US sales June 2025",
-   "in": "flash"
+   "in": "whip"
   },
   {
    "id": "s078",
@@ -1244,6 +1241,16 @@
   },
   {
    "id": "s081",
+   "at": "Only cheap goods are left",
+   "kind": "clip",
+   "shows": "a thumb scrolling a cheap-goods shopping app",
+   "props": {
+    "video": "@phone-shopping"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s082",
    "at": "Temu changed the machine",
    "kind": "kinetic",
    "shows": "key line: Temu changed the machine.",
@@ -1252,11 +1259,10 @@
      "Temu changed",
      "*the machine.*"
     ]
-   },
-   "in": "push"
+   }
   },
   {
-   "id": "s082",
+   "id": "s083",
    "at": "First, it moved the goods closer",
    "kind": "chapter",
    "shows": "chapter 5 title",
@@ -1268,7 +1274,7 @@
    "in": "dip"
   },
   {
-   "id": "s083",
+   "id": "s084",
    "at": "In the semi-managed model",
    "kind": "clip",
    "shows": "goods on shelves in a US warehouse",
@@ -1278,7 +1284,7 @@
    "match": "related"
   },
   {
-   "id": "s084",
+   "id": "s085",
    "at": "No package crosses the border",
    "kind": "photo",
    "shows": "US fulfillment warehouse",
@@ -1290,7 +1296,7 @@
    "match": "related"
   },
   {
-   "id": "s085",
+   "id": "s086",
    "at": "about seventy percent of Temu's US business",
    "kind": "number",
    "shows": "semi-managed ~70% of US",
@@ -1300,11 +1306,10 @@
     "kicker": "US business · semi-managed (estimate)",
     "decimals": 0
    },
-   "src": "Semi-managed",
-   "in": "zoom"
+   "src": "Semi-managed"
   },
   {
-   "id": "s086",
+   "id": "s087",
    "at": "Second, it opened the door to local sellers",
    "kind": "map",
    "shows": "world: local seller program",
@@ -1328,7 +1333,7 @@
    "src": "Local seller program"
   },
   {
-   "id": "s087",
+   "id": "s088",
    "at": "Third, and most important",
    "kind": "docket",
    "shows": "the 40% rule",
@@ -1349,7 +1354,7 @@
    "src": "40% ROI rule"
   },
   {
-   "id": "s088",
+   "id": "s089",
    "at": "money spent to win a new customer",
    "kind": "clip",
    "shows": "an ad in a social feed",
@@ -1359,7 +1364,7 @@
    "match": "related"
   },
   {
-   "id": "s089",
+   "id": "s090",
    "at": "If it does not, a circuit breaker",
    "kind": "kinetic",
    "shows": "key line: No return? Circuit breaker.",
@@ -1368,11 +1373,10 @@
      "No return?",
      "*Circuit breaker.*"
     ]
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s090",
+   "id": "s091",
    "at": "In early 2024, marketing ate",
    "kind": "line",
    "shows": "marketing share of sales value",
@@ -1394,7 +1398,7 @@
    "src": "Marketing share of GMV"
   },
   {
-   "id": "s091",
+   "id": "s092",
    "at": "analysts put it at about twelve",
    "kind": "number",
    "shows": "about 12 cents",
@@ -1404,11 +1408,10 @@
     "kicker": "Marketing per $1 sold · Aug 2025",
     "decimals": 0
    },
-   "src": "Marketing share of GMV",
-   "in": "flash"
+   "src": "Marketing share of GMV"
   },
   {
-   "id": "s092",
+   "id": "s093",
    "at": "Why would a growth machine",
    "kind": "kinetic",
    "shows": "key line: Why slow your own engine?",
@@ -1421,7 +1424,7 @@
    "in": "whip"
   },
   {
-   "id": "s093",
+   "id": "s094",
    "at": "Because the old customers did not stay",
    "kind": "clip",
    "shows": "a finger deleting an app from a phone",
@@ -1431,7 +1434,7 @@
    "match": "generic"
   },
   {
-   "id": "s094",
+   "id": "s095",
    "at": "Analysts estimate only a third",
    "kind": "bars",
    "shows": "retention 33% to 8%",
@@ -1452,10 +1455,11 @@
     "suffix": "%",
     "decimals": 0
    },
-   "src": "Retention"
+   "src": "Retention",
+   "in": "flash"
   },
   {
-   "id": "s095",
+   "id": "s096",
    "at": "Temu was paying for the same customer",
    "kind": "kinetic",
    "shows": "key line: Paying for the same customer again.",
@@ -1464,11 +1468,10 @@
      "Paying for the same",
      "*customer again.*"
     ]
-   },
-   "in": "push"
+   }
   },
   {
-   "id": "s096",
+   "id": "s097",
    "at": "That is a treadmill",
    "kind": "kinetic",
    "shows": "key line: A treadmill. An expensive one.",
@@ -1478,10 +1481,11 @@
      "*An expensive one.*"
     ]
    },
-   "reveal": true
+   "reveal": true,
+   "in": "push"
   },
   {
-   "id": "s097",
+   "id": "s098",
    "at": "There is another cost hiding",
    "kind": "chapter",
    "shows": "chapter 6 title",
@@ -1493,7 +1497,7 @@
    "in": "dip"
   },
   {
-   "id": "s098",
+   "id": "s099",
    "at": "Analysts put the average US order",
    "kind": "number",
    "shows": "average order $40",
@@ -1503,10 +1507,11 @@
     "kicker": "Average US order · Oct 2025",
     "decimals": 0
    },
-   "src": "Order value"
+   "src": "Order value",
+   "in": "zoom"
   },
   {
-   "id": "s099",
+   "id": "s100",
    "at": "And after the tariffs, the markup grew",
    "kind": "clip",
    "shows": "hands opening a small parcel",
@@ -1516,7 +1521,7 @@
    "match": "related"
   },
   {
-   "id": "s100",
+   "id": "s101",
    "at": "from about two and a half times",
    "kind": "number",
    "shows": "markup 2.5x to ~3x",
@@ -1528,10 +1533,11 @@
     "tone": "red",
     "from": 2.5
    },
-   "src": "Price multiplier"
+   "src": "Price multiplier",
+   "in": "whip"
   },
   {
-   "id": "s101",
+   "id": "s102",
    "at": "Then the boxes come back",
    "kind": "clip",
    "shows": "boxes stacked for return",
@@ -1541,7 +1547,7 @@
    "match": "related"
   },
   {
-   "id": "s102",
+   "id": "s103",
    "at": "About one order in seven is returned",
    "kind": "number",
    "shows": "1 in 7 returned",
@@ -1551,10 +1557,11 @@
     "kicker": "Orders returned (estimate)",
     "decimals": 0
    },
-   "src": "Returns"
+   "src": "Returns",
+   "in": "flash"
   },
   {
-   "id": "s103",
+   "id": "s104",
    "at": "Every return is a package",
    "kind": "map",
    "shows": "a parcel crossing the world twice",
@@ -1600,7 +1607,7 @@
    "src": "Returns"
   },
   {
-   "id": "s104",
+   "id": "s105",
    "at": "The sellers feel it too",
    "kind": "clip",
    "shows": "workers packing orders",
@@ -1610,7 +1617,7 @@
    "match": "related"
   },
   {
-   "id": "s105",
+   "id": "s106",
    "at": "Temu asks new sellers to sell",
    "kind": "ledger",
    "shows": "seller minimums",
@@ -1636,7 +1643,7 @@
    "src": "Fully managed / sellers at a loss"
   },
   {
-   "id": "s106",
+   "id": "s107",
    "at": "Many say the platform squeezed",
    "kind": "photo",
    "shows": "Chinese workshop workers",
@@ -1647,7 +1654,7 @@
    "match": "related"
   },
   {
-   "id": "s107",
+   "id": "s108",
    "at": "So the cheap basket was never cheap",
    "kind": "kinetic",
    "shows": "key line: Cheap for you. Expensive for everyone else.",
@@ -1656,11 +1663,10 @@
      "Cheap for you.",
      "*Expensive for everyone else.*"
     ]
-   },
-   "in": "zoom"
+   }
   },
   {
-   "id": "s108",
+   "id": "s109",
    "at": "The seller, the ad budget, or the border",
    "kind": "kinetic",
    "shows": "key line: The seller. The ads. The border.",
@@ -1670,10 +1676,11 @@
      "The ads.",
      "*The border.*"
     ]
-   }
+   },
+   "in": "push"
   },
   {
-   "id": "s109",
+   "id": "s110",
    "at": "And at home, in China",
    "kind": "map",
    "shows": "map: China home market",
@@ -1695,7 +1702,7 @@
    "src": "Zhao Jiazhen quotes"
   },
   {
-   "id": "s110",
+   "id": "s111",
    "at": "PDD's co-chief executive Zhao Jiazhen",
    "kind": "quote",
    "shows": "Zhao quote",
@@ -1707,7 +1714,7 @@
    "src": "Zhao Jiazhen quotes"
   },
   {
-   "id": "s111",
+   "id": "s112",
    "at": "one hundred billion yuan over three years",
    "kind": "number",
    "shows": "RMB 100B support program",
@@ -1718,11 +1725,10 @@
     "kicker": "Support for merchants · 3 years",
     "decimals": 0
    },
-   "src": "RMB 100B support program",
-   "in": "whip"
+   "src": "RMB 100B support program"
   },
   {
-   "id": "s112",
+   "id": "s113",
    "at": "Money that, in Temu's early days",
    "kind": "kinetic",
    "shows": "key line: Money that once went into ads.",
@@ -1731,10 +1737,11 @@
      "Money that once",
      "*went into ads.*"
     ]
-   }
+   },
+   "in": "zoom"
   },
   {
-   "id": "s113",
+   "id": "s114",
    "at": "Europe was supposed to be the escape",
    "kind": "chapter",
    "shows": "chapter 7 title",
@@ -1746,7 +1753,7 @@
    "in": "dip"
   },
   {
-   "id": "s114",
+   "id": "s115",
    "at": "It did not stay one for long",
    "kind": "photo",
    "shows": "European Commission building, Brussels",
@@ -1758,7 +1765,7 @@
    "match": "exact"
   },
   {
-   "id": "s115",
+   "id": "s116",
    "at": "In May 2026, the European Commission",
    "kind": "headline",
    "shows": "EU fines Temu",
@@ -1771,7 +1778,7 @@
    "src": "EU fine"
   },
   {
-   "id": "s116",
+   "id": "s117",
    "at": "two hundred million euros",
    "kind": "number",
    "shows": "€200M fine",
@@ -1783,10 +1790,11 @@
     "tone": "red",
     "decimals": 0
    },
-   "src": "EU fine"
+   "src": "EU fine",
+   "in": "whip"
   },
   {
-   "id": "s117",
+   "id": "s118",
    "at": "like unsafe baby toys",
    "kind": "kinetic",
    "shows": "key line: Unsafe baby toys.",
@@ -1795,11 +1803,10 @@
      "Unsafe",
      "*baby toys.*"
     ]
-   },
-   "in": "flash"
+   }
   },
   {
-   "id": "s118",
+   "id": "s119",
    "at": "Europe ended its own duty-free door",
    "kind": "clip",
    "shows": "EU flags in Brussels",
@@ -1809,7 +1816,7 @@
    "match": "related"
   },
   {
-   "id": "s119",
+   "id": "s120",
    "at": "Every item in a parcel under",
    "kind": "ledger",
    "shows": "EU parcel duty",
@@ -1835,7 +1842,7 @@
    "src": "EU parcel duty"
   },
   {
-   "id": "s120",
+   "id": "s121",
    "at": "In November, a two euro handling fee",
    "kind": "clip",
    "shows": "parcels on a doorstep",
@@ -1845,7 +1852,7 @@
    "match": "related"
   },
   {
-   "id": "s121",
+   "id": "s122",
    "at": "Temu's monthly users were down eighteen percent",
    "kind": "number",
    "shows": "MAU -18%",
@@ -1857,11 +1864,10 @@
     "tone": "red",
     "decimals": 0
    },
-   "src": "Users October 2026",
-   "in": "push"
+   "src": "Users October 2026"
   },
   {
-   "id": "s122",
+   "id": "s123",
    "at": "Two days before the earnings",
    "kind": "docket",
    "shows": "EU preliminary findings",
@@ -1883,7 +1889,7 @@
    "src": "EU preliminary findings"
   },
   {
-   "id": "s123",
+   "id": "s124",
    "at": "The possible fine",
    "kind": "kinetic",
    "shows": "key line: Up to 6% of yearly sales.",
@@ -1892,11 +1898,10 @@
      "Up to *6%*",
      "of yearly sales."
     ]
-   },
-   "in": "zoom"
+   }
   },
   {
-   "id": "s124",
+   "id": "s125",
    "at": "So now look at November nineteenth",
    "kind": "chapter",
    "shows": "chapter 8 title",
@@ -1908,7 +1913,7 @@
    "in": "dip"
   },
   {
-   "id": "s125",
+   "id": "s126",
    "at": "Revenue: one hundred eight point three billion",
    "kind": "ledger",
    "shows": "revenue flat",
@@ -1941,7 +1946,7 @@
    "src": "Revenue"
   },
   {
-   "id": "s126",
+   "id": "s127",
    "at": "Inside, two lines move",
    "kind": "ledger",
    "shows": "+12% vs -12%",
@@ -1967,7 +1972,7 @@
    "src": "Online marketing services"
   },
   {
-   "id": "s127",
+   "id": "s128",
    "at": "Transaction fees, the line that includes",
    "kind": "clip",
    "shows": "parcels being delivered",
@@ -1977,7 +1982,7 @@
    "match": "related"
   },
   {
-   "id": "s128",
+   "id": "s129",
    "at": "And marketing fell from thirty point three",
    "kind": "bars",
    "shows": "marketing 30.3 to 25.3",
@@ -1997,10 +2002,11 @@
     ],
     "suffix": "B"
    },
-   "src": "Sales and marketing"
+   "src": "Sales and marketing",
+   "in": "flash"
   },
   {
-   "id": "s129",
+   "id": "s130",
    "at": "About seven hundred fifty million dollars not spent",
    "kind": "number",
    "shows": "$750M not spent",
@@ -2012,11 +2018,10 @@
     "tone": "green",
     "decimals": 0
    },
-   "src": "Sales and marketing",
-   "in": "whip"
+   "src": "Sales and marketing"
   },
   {
-   "id": "s130",
+   "id": "s131",
    "at": "That money went straight to profit",
    "kind": "clip",
    "shows": "stacks of money",
@@ -2026,7 +2031,7 @@
    "match": "related"
   },
   {
-   "id": "s131",
+   "id": "s132",
    "at": "Operating profit: thirty one point two billion yuan",
    "kind": "number",
    "shows": "operating profit ≈ $4.7B",
@@ -2037,11 +2042,10 @@
     "decimals": 1,
     "kicker": "Operating profit · Q3 2026"
    },
-   "src": "Operating profit",
-   "in": "flash"
+   "src": "Operating profit"
   },
   {
-   "id": "s132",
+   "id": "s133",
    "at": "Up twenty five percent",
    "kind": "number",
    "shows": "+25%",
@@ -2053,10 +2057,11 @@
     "tone": "green",
     "decimals": 0
    },
-   "src": "Operating profit"
+   "src": "Operating profit",
+   "in": "push"
   },
   {
-   "id": "s133",
+   "id": "s134",
    "at": "And the company now sits",
    "kind": "photo",
    "shows": "Shanghai at night",
@@ -2067,7 +2072,7 @@
    "match": "related"
   },
   {
-   "id": "s134",
+   "id": "s135",
    "at": "sixty eight billion dollars in cash",
    "kind": "number",
    "shows": "$68B cash",
@@ -2078,10 +2083,11 @@
     "kicker": "Cash and short-term investments",
     "decimals": 0
    },
-   "src": "Cash and short-term investments"
+   "src": "Cash and short-term investments",
+   "in": "zoom"
   },
   {
-   "id": "s135",
+   "id": "s136",
    "at": "Even its own finance chief warned",
    "kind": "quote",
    "shows": "Jun Liu quote",
@@ -2093,7 +2099,7 @@
    "src": "Jun Liu quote"
   },
   {
-   "id": "s136",
+   "id": "s137",
    "at": "not to read too much into one quarter",
    "kind": "kinetic",
    "shows": "key line: Education only. Not financial advice.",
@@ -2102,10 +2108,11 @@
      "Education only.",
      "*Not financial advice.*"
     ]
-   }
+   },
+   "in": "whip"
   },
   {
-   "id": "s137",
+   "id": "s138",
    "at": "Go back to the start",
    "kind": "chapter",
    "shows": "chapter 9 title",
@@ -2117,7 +2124,7 @@
    "in": "dip"
   },
   {
-   "id": "s138",
+   "id": "s139",
    "at": "A store that spent billions",
    "kind": "photo",
    "shows": "Super Bowl stadium",
@@ -2129,7 +2136,7 @@
    "match": "related"
   },
   {
-   "id": "s139",
+   "id": "s140",
    "at": "And a quarter where it spent less",
    "kind": "ledger",
    "shows": "spent less, sold same, earned more",
@@ -2162,7 +2169,7 @@
    "src": "Operating profit"
   },
   {
-   "id": "s140",
+   "id": "s141",
    "at": "Temu's first machine was a loop",
    "kind": "timeline",
    "shows": "the old loop",
@@ -2190,7 +2197,7 @@
    "src": "Retention"
   },
   {
-   "id": "s141",
+   "id": "s142",
    "at": "refill a bucket with a hole",
    "kind": "kinetic",
    "shows": "key line: A bucket with a hole in it.",
@@ -2199,11 +2206,10 @@
      "A bucket",
      "*with a hole in it.*"
     ]
-   },
-   "in": "push"
+   }
   },
   {
-   "id": "s142",
+   "id": "s143",
    "at": "When the border closed, the loop broke",
    "kind": "kinetic",
    "shows": "key line: The border closed. The loop broke.",
@@ -2212,10 +2218,11 @@
      "The border closed.",
      "*The loop broke.*"
     ]
-   }
+   },
+   "in": "flash"
   },
   {
-   "id": "s143",
+   "id": "s144",
    "at": "So Temu stopped paying for users",
    "kind": "clip",
    "shows": "a shopping app, used calmly",
@@ -2225,7 +2232,7 @@
    "match": "related"
   },
   {
-   "id": "s144",
+   "id": "s145",
    "at": "Fewer new users. Same sales",
    "kind": "kinetic",
    "shows": "key line: Fewer users. Same sales. More profit.",
@@ -2235,10 +2242,11 @@
      "Same sales.",
      "*More profit.*"
     ]
-   }
+   },
+   "in": "push"
   },
   {
-   "id": "s145",
+   "id": "s146",
    "at": "Growth you buy is rented",
    "kind": "kinetic",
    "shows": "key line: Growth you buy is rented. Profit you keep is owned.",
@@ -2248,11 +2256,10 @@
      "Profit you keep is *owned.*"
     ]
    },
-   "reveal": true,
-   "in": "zoom"
+   "reveal": true
   },
   {
-   "id": "s146",
+   "id": "s147",
    "at": "Whether Temu can grow again",
    "kind": "clip",
    "shows": "cargo plane taking off at dusk",
@@ -2262,7 +2269,7 @@
    "match": "related"
   },
   {
-   "id": "s147",
+   "id": "s148",
    "at": "The next quarters will answer it",
    "kind": "kinetic",
    "shows": "key line: Can Temu grow without the door?",
@@ -2271,11 +2278,10 @@
      "Can Temu grow",
      "*without the door?*"
     ]
-   },
-   "in": "whip"
+   }
   },
   {
-   "id": "s148",
+   "id": "s149",
    "at": "Costco makes half its profit",
    "kind": "clip",
    "shows": "a membership card at a register",
@@ -2285,7 +2291,7 @@
    "match": "related"
   },
   {
-   "id": "s149",
+   "id": "s150",
    "at": "Temu just learned how much",
    "kind": "logo",
    "shows": "Temu logo",
@@ -2296,7 +2302,7 @@
    "match": "exact"
   },
   {
-   "id": "s150",
+   "id": "s151",
    "at": "Watch the Costco story next",
    "kind": "endcard",
    "shows": "end card: next video Costco",

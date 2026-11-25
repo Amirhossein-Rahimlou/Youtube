@@ -246,6 +246,8 @@ for (const x of sfx) {
   // Least recently used take; ties broken by the seeded random so the order never becomes a fixed cycle.
   const ks = [...Array(n).keys()].sort((a, b) => ((lastUse[`${x.id}-${a}`] ?? -1e9) - (lastUse[`${x.id}-${b}`] ?? -1e9)) || rnd() - 0.5);
   const k = ks[0];
+  // Every take of this effect played in the last REUSE_GAP seconds: skip this hit rather than repeat a take (G6f).
+  if (n > 1 && lastUse[`${x.id}-${k}`] !== undefined && x.at - lastUse[`${x.id}-${k}`] < REUSE_GAP) { x.skip = true; continue; }
   lastUse[`${x.id}-${k}`] = x.at;
   x.v = n > 1 || it.n ? k : undefined;
   x.len = (it.variants?.[k]?.seconds ?? it.seconds) ?? 1.0;
@@ -257,6 +259,7 @@ for (const x of sfx) {
   const db = voiceLufs + (SFX_LU[x.id] ?? -18) - SFX_FILE_LUFS + under + nudge + (rnd() * 3 - 1.5);
   x.vol = +Math.min(1, Math.pow(10, db / 20)).toFixed(4);
 }
+for (let i = sfx.length - 1; i >= 0; i--) if (sfx[i].skip) sfx.splice(i, 1);
 // ---------- Short captions (docs/22): 1-3 words per card, numbers as figures, accent on figures and key words ----------
 // shots.json "captions": {"map": {"thirteen point three billion": "$13.3B"}, "hi": ["never"]}. A mapped phrase
 // becomes one card in the accent colour. A card ends at a comma or full stop, after 3 words, or at 0.9 s.
