@@ -70,6 +70,7 @@ EDIT_DEFAULTS = {
     "graphics_share_max": 1.0,  # G15b kinetic/number/chapter/docket/... share of runtime
     "photo_share_max": 1.0,     # G15b photo/clip share of runtime
     "main_set_share_min": 0.0,  # G15c 3D shots inside the story's main set (one continuous world)
+    "craft_from": 1,            # G16/G17 apply from this video number on (channel.yaml edit.craft_from)
 }
 
 
@@ -296,6 +297,11 @@ def plan_gates(vdir, pub):
     score_gates(R, vdir, plan)
     look_gates(R, vdir, edit)
     gates_3d(R, vdir, plan, edit)
+    import craft  # G16 animation craft, G17 retention (docs/23)
+    if craft.video_number(vdir) >= P["craft_from"]:  # videos already in production keep the rules they were made under
+        craft.craft_gates(R, vdir, plan, edit, P["mode"] == "film")
+        craft.retention_gates(R, vdir)
+        craft.reset_gate(R, plan, edit)
 
     # G10 story clock (Minute Zero, theme casefile): the channel promises "minute by minute", so the story clock
     # must move through the video: at least one stamp per 2 minutes of narration and one in the first 30 s.

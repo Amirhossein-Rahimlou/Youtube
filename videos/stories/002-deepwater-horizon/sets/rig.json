@@ -9,6 +9,574 @@
    2400
   ]
  },
+ "practicals": [
+  {
+   "kind": "SPOT",
+   "at": [
+    -2,
+    5,
+    30
+   ],
+   "level": "drill",
+   "aim": [
+    -7,
+    0,
+    28.5
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 60000,
+   "cone": 80
+  },
+  {
+   "kind": "SPOT",
+   "at": [
+    -12,
+    -5,
+    30
+   ],
+   "level": "drill",
+   "aim": [
+    -7,
+    0,
+    28.5
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 60000,
+   "cone": 80
+  },
+  {
+   "kind": "SPOT",
+   "at": [
+    -55,
+    34,
+    14
+   ],
+   "level": "main",
+   "aim": [
+    -33.0,
+    20.4,
+    18.5
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 90000,
+   "cone": 95
+  },
+  {
+   "kind": "SPOT",
+   "at": [
+    -55,
+    -34,
+    14
+   ],
+   "level": "main",
+   "aim": [
+    -33.0,
+    -20.4,
+    18.5
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 90000,
+   "cone": 95
+  },
+  {
+   "kind": "SPOT",
+   "at": [
+    25,
+    34,
+    14
+   ],
+   "level": "main",
+   "aim": [
+    15.0,
+    20.4,
+    18.5
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 90000,
+   "cone": 95
+  },
+  {
+   "kind": "SPOT",
+   "at": [
+    25,
+    -34,
+    14
+   ],
+   "level": "main",
+   "aim": [
+    15.0,
+    -20.4,
+    18.5
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 90000,
+   "cone": 95
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -52,
+    -22,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -52,
+    -6,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -52,
+    10,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -40,
+    -22,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -40,
+    -6,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -40,
+    10,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -25,
+    0,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -25,
+    12,
+    6.0
+   ],
+   "level": "lower",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 900,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    -9,
+    14,
+    3.2
+   ],
+   "level": "drill",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 500,
+   "size": 3.0,
+   "bulb": false
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    -9,
+    15.0,
+    1.3
+   ],
+   "level": "drill",
+   "color": [
+    0.45,
+    0.75,
+    1.0
+   ],
+   "energy": 60,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    34,
+    0,
+    2.8
+   ],
+   "level": "main",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 700,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    42,
+    0,
+    2.8
+   ],
+   "level": "main",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 700,
+   "size": 4.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    32,
+    0,
+    2.8
+   ],
+   "level": "q2",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 250,
+   "size": 2.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    40,
+    0,
+    2.8
+   ],
+   "level": "q2",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 250,
+   "size": 2.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    48,
+    0,
+    2.8
+   ],
+   "level": "q2",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 250,
+   "size": 2.0,
+   "bulb": false
+  },
+  {
+   "kind": "AREA",
+   "at": [
+    47,
+    0,
+    3.0
+   ],
+   "level": "bridge",
+   "color": [
+    0.85,
+    0.95,
+    1.0
+   ],
+   "energy": 400,
+   "size": 6.0,
+   "bulb": false
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    53,
+    6,
+    1.4
+   ],
+   "level": "bridge",
+   "color": [
+    1.0,
+    0.15,
+    0.08
+   ],
+   "energy": 80,
+   "bulb": false,
+   "id": "alarmglow"
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    53,
+    -6,
+    1.4
+   ],
+   "level": "bridge",
+   "color": [
+    0.45,
+    0.75,
+    1.0
+   ],
+   "energy": 60,
+   "bulb": false
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    75.0,
+    0.0,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    71.1960474991736,
+    9.188727354369757,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    62.01035224723953,
+    12.99999587811385,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    52.81859861733993,
+    9.203361812429618,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    49.000016487541984,
+    0.020704487914328766,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    52.78932971050045,
+    -9.174069588690198,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    61.96894328454034,
+    -12.999962903040334,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  },
+  {
+   "kind": "POINT",
+   "at": [
+    71.16673197710949,
+    -9.217972925748818,
+    10.7
+   ],
+   "level": "main",
+   "color": [
+    0.3,
+    1.0,
+    0.4
+   ],
+   "energy": 40,
+   "soft": 0.1
+  }
+ ],
+ "haze": {
+  "density": 0.0015,
+  "color": [
+   0.55,
+   0.62,
+   0.75
+  ]
+ },
  "levels": [
   {
    "id": "lower",

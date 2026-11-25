@@ -26,3 +26,6 @@ rules:
   - no investment advice
   - no shock or clickbait thumbnails
 drive_folder_id: 1t6YrZFE8xz2YBDdGiY1f7Z-tmXg8jEQn
+
+edit:
+  craft_from: 6  # G16/G17 (docs/23) start with video 006; 004-005 were scripted before them

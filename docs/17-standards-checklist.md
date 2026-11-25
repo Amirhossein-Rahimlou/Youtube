@@ -31,6 +31,10 @@ is missing, add it here and to the gates; never skip one. When delivering, say w
 - [ ] Minute Zero: story clock (G10) and 3D reconstructions (docs/18, G13a-c): >= 8 scene3d shots and >= 15% of
       runtime, each set traced from named real plans and sources, no set or camera move reused whole, `--still`
       look check before every full render.
+- [ ] Craft and retention (docs/23, from each channel's `edit.craft_from`): script markers for stakes, open loops and
+      re-hooks (G17a-e), a visual reset every 40 s (G17f), moving cameras, varied shot scale and lenses, screen
+      direction, people in shot, motivated light and haze (G16a-f), animated people that route around furniture at
+      human speed (G13d-f).
 - [ ] Render gates R1-R7 (format, >= 8:00, no freezes, no black, -14 LUFS, true peak <= -1 dBTP, no dead air, >= 12 changes/min).
 - [ ] Visual review loop: every shot pass, every axis >= 8 against the benchmark channels; log each round.
 

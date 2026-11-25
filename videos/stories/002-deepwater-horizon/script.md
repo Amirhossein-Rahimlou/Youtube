@@ -17,6 +17,7 @@ routes that go around the furniture (nav.py), with story time near real time whe
 beside it. Sound: wind, swell, generator hum. Slow push-in.]
 
 At nine forty seven at night, a gas alarm went off on a drilling rig in the Gulf of Mexico.
+Eleven men on board had about two minutes left to live. <!-- stakes -->
 
 [Inside the engine room. Six big diesel engines. The camera drifts past them. An invisible gas, drawn as a faint
 shimmer, flows in through an air intake.]
@@ -30,12 +31,12 @@ The engines began to race. The lights grew brighter. And then the lights went ou
 
 [Black. Two seconds of silence.]
 
-What happened in the next few minutes killed eleven people and started the largest marine oil spill in history.
+What happened next started the largest marine oil spill in history.
 
 [Wide aerial again, the rig now a column of fire. Title card: THE LAST HOUR OF DEEPWATER HORIZON.]
 
-This is the night of the Deepwater Horizon, minute by minute. And by the end, you will see that the well warned the
-crew again and again. For almost an hour.
+This is the night of the Deepwater Horizon, minute by minute. And by the end, you will see that the well warned the crew again and again. For almost an hour. <!-- open: warning -->
+So why did nobody stop it?
 
 ## The rig
 
@@ -59,13 +60,12 @@ For most of the crew, it was a good job. Hard, loud, well paid, and a long way f
 engines.]
 
 One of them was Mike Williams, the rig's chief electronics technician. His workshop sat close to the engine rooms. He
-knew every sound the rig made. Later he would say that on the night of April twentieth, the rig made a sound he had
-never heard before.
+knew every sound the rig made. Later he would say that on the night of April twentieth, the rig made a sound he had never heard before. <!-- open: sound -->
 
 [Cross-section view: the camera sinks below the hull, follows the riser pipe down through dark water.]
 
 Below the rig, a pipe ran down through five thousand feet of water to the sea floor. There it met a stack of valves as
-tall as a house: the blowout preventer, the last line of defense if a well ever got out of control.
+tall as a house: the blowout preventer, the last line of defense if a well ever got out of control. <!-- open: bop -->
 
 [The camera keeps sinking, through the sea floor, down the well, a thin lit line into the rock.]
 
@@ -86,14 +86,14 @@ That morning, a team from a company called Schlumberger flew off the rig.
 
 [The camera follows the helicopter away, then turns back to the rig.]
 
-They had been flown out to run one test: a cement bond log, a tool that checks whether the cement at the bottom of the
-well has actually set. BP decided the test was not needed. The cement job had gone smoothly, the data said. So the team
+They had been flown out to run one test, a cement bond log.
+It checks whether the cement at the bottom of the well has actually set. BP decided the test was not needed. The cement job had gone smoothly, the data said. So the team
 went home, and the test never happened.
 
 [Down the well again. At the bottom, the cement, drawn as a pale band. Inside it, tiny bubbles.]
 
-Investigators would later find that the cement at the bottom of Macondo was a light, foamed mix, and that lab tests
-before the job had raised doubts about whether it would hold. Nobody on the rig knew that.
+Investigators would later find that the cement at the bottom of Macondo was a light, foamed mix.
+Lab tests before the job had raised doubts about whether it would hold. Nobody on the rig knew that. <!-- open: cement -->
 
 ## 5:00 PM - The number that did not make sense
 
@@ -126,12 +126,11 @@ pressing down, he said, would make the gauge read high. It would explain everyth
 Investigators later found no basis for the bladder effect. But at around eight in the evening, the test was accepted as
 a pass. The well, everyone agreed, was secure.
 
-It was not. Oil and gas were already pushing at the bottom.
+It was not. Oil and gas were already pushing at the bottom. <!-- rehook -->
 
 [The camera rises out of the drill shack into the night. The rig from above, calm, lit, ordinary.]
 
-This was one of the most experienced crews in the fleet. They had drilled some of the deepest wells in the world. So
-how did they miss it? The answer, investigators found, is that every warning that night came with an explanation
+This was one of the most experienced crews in the fleet. They had drilled some of the deepest wells in the world. So how did they miss it? <!-- open: miss --> The answer, investigators found, is that every warning that night came with an explanation
 attached. And every time, the explanation won.
 
 ## 8:00 PM - Celebration
@@ -154,7 +153,7 @@ the heavy drilling mud that had been holding the well down.
 
 [A slow, deep sound under the music, like a held breath.]
 
-Every barrel of mud that came out made the well a little lighter. A little less able to hold back what was underneath.
+Every barrel of mud that came out made the well a little lighter. A little less able to hold back what was underneath. <!-- rehook -->
 
 ## 9:01 PM - The warnings
 
@@ -185,7 +184,7 @@ think about it. They talked. They were still trying to understand it ten minutes
 
 [Down the well: the amber shimmer speeds up, expanding as it rises, the camera rising with it.]
 
-By then, the gas was rising faster. And as it rose, it expanded.
+By then, the gas was rising faster. And as it rose, it expanded. <!-- rehook -->
 
 ## 9:40 PM - Blowout
 
@@ -219,7 +218,7 @@ On the bridge, gas alarms began to light up. One. Then many. Then so many that t
 
 [The engine room. The shimmer flows in through the intake, as in the cold open. The engine note climbs.]
 
-And the gas reached the engines.
+And the gas reached the engines. <!-- rehook -->
 
 ## 9:49 PM - The explosion
 
@@ -240,7 +239,7 @@ Walls came down. Doors were blown off their frames. The power failed, and the ri
 [Mike Williams's workshop. The door blasts off its frame and pins him to the floor. Darkness. A flashlight beam.]
 
 In his workshop, Mike Williams was thrown across the room by a steel door blown off its hinges. He crawled out into the
-smoke. He would later say he could hear the engines still screaming, and then a second blast.
+smoke. He would later say he could hear the engines still screaming, and then a second blast. <!-- close: sound -->
 
 [A cabin corridor, collapsed ceiling, a man under debris. Two figures with flashlights lift a panel.]
 
@@ -250,6 +249,8 @@ and helped him out.
 [The drill floor in flames. The camera does not go close. It stays wide and still.]
 
 Eleven men were on or near the drill floor and in the areas closest to the blast. None of them survived.
+
+For the hundred and fifteen still alive, there was one question left. How do you get off a rig that is on fire? <!-- open: off -->
 
 ## 9:52 PM - Mayday
 
@@ -267,7 +268,7 @@ cut the rig free.
 against the bent pipe. The amber flow keeps rising.]
 
 Nothing happened. The blowout preventer, the last line of defense, did not seal the well. Investigators later found the
-drill pipe inside it had been pushed off center, where the cutting blades could not close on it.
+drill pipe inside it had been pushed off center, where the cutting blades could not close on it. <!-- close: bop -->
 
 ## 10:00 PM - Off the rig
 
@@ -291,11 +292,11 @@ the burning oil until a rescue boat found him.
 [On the water: the supply ship Damon B. Bankston, lights on, its small fast boat picking people out of the sea.]
 
 The supply ship next to the rig, the Damon B. Bankston, turned toward the fire. Its crew pulled people from the water
-and took the lifeboats alongside. One hundred and fifteen people made it off the rig.
+and took the lifeboats alongside. One hundred and fifteen people made it off the rig. <!-- close: off -->
 
 [INSERT: real US Coast Guard photo of the burning rig at night, with credit.]
 
-The Coast Guard arrived in the night. By then, the whole rig was burning.
+The Coast Guard arrived in the night. By then, the whole rig was burning. <!-- rehook -->
 
 ## April 22 - The sinking
 
@@ -306,7 +307,7 @@ The Deepwater Horizon burned for about a day and a half. On the morning of April
 [The rig slips under. The camera follows it down, past the broken riser, to the sea floor, where oil and gas pour out
 of the blowout preventer in a dark, steady column.]
 
-The well kept flowing.
+The well kept flowing. <!-- rehook -->
 
 [Sea floor: the broken wellhead pours oil and gas. The story clock in the corner runs forward, day 1, day 10,
 day 40, day 87, while the plume never stops. At day 87 a cap lowers onto the well and the plume cuts off.]
@@ -328,17 +329,17 @@ It reached the coasts of Louisiana, Mississippi, Alabama and Florida.
 [Clock: TODAY. The rig, rebuilt as a quiet, dark model floating in empty space. The camera circles it slowly.]
 
 So, what went wrong? Investigators from the government, from the industry and from the companies themselves all came to
-a similar answer. It was not one mistake.
+a similar answer. It was not one mistake. <!-- close: miss -->
 
 [The camera dives down the well one last time. As each item is named, it lights up in the 3D model, then dims.]
 
-The cement at the bottom did not hold. The test that might have checked it was skipped. The pressure test that showed
+The cement at the bottom did not hold. <!-- close: cement --> The test that might have checked it was skipped. The pressure test that showed
 the problem was explained away. For forty minutes, the signs of a flowing well were on the screens, and nobody saw them.
 And when the moment came, the blowout preventer did not close.
 
 [The camera rises back to the drill shack, now empty, the dial still glowing at 1,400.]
 
-The well did not explode without warning. It warned them. Again and again. For almost an hour.
+The well did not explode without warning. It warned them. Again and again. For almost an hour. <!-- close: warning -->
 
 [Still in the empty drill shack. The dial dims. A single figure, seen from behind, sits down at the console.]
 
@@ -349,7 +350,7 @@ dollars in criminal penalties. In the end, the disaster cost the company more th
 
 [Clock: TODAY. Night, calm sea, the empty spot where the rig was. A single light on the water.]
 
-The eleven men who died on the Deepwater Horizon were Jason Anderson, Aaron Dale Burkeen, Donald Clark, Stephen Curtis,
+Eleven men died on the Deepwater Horizon. Jason Anderson, Aaron Dale Burkeen, Donald Clark, Stephen Curtis,
 Gordon Jones, Roy Wyatt Kemp, Karl Kleppinger Junior, Blair Manuel, Dewey Revette, Shane Roshto and Adam Weise.
 
 [Hold on the water. The music fades to the sound of the sea.]

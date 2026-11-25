@@ -9,6 +9,7 @@ Below the surface the set is compressed (see "assumptions"): the real 1,522 m of
 as 120 m under the sea floor, so a camera can follow the riser down in one move. Labels give the real depths.
 """
 import json
+import math
 from pathlib import Path
 
 L, B = 121.0, 78.0
@@ -178,10 +179,33 @@ actors = [
     *[{"id": f"crew{k + 1}", "role": "crew", "label": "Crew", "keys": c} for k, c in enumerate(crew)],
 ]
 
+# Motivated lights: every light has a source you could point to on the real rig (floodlights on the derrick and deck
+# corners, fluorescent tubes inside, console screens). Warm sodium outside, cold fluorescent inside, red alarm panel.
+SODIUM, TUBE, SCREEN = (1.0, 0.68, 0.35), (0.85, 0.95, 1.0), (0.45, 0.75, 1.0)
+practicals = [
+    *[{"kind": "SPOT", "at": [-7 + dx, dy, 30], "level": "drill", "aim": [-7, 0, DRILL], "color": SODIUM, "energy": 60000, "cone": 80}
+      for dx, dy in ((5, 5), (-5, -5))],
+    *[{"kind": "SPOT", "at": [x, y, 14], "level": "main", "aim": [x * 0.6, y * 0.6, MAIN], "color": SODIUM, "energy": 90000, "cone": 95}
+      for x, y in ((-55, 34), (-55, -34), (25, 34), (25, -34))],
+    *[{"kind": "AREA", "at": [x, y, 6.0], "level": "lower", "color": TUBE, "energy": 900, "size": 4.0, "bulb": False}
+      for x, y in ((-52, -22), (-52, -6), (-52, 10), (-40, -22), (-40, -6), (-40, 10), (-25, 0), (-25, 12))],
+    {"kind": "AREA", "at": [-9, 14, 3.2], "level": "drill", "color": TUBE, "energy": 500, "size": 3.0, "bulb": False},
+    {"kind": "POINT", "at": [-9, 15.0, 1.3], "level": "drill", "color": SCREEN, "energy": 60, "bulb": False},
+    *[{"kind": "AREA", "at": [x, 0, 2.8], "level": "main", "color": TUBE, "energy": 700, "size": 4.0, "bulb": False} for x in (34, 42)],
+    *[{"kind": "AREA", "at": [x, 0, 2.8], "level": "q2", "color": TUBE, "energy": 250, "size": 2.0, "bulb": False} for x in (32, 40, 48)],
+    {"kind": "AREA", "at": [47, 0, 3.0], "level": "bridge", "color": TUBE, "energy": 400, "size": 6.0, "bulb": False},
+    {"kind": "POINT", "at": [53, 6, 1.4], "level": "bridge", "color": (1.0, 0.15, 0.08), "energy": 80, "bulb": False, "id": "alarmglow"},
+    {"kind": "POINT", "at": [53, -6, 1.4], "level": "bridge", "color": SCREEN, "energy": 60, "bulb": False},
+    *[{"kind": "POINT", "at": [62 + 13 * math.cos(k * 0.785), 13 * math.sin(k * 0.785), BRIDGE + 4.3 - MAIN],
+       "level": "main", "color": (0.3, 1.0, 0.4), "energy": 40, "soft": 0.1} for k in range(8)],
+]
+
 setj = {
     "name": "Deepwater Horizon at the Macondo well, April 20, 2010",
     "people": "rig",
     "sea": {"z": 0.0, "floor": FLOOR, "size": [2400, 2400]},
+    "practicals": practicals,
+    "haze": {"density": 0.0015, "color": [0.55, 0.62, 0.75]},
     "levels": [
         {"id": "lower", "z": LOWER, "h": 6.5, "slab": 0.3, "rooms": lower_rooms, "doors": lower_doors},
         {"id": "main", "z": MAIN, "h": 3.0, "slab": 0.3, "rooms": main_rooms, "doors": main_doors},

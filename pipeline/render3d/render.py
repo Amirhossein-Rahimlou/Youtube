@@ -64,6 +64,8 @@ def setup_render(engine, samples, preview, out_pattern):
         sc.view_settings.look = "AgX - Medium High Contrast"
     except Exception:
         pass
+    r.use_motion_blur = True  # film look: a 180-degree shutter, so walking legs and fast camera moves blur naturally
+    r.motion_blur_shutter = 0.5
     if engine == "cycles":
         import addon_utils
         addon_utils.enable("cycles")

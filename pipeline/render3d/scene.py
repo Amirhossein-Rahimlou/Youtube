@@ -272,6 +272,34 @@ def lights(setj, hl, coll):
                 o = bpy.data.objects.new(l.name, l)
                 o.location = (sum(xs) / len(xs), sum(ys) / len(ys), lv["z"] + lv["h"] * 0.8)
                 coll.objects.link(o)
+    zl = {l["id"]: l.get("z", 0.0) for l in setj.get("levels", [])}
+    for k, pr in enumerate(setj.get("practicals", [])):
+        # motivated light: every light in the frame has a visible source (floodlight, console, lamp), as in film
+        l = bpy.data.lights.new(f"practical-{k}", pr.get("kind", "POINT"))
+        l.energy = pr.get("energy", 800)
+        l.color = tuple(pr.get("color", (1.0, 0.8, 0.55)))
+        l.shadow_soft_size = pr.get("soft", 0.6)
+        if pr.get("kind") == "SPOT":
+            l.spot_size = math.radians(pr.get("cone", 70))
+            l.spot_blend = 0.5
+        if pr.get("kind") == "AREA":
+            l.size = pr.get("size", 2.0)
+        o = bpy.data.objects.new(l.name, l)
+        a = pr["at"]
+        o.location = (a[0], a[1], zl.get(pr.get("level"), 0.0) + a[2])
+        if pr.get("aim"):  # point a spot or area light down at a spot
+            d = [pr["aim"][i] - o.location[i] for i in range(3)]
+            o.rotation_euler = (math.atan2(math.hypot(d[0], d[1]), -d[2]), 0, math.atan2(d[1], d[0]) - math.pi / 2)
+        coll.objects.link(o)
+        if pr.get("bulb", True):  # the visible source itself
+            box(f"bulb-{k}", o.location, (0.35, 0.35, 0.2), mat("bulb", tuple(pr.get("color", (1.0, 0.8, 0.55))), 0.3, 12.0), coll=coll)
+    haze = setj.get("haze")
+    if haze:  # thin atmosphere: light shafts from floodlights, depth fades into the night
+        w = bpy.context.scene.world
+        vol = w.node_tree.nodes.new("ShaderNodeVolumePrincipled")
+        vol.inputs["Density"].default_value = haze.get("density", 0.004)
+        vol.inputs["Color"].default_value = (*haze.get("color", (0.6, 0.7, 0.85)), 1)
+        w.node_tree.links.new(vol.outputs[0], w.node_tree.nodes["World Output"].inputs["Volume"])
     for s in setj.get("streetlights", []):  # [x, y, arm direction in degrees (default 90 = +y)]
         arm = math.radians(s[2] if len(s) > 2 else 90)
         hx, hy = s[0] + 1.6 * math.cos(arm), s[1] + 1.6 * math.sin(arm)
