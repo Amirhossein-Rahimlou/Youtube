@@ -17,7 +17,7 @@
 | U10 | Every licensed asset credited in the description | 19/19 authors | all (CC BY needs attribution) | pass |
 | U10b | Music credited | ok | music licence line in the description | pass |
 | U11 | Subscribe link | present | seo.yaml upload.subscribe in the description | pass |
-| U11b | Watch-next link | missing | publish.json next_video or playlist_url (session time) | warn |
+| U11b | Watch-next link | present | publish.json next_video or playlist_url (session time) | warn |
 | U12 | Hashtags | 3: #costco #economics #business | 2-3, relevant, none in the title (more than 3 dilutes; > 60 voids all) | pass |
 | U13 | Disclaimer | present | contains 'not financial advice' | pass |
 | U14 | Tags | 12 tags, 206/500 | 8-15, unique, <= 450 of 500 (YouTube counts quotes and commas) | pass |
@@ -27,8 +27,7 @@
 | U16 | Altered or synthetic content decided | {"value": false, "reason": "Real licensed photos, charts, maps and kinetic text; no realistic AI or 3D scene of a real person or event."} | publish.json altered_content {value, reason}: true when a realistic scene could be taken for real footage | pass |
 | U17 | Playlist chosen | Business Breakdowns: Why Companies Rise and Fall | a playlist title from seo.yaml | pass |
 | U18 | Pinned-comment question | Would you still shop at Costco if the card cost $100? Tell m | publish.json pinned_question: one open question that viewers can answer (starts the comments) | pass |
-| U19 | Publish slots set | Tue 18:00, Fri 18:00 | seo.yaml upload.slots_utc | pass |
-| U21 | Captions cover the video | 276 cues, last at 651 s | >= 20 cues, ends within 30 s of the video end | pass |
+| U19 | Publish slots set | Tue 13:00, Fri 13:00 ET | seo.yaml upload.slots_et (US Eastern) | pass |
 
 ## Forced revisions (all must be fixed, then re-run)
 

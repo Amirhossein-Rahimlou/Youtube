@@ -11,7 +11,7 @@
   "added to playlist 'Business Breakdowns: Why Companies Rise and Fall'",
   "2026-11-25 Studio (via owner's Chrome): claims none; end screen best-for-viewer video + subscribe over 10:49-11:09 aligned to the end card boxes; info card to Nvidia video at 9:40 ('How Nvidia made $65 billion')."
  ],
- "publish_at": "",
+ "publish_at": "2026-11-27T18:00:00Z",
  "playlist": "Business Breakdowns: Why Companies Rise and Fall",
  "manual": {
   "checks_clear": true,
@@ -19,5 +19,6 @@
   "cards": true,
   "test_compare": "unavailable 2026-11-25: Studio says 'You need more history to access this feature'",
   "pinned_comment": false
- }
+ },
+ "released_at": "2026-11-25T10:51:42+00:00"
 }

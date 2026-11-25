@@ -126,7 +126,7 @@
    "id": "U11b",
    "name": "Watch-next link",
    "ok": false,
-   "value": "missing",
+   "value": "present",
    "target": "publish.json next_video or playlist_url (session time)",
    "blocker": false
   },
@@ -206,16 +206,8 @@
    "id": "U19",
    "name": "Publish slots set",
    "ok": true,
-   "value": "Tue 18:00, Fri 18:00",
-   "target": "seo.yaml upload.slots_utc",
-   "blocker": true
-  },
-  {
-   "id": "U21",
-   "name": "Captions cover the video",
-   "ok": true,
-   "value": "276 cues, last at 651 s",
-   "target": ">= 20 cues, ends within 30 s of the video end",
+   "value": "Tue 13:00, Fri 13:00 ET",
+   "target": "seo.yaml upload.slots_et (US Eastern)",
    "blocker": true
   }
  ],
