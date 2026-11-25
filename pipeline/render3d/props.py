@@ -7,7 +7,8 @@ make(p, z, coll, mat) builds prop dict p on a floor at height z and returns its 
 Common keys: type, at [x, y], rot (degrees about z), scale (1.0), color (palette name), id, state.
 Types: painting, frame (empty frame), desk, chair, cabinet, chest, showcase, flagcase, pipe, workbench, console,
 monitor, camera (CCTV), sensor, stairs, column, door, car, hatchback, van, tree, bench, fountain, bucket, sign,
-crate, rack, tape (cassette deck). Unknown types build a labelled marker box, so a set never fails on a typo.
+crate, rack, tape (cassette deck); offshore: pontoon, legcol, brace, deckbox, derrick, helideck,
+lifeboat, crane, riser, bop, wellbore, engine, separator, railing, bunk, table. Unknown types build a labelled marker box, so a set never fails on a typo.
 """
 import math
 import bpy
@@ -323,6 +324,192 @@ def rack(p, coll, par, mat):
 
 def marker(p, coll, par, mat):
     _box(coll, par, mat("marker", "amber", 0.3, 2.0), (0, 0, 0.3), (0.4, 0.4, 0.6))
+
+
+# ---------------- offshore rig elements (002 Deepwater Horizon; reusable for any platform or ship story) ----------------
+def _steel(mat, tone=(0.32, 0.34, 0.36)):
+    return mat("steel", tone, 0.45, 0.0, 1.0, 0.75)
+
+
+def _paint(mat, name, rgb):
+    return mat(name, rgb, 0.55)
+
+
+def pontoon(p, coll, par, mat):
+    """Submerged hull running along +x. p: len, w, h (z is its bottom). Rounded ends."""
+    L, w, h = p.get("len", 112.0), p.get("w", 16.0), p.get("h", 8.0)
+    m = _paint(mat, "hull", p.get("color", (0.45, 0.12, 0.06)))
+    _box(coll, par, m, (0, 0, h / 2), (L - w, w, h))
+    for sx in (-1, 1):
+        _cyl(coll, par, m, (sx * (L - w) / 2, 0, h / 2), w / 2, h, verts=32)
+
+
+def legcol(p, coll, par, mat):
+    """Buoyancy column joining pontoon and deck box. p: w (square, chamfered), h. Painted waterline band."""
+    w, h = p.get("w", 12.0), p.get("h", 30.0)
+    m = _paint(mat, "column", p.get("color", (0.62, 0.6, 0.55)))
+    band = _paint(mat, "waterline", (0.45, 0.12, 0.06))
+    _box(coll, par, m, (0, 0, h / 2), (w, w, h), (0, 0, 0))
+    _box(coll, par, m, (0, 0, h / 2), (w * 0.82, w * 0.82, h), (0, 0, math.radians(45)))
+    if p.get("waterline") is not None:
+        _box(coll, par, band, (0, 0, p["waterline"]), (w * 1.01, w * 1.01, 3.0))
+
+
+def brace(p, coll, par, mat):
+    """Tubular cross-brace from a=[x,y,z] to b (relative to the prop's at and floor). r radius."""
+    a, b = p["a"], p["b"]
+    dx, dy, dz = b[0] - a[0], b[1] - a[1], b[2] - a[2]
+    L = math.sqrt(dx * dx + dy * dy + dz * dz)
+    rot = (0, math.acos(dz / L), math.atan2(dy, dx))
+    _cyl(coll, par, _steel(mat), ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2, (a[2] + b[2]) / 2), p.get("r", 0.9), L, rot, 16)
+
+
+def deckbox(p, coll, par, mat):
+    """Main deck structure (box girder deck). p: len, w, h. Top face at h."""
+    L, w, h = p.get("len", 112.0), p.get("w", 78.0), p.get("h", 8.0)
+    _box(coll, par, _paint(mat, "deckbox", (0.55, 0.55, 0.52)), (0, 0, h / 2), (L, w, h))
+    _box(coll, par, _paint(mat, "deckplate", (0.2, 0.21, 0.22)), (0, 0, h + 0.02), (L - 0.4, w - 0.4, 0.04))
+
+
+def derrick(p, coll, par, mat):
+    """Lattice derrick tower on the drill floor. p: base (square side), top, h. Crown block and lights."""
+    base, top, h = p.get("base", 12.0), p.get("top", 4.0), p.get("h", 74.0)
+    m = _steel(mat, (0.75, 0.72, 0.62))
+    n = int(h // 6)
+    for sx in (-1, 1):
+        for sy in (-1, 1):  # four corner legs leaning in
+            a = (sx * base / 2, sy * base / 2, 0)
+            b = (sx * top / 2, sy * top / 2, h)
+            brace({"a": a, "b": b, "r": 0.35}, coll, par, mat)
+    for k in range(1, n + 1):
+        z = h * k / (n + 1)
+        half = (base + (top - base) * k / (n + 1)) / 2
+        for ang in range(4):  # horizontal ring + one diagonal per face
+            c, s_ = math.cos(ang * math.pi / 2), math.sin(ang * math.pi / 2)
+            _box(coll, par, m, (c * half, s_ * half, z), (0.25 if c else half * 2, half * 2 if c else 0.25, 0.25))
+            if k < n:
+                z2 = h * (k + 1) / (n + 1)
+                half2 = (base + (top - base) * (k + 1) / (n + 1)) / 2
+                if c:
+                    brace({"a": (c * half, -half, z), "b": (c * half2, half2, z2), "r": 0.12}, coll, par, mat)
+                else:
+                    brace({"a": (-half, s_ * half, z), "b": (half2, s_ * half2, z2), "r": 0.12}, coll, par, mat)
+    _box(coll, par, m, (0, 0, h + 1.5), (top + 1, top + 1, 3.0))
+    lamp = mat("derricklamp", (1.0, 0.85, 0.6), 0.3, p.get("glow", 6.0))
+    for k in range(3):
+        _sphere(coll, par, lamp, (base / 2 - 1, base / 2 - 1, 15 + k * 18), 0.35)
+
+
+def helideck(p, coll, par, mat):
+    """Octagonal helicopter deck on a frame. p: r (radius), z (height above its floor)."""
+    r, z = p.get("r", 13.0), p.get("z", 6.0)
+    bpy.ops.mesh.primitive_cylinder_add(vertices=8, radius=r, depth=0.4, location=(0, 0, z))
+    o = bpy.context.active_object
+    o.data.materials.append(mat("helipad", (0.12, 0.3, 0.14), 0.7))
+    _link(o, coll, par)
+    _cyl(coll, par, mat("helimark", (0.9, 0.85, 0.2), 0.5, 0.4), (0, 0, z + 0.22), r * 0.55, 0.04)
+    _cyl(coll, par, mat("helipad", (0.12, 0.3, 0.14), 0.7), (0, 0, z + 0.24), r * 0.5, 0.05)
+    for k in range(8):
+        a = k * math.pi / 4
+        brace({"a": (math.cos(a) * r * 0.8, math.sin(a) * r * 0.8, 0), "b": (math.cos(a) * r * 0.9, math.sin(a) * r * 0.9, z), "r": 0.2}, coll, par, mat)
+
+
+def lifeboat(p, coll, par, mat):
+    """Enclosed orange lifeboat in its davit. p: len. Faces +x. 'lowered' metres below its davit (animate via lift)."""
+    L = p.get("len", 8.5)
+    orange = mat("lifeboat", (0.95, 0.35, 0.03), 0.5)
+    o = _cyl(coll, par, orange, (0, 0, 1.4), 1.4, L, (0, math.pi / 2, 0), 24)
+    o.scale = (1.0, 1.0, 1.0)
+    for sx in (-1, 1):
+        _sphere(coll, par, orange, (sx * L / 2, 0, 1.4), 1.4)
+    _box(coll, par, mat("hullwhite", (0.85, 0.85, 0.82), 0.5), (0, 0, 0.5), (L, 2.6, 1.0))
+    st = _steel(mat)
+    for sx in (-1, 1):  # davit arms
+        _box(coll, par, st, (sx * L * 0.35, -1.6, 3.4), (0.4, 0.4, 3.2))
+
+
+def crane(p, coll, par, mat):
+    """Pedestal crane. p: h (pedestal), boom (length), angle (degrees up), rot points the boom."""
+    h, boom, ang = p.get("h", 14.0), p.get("boom", 40.0), math.radians(p.get("angle", 30))
+    yel = mat("craneyellow", (0.85, 0.62, 0.05), 0.5)
+    _cyl(coll, par, yel, (0, 0, h / 2), 1.6, h)
+    _box(coll, par, yel, (0, 0, h + 1.5), (5.0, 4.0, 3.0))
+    brace({"a": (1.5, 0, h + 1), "b": (1.5 + math.cos(ang) * boom, 0, h + 1 + math.sin(ang) * boom), "r": 0.6}, coll, par, mat)
+
+
+def riser(p, coll, par, mat):
+    """Vertical pipe from z0 up to z1 (relative to its floor). r radius. Optional 'broken' end."""
+    z0, z1 = p.get("z0", -100.0), p.get("z1", 0.0)
+    _cyl(coll, par, _steel(mat, (0.55, 0.52, 0.45)), (0, 0, (z0 + z1) / 2), p.get("r", 0.27), z1 - z0, verts=16)
+    for k in range(int((z1 - z0) // 25)):  # buoyancy modules
+        _cyl(coll, par, mat("buoy", (0.85, 0.8, 0.7), 0.6), (0, 0, z0 + 12 + k * 25), p.get("r", 0.27) * 2.6, 9.0, verts=16)
+
+
+def bop(p, coll, par, mat):
+    """Blowout preventer stack on the sea floor (about 15 m tall): frame, ram blocks, yellow control pods."""
+    h = p.get("h", 15.0)
+    st = _steel(mat, (0.35, 0.36, 0.38))
+    for sx in (-1, 1):
+        for sy in (-1, 1):
+            _box(coll, par, st, (sx * 2.6, sy * 2.6, h / 2), (0.35, 0.35, h))
+    _cyl(coll, par, st, (0, 0, h / 2), 1.0, h, verts=24)
+    for k, z in enumerate((2.5, 4.5, 6.5, 8.5)):
+        rid = f"ram{k}"
+        _box(coll, par, mat(rid, (0.25, 0.27, 0.3) if not p.get("rams_hot") else (0.9, 0.3, 0.05), 0.45, 0, 1.0, 0.6), (0, 0, z), (5.2, 1.6, 1.3))
+    for sx in (-1, 1):
+        _box(coll, par, mat("pod", (0.95, 0.75, 0.05), 0.5), (sx * 3.2, 0, h * 0.75), (1.0, 1.8, 2.6))
+
+
+def wellbore(p, coll, par, mat):
+    """Cross-section of the well below the sea floor: casing rings to depth, cement band at the bottom. z0 = bottom."""
+    z0 = p.get("z0", -120.0)
+    _cyl(coll, par, mat("casing", (0.6, 0.6, 0.62), 0.3, 0.6, 0.5), (0, 0, z0 / 2), 0.35, -z0, verts=16)
+    _cyl(coll, par, mat("cement", (0.75, 0.72, 0.62), 0.8, 0.2), (0, 0, z0 + 4), 0.6, 8.0, verts=16)
+    _cyl(coll, par, mat("reservoir", (0.18, 0.12, 0.05), 0.9, 0.3, 0.6), (0, 0, z0 - 3), 12.0, 6.0, verts=32)
+
+
+def engine(p, coll, par, mat):
+    """Large marine diesel generator set (about 12 m long). Faces +x."""
+    st = _steel(mat, (0.3, 0.42, 0.45))
+    _box(coll, par, st, (0, 0, 1.6), (9.0, 2.4, 3.2))
+    _box(coll, par, _steel(mat, (0.5, 0.5, 0.5)), (6.0, 0, 1.4), (3.0, 2.6, 2.8))
+    for k in range(9):
+        _cyl(coll, par, st, (-4 + k, 0, 3.4), 0.25, 0.5, verts=12)
+    _cyl(coll, par, _steel(mat, (0.2, 0.2, 0.2)), (-4.0, 0, 5.5), 0.45, 4.0, verts=16)
+
+
+def separator(p, coll, par, mat):
+    """Mud-gas separator: tall vertical vessel with a vent line up the derrick side."""
+    h = p.get("h", 6.0)
+    _cyl(coll, par, _steel(mat, (0.55, 0.5, 0.4)), (0, 0, h / 2), 0.9, h)
+    _cyl(coll, par, _steel(mat), (0, 0, h + 8), 0.15, 16.0, verts=12)
+
+
+def railing(p, coll, par, mat):
+    """Deck edge rail along +x. p: len."""
+    L = p.get("len", 10.0)
+    m = mat("rail-yellow", (0.85, 0.65, 0.05), 0.5)
+    for z in (0.55, 1.05):
+        _box(coll, par, m, (0, 0, z), (L, 0.05, 0.05))
+    for k in range(int(L // 2) + 1):
+        _box(coll, par, m, (-L / 2 + k * 2, 0, 0.55), (0.05, 0.05, 1.1))
+
+
+def bunk(p, coll, par, mat):
+    """Cabin bunk bed (two berths)."""
+    w = mat("bunkframe", (0.4, 0.42, 0.45), 0.5)
+    for z in (0.45, 1.45):
+        _box(coll, par, w, (0, 0, z), (2.0, 0.9, 0.15))
+        _box(coll, par, mat("blanket", (0.2, 0.3, 0.45), 0.9), (0, 0, z + 0.12), (1.9, 0.85, 0.1))
+    _legs(coll, par, w, 2.0, 0.9, 1.9)
+
+
+def table(p, coll, par, mat):
+    """Mess or cinema table. p: w, d."""
+    w, d = p.get("w", 2.4), p.get("d", 0.9)
+    m = mat("tabletop", (0.5, 0.45, 0.38), 0.5)
+    _box(coll, par, m, (0, 0, 0.74), (w, d, 0.05))
+    _legs(coll, par, m, w, d, 0.72)
 
 
 BUILDERS = {k: v for k, v in globals().items() if callable(v) and not k.startswith("_") and k not in ("make",)}

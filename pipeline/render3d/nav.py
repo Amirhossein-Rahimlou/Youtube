@@ -21,8 +21,9 @@ FOOT = {"desk": (1.5, 0.75), "cabinet": (1.0, 0.45), "chest": (1.2, 0.6), "showc
         "workbench": (2.0, 0.8), "console": (1.6, 0.8), "monitor": (0.6, 0.3), "tape": (0.5, 0.4), "column": (0.5, 0.5),
         "car": (4.5, 1.8), "hatchback": (4.1, 1.75), "van": (5.0, 2.0), "tree": (0.6, 0.6), "fountain": (2.5, 2.5),
         "bucket": (0.4, 0.4), "crate": (1.0, 1.0), "rack": (2.0, 0.6), "pipe": (0.4, 0.4), "stairs": (1.2, 3.0),
-        "engine": (4.0, 2.0), "tank": (3.0, 3.0), "separator": (1.5, 1.5), "drawworks": (3.0, 2.0), "rotary": (1.5, 1.5),
-        "lifeboat": (8.0, 3.0), "locker": (0.6, 0.5), "table": (1.2, 0.8)}
+        "engine": (12.0, 2.8), "tank": (3.0, 3.0), "separator": (1.5, 1.5), "drawworks": (3.0, 2.0), "rotary": (1.5, 1.5),
+        "lifeboat": (9.0, 3.0), "locker": (0.6, 0.5), "table": (2.4, 0.9), "bunk": (2.0, 0.9), "crane": (4.0, 4.0),
+        "legcol": (12.0, 12.0), "derrick": (12.0, 12.0), "bop": (6.0, 6.0)}
 
 
 def secs(t):

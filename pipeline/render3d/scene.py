@@ -20,7 +20,7 @@ import props as P
 PAL = {  # casefile theme (pipeline/render/src/film/tokens.ts), linear-ish values for Blender
     "night": (0.004, 0.006, 0.012), "ground": (0.045, 0.05, 0.06), "street": (0.11, 0.11, 0.12),
     "slab": (0.09, 0.1, 0.12), "floor_marble": (0.42, 0.4, 0.36), "floor_wood": (0.16, 0.09, 0.05),
-    "floor_tile": (0.3, 0.2, 0.13), "wall": (0.55, 0.58, 0.62), "edge": (0.53, 0.59, 0.65),
+    "floor_tile": (0.3, 0.2, 0.13), "floor_steel": (0.2, 0.21, 0.22), "wall": (0.55, 0.58, 0.62), "edge": (0.53, 0.59, 0.65),
     "amber": (1.0, 0.42, 0.012), "red": (0.83, 0.025, 0.045), "blue": (0.06, 0.38, 1.0),
     "white": (0.9, 0.9, 0.88), "brick": (0.25, 0.11, 0.07), "stucco": (0.5, 0.36, 0.3), "glass": (0.35, 0.5, 0.65), "manila": (0.78, 0.68, 0.48),
 }
@@ -172,7 +172,16 @@ def build(setj, look):
     bg.inputs["Color"].default_value = (0.012, 0.018, 0.035, 1)  # cool night ambient so unlit faces still read
     bg.inputs["Strength"].default_value = look.get("ambient", 0.9)
     root = collection("set")
-    gnd = box("ground", (0, 0, -0.06), (setj.get("ground", {}).get("size", [900, 900]) + [0.1]), grid_mat(setj.get("ground", {}).get("grid", 5.0)), coll=root)
+    sea = setj.get("sea")
+    if sea:  # open water instead of a ground grid: a dark glossy surface and a sea floor far below (offshore sets)
+        size = sea.get("size", [2000, 2000])
+        gnd = box("sea", (0, 0, sea.get("z", 0.0) - 0.05), (size + [0.1]),
+                  mat("sea", (0.01, 0.03, 0.05), 0.08, 0.0, look.get("sea_alpha", 0.92)), coll=root)
+        if look.get("underwater"):
+            gnd.hide_render = True
+        box("seafloor", (0, 0, sea.get("floor", -120.0) - 0.5), (size[0] / 4, size[1] / 4, 1.0), mat("seabed", (0.09, 0.08, 0.06), 0.95), coll=root)
+    else:
+        gnd = box("ground", (0, 0, -0.06), (setj.get("ground", {}).get("size", [900, 900]) + [0.1]), grid_mat(setj.get("ground", {}).get("grid", 5.0)), coll=root)
     if any(lv.get("z", 0) < 0 for lv in setj.get("levels", []) if lv["id"] in (look.get("levels") or [])):
         gnd.hide_render = True  # a basement is in the shot: the ground would hide it
     for s in setj.get("streets", []):
