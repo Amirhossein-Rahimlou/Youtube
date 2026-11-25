@@ -1,0 +1,21 @@
+{
+ "video_id": "j7Ja7rNZpiI",
+ "url": "https://youtu.be/j7Ja7rNZpiI",
+ "privacy": "private",
+ "render": "render-short-economics-001-costco-hot-dog-5",
+ "title": "Why Costco's hot dog never got more expensive",
+ "uploaded_at": "2026-11-25T20:31:28+00:00",
+ "notes": [
+  "captions uploaded",
+  "playlist 'Priced In Shorts' not found: run the Channel setup workflow, then add the video by hand",
+  "recorded by hand from Publish video run 45692134278 (its Record step failed on a git checkout conflict)"
+ ],
+ "publish_at": "",
+ "playlist": "Priced In Shorts",
+ "format": "short",
+ "manual": {
+  "related_video": false,
+  "checks_clear": false,
+  "pinned_comment": false
+ }
+}
