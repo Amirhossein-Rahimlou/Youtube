@@ -115,6 +115,25 @@ Slots now (UTC): Priced In Tue and Fri 18:00 (13:00 ET, 21:30 Tehran); Minute Ze
 Same slot every week: subscribers learn the rhythm. When Analytics shows "When your viewers are on YouTube",
 move the slot to 2-3 hours before the channel's own peak.
 
+### 6b. Release timing gate U23 (owner request 2026-11-25)
+
+All times are US Eastern (ET), the audience we sell to. Slots live in `seo.yaml upload.slots_et` and are DST-safe
+(`pipeline/publish/timing.py`). Go live `--when auto` takes the first slot that passes every check:
+
+| Check | Rule |
+|---|---|
+| U23a | Release on a channel slot: Priced In Tue/Fri 13:00 ET, Minute Zero Thu 15:00 / Sun 10:00 ET |
+| U23b | At least 2 h away (HD processing, copyright check) |
+| U23c | Not a US low-attention holiday (Thanksgiving, Christmas Eve/Day, New Year's Eve/Day, July 4) |
+| U23d | At least 48 h from any other release on the same channel |
+| U23e | At least 3 h after the upload finished |
+
+Why these slots: publish 2-4 h before the 17:00-21:00 ET evening peak (vidIQ, 40.2M US long-form uploads, 2026: the
+hour itself moves 30-day views little, so the lead time and the day matter more). Business/finance does about 30%
+better on weekdays than at weekends and Friday has the highest median views (AIR, 31,852 long-form videos, 2025).
+Sunday 10:00 is the strongest single slot for general/story content (vidIQ, Buffer 1.8M videos). Once the channel's
+Analytics shows "When your viewers are on YouTube", move the slots 2-3 h before that peak.
+
 ## 7. After release (with docs/12 section 3)
 
 | Time | Check | Action |

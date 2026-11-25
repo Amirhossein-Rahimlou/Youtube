@@ -174,7 +174,8 @@ def check(vdir, thumb=None, srt=None, mp4=None):
            pub.get("playlist") or up.get("default_playlist") or "missing", "a playlist title from seo.yaml")
     R.gate("U18", "Pinned-comment question", len(pub.get("pinned_question", "")) > 15, pub.get("pinned_question", "missing")[:60],
            "publish.json pinned_question: one open question that viewers can answer (starts the comments)", blocker=False)
-    R.gate("U19", "Publish slots set", bool(up.get("slots_utc")), ", ".join(up.get("slots_utc", [])) or "missing", "seo.yaml upload.slots_utc")
+    sl = up.get("slots_et") or up.get("slots_utc", [])
+    R.gate("U19", "Publish slots set", bool(sl), ", ".join(sl) + (" ET" if up.get("slots_et") else " UTC") if sl else "missing", "seo.yaml upload.slots_et (US Eastern)")
 
     # ---- Files ----
     if thumb:

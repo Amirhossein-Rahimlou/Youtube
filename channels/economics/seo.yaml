@@ -82,9 +82,12 @@ upload:
   subscribe: |-
     🔔 Subscribe for the economics behind the headlines, with real data:
     https://www.youtube.com/@pricedinecono?sub_confirmation=1
-  # Publish slots in UTC. US viewers peak 18:00-21:00 ET; publishing 2-3 h before the peak gives the video time to
-  # collect first clicks. 18:00 UTC = 13:00 ET = 21:30 Tehran. Replace with the channel's own "When your viewers
-  # are on YouTube" data once Analytics shows it (docs/21 section 7).
-  slots_utc: ["Tue 18:00", "Fri 18:00"]
+  # Publish slots in US Eastern time (pipeline/publish/timing.py, gate U23; DST-safe). Business/finance does about
+  # 30% better on weekdays than weekends and Friday has the highest median views (AIR, 31,852 long-form videos);
+  # publishing 2-4 h before the 17:00-21:00 ET evening peak gives the video its first clicks (vidIQ, 40.2M uploads).
+  # 13:00 ET also catches the US lunch break. Replace with the channel's own "When your viewers are on YouTube"
+  # data once Analytics shows it (docs/21 section 7).
+  slots_et: ["Tue 13:00", "Fri 13:00"]
+  timing: {min_lead_h: 2, min_gap_h: 48, min_after_upload_h: 3}
   default_playlist: "Business Breakdowns: Why Companies Rise and Fall"
   disclaimer_must_contain: "not financial advice"

@@ -50,7 +50,7 @@ jobs:
           cygpath -w "$D/bin" >> "$GITHUB_PATH"
           "$D/bin/ffmpeg.exe" -version | head -1
       - uses: actions/checkout@v5
-      - run: python -m pip install -q --user pyyaml pillow numpy
+      - run: python -m pip install -q --user pyyaml pillow numpy tzdata
       - name: Use the full-quality file kept on the runner
         id: local
         run: |

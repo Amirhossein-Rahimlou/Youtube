@@ -36,7 +36,7 @@ jobs:
           echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
           echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
       - uses: actions/checkout@v5
-      - run: python -m pip install -q --user pyyaml
+      - run: python -m pip install -q --user pyyaml tzdata
       - name: Channel (one Google account per channel, docs/15 2b)
         id: ch
         run: echo "up=$(basename "$(dirname "$V")" | tr a-z A-Z)" >> "$GITHUB_OUTPUT"

@@ -22,6 +22,7 @@ import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
 import metadata  # noqa: E402
+import timing  # noqa: E402
 import yt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -163,8 +164,16 @@ def main():
     meta["status"]["privacyStatus"] = a.privacy
     if a.publish_at:
         # Scheduled release: YouTube needs privacy private plus publishAt; it goes public by itself at that time.
-        when = metadata.next_slot(up["slots_utc"], datetime.now(timezone.utc) + timedelta(hours=a.min_hours)) \
-            if a.publish_at == "auto" else datetime.fromisoformat(a.publish_at.replace("Z", "+00:00"))
+        if a.publish_at == "auto" and "slots_et" in up:
+            # Long videos: release timing gate U23 (timing.py); the upload itself counts as finished now.
+            when, _ = timing.best_slot(vdir, up, datetime.now(timezone.utc) + timedelta(hours=a.min_hours),
+                                       {"uploaded_at": datetime.now(timezone.utc).isoformat()})
+            if when is None:
+                sys.exit("U23: no channel slot in the next 6 weeks passes the timing checks")
+        elif a.publish_at == "auto":
+            when = metadata.next_slot(up["slots_utc"], datetime.now(timezone.utc) + timedelta(hours=a.min_hours))
+        else:
+            when = datetime.fromisoformat(a.publish_at.replace("Z", "+00:00"))
         if when - datetime.now(timezone.utc) < timedelta(hours=2):
             sys.exit("publishAt must be >= 2 h away: HD processing and the copyright check need the time (docs/21 section 6).")
         meta["status"].update(privacyStatus="private", publishAt=when.strftime("%Y-%m-%dT%H:%M:%SZ"))

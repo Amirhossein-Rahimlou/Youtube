@@ -72,7 +72,9 @@ upload:
   subscribe: |-
     🔔 Subscribe for one true story a week, told minute by minute:
     https://www.youtube.com/@Minute-Zero-Files?sub_confirmation=1
-  # Story/documentary viewing peaks in the evening and at the weekend (US). 20:00 UTC = 15:00 ET.
-  slots_utc: ["Thu 20:00", "Sat 17:00"]
+  # Publish slots in US Eastern time (timing.py, gate U23). Story/documentary viewing peaks in the evening and at the
+  # weekend; Sunday 10:00 ET is the strongest single slot in two large studies (vidIQ 40.2M uploads, Buffer 1.8M).
+  slots_et: ["Thu 15:00", "Sun 10:00"]
+  timing: {min_lead_h: 2, min_gap_h: 48, min_after_upload_h: 3}
   default_playlist: "Heists, Minute by Minute"
   disclaimer_must_contain: "theories"

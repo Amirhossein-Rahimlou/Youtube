@@ -21,6 +21,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import metadata  # noqa: E402
 import yt  # noqa: E402
+import timing  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 REQUIRED = ("checks_clear", "end_screen", "cards", "test_compare")
@@ -95,9 +96,18 @@ def main():
     if a.when == "now":
         meta["status"]["privacyStatus"] = "public"
     else:
-        when = metadata.next_slot(up["slots_utc"], now + timedelta(hours=2)) if a.when == "auto" else datetime.fromisoformat(a.when.replace("Z", "+00:00"))
-        if when - now < timedelta(minutes=30):
-            problems.append("release time must be >= 30 min away (or use --when now)")
+        # Release timing gate U23 (pipeline/publish/timing.py): auto = first channel slot (ET) that passes every check.
+        if a.when == "auto":
+            when, skipped = timing.best_slot(vdir, up, now, rec)
+            for line in skipped:
+                print("  " + line)
+            if when is None:
+                problems.append("U23 no channel slot in the next 6 weeks passes the timing checks")
+                when = now + timedelta(days=1)
+        else:
+            when = datetime.fromisoformat(a.when.replace("Z", "+00:00"))
+            problems += timing.problems_for(when, vdir, up, now, rec, explicit=True)
+        print(f"release time: {timing.et_label(when)} ({when:%Y-%m-%d %H:%M} UTC)")
         meta["status"].update(privacyStatus="private", publishAt=when.strftime("%Y-%m-%dT%H:%M:%SZ"))
     print(json.dumps({"release": meta["status"].get("publishAt", "now"), "problems": problems}, indent=1))
     if problems:
