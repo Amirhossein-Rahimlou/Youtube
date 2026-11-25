@@ -50,6 +50,10 @@ def parse_script(text):
     """Split script.md into sections of narration paragraphs and visual cues."""
     # Header ends at the first "---" line; a script without one starts at its first "## " section.
     body = text.split("\n---\n", 1)[1] if "\n---\n" in text else text[text.find("\n## "):]
+    # Cues may wrap over several lines ([... \n ...]): join each into one line. HTML comments are script markers
+    # for the retention gates (<!-- stakes -->, <!-- open: id -->, docs/23) and are never read aloud.
+    body = re.sub(r"<!--.*?-->", "", body, flags=re.S)
+    body = re.sub(r"\[[^\]]*\]", lambda m: " ".join(m.group(0).split()), body)
     sections = []
     for line in body.splitlines():
         line = line.strip()

@@ -78,9 +78,9 @@ The well had been hard. The rig was weeks behind schedule, and the job was milli
 almost done. The plan was simple: seal the bottom of the well with cement, test it, and leave. Another rig would come
 back later to produce the oil.
 
-## 11:00 AM - The test that was skipped
+## Late morning - The test that was skipped
 
-[Clock: 11:00 AM. A helicopter lifts off the helideck. Inside, a small team with equipment cases.]
+[Clock: 11:15 AM. A helicopter lifts off the helideck. Inside, a small team with equipment cases.]
 
 That morning, a team from a company called Schlumberger flew off the rig.
 
@@ -282,7 +282,7 @@ The lifeboats were lowered, crowded, into the water.
 
 [The edge of the rig. A man at the rail. Far below, the dark sea, with burning patches.]
 
-Others did not wait. They jumped. Some fell around sixty feet, into a sea that was beginning to burn.
+Others did not wait. They jumped. Some fell sixty feet or more, into a sea that was beginning to burn.
 
 [The same rail. Mike Williams, alone, looks down. He climbs over. Cut: a figure falling through the dark, a splash.]
 
