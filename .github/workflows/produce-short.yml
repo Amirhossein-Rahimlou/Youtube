@@ -174,6 +174,8 @@ jobs:
           echo "name=$name" >> "$GITHUB_OUTPUT"
 
       - name: Publish candidate (awaiting review)
+        # Slow home upload can time out; the Short is already kept in C:\yt-out\<tag>\upload.mp4, so this never fails the run.
+        continue-on-error: true
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.cand.outputs.tag }}
