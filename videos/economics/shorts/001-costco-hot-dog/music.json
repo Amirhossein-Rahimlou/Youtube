@@ -1,0 +1,29 @@
+{
+ "previous": null,
+ "cues": [
+  {
+   "at": "",
+   "mood": "pulse",
+   "role": "hook",
+   "song": "firesong",
+   "title": "Firesong",
+   "energy": 4,
+   "offset": 2.0,
+   "seg_lufs": -16.5,
+   "span": 25.1,
+   "measured": true
+  },
+  {
+   "at": "The money is the card",
+   "mood": "rise",
+   "role": "peak",
+   "song": "controlled-chaos",
+   "title": "Controlled Chaos",
+   "energy": 3,
+   "offset": 230.0,
+   "seg_lufs": -14.5,
+   "span": 16.6,
+   "measured": true
+  }
+ ]
+}
