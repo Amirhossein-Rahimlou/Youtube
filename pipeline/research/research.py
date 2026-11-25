@@ -4,6 +4,8 @@ Usage:
   CHANNEL=<channel> python3 pipeline/research/research.py competitors   # refresh channels/<channel>/competitors.yaml benchmark
   python3 pipeline/research/research.py topic "<slug>" "<query>" ["<query>" ...]   # validate one topic
   python3 pipeline/research/research.py niche <name> [<name> ...]   # channel launch gate, channels/candidates/<name>.yaml
+  CHANNEL=<channel> python3 pipeline/research/research.py shorts        # Shorts benchmark of channels/<channel>/shorts.yaml (docs/22)
+  CHANNEL=<channel> python3 pipeline/research/research.py shortstopic "<slug>" "<query>" [...]   # one standalone Short idea (S0)
 
 CHANNEL (default economics) picks channels/<channel>/ for the RPM points and the competitor list.
 Writes research/competitors/[<channel>/]{data.json,report.md} or research/topics/<slug>/{data.json,report.md}.
@@ -289,9 +291,160 @@ def niche(name):
     return ok
 
 
+# ---------------- Shorts (docs/22) ----------------
+
+SHORT_MAX = 180  # YouTube counts vertical videos up to 3 minutes as Shorts (since 2024-10-15)
+
+
+def shorts_cfg(ch):
+    import yaml
+    p = ROOT / "channels" / ch / "shorts.yaml"
+    if not p.exists():
+        p = ROOT / "channels" / "candidates" / f"{ch}.shorts.yaml"
+    return yaml.safe_load(p.read_text()) or {}
+
+
+def channel_shorts(handle, pages=2):
+    """The channel's recent uploads that are Shorts (<= 3 min), newest first, with outlier scores."""
+    r = yt("channels", part="snippet,statistics,contentDetails", forHandle=handle.lstrip("@"))
+    if not r.get("items"):
+        return None
+    c = r["items"][0]
+    uploads = c["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, tok = [], None
+    for _ in range(pages):
+        q = dict(part="contentDetails", playlistId=uploads, maxResults=50)
+        if tok:
+            q["pageToken"] = tok
+        pl = yt("playlistItems", **q)
+        ids += [i["contentDetails"]["videoId"] for i in pl.get("items", [])]
+        tok = pl.get("nextPageToken")
+        if not tok:
+            break
+    allv = videos(ids)
+    sv = [v for v in allv if 0 < v["seconds"] <= SHORT_MAX]
+    lv = [v for v in allv if v["seconds"] > SHORT_MAX]
+    med = st.median([v["views"] for v in sv]) if sv else 0
+    for v in sv:
+        v["outlier"] = round(v["views"] / med, 2) if med else 0
+        v.update(title_features(v["title"]))
+    recent = [v for v in sv if v["days"] <= 90]
+    return {"handle": handle, "id": c["id"], "title": c["snippet"]["title"], "subs": int(c["statistics"].get("subscriberCount", 0)),
+            "shorts": sv, "median_views": med, "shorts_per_week": round(len(recent) / 13, 1),
+            "share_of_uploads": round(len(sv) / max(1, len(allv)), 2), "long_median_views": st.median([v["views"] for v in lv]) if lv else 0,
+            "median_seconds": st.median([v["seconds"] for v in sv]) if sv else 0}
+
+
+def length_bands(vs):
+    bands = [(0, 20), (21, 35), (36, 50), (51, 65), (66, 120), (121, SHORT_MAX)]
+    out = []
+    for a, b in bands:
+        xs = [v["outlier"] for v in vs if a <= v["seconds"] <= b]
+        out.append((f"{a}-{b} s", len(xs), round(st.median(xs), 2) if xs else 0))
+    return out
+
+
+def shorts():
+    """Monthly Shorts benchmark per channel: who wins in our niche, how long, how often, which titles, how they cut."""
+    ch = os.environ.get("CHANNEL", "economics")
+    cfg = shorts_cfg(ch)
+    handles = cfg.get("benchmark", [])
+    chans, missing = [], []
+    for h in handles:
+        try:
+            c = channel_shorts(h)
+        except Exception as e:  # quota or network: keep the others
+            print(f"{h}: {e}")
+            c = None
+        (chans if c and c["shorts"] else missing).append(c or h)
+    missing = [m["handle"] if isinstance(m, dict) else m for m in missing]
+    allv = [dict(v, subs=c["subs"], handle=c["handle"]) for c in chans for v in c["shorts"]]
+    top = sorted(allv, key=lambda v: -v["outlier"])[:25]
+    # Editing metrics of the best outliers (whole Short): cut rate, shot length, loudness, silence.
+    if os.environ.get("EDIT_METRICS", "1") == "1":
+        for v in top[:8]:
+            v["edit"] = editing_metrics(v["id"], seconds=SHORT_MAX)
+    out = ROOT / "research/shorts" / ch
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "data.json").write_text(json.dumps({"date": NOW.date().isoformat(), "channel": ch, "missing": missing,
+                                               "channels": [{k: v for k, v in c.items() if k != "shorts"} for c in chans],
+                                               "top": top, "videos": allv}, indent=1))
+    feats = ["number", "question", "why_how"]
+    win = [v for v in allv if v["outlier"] >= 2]
+    rate = lambda vs, f: f"{sum(1 for v in vs if v[f]) / max(1, len(vs)):.0%}"
+    edits = [v["edit"] for v in top if isinstance(v.get("edit"), dict) and "cuts_per_min" in v["edit"]]
+    L = [f"# Shorts benchmark: {ch} ({NOW.date()})", "",
+         f"{len(chans)} channels, {len(allv)} Shorts measured. Not found or no Shorts: {', '.join(missing) or 'none'}.", "",
+         "## Channels", "", "| Channel | Subs | Shorts/week | Shorts share | Median Short views | Median long views | Median length |", "|---|---|---|---|---|---|---|"]
+    for c in sorted(chans, key=lambda c: -c["median_views"]):
+        L.append(f"| {c['title']} ({c['handle']}) | {c['subs']:,} | {c['shorts_per_week']} | {c['share_of_uploads']:.0%} | {c['median_views']:,.0f} | {c['long_median_views']:,.0f} | {c['median_seconds']:.0f} s |")
+    L += ["", "## Length bands (median outlier score: views / the channel's median Short)", "", "| Length | Shorts | Median outlier |", "|---|---|---|"]
+    L += [f"| {a} | {n} | {m} |" for a, n, m in length_bands(allv)]
+    L += ["", "## Title patterns: winners (>= 2x channel median) vs all", "", "| Feature | Winners | All |", "|---|---|---|"]
+    L += [f"| {f} | {rate(win, f)} | {rate(allv, f)} |" for f in feats]
+    L.append(f"| median words | {st.median([v['words'] for v in win]) if win else '-'} | {st.median([v['words'] for v in allv]) if allv else '-'} |")
+    if edits:
+        L += ["", "## How the top outliers are cut (measured)", "",
+              f"Cuts per minute median {st.median([e['cuts_per_min'] for e in edits])}, median shot {st.median([e['median_shot_s'] for e in edits if e['median_shot_s']])} s, "
+              f"loudness median {st.median([e['integrated_lufs'] for e in edits if e['integrated_lufs'] is not None] or [0])} LUFS, silence median {st.median([e['silence_pct'] for e in edits])} %."]
+    L += ["", "## Top 25 outliers (study these before writing a Short)", "", "| x median | Views | Length | Title | Channel |", "|---|---|---|---|---|"]
+    for v in top:
+        L.append(f"| {v['outlier']} | {v['views']:,} | {v['seconds']} s | [{v['title'][:70]}](https://youtube.com/shorts/{v['id']}) | {v['channel']} |")
+    (out / "report.md").write_text("\n".join(L) + "\n")
+    print("\n".join(L[:30]))
+
+
+def shortstopic(slug, queries):
+    """Gate S0 for a standalone Short (not cut from one of our long videos): Shorts on this idea get views, and
+    small channels win with it. Score 0-100, pass >= 70 (docs/22 section 4)."""
+    ch = os.environ.get("CHANNEL", "economics")
+    found = {}
+    for q in queries:
+        ids = [i["id"]["videoId"] for i in yt("search", part="id", q=q, type="video", videoDuration="short", maxResults=50,
+                                              order="viewCount", publishedAfter=(NOW - dt.timedelta(days=365)).strftime("%Y-%m-%dT%H:%M:%SZ")).get("items", [])]
+        for v in videos(ids):
+            if 0 < v["seconds"] <= SHORT_MAX:
+                found[v["id"]] = v
+    vs = sorted(found.values(), key=lambda v: -v["views"])
+    cids = list({v["channel_id"] for v in vs[:50]})
+    subs = {}
+    for i in range(0, len(cids), 50):
+        for c in yt("channels", part="statistics", id=",".join(cids[i:i + 50])).get("items", []):
+            subs[c["id"]] = int(c["statistics"].get("subscriberCount", 0))
+    top20 = vs[:20]
+    med = st.median([v["views"] for v in top20]) if top20 else 0
+    small = [v for v in vs if subs.get(v["channel_id"], 1e9) < 100_000 and v["views"] >= 500_000]
+    fresh = [v for v in top20 if v["days"] <= 90]
+    demand = min(45, round(45 * med / 2_000_000))         # median top-20 Shorts views, full at 2M
+    breakout = min(30, len(small) * 6)                     # small channels (< 100k subs) with a 500k+ Short
+    recency = min(15, len(fresh) * 3)                      # the idea is still being served (last 90 days)
+    fit = max(0, min(10, int(os.environ.get("FIT", "10"))))  # writer's judgement 0-10: does the idea sit in the channel's niche
+    score = demand + breakout + recency + fit
+    out = ROOT / "research/shorts-topics" / slug
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "data.json").write_text(json.dumps({"date": NOW.date().isoformat(), "channel": ch, "queries": queries, "score": score,
+                                               "median_top20": med, "small_wins": small[:20], "videos": vs[:60]}, indent=1))
+    L = [f"# Short idea: {slug} ({NOW.date()}): {score}/100 {'PASS' if score >= 70 else 'FAIL'}", "",
+         f"Queries: {' | '.join(queries)}", "",
+         f"| Part | Points | Basis |", "|---|---|---|",
+         f"| Demand | {demand}/45 | median top-20 Shorts views {med:,.0f} (full at 2M) |",
+         f"| Small-channel wins | {breakout}/30 | {len(small)} Shorts with 500k+ views from channels under 100k subs |",
+         f"| Still served | {recency}/15 | {len(fresh)} of the top 20 are under 90 days old |",
+         f"| Channel fit | {fit}/10 | {ch}, writer's judgement (FIT) |", "", "## Top 20", "", "| Views | Length | Title | Channel | Subs |", "|---|---|---|---|---|"]
+    for v in top20:
+        L.append(f"| {v['views']:,} | {v['seconds']} s | [{v['title'][:70]}](https://youtube.com/shorts/{v['id']}) | {v['channel']} | {subs.get(v['channel_id'], 0):,} |")
+    (out / "report.md").write_text("\n".join(L) + "\n")
+    print("\n".join(L[:12]))
+    return score
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "competitors":
         competitors()
+    elif sys.argv[1] == "shorts":
+        shorts()
+    elif sys.argv[1] == "shortstopic":
+        sys.exit(0 if shortstopic(sys.argv[2], sys.argv[3:]) >= 70 else 1)
     elif sys.argv[1] == "niche":
         for n in sys.argv[2:]:
             try:

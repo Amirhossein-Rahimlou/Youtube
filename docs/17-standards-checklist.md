@@ -60,6 +60,17 @@ is missing, add it here and to the gates; never skip one. When delivering, say w
 - [ ] Thumbnails: layout + background colour not the same pair as the channel's previous video.
 - [ ] Shot order: the cold open does not reuse the previous video's shot-type sequence.
 
+## H. Shorts (docs/22, every channel)
+
+- [ ] Channel has `channels/<ch>/shorts.yaml`; the Shorts benchmark (`research/shorts/<ch>/report.md`) is under 35 days old.
+- [ ] Idea proven: cut from a long video that passed G9, or a standalone idea with shortstopic >= 70 (S0).
+- [ ] Made with `shorts.py new` (least recently used format and hook, fresh look); format, hook, look, songs and the
+      opening shot sequence differ from the previous Short (S8).
+- [ ] Plan gates S0-S10 plus every long-form gate that applies (licences, sources, sound, music, look, design lint);
+      render gates SR1-SR7, R8, R10; upload gates SU1-SU12; visual review and owner approval (final).
+- [ ] Real pictures carry the Short (S5); no AI images of real people or events; captions show numbers as figures.
+- [ ] Released after its long video is public, at a Shorts slot, inside the monthly cap and share; Related video set.
+
 ## G. Process
 
 - [ ] Git per amir-git-rules: main only, author and committer Amir, no AI trace, check before push.

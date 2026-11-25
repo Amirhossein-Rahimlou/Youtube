@@ -50,6 +50,9 @@ made_for_kids: false
 
 # Created if missing, matched by title. Descriptions are updated each run.
 playlists:
+  - title: "Priced In Shorts"   # Shorts (docs/22)
+    description: >-
+      One number about a famous company, explained in under a minute. The full story is linked under every Short.
   - title: "Business Breakdowns: Why Companies Rise and Fall"
     description: >-
       How famous companies grew, failed or went bankrupt, explained with real

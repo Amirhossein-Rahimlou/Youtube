@@ -67,6 +67,18 @@ Every manual step taken to build this system, in order. Repeat these to rebuild.
     **Go live** releases at the channel slot (`seo.yaml upload.slots_utc`) after the Studio checklist
     (`build/upload-checklist.md`) is ticked. Owner one-time step: Studio upload defaults (C15).
 
+## 2026-11-25: Shorts system (docs/22)
+
+- Research on Shorts in every niche (ranking signals, length, cadence, RPM, YouTube's 2027 Shorts revenue rule,
+  inauthentic-content policy, winners per niche) written into docs/22.
+- Vertical `Short` composition (1080x1920) that reuses every shot kind, with word captions, hook line and story clock.
+- `prepare_film.mjs` short mode, `pipeline/shorts/shorts.py` planner, `pipeline/review/short_gates.py` (S, SR, SU and
+  final gates), Research modes `shorts` and `shortstopic`, workflow Produce short; Publish video uploads Shorts.
+- Channel playbooks: channels/economics/shorts.yaml, channels/stories/shorts.yaml, templates for channels 3-5.
+- Sample Short videos/economics/shorts/001-costco-hot-dog (from 003): test render with placeholder voice and images passed
+  every plan gate except the ones that need the runner (licences, music pick, sound takes) and render gates SR1-SR7.
+  Next: Produce short on the runner (real Gemini voice and assets), then review.
+
 ## Next
 
 - Video 002 (Priced In): topic research (Costco, Nvidia, Intel, Boeing, Temu), owner picks a topic, then docs/10.

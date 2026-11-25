@@ -1,0 +1,187 @@
+name: Produce short
+
+# Vertical Short (docs/22): voice (if missing), music pick, assets (the parent's scouted candidates), plan gates
+# (S gates + the long-form gates that apply), render of the Short composition 1080x1920, mix, render gates, review
+# sheet, upload metadata check. A failed gate rejects the render. Upload with Publish video (same workflow as long).
+on:
+  workflow_dispatch:
+    inputs:
+      short:
+        description: "Short folder, e.g. videos/economics/shorts/001-costco-hot-dog"
+        required: true
+      regenerate_voice:
+        description: "Generate the voice-over again even if it exists"
+        type: boolean
+        default: false
+      budget_3d:
+        description: "Minutes of 3D rendering in this run (Shorts with scene3d shots)"
+        default: "60"
+
+permissions:
+  contents: write
+
+jobs:
+  produce:
+    runs-on: [self-hosted, Windows]
+    defaults:
+      run:
+        shell: bash
+    timeout-minutes: 240
+    env:
+      PYTHONUTF8: "1"
+      V: ${{ inputs.short }}
+    steps:
+      - name: Use Git Bash and real Python (self-hosted Windows runner)
+        shell: cmd
+        run: |
+          echo C:\Program Files\Git\usr\bin>>"%GITHUB_PATH%"
+          echo C:\Program Files\Git\bin>>"%GITHUB_PATH%"
+      - name: ffmpeg (installed once on the runner, kept in C:\ffmpeg)
+        run: |
+          D=/c/ffmpeg
+          if [ ! -x "$D/bin/ffmpeg.exe" ]; then
+            curl -fsSL --retry 4 -o "$RUNNER_TEMP/ffmpeg.zip" https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-win64-gpl.zip
+            rm -rf "$RUNNER_TEMP/ff" && mkdir -p "$RUNNER_TEMP/ff" "$D"
+            /c/Windows/System32/tar.exe -xf "$(cygpath -w "$RUNNER_TEMP/ffmpeg.zip")" -C "$(cygpath -w "$RUNNER_TEMP/ff")"
+            cp -r "$RUNNER_TEMP"/ff/ffmpeg-*/bin "$D/"
+            rm -rf "$RUNNER_TEMP/ff" "$RUNNER_TEMP/ffmpeg.zip"
+          fi
+          cygpath -w "$D/bin" >> "$GITHUB_PATH"
+          "$D/bin/ffmpeg.exe" -version | head -1
+      - uses: actions/checkout@v5
+      - name: Channel (videos/<channel>/shorts/<id>)
+        id: ch
+        run: |
+          case "$V" in videos/*/shorts/*) ;; *) echo "::error::not a Short folder: $V"; exit 1;; esac
+          c=$(echo "$V" | cut -d/ -f2)
+          echo "name=$c" >> "$GITHUB_OUTPUT"
+          echo "up=$(echo $c | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
+          echo "key=short-$c-$(basename $V)" >> "$GITHUB_OUTPUT"
+
+      - name: Tools
+        run: python -m pip install -q --user pillow numpy pyyaml
+
+      - name: Voice-over (one Gemini request for the whole Short)
+        if: ${{ inputs.regenerate_voice || hashFiles(format('{0}/build/timeline.json', inputs.short)) == '' }}
+        env:
+          GEMINI_API_KEY: ${{ secrets[format('GEMINI_API_KEY_{0}', steps.ch.outputs.up)] || secrets.GEMINI_API_KEY }}
+          HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
+        run: |
+          venv=/c/yt-venv/gemini
+          if [ ! -f "$venv/.ok" ]; then
+            rm -rf "$venv"; python -m venv "$(cygpath -w $venv)"
+            "$venv/Scripts/python.exe" -m pip install -q faster-whisper pyyaml && touch "$venv/.ok"
+          fi
+          "$venv/Scripts/python.exe" pipeline/voice/generate.py "$V"
+          K="${{ steps.ch.outputs.key }}"
+          mkdir -p /c/yt-cache/narration && cp "$V/build/narration.mp3" "/c/yt-cache/narration/$K.mp3"
+          sha256sum "$V/build/timeline.json" | cut -c1-64 > "/c/yt-cache/narration/$K.timeline.sha"
+
+      - name: Narration from the runner cache
+        run: |
+          N="/c/yt-cache/narration/${{ steps.ch.outputs.key }}.mp3"
+          want=$(sha256sum "$V/build/timeline.json" | cut -c1-64)
+          if [ -e "$N" ] && [ "$(cat "${N%.mp3}.timeline.sha" 2>/dev/null)" = "$want" ]; then cp "$N" "$V/build/narration.mp3"
+          elif [ ! -e "$V/build/narration.mp3" ]; then echo "::error::no narration for this timeline; run with regenerate_voice"; exit 1; fi
+          a=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$V/build/narration.mp3")
+          b=$(python -c "import json;print(json.load(open('$V/build/timeline.json'))['duration'])")
+          python -c "import sys; sys.exit(abs($a-$b) > 0.6)" || { echo "::error::narration.mp3 ($a s) does not match timeline.json ($b s)"; exit 1; }
+
+      - name: Sounds, textures, assets
+        env:
+          ASSET_CACHE: C:\yt-cache
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+        run: |
+          python pipeline/audio/library.py analyze
+          python pipeline/audio/music.py pick "$V"
+          python pipeline/audio/library.py fetch pipeline/render/public "$V/music.json"
+          python pipeline/render/make_textures.py pipeline/render/public/tex
+          python pipeline/assets/fetch.py "$V" pipeline/render/public
+
+      - name: 3D shots (vertical camera, docs/18)
+        if: ${{ hashFiles(format('{0}/sets/*.json', inputs.short)) != '' }}
+        working-directory: pipeline/render
+        run: |
+          npm install --no-audit --no-fund
+          node prepare_film.mjs "../../$V" --allow-pending-3d
+          bash ../render3d/runner.sh "../../$V" "${{ inputs.budget_3d }}"
+
+      - name: Plan gates (S gates + long-form gates that apply)
+        working-directory: pipeline/render
+        run: |
+          npm install --no-audit --no-fund
+          node prepare_film.mjs "../../$V"
+          python ../review/short_gates.py plan "../../$V" public
+
+      - name: Render and mix
+        working-directory: pipeline/render
+        run: |
+          mkdir -p "../../$V/build/review"
+          exec > >(tee "../../$V/build/review/render-log.md") 2>&1
+          B=/c/yt-cache/remotion-browser
+          if [ -d "$B/chrome-headless-shell" ]; then mkdir -p node_modules/.remotion && cp -r "$B/chrome-headless-shell" node_modules/.remotion/; fi
+          for n in 1 2 3; do
+            npx remotion render src/index.ts Short out/raw.mp4 --props=public/props.json --codec=h264 --crf=17 --audio-bitrate=320k --concurrency=100% --log=warn && break
+            [ $n = 3 ] && exit 1
+            echo "render attempt $n failed; retrying"
+          done
+          meas() { ffmpeg -nostats -i out/video.mp4 -map 0:a -af ebur128=peak=true -f null - 2>&1 | awk '/Integrated loudness:/{g=1} g&&/ I:/{i=$2; g=0} /True peak:/{f=1} f&&/Peak:/{p=$2; f=0} END{print i, p}'; }
+          mix() { ffmpeg -loglevel error -y -i out/raw.mp4 -c:v copy -af "loudnorm=I=-14:TP=-2:LRA=9,aresample=48000,alimiter=limit=$1:level=false,volume=${2}dB" -ar 48000 -c:a aac -b:a 256k -movflags +faststart out/video.mp4; }
+          for lim in 0.71 0.6 0.5 0.42; do
+            mix $lim 0; read I TP <<< "$(meas)"; echo "limiter $lim: $I LUFS, true peak $TP dBTP"
+            if awk -v p="$TP" 'BEGIN{exit !(p <= -1.2)}'; then
+              g=$(awk -v i="$I" -v p="$TP" 'BEGIN{a=-14-i; b=-1.3-p; g=(a<b?a:b); printf "%.2f", (g>0.2?g:0)}')
+              if [ "$g" != "0.00" ]; then mix $lim $g; fi
+              break
+            fi
+          done
+          npx remotion render src/index.ts Short out/music.wav --props=public/props-music.json --codec=wav --log=warn || echo "::warning::music stem render failed; R8 will block"
+          npx remotion render src/index.ts Short out/sfx.wav --props=public/props-sfx.json --codec=wav --log=warn || echo "::warning::effects stem render failed; R10 will block"
+          python ../review/short_gates.py publish "../../$V" --srt "../../$V/build/captions.srt" || echo "::warning::Short upload gates failed: see $V/build/review/upload.md"
+
+      - name: Render gates and review sheet
+        run: python pipeline/review/short_gates.py render "$V" pipeline/render/public pipeline/render/out/video.mp4
+
+      - name: Save reports
+        if: always()
+        run: |
+          git config user.name "Amirhossein Rahimlou"
+          git config user.email "104312639+Amirhossein-Rahimlou@users.noreply.github.com"
+          push() { for i in 1 2 3 4; do git pull -q --rebase --autostash && git push -q && return 0; sleep $((i * 15)); done; return 1; }
+          for f in "$V/build/description.txt" "$V/build/upload-checklist.md" "$V/build/upload-meta.json" "$V/build/credits.md" "$V/build/timeline.json" "$V/build/captions.srt" "$V/music.json"; do
+            if [ -e "$f" ]; then git add -f "$f"; fi
+          done
+          if [ -d "$V/build/review" ]; then git add -f "$V/build/review"; fi
+          git diff --cached --quiet || { git commit -q -m "build: Short $(basename $V) reports (run ${{ github.run_number }})"; push; }
+          if [ -e "$V/build/narration.mp3" ]; then
+            git add -f "$V/build/narration.mp3"
+            git diff --cached --quiet || { git commit -q -m "build: Short $(basename $V) narration (run ${{ github.run_number }})"; push || echo "::warning::narration push failed; it stays on the runner"; }
+          fi
+
+      - name: Stage candidate
+        id: cand
+        run: |
+          name="short-${{ steps.ch.outputs.name }}-$(basename "$V")"
+          tag="render-${name}-${{ github.run_number }}"
+          keep="/c/yt-out/$tag"
+          mkdir -p release "$keep"
+          cp pipeline/render/out/video.mp4 "$keep/upload.mp4"
+          cp pipeline/render/out/video.mp4 "release/${name}.mp4"
+          cp "$V/build/captions.srt" "$V/build/description.txt" "$keep/" 2>/dev/null || true
+          cp "$V/build/review/sheet-01.jpg" release/ 2>/dev/null || true
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "name=$name" >> "$GITHUB_OUTPUT"
+
+      - name: Publish candidate (awaiting review)
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.cand.outputs.tag }}
+          name: "Short candidate: ${{ steps.cand.outputs.name }} (#${{ github.run_number }})"
+          body: "Passed the Short plan and render gates. Waiting for the visual review and the owner (docs/22 section 7). Not approved for upload."
+          prerelease: true
+          files: release/*
+
+      - name: Free disk space on the runner
+        if: always()
+        run: rm -rf release pipeline/render/out/*.mp4 pipeline/render/public/assets

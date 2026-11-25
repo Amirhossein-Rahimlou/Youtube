@@ -103,7 +103,7 @@ def spans(vdir, edit):
     if not words:
         return [], [], 0.0
     starts = anchor_all(words, [c.get("at", "") for c in edit.get("music", [])])
-    total = narr + END_HOLD
+    total = narr + (edit.get("end_hold", 0.3) if edit.get("format") == "short" else END_HOLD)  # a Short has no end card (docs/22)
     sp = []
     for i, a in enumerate(starts):
         nxt = next((x for x in starts[i + 1:] if x is not None), total)

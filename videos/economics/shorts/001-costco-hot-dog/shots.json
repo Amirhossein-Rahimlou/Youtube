@@ -1,0 +1,287 @@
+{
+ "format": "short",
+ "look": {
+  "accent": "lime",
+  "paper": "kraft",
+  "chapter": "band",
+  "ledger": "tally",
+  "number": "tag",
+  "kinetic": "type",
+  "photo": "plate",
+  "grade": "cool"
+ },
+ "hook": {
+  "text": "Still $1.50 since 1985",
+  "to": 2.6
+ },
+ "captions": {
+  "map": {
+   "one fifty": "$1.50",
+   "1985": "1985",
+   "2013": "2013",
+   "eight or nine percent": "8-9%",
+   "five point nine billion dollars": "$5.9B"
+  },
+  "hi": [
+   "coke",
+   "pepsi",
+   "card",
+   "ad",
+   "product",
+   "half"
+  ]
+ },
+ "music": [
+  {
+   "at": "",
+   "track": "pulse",
+   "role": "hook"
+  },
+  {
+   "at": "The money is the card",
+   "track": "rise",
+   "role": "peak"
+  }
+ ],
+ "shots": [
+  {
+   "id": "s001",
+   "at": "",
+   "kind": "photo",
+   "shows": "Costco food court sign: hot dog and soda $1.50",
+   "props": {
+    "img": "@food-court",
+    "style": "full",
+    "vx": 0.45
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s002",
+   "at": "and soda cost",
+   "kind": "clip",
+   "shows": "hot dogs turning on the grill",
+   "props": {
+    "video": "@hotdog"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s003",
+   "at": "The same price since",
+   "kind": "number",
+   "shows": "since 1985",
+   "props": {
+    "value": 1985,
+    "kicker": "Same price since",
+    "decimals": 0,
+    "year": true
+   },
+   "src": "Hot dog"
+  },
+  {
+   "id": "s004",
+   "at": "In 2013",
+   "kind": "photo",
+   "shows": "Costco warehouse from outside",
+   "props": {
+    "img": "@costco-exterior",
+    "style": "full",
+    "vx": 0.4
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s005",
+   "at": "dropped Coke for Pepsi",
+   "kind": "logo",
+   "shows": "Pepsi logo, April 2013",
+   "props": {
+    "logo": "@pepsi-logo",
+    "label": "April 2013: Coke out, Pepsi in"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s006",
+   "at": "just so that price",
+   "kind": "clip",
+   "shows": "hot dog cart, buns on the grill",
+   "props": {
+    "video": "@hotdog-cart"
+   },
+   "match": "related",
+   "in": "push"
+  },
+  {
+   "id": "s007",
+   "at": "The founder's order",
+   "kind": "photo",
+   "shows": "Jim Sinegal, Costco co-founder",
+   "props": {
+    "img": "@jim-sinegal",
+    "style": "full",
+    "vx": 0.5
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s008",
+   "at": "If you raise",
+   "kind": "quote",
+   "shows": "Sinegal's hot dog quote",
+   "props": {
+    "text": "If you raise the hot dog, I will kill you.",
+    "by": "Jim Sinegal",
+    "role": "as told by Craig Jelinek",
+    "img": "@jim-sinegal"
+   },
+   "src": "Hot dog quote"
+  },
+  {
+   "id": "s009",
+   "at": "So where is the money",
+   "kind": "photo",
+   "shows": "inside a Costco: pallets, high shelves",
+   "props": {
+    "img": "@costco-interior",
+    "style": "full"
+   },
+   "match": "exact",
+   "in": "whip"
+  },
+  {
+   "id": "s010",
+   "at": "Not in the food",
+   "kind": "photo",
+   "shows": "Costco aisle with shoppers",
+   "props": {
+    "img": "@costco-interior-2",
+    "style": "full",
+    "vx": 0.6
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s011",
+   "at": "Costco marks up",
+   "kind": "docket",
+   "shows": "Costco pricing rule: markup over cost",
+   "props": {
+    "lines": [
+     "COSTCO PRICING",
+     "",
+     "Markup over what it pays:",
+     "8 to 9 percent.",
+     "",
+     "Most supermarkets: far more."
+    ],
+    "stamp": "8-9%",
+    "stampAt": 30,
+    "focusLine": 3,
+    "cps": 3.2
+   },
+   "src": "Early markup"
+  },
+  {
+   "id": "s012",
+   "at": "The money is the card",
+   "kind": "photo",
+   "shows": "Costco membership card",
+   "props": {
+    "img": "@costco-card",
+    "style": "full"
+   },
+   "match": "exact",
+   "in": "zoom"
+  },
+  {
+   "id": "s012b",
+   "at": "Membership fees brought in",
+   "kind": "photo",
+   "shows": "Costco checkout line, members paying",
+   "props": {
+    "img": "@costco-checkout",
+    "style": "full",
+    "vx": 0.5
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s013",
+   "at": "five point nine billion",
+   "kind": "number",
+   "shows": "fees $5.9B",
+   "props": {
+    "value": 5.9,
+    "prefix": "$",
+    "suffix": "B",
+    "decimals": 1,
+    "kicker": "Membership fees \u00b7 FY2026",
+    "tone": "green"
+   },
+   "src": "FY2026",
+   "reveal": true
+  },
+  {
+   "id": "s014",
+   "at": "About half of all",
+   "kind": "number",
+   "shows": "fees about half of operating profit",
+   "props": {
+    "value": 51,
+    "suffix": "%",
+    "kicker": "of operating profit",
+    "decimals": 0
+   },
+   "src": "Fees share of operating profit"
+  },
+  {
+   "id": "s015",
+   "at": "The hot dog is the ad",
+   "kind": "photo",
+   "shows": "card tapped at the register",
+   "props": {
+    "img": "@card-tap",
+    "style": "full"
+   },
+   "match": "related"
+  },
+  {
+   "id": "s016",
+   "at": "The card is the product",
+   "kind": "photo",
+   "shows": "Costco entrance, members only",
+   "props": {
+    "img": "@costco-exterior-2",
+    "style": "full",
+    "vx": 0.5
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s016b",
+   "at": "That is why it",
+   "kind": "photo",
+   "shows": "shopping cart in a Costco aisle",
+   "props": {
+    "img": "@cart",
+    "style": "full",
+    "vx": 0.5
+   },
+   "match": "related"
+  },
+  {
+   "id": "s017",
+   "at": "still costs one fifty",
+   "kind": "photo",
+   "shows": "food court sign again: the loop back to the first frame",
+   "props": {
+    "img": "@food-court",
+    "style": "full",
+    "vx": 0.45
+   },
+   "match": "exact"
+  }
+ ]
+}

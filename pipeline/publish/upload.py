@@ -135,20 +135,28 @@ def main():
     vdir = Path(a.video_dir)
     # One Google account per channel (docs/15 2b): the token must belong to this video's channel, so a missing
     # per-channel secret can never upload a Minute Zero video to Priced In.
-    cy = (ROOT / "channels" / vdir.parent.name / "channel.yaml").read_text()
+    chan = metadata.channel_of(vdir)
+    short = vdir.resolve().parent.name == "shorts"
+    cy = (ROOT / "channels" / chan / "channel.yaml").read_text()
     want = (re.search(r'^channel_id:\s*"?([A-Za-z0-9_-]*)', cy, re.M) or [None, ""])[1]
     mine = [c["id"] for c in yt.get("channels", part="id", mine="true").get("items", [])]
     if not want or want not in mine:
-        sys.exit(f"Wrong YouTube account: channels/{vdir.parent.name}/channel.yaml channel_id={want or '(empty)'}, "
-                 f"token belongs to {mine}. Check the YOUTUBE_*_{vdir.parent.name.upper()} secrets.")
-    r = subprocess.run([sys.executable, str(ROOT / "pipeline/review/gates.py"), "final", str(vdir)])
+        sys.exit(f"Wrong YouTube account: channels/{chan}/channel.yaml channel_id={want or '(empty)'}, "
+                 f"token belongs to {mine}. Check the YOUTUBE_*_{chan.upper()} secrets.")
+    r = subprocess.run([sys.executable, str(ROOT / "pipeline/review" / ("short_gates.py" if short else "gates.py")), "final", str(vdir)])
     if r.returncode:
         sys.exit("Final gate failed: fix the review before uploading.")
     tl = json.loads((vdir / "build/timeline.json").read_text())
     if (a.privacy == "public" or a.publish_at) and tl.get("voice_license") != "commercial":
         sys.exit("G4d: this narration is not licensed for commercial use. Upload private, or voice it again with Kokoro.")
     # Upload gates U1-U22 (docs/21): title, description, tags, settings, files. The metadata sent is the one checked.
-    R, meta, pub, up = metadata.check(vdir, a.thumb, a.srt, a.mp4)
+    if short:  # Short gates SU1-SU12 (docs/22): title, hashtags, link to the long video, cadence
+        sys.path.insert(0, str(ROOT / "pipeline/review"))
+        import short_gates  # noqa: E402
+        R, meta, pub, up = short_gates.publish_gates(vdir, a.srt)
+        up["default_playlist"] = up.get("playlist")
+    else:
+        R, meta, pub, up = metadata.check(vdir, a.thumb, a.srt, a.mp4)
     R.write(vdir)
     if not R.passed:
         sys.exit("Upload gates failed (build/review/upload.md): fix the metadata before uploading.")
@@ -180,12 +188,13 @@ def main():
                        raw=body, headers={"Content-Type": f"multipart/related; boundary={boundary}"}, ok404=True)
         notes.append("captions uploaded" if "error" not in c else f"captions failed ({c['error']})")
     pl_title = pub.get("playlist") or up.get("default_playlist")
+    manual = ("related_video", "checks_clear", "pinned_comment") if short else ("checks_clear", "end_screen", "cards", "test_compare", "pinned_comment")
     if pl_title:
         notes.append(add_to_playlist(vid, pl_title))
     rec = {"video_id": vid, "url": f"https://youtu.be/{vid}", "privacy": a.privacy, "render": a.render,
            "title": pub["title"], "uploaded_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "notes": notes,
            "publish_at": meta["status"].get("publishAt", ""), "playlist": pl_title or "",
-           "manual": {k: False for k in ("checks_clear", "end_screen", "cards", "test_compare", "pinned_comment")}}
+           "format": "short" if short else "long", "manual": {k: False for k in manual}}
     (vdir / "published.json").write_text(json.dumps(rec, indent=1) + "\n")
     print("\n".join(notes))
 

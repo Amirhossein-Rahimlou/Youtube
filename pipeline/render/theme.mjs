@@ -8,7 +8,9 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 
 export function applyTheme(videoDir) {
-  const channel = path.basename(path.dirname(path.resolve(videoDir)));
+  // videos/<channel>/<id>, or videos/<channel>/shorts/<id> for a Short (docs/22)
+  const parent = path.dirname(path.resolve(videoDir));
+  const channel = path.basename(parent) === "shorts" ? path.basename(path.dirname(parent)) : path.basename(parent);
   const cy = path.join(here, "../../channels", channel, "channel.yaml");
   const theme = (fs.existsSync(cy) && (fs.readFileSync(cy, "utf8").match(/^theme:\s*([a-z]+)/m) || [])[1]) || "ledger";
   // Per-video look (docs/10 section 5c): shots.json "look" picks a variant per slot, so two videos of one channel

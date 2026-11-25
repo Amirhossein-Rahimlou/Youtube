@@ -33,10 +33,13 @@ export type Sfx = { id: string; at: number; vol: number; len?: number; v?: numbe
 export type Cue = { track: string; from: number; to: number; gain: number; cap?: number; fin?: number; fout?: number; offset?: number; role?: string };
 export type Stamp = { from: number; to: number; label: string; sub?: string };
 export type FilmProps = { duration: number; voice: string | null; shots: Shot[]; sfx: Sfx[]; music: Cue[]; duck: number[]; drops: number[]; clock?: Stamp[] };
+// Vertical Short (docs/22): word captions and the on-mute hook line, written by prepare_film.mjs for a short.
+export type Caption = { t: string; from: number; to: number; hi?: boolean };
+export type ShortProps = FilmProps & { captions: Caption[]; hook?: { text: string; to: number } | null };
 
 // Story clock (Minute Zero signature, shots.json "clock"): the time of day / date of the story, top left,
 // over every shot except chapter cards and the end screen. A new stamp types itself in.
-const Clock: React.FC<{ stamps: Stamp[]; shots: Shot[] }> = ({ stamps, shots }) => {
+export const Clock: React.FC<{ stamps: Stamp[]; shots: Shot[] }> = ({ stamps, shots }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const t = f / fps;
@@ -59,7 +62,7 @@ const Clock: React.FC<{ stamps: Stamp[]; shots: Shot[] }> = ({ stamps, shots }) 
 };
 
 // Incoming-shot transition. Every shot change is either a hard cut on the beat or one of these.
-const Enter: React.FC<{ type?: string; children: React.ReactNode }> = ({ type = "cut", children }) => {
+export const Enter: React.FC<{ type?: string; children: React.ReactNode }> = ({ type = "cut", children }) => {
   const f = useCurrentFrame();
   if (type === "whip" || type === "whipL") {
     const dir = type === "whipL" ? -1 : 1;
@@ -88,7 +91,7 @@ const Enter: React.FC<{ type?: string; children: React.ReactNode }> = ({ type = 
 };
 
 // Film grain (pre-rendered noise frames, 12 fps) + vignette over everything: unifies photos, footage and graphics.
-const Texture: React.FC = () => {
+export const Texture: React.FC = () => {
   const f = useCurrentFrame();
   const k = Math.floor(f / 2.5) % 6;
   return (
@@ -104,7 +107,7 @@ const Texture: React.FC = () => {
 // One music cue. Gain comes from the cue's own whole frame (useCurrentFrame), not from the frame Remotion hands the
 // volume callback: with `loop` that frame restarts at every loop and can be fractional, which indexed the duck curve
 // with a non-integer (NaN volume, render aborted at frame 14137 of 001-gardner-heist) and would re-fade each loop.
-const MusicCue: React.FC<{ c: Cue; from: number; len: number; duck: number[] }> = ({ c, from, len, duck }) => {
+export const MusicCue: React.FC<{ c: Cue; from: number; len: number; duck: number[] }> = ({ c, from, len, duck }) => {
   const f = useCurrentFrame();
   const { fps } = useVideoConfig();
   const k = from + f;

@@ -5,7 +5,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "competitors, topic or niche"
+        description: "competitors, topic, niche, shorts (Shorts benchmark of the channel) or shortstopic (one standalone Short idea, docs/22)"
         required: true
         default: competitors
       slug:
@@ -65,6 +65,8 @@ jobs:
         run: |
           if [ "$MODE" = "competitors" ]; then python pipeline/research/research.py competitors
           elif [ "$MODE" = "niche" ]; then python pipeline/research/research.py niche $SLUG
+          elif [ "$MODE" = "shorts" ]; then python pipeline/research/research.py shorts
+          elif [ "$MODE" = "shortstopic" ]; then IFS='|' read -ra Q <<< "$QUERIES"; python pipeline/research/research.py shortstopic "$SLUG" "${Q[@]}" || echo "::warning::Short idea scored under 70 (S0): see research/shorts-topics/$SLUG/report.md"
           else IFS='|' read -ra Q <<< "$QUERIES"; python pipeline/research/research.py topic "$SLUG" "${Q[@]}"; fi
       - name: Commit
         run: |

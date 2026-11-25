@@ -28,6 +28,12 @@ EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️]")
 WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
 
 
+
+def channel_of(vdir):
+    """videos/<channel>/<id>, or videos/<channel>/shorts/<id> for a Short (docs/22)."""
+    vdir = Path(vdir).resolve()
+    return vdir.parent.parent.name if vdir.parent.name == "shorts" else vdir.parent.name
+
 def words(s):
     return [w for w in re.findall(r"[a-z0-9$%.']+", s.lower()) if w not in STOP]
 
@@ -79,7 +85,7 @@ def next_slot(slots, after):
 def check(vdir, thumb=None, srt=None, mp4=None):
     R = Report("upload")
     pub = json.loads((vdir / "publish.json").read_text())
-    seo = yaml.safe_load((ROOT / "channels" / vdir.parent.name / "seo.yaml").read_text()) or {}
+    seo = yaml.safe_load((ROOT / "channels" / channel_of(vdir) / "seo.yaml").read_text()) or {}
     up = seo.get("upload", {})
     dpath = vdir / "build/description.txt"
     desc = dpath.read_text().strip() if dpath.exists() else ""

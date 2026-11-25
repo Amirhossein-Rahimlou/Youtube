@@ -1,0 +1,91 @@
+# Shorts playbook for Priced In (docs/22). Read by pipeline/shorts/shorts.py, pipeline/review/short_gates.py and
+# pipeline/research/research.py (mode shorts). Change the rules here, not in code.
+
+# Channels whose Shorts we measure every month (Research workflow, mode shorts, channel economics).
+# The report (research/shorts/economics/report.md) lists any handle that was not found; fix or replace it.
+benchmark:
+  - "@HowMoneyWorks"
+  - "@MagnatesMedia"
+  - "@ModernMBA"
+  - "@BusinessCasual"
+  - "@LogicallyAnswered"
+  - "@companyman"
+  - "@EconomicsExplained"
+  - "@CNBCMakeIt"
+  - "@CNBC"
+  - "@WSJ"
+  - "@BusinessInsider"
+  - "@MarketPower"          # Craig Palsson: Harry Potter economics Shorts 2.8M and 1.8M vs ~3k for the same ideas long-form
+  - "@CasuallyFinance"
+
+# Money role: the Short is a trailer for a long video (long-form pays 7-33x more per view, AIR 2026). Each Short shows
+# one result and keeps the method for the long video, and links it as the Related video.
+role: funnel
+
+cadence:
+  per_month: [4, 8]          # Metricool 2026: ~5 Shorts a month lifted long-form views 46%; 35+ dropped them back
+  max_share: 0.5             # Shorts share of all uploads in 30 days (AIR 2026: > 55% hurts long-form)
+  slots_utc: ["Mon 20:00", "Wed 20:00", "Sun 19:00"]   # never on a long-video day (Tue/Fri); 2-6 pm US Eastern
+  min_gap_hours: 20
+length_s: [25, 50]           # one number explained; story Shorts may use the upper end
+real_share: 0.45             # data graphics carry part of an economics Short; real photos and footage the rest
+playlist: "Priced In Shorts"
+hashtags: ["#economics"]     # one topic tag; SU5 allows 1-2
+
+voice:
+  style: Say this as a sharp, confident business-documentary narrator in a short vertical video, warm and clear, slightly faster than a long documentary, no pauses before the first word, natural emphasis on numbers
+
+hook_types: [number, contrast, question, claim, pop]
+
+# Formats rotate (S8a: never the same format twice in a row). beats = the script skeleton shorts.py writes.
+formats:
+  - id: one-number
+    name: One number, explained
+    hooks: [number, contrast]
+    music: pulse
+    beats:
+      - "HOOK 0-2 s: the number on screen and in the first sentence, with what makes it strange"
+      - "TURN 2-6 s: why it should not be possible"
+      - "BUILD: two or three facts, one picture each, figures in captions"
+      - "PAYOFF: the answer in one sentence"
+      - "LOOP: a last line that sends the viewer back to the number"
+  - id: price-why
+    name: Why does it cost that much (or that little)
+    hooks: [question, number]
+    music: warm
+    beats:
+      - "HOOK: the product and its price on screen, the question in one line"
+      - "WRONG ANSWER: what most people think"
+      - "REAL ANSWER: the business model in two steps"
+      - "PAYOFF: who really pays"
+      - "LOOP: return to the price tag"
+  - id: versus
+    name: Two companies, one number
+    hooks: [contrast, number]
+    music: tension
+    beats:
+      - "HOOK: two logos and two numbers side by side"
+      - "GAP: how far apart they are"
+      - "WHY: one decision that explains the gap"
+      - "PAYOFF: what it means for the viewer"
+      - "LOOP: back to the two numbers"
+  - id: collapse
+    name: Rise and fall in 40 seconds
+    hooks: [claim, number]
+    music: rise
+    beats:
+      - "HOOK: the peak value and the end value"
+      - "RISE: three fast beats with dates"
+      - "FALL: the one mistake"
+      - "PAYOFF: where it stands now"
+      - "LOOP: the first value again"
+  - id: pop-economics
+    name: The economics of a famous film, game or event (standalone, needs S0 >= 70)
+    hooks: [pop, question]
+    music: warm
+    beats:
+      - "HOOK: the famous scene or object and a money question about it"
+      - "MODEL: the real economic idea it shows"
+      - "PROOF: one real-world number"
+      - "PAYOFF: the twist"
+      - "LOOP: back to the scene"

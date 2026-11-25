@@ -122,7 +122,12 @@ def prepare(aid, pin, c, entry, out):
 def main():
     vdir, pub = Path(sys.argv[1]), Path(sys.argv[2])
     pins = json.loads((vdir / "assets.json").read_text())["assets"]
-    cands = json.loads((vdir / "build/scout/candidates.json").read_text())
+    cf = vdir / "build/scout/candidates.json"
+    meta = vdir / "short.json"
+    if not cf.exists() and meta.exists() and json.loads(meta.read_text()).get("parent"):
+        # A Short cut from a long video uses the parent's scouted candidates (docs/22): same licence data, no new scout.
+        cf = vdir.resolve().parent.parent / json.loads(meta.read_text())["parent"] / "build/scout/candidates.json"
+    cands = json.loads(cf.read_text())
     out = pub / "assets"
     out.mkdir(parents=True, exist_ok=True)
     lock, problems, credits, stock = {}, [], [], []

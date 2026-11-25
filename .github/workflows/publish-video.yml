@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       video:
-        description: "Video folder, e.g. videos/economics/001-qvc-bankruptcy"
+        description: "Video folder, e.g. videos/economics/001-qvc-bankruptcy, or a Short: videos/economics/shorts/001-costco-hot-dog"
         required: true
       tag:
         description: "Candidate release tag, e.g. render-001-qvc-bankruptcy-10"
@@ -66,7 +66,8 @@ jobs:
           out-file-path: dl
       - name: Channel (one Google account and one set of YOUTUBE_* secrets per channel, docs/15 2b)
         id: ch
-        run: echo "up=$(basename "$(dirname "$V")" | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
+        # videos/<channel>/<id>, or videos/<channel>/shorts/<id> for a Short (docs/22)
+        run: echo "up=$(echo "$V" | cut -d/ -f2 | tr a-z A-Z)" >> "$GITHUB_OUTPUT"
       - name: Use the candidate's description
         run: |
           rm -f dl/*.zip dl/*.tar.gz dl/*-preview-720p.mp4
@@ -89,7 +90,9 @@ jobs:
               -c:a copy -movflags +faststart "$mp4.tmp.mp4" && mv "$mp4.tmp.mp4" "$mp4"
           fi
           ls -la "$mp4"
-          python pipeline/publish/upload.py "$V" "$mp4" --thumb dl/thumbnail.png --srt dl/captions.srt \
+          # A Short has no custom thumbnail: its first frame is the cover (docs/22).
+          thumb=""; [ -f dl/thumbnail.png ] && thumb="--thumb dl/thumbnail.png"
+          python pipeline/publish/upload.py "$V" "$mp4" $thumb --srt dl/captions.srt \
             --privacy "${{ inputs.privacy }}" --render "${{ inputs.tag }}" ${{ inputs.schedule && format('--publish-at {0}', inputs.schedule) || '' }}
       - name: Report empty entries left by interrupted uploads (deletes nothing; run Clean up uploads to delete)
         if: always()

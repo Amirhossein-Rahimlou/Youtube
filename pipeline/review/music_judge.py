@@ -84,7 +84,7 @@ def judge(vdir, pub, mp4):
     plan = json.loads((pub / "plan.json").read_text())
     rev = vdir / "build/review"
     rev.mkdir(parents=True, exist_ok=True)
-    channel = vdir.parent.name
+    channel = vdir.parent.parent.name if vdir.parent.name == "shorts" else vdir.parent.name
     parts = [{"text": (
         f"You are the music supervisor of a large documentary YouTube channel ({channel}). Below are clips from the "
         "final mix of one video (narration + music + sound effects). For each clip you get its story role and the "

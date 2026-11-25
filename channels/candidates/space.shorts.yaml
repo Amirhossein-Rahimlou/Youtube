@@ -1,0 +1,37 @@
+# Shorts playbook template for channel 5, space and physics (docs/22). Copy at launch.
+benchmark:
+  - "@StarTalk"
+  - "@kurzgesagt"
+  - "@astrumspace"
+  - "@NASA"
+  - "@CoolWorldsLab"
+  - "@DrBecky"
+  - "@PrimalSpace"
+  - "@astrokobi"
+  - "@the_science_fact"
+  - "@SEA"
+role: funnel
+cadence: {per_month: [4, 8], max_share: 0.5, slots_utc: ["Tue 19:00", "Sat 19:00"], min_gap_hours: 20}
+length_s: [25, 50]         # Revid 2026 space data: 30-60 s had the best median views per post
+real_share: 0.6            # NASA/ESA imagery and our 3D scale scenes; no AI images presented as real photos
+playlist: "Space in a minute"
+hashtags: ["#space"]
+voice:
+  style: Read this as a calm, deep science documentary narrator in a short vertical video, full of quiet wonder, clear, no pause before the first word
+hook_types: [why, scale, what-if, real-image, number]
+formats:
+  - id: everyday-why
+    name: Why does (everyday space fact) happen
+    hooks: [why, real-image]
+    music: warm
+    beats: ["HOOK: the real NASA image or footage and the why question", "OBVIOUS ANSWER: wrong", "REAL PHYSICS: one picture per step", "PAYOFF: the answer", "LOOP: back to the image"]
+  - id: scale
+    name: Size and scale (3D comparison)
+    hooks: [scale, number]
+    music: rise
+    beats: ["HOOK: something familiar next to something huge", "STEPS: three bigger objects", "NUMBER: the final ratio", "PAYOFF: what it means", "LOOP: back to the familiar object"]
+  - id: what-if-space
+    name: What would happen if
+    hooks: [what-if, question]
+    music: tension
+    beats: ["HOOK: the what-if in one line", "SECOND 1: first effect", "MINUTE 1: second effect", "PAYOFF: the end state", "LOOP: the question again"]

@@ -44,6 +44,9 @@ watermark: channels/stories/brand/watermark.png
 made_for_kids: false
 
 playlists:
+  - title: "Minute Zero Shorts"   # Shorts (docs/22)
+    description: >-
+      The last minute of a true story, one detail at a time. The full reconstruction is linked under every Short.
   - title: "Heists, Minute by Minute"
     description: >-
       The biggest robberies in history reconstructed from the plan to the getaway,

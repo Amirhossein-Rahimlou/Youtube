@@ -1,0 +1,43 @@
+# Shorts playbook template for channel 3, history and maps (docs/22). Copy to channels/<name>/shorts.yaml at launch.
+benchmark:
+  - "@HistoryMatters"
+  - "@Knowledgia"
+  - "@KingsandGenerals"
+  - "@EmperorTigerstar"
+  - "@Mapmen"
+  - "@RealLifeLore"
+  - "@TheArmchairHistorian"
+  - "@EpicHistoryTV"
+  - "@SimpleHistory"
+  - "@Geographics"
+  - "@Ollie Bye"
+role: funnel
+cadence: {per_month: [4, 8], max_share: 0.5, slots_utc: ["Mon 19:00", "Thu 19:00"], min_gap_hours: 20}
+length_s: [25, 55]
+real_share: 0.55           # maps count as real geography; paintings, archive photos and artefacts for the rest
+playlist: "Maps in a minute"
+hashtags: ["#history"]
+voice:
+  style: Read this as a calm, curious history documentary narrator in a short vertical video, clear and warm, a little faster than long form, no pause before the first word
+hook_types: [map-change, question, number, claim, what-if]
+formats:
+  - id: border-change
+    name: The border that moved (animated map over time)
+    hooks: [map-change, number]
+    music: rise
+    beats: ["HOOK: the map today and the year it changed", "CHANGE: borders animate through 3 dates", "WHY: the one event behind it", "PAYOFF: what it left today", "LOOP: back to today's map"]
+  - id: why-here
+    name: Why is this city or country here (or shaped like this)
+    hooks: [question, map-change]
+    music: warm
+    beats: ["HOOK: the odd shape or place and the question", "GEOGRAPHY: river, mountain or route on the map", "HISTORY: the decision that fixed it", "PAYOFF: the answer", "LOOP: the shape again"]
+  - id: empire-minute
+    name: An empire in one minute
+    hooks: [number, claim]
+    music: pulse
+    beats: ["HOOK: peak size in one number", "RISE: three dates on the map", "FALL: one cause", "PAYOFF: what is left", "LOOP: peak map again"]
+  - id: what-if
+    name: What if (labelled as speculation)
+    hooks: [what-if, question]
+    music: tension
+    beats: ["HOOK: the real turning point", "REAL: what happened", "WHAT IF: one changed decision, labelled", "PAYOFF: the most likely map", "LOOP: the turning point"]

@@ -1,0 +1,56 @@
+{
+ "assets": {
+  "food-court": {
+   "need": "costco-food-court",
+   "pick": "commons:155991156"
+  },
+  "hotdog": {
+   "need": "v-hot-dog",
+   "pick": "pixabay:221962"
+  },
+  "hotdog-cart": {
+   "need": "v-hot-dog",
+   "pick": "pixabay:357406"
+  },
+  "pepsi-logo": {
+   "need": "pepsi-logo",
+   "pick": "commons:46814341"
+  },
+  "jim-sinegal": {
+   "need": "jim-sinegal",
+   "pick": "commons:119464110"
+  },
+  "costco-interior": {
+   "need": "costco-interior",
+   "pick": "commons:181749776"
+  },
+  "costco-interior-2": {
+   "need": "costco-interior",
+   "pick": "commons:99107459"
+  },
+  "costco-card": {
+   "need": "costco-card",
+   "pick": "commons:133146461"
+  },
+  "card-tap": {
+   "need": "costco-card",
+   "pick": "commons:93456616"
+  },
+  "costco-exterior": {
+   "need": "costco-exterior",
+   "pick": "commons:113345487"
+  },
+  "costco-exterior-2": {
+   "need": "costco-exterior",
+   "pick": "commons:149692843"
+  },
+  "costco-checkout": {
+   "need": "costco-interior",
+   "pick": "commons:149010412"
+  },
+  "cart": {
+   "need": "costco-interior",
+   "pick": "openverse:b475017d-83bd-4e6d-ba2c-28c146244f03"
+  }
+ }
+}

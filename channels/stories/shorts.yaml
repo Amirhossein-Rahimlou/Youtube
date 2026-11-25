@@ -1,0 +1,80 @@
+# Shorts playbook for Minute Zero Files (docs/22). Read by shorts.py, short_gates.py and research.py (mode shorts).
+
+benchmark:
+  - "@MrBallen"
+  - "@Nexpo"
+  - "@Fern-tv"
+  - "@PlainlyDifficult"
+  - "@BarelySociable"
+  - "@LEMMiNO"
+  - "@CoffeehouseCrime"
+  - "@BedtimeStories"
+  - "@JCSCriminalPsychology"
+  - "@ThatChapter"
+  - "@MrBallenShorts"
+  - "@disasterbreakdown"
+
+role: funnel
+
+cadence:
+  per_month: [3, 6]          # one long video a week: about one Short per long video, never more Shorts than long
+  max_share: 0.55
+  slots_utc: ["Tue 21:00", "Sun 21:00"]   # not on long-video days (Thu/Sat)
+  min_gap_hours: 20
+length_s: [30, 58]           # story Shorts need 30-50 s for setup, turn and cliffhanger
+real_share: 0.6              # archive photos, documents, maps and 3D carry the Short
+playlist: "Minute Zero Shorts"
+# The channel's film mode (channel.yaml edit, G15) carries into Shorts, a little looser: a Short is one moment of the
+# 3D world plus the real document or photo that proves it.
+edit:
+  scene3d_share_min: 0.5
+  graphics_share_max: 0.25
+  photo_share_max: 0.3
+hashtags: ["#truestory"]
+
+voice:
+  style: Read this as the lead narrator of a premium true-crime documentary in a short vertical video, deep, warm and low, tense and controlled, no pause before the first word, slightly quicker than the long film, a breath before the reveal
+
+hook_types: [mid-action, clock, question, detail, claim]
+
+formats:
+  - id: last-minute
+    name: The last 60 seconds (story clock counting down)
+    hooks: [clock, mid-action]
+    music: tension
+    beats:
+      - "HOOK: the clock time and the place, in the middle of the action"
+      - "COUNTDOWN: three time stamps, each a new picture"
+      - "TURN: the moment it could have gone differently"
+      - "CLIFF: what happened next, held back for the long video"
+      - "LOOP: the first clock time again"
+  - id: one-detail
+    name: The one detail that cracked (or broke) it
+    hooks: [detail, question]
+    music: dark
+    beats:
+      - "HOOK: the object or document, close up, and why it mattered"
+      - "CONTEXT: who, where, when in two lines"
+      - "THE DETAIL: shown on the real document or photo"
+      - "PAYOFF: what it led to"
+      - "LOOP: back to the object"
+  - id: walkthrough
+    name: 3D walk-through of the route (vertical camera through the reconstruction)
+    hooks: [mid-action, claim]
+    music: pulse
+    beats:
+      - "HOOK: the 3D building and one line on what happened inside"
+      - "ROUTE: entry, path, exit, each with a clock stamp"
+      - "TIME: how long it took"
+      - "PAYOFF: the gap that made it possible"
+      - "LOOP: the entrance again"
+  - id: open-question
+    name: Still unsolved (one question for the comments)
+    hooks: [question, claim]
+    music: dark
+    beats:
+      - "HOOK: the question nobody has answered"
+      - "FACTS: three proven facts"
+      - "THEORIES: two theories, labelled as theories"
+      - "PAYOFF: the missing piece"
+      - "LOOP: the question again, asked to the viewer"

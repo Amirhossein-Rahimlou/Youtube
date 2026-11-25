@@ -22,6 +22,12 @@ COMMENT_LIMIT = 9500  # characters; YouTube comments allow 10,000
 MIN_SOURCES = 3
 
 
+
+def channel_of(vdir):
+    """videos/<channel>/<id>, or videos/<channel>/shorts/<id> for a Short (docs/22)."""
+    vdir = Path(vdir).resolve()
+    return vdir.parent.parent.name if vdir.parent.name == "shorts" else vdir.parent.name
+
 def nbytes(s):
     return len(s.encode("utf-8"))
 
@@ -32,7 +38,7 @@ def stamp(t):
 
 
 def channel_upload(vdir):
-    seo = yaml.safe_load((ROOT / "channels" / vdir.parent.name / "seo.yaml").read_text()) or {}
+    seo = yaml.safe_load((ROOT / "channels" / channel_of(vdir) / "seo.yaml").read_text()) or {}
     return seo.get("upload", {}), seo
 
 

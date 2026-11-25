@@ -40,6 +40,12 @@ MAX_SLOWDOWN = 0.90
 VOICE_SETTINGS = {"stability": 0.5, "similarity_boost": 0.75, "style": 0.0, "use_speaker_boost": True}
 
 
+
+def channel_of(vdir):
+    """videos/<channel>/<id> or, for a Short, videos/<channel>/shorts/<id> (docs/22)."""
+    vdir = Path(vdir).resolve()
+    return vdir.parent.parent.name if vdir.parent.name == "shorts" else vdir.parent.name
+
 def parse_script(text):
     """Split script.md into sections of narration paragraphs and visual cues."""
     body = text.split("\n---\n", 1)[1]
@@ -62,12 +68,21 @@ def parse_script(text):
 
 def voice_cfg(video_dir):
     import yaml
-    cfg = yaml.safe_load((Path("channels") / video_dir.parent.name / "channel.yaml").read_text())
+    cfg = yaml.safe_load((Path("channels") / channel_of(video_dir) / "channel.yaml").read_text())
     v = cfg.get("voice", {})
     return {"provider": v.get("provider", "elevenlabs"), "voice_id": v.get("voice_id"), "voice_name": v.get("voice_name"),
             "speed": float(v.get("speed", 1.0)), "lang": v.get("lang", "a"), "license": cfg.get("voice_license", "non-commercial"),
             "model": v.get("model", "gemini-2.5-flash-preview-tts"),
-            "style": v.get("style", "Say in a calm, confident documentary narrator voice, clear and steady, with natural pauses")}
+            "style": short_style(video_dir) or v.get("style", "Say in a calm, confident documentary narrator voice, clear and steady, with natural pauses")}
+
+
+def short_style(video_dir):
+    """A Short keeps the channel's voice but may read tighter (channels/<channel>/shorts.yaml voice.style, docs/22)."""
+    import yaml
+    if Path(video_dir).resolve().parent.name != "shorts":
+        return None
+    sy = Path("channels") / channel_of(video_dir) / "shorts.yaml"
+    return ((yaml.safe_load(sy.read_text()) or {}).get("voice") or {}).get("style") if sy.exists() else None
 
 
 WHISPER = {}

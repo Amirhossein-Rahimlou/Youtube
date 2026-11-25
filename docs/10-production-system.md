@@ -34,6 +34,8 @@ This is the standard for every channel in this repo, not only Priced In. A new c
 | 13 | Owner makes it public, then starts **Test & Compare** with the 3 thumbnails (Studio, desktop only) | owner | - | human |
 | 14 | Post-publish review (48 h, 7 d, 28 d) | Actions: **Channel review** | lessons for the next video | docs/12 targets |
 
+Shorts (vertical, under 1 minute) run their own stages and gates on top of this system: docs/22.
+
 The writer and reviewer sessions follow this document; mechanical work runs in GitHub Actions on the owner's
 self-hosted Windows runner (docs/14).
 

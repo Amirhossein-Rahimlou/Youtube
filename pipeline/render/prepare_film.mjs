@@ -15,13 +15,17 @@ const pub = path.join(here, "public");
 const videoDir = path.resolve(process.argv[2]);
 const fake = process.argv.includes("--fake");
 const FPS = 30;
-const END_HOLD = 18;
+let END_HOLD = 18; // long-form end screen; a Short ends on its loop line (docs/22)
 
 const norm = (w) => w.toLowerCase().replace(/[’']/g, "'").replace(/[^a-z0-9$%.']/g, "").replace(/\.$/, "");
 const timeline = JSON.parse(fs.readFileSync(path.join(videoDir, "build/timeline.json"), "utf8"));
 const words = timeline.sections.flatMap((s) => s.words);
 const nw = words.map((w) => norm(w.w));
 const edit = JSON.parse(fs.readFileSync(path.join(videoDir, "shots.json"), "utf8"));
+// A vertical Short (docs/22): shots.json "format": "short". No end screen (the last frame cuts back into the first
+// for the loop), word captions and the on-mute hook line go into the props, Remotion renders the Short composition.
+const SHORT = edit.format === "short";
+if (SHORT) END_HOLD = edit.end_hold ?? 0.3;
 const assets = fs.existsSync(path.join(pub, "assets.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "assets.lock.json"), "utf8")) : {};
 
 // Anchor "words here" -> start time of the first word. "words here+1.5" adds seconds. Searches forward only,
@@ -105,7 +109,8 @@ const shots = raw.map((s, i) => {
     reveal: !!s.reveal, match: s.match || null, shows: s.shows || "", assets: [...new Set(JSON.stringify(s.props || {}).match(/"@[a-z0-9-]+"/g) || [])].map((x) => x.slice(2, -1)),
   };
 });
-shots.push({ id: "end", from: narrationEnd, to: narrationEnd + END_HOLD, kind: "endcard", in: "dip", props: edit.endcard || {}, reveal: false, match: "own", shows: "end screen", assets: [] });
+if (SHORT) shots[shots.length - 1].to = +(narrationEnd + END_HOLD).toFixed(3);
+else shots.push({ id: "end", from: narrationEnd, to: narrationEnd + END_HOLD, kind: "endcard", in: "dip", props: edit.endcard || {}, reveal: false, match: "own", shows: "end screen", assets: [] });
 const duration = narrationEnd + END_HOLD;
 
 // ---------- sound design ----------
@@ -252,14 +257,41 @@ for (const x of sfx) {
   const db = voiceLufs + (SFX_LU[x.id] ?? -18) - SFX_FILE_LUFS + under + nudge + (rnd() * 3 - 1.5);
   x.vol = +Math.min(1, Math.pow(10, db / 20)).toFixed(4);
 }
-const props = { duration, voice: fake ? null : "narration.mp3", shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops, clock };
+// ---------- Short captions (docs/22): 1-3 words per card, numbers as figures, accent on figures and key words ----------
+// shots.json "captions": {"map": {"thirteen point three billion": "$13.3B"}, "hi": ["never"]}. A mapped phrase
+// becomes one card in the accent colour. A card ends at a comma or full stop, after 3 words, or at 0.9 s.
+const captions = [];
+if (SHORT) {
+  const cmap = Object.entries((edit.captions || {}).map || {}).map(([k, v]) => [k.split(/\s+/).map(norm), v]).sort((a, b) => b[0].length - a[0].length);
+  const hiSet = new Set(((edit.captions || {}).hi || []).map(norm));
+  const toks = [];
+  for (let k = 0; k < words.length; ) {
+    const m = cmap.find(([ws]) => ws.every((n, j) => nw[k + j] === n));
+    if (m) { const last = words[k + m[0].length - 1]; toks.push({ t: m[1] + (/[,.!?]$/.test(last.w) ? last.w.slice(-1) : ""), s: words[k].s, e: last.e, hi: true }); k += m[0].length; continue; }
+    const w = words[k];
+    toks.push({ t: w.w.replace(/\*/g, ""), s: w.s, e: w.e, hi: /[0-9$%]/.test(w.w) || hiSet.has(nw[k]) || /^\*.*\*[,.!?]?$/.test(w.w) });
+    k++;
+  }
+  let cur = null;
+  const flush = () => { if (cur) { captions.push({ t: cur.ws.map((x) => x.t).join(" ").replace(/[,.]$/, ""), from: +cur.s.toFixed(3), to: +cur.e.toFixed(3), hi: cur.ws.some((x) => x.hi) }); cur = null; } };
+  for (const x of toks) {
+    if (cur && (x.s - cur.e > 0.35 || cur.ws.length >= 3 || x.e - cur.s > 0.9 || x.hi || cur.ws.some((y) => y.hi))) flush();
+    cur = cur ? { ...cur, e: x.e, ws: [...cur.ws, x] } : { s: x.s, e: x.e, ws: [x] };
+    if (/[,.!?;:]$/.test(x.t)) flush();
+  }
+  flush();
+  // Each card stays until the next one starts (no flicker in short gaps), the last one until the end.
+  for (let i = 0; i < captions.length; i++) captions[i].to = +Math.max(captions[i].to, Math.min(i + 1 < captions.length ? captions[i + 1].from : duration, captions[i].to + 0.35)).toFixed(3);
+}
+const hook = SHORT && edit.hook && edit.hook.text ? { text: edit.hook.text, to: edit.hook.to ?? 2.6 } : null;
+const props = { duration, voice: fake ? null : "narration.mp3", ...(SHORT ? { captions, hook } : {}), shots: shots.map(({ id, from, to, kind, props, in: tin }) => ({ id, from, to, kind, props, in: tin })), sfx, music, duck, drops, clock };
 // Music stem (no voice, no effects): the render gates measure it against the narration (R8) after the render.
 fs.mkdirSync(pub, { recursive: true });
 fs.writeFileSync(path.join(pub, "props-music.json"), JSON.stringify({ ...props, voice: null, sfx: [] }));
 // Effects stem (no voice, no music): R10 measures the effects against the narration.
 fs.writeFileSync(path.join(pub, "props-sfx.json"), JSON.stringify({ ...props, voice: null, music: [] }));
 fs.writeFileSync(path.join(pub, "props.json"), JSON.stringify(props));
-fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ duration, narrationEnd, firstWord, voiceLufs, theme, shots, sfx, music, drops, clock, assetsUsed: [...used] }, null, 1));
+fs.writeFileSync(path.join(pub, "plan.json"), JSON.stringify({ format: SHORT ? "short" : "long", duration, narrationEnd, firstWord, voiceLufs, theme, shots, sfx, music, drops, clock, captions, hook, assetsUsed: [...used] }, null, 1));
 if (!fake) fs.copyFileSync(path.join(videoDir, "build/narration.mp3"), path.join(pub, "narration.mp3"));
-const lens = shots.slice(0, -1).map((s) => s.to - s.from).sort((a, b) => a - b);
+const lens = (SHORT ? shots : shots.slice(0, -1)).map((s) => s.to - s.from).sort((a, b) => a - b);
 console.log(`theme ${theme}, ${clock.length} clock stamps, ${shots.length} shots, ${duration.toFixed(1)} s, median shot ${lens[Math.floor(lens.length / 2)].toFixed(2)} s, max ${lens[lens.length - 1].toFixed(2)} s, ${sfx.length} sfx, ${music.length} music cues, ${drops.length} drops`);

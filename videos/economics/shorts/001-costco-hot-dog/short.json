@@ -1,0 +1,9 @@
+{
+ "format": "price-why",
+ "hook_type": "number",
+ "parent": "003-costco-13-billion",
+ "topic": null,
+ "moment": "chapter 4 (the hot dog decision) + the fees reveal of chapter 6",
+ "loop": "ends on 'still costs one fifty', which runs straight into the first line 'A Costco hot dog and soda cost one fifty'",
+ "series": null
+}

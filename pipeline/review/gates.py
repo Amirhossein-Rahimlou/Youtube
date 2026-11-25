@@ -76,11 +76,16 @@ EDIT_DEFAULTS = {
 def edit_profile(vdir):
     prof = dict(EDIT_DEFAULTS)
     try:
-        chan = Path(vdir).resolve().parent.name
+        par = Path(vdir).resolve().parent
+        short = par.name == "shorts"  # videos/<channel>/shorts/<id> (docs/22)
+        chan = par.parent.name if short else par.name
         cy = ROOT / "channels" / chan / "channel.yaml"
+        import yaml
         if cy.exists():
-            import yaml
             prof.update((yaml.safe_load(cy.read_text(encoding="utf8")) or {}).get("edit") or {})
+        sy = ROOT / "channels" / chan / "shorts.yaml"
+        if short and sy.exists():  # a Short may override the channel's edit profile (shorts.yaml edit:)
+            prof.update((yaml.safe_load(sy.read_text(encoding="utf8")) or {}).get("edit") or {})
     except Exception as e:  # never let a config read error silently relax a gate
         print(f"warning: channel edit profile not read ({e}); using core defaults")
     return prof
