@@ -35,8 +35,8 @@ edit:
   long_shot_max: 6.5
   long_data_max: 12.0
   hook_shots_min: 7
-  kinds_min: 5
-  top_kind_max: 0.85
+  kinds_min: 3                # film mode: one world; variety comes from shot scale, place and lens (G16)
+  top_kind_max: 0.97          # G15a wants >= 85% scene3d, so G2c must allow it
   triple_ok: [photo, clip, scene3d]
 style:
   visuals: one continuous 3D reconstruction of the place built from real published plans, with stylized animated people (no faces of real people), lit for mood; rare inserts of real archive photos and documents (FBI, NTSB, court records, public domain press photos); no AI images of real people

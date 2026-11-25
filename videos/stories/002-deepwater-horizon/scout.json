@@ -1,0 +1,44 @@
+{
+ "needs": [
+  {
+   "id": "uscg-fire",
+   "media": "image",
+   "q": [
+    "Deepwater Horizon fire Coast Guard",
+    "Deepwater Horizon offshore drilling unit on fire",
+    "Deepwater Horizon fire boat response"
+   ],
+   "note": "real US Coast Guard photo of the burning rig (public domain)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dwh-fire-aerial",
+   "media": "image",
+   "q": [
+    "Deepwater Horizon fire aerial",
+    "Deepwater Horizon burning April 21 2010"
+   ],
+   "note": "aerial photo of the burning rig (thumbnail)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  },
+  {
+   "id": "dwh-rig-day",
+   "media": "image",
+   "q": [
+    "Deepwater Horizon semi-submersible",
+    "Deepwater Horizon rig before explosion"
+   ],
+   "note": "the rig in daylight before the disaster (thumbnail)",
+   "sources": [
+    "commons",
+    "openverse"
+   ]
+  }
+ ]
+}

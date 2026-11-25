@@ -441,6 +441,27 @@
    "bulb": false
   },
   {
+   "kind": "SPOT",
+   "at": [
+    56,
+    -8,
+    7.0
+   ],
+   "level": "heli",
+   "aim": [
+    61,
+    0,
+    29.099999999999998
+   ],
+   "color": [
+    1.0,
+    0.68,
+    0.35
+   ],
+   "energy": 20000,
+   "cone": 90
+  },
+  {
    "kind": "POINT",
    "at": [
     75.0,
@@ -1581,6 +1602,40 @@
    ]
   },
   {
+   "id": "heli",
+   "z": 29.099999999999998,
+   "h": 3.0,
+   "slab": 0.0,
+   "rooms": [
+    {
+     "id": "helipad",
+     "label": "Helideck",
+     "floor": "steel",
+     "poly": [
+      [
+       51,
+       -10
+      ],
+      [
+       73,
+       -10
+      ],
+      [
+       73,
+       10
+      ],
+      [
+       51,
+       10
+      ]
+     ],
+     "open": true,
+     "nofloor": true
+    }
+   ],
+   "doors": []
+  },
+  {
    "id": "drill",
    "z": 28.5,
    "h": 3.5,
@@ -2609,6 +2664,309 @@
  ],
  "actors": [
   {
+   "id": "slb1",
+   "role": "visitor",
+   "label": "Schlumberger crew",
+   "keys": [
+    {
+     "t": "10:40:00",
+     "level": "main",
+     "at": [
+      48,
+      -4
+     ],
+     "do": "talk"
+    },
+    {
+     "t": "11:00:00",
+     "level": "main",
+     "at": [
+      48,
+      -4
+     ]
+    },
+    {
+     "t": "11:05:00",
+     "level": "heli",
+     "at": [
+      58,
+      -3.0
+     ]
+    },
+    {
+     "t": "11:14:00",
+     "level": "heli",
+     "at": [
+      61,
+      -2
+     ],
+     "do": "idle"
+    },
+    {
+     "t": "11:15:00",
+     "level": "heli",
+     "at": [
+      61,
+      -2
+     ],
+     "hide": true
+    }
+   ]
+  },
+  {
+   "id": "slb2",
+   "role": "visitor",
+   "label": "Schlumberger crew",
+   "keys": [
+    {
+     "t": "10:40:00",
+     "level": "main",
+     "at": [
+      48,
+      -2
+     ],
+     "do": "talk"
+    },
+    {
+     "t": "11:00:00",
+     "level": "main",
+     "at": [
+      48,
+      -2
+     ]
+    },
+    {
+     "t": "11:05:00",
+     "level": "heli",
+     "at": [
+      58,
+      -0.5
+     ]
+    },
+    {
+     "t": "11:14:00",
+     "level": "heli",
+     "at": [
+      61,
+      0
+     ],
+     "do": "idle"
+    },
+    {
+     "t": "11:15:00",
+     "level": "heli",
+     "at": [
+      61,
+      0
+     ],
+     "hide": true
+    }
+   ]
+  },
+  {
+   "id": "slb3",
+   "role": "visitor",
+   "label": "Schlumberger crew",
+   "keys": [
+    {
+     "t": "10:40:00",
+     "level": "main",
+     "at": [
+      48,
+      0
+     ],
+     "do": "talk"
+    },
+    {
+     "t": "11:00:00",
+     "level": "main",
+     "at": [
+      48,
+      0
+     ]
+    },
+    {
+     "t": "11:05:00",
+     "level": "heli",
+     "at": [
+      58,
+      2.0
+     ]
+    },
+    {
+     "t": "11:14:00",
+     "level": "heli",
+     "at": [
+      61,
+      2
+     ],
+     "do": "idle"
+    },
+    {
+     "t": "11:15:00",
+     "level": "heli",
+     "at": [
+      61,
+      2
+     ],
+     "hide": true
+    }
+   ]
+  },
+  {
+   "id": "mess1",
+   "role": "crew",
+   "label": "Crew",
+   "keys": [
+    {
+     "t": "06:00:00",
+     "level": "main",
+     "at": [
+      36,
+      -15
+     ],
+     "do": "sit"
+    },
+    {
+     "t": "21:49:00",
+     "level": "main",
+     "at": [
+      36,
+      -15
+     ],
+     "do": "sit"
+    },
+    {
+     "t": "21:49:05",
+     "level": "main",
+     "at": [
+      36,
+      -15
+     ],
+     "do": "crouch"
+    },
+    {
+     "t": "21:53:00",
+     "level": "main",
+     "at": [
+      48,
+      -6
+     ]
+    },
+    {
+     "t": "21:58:00",
+     "level": "main",
+     "at": [
+      56,
+      -28.0
+     ],
+     "do": "idle"
+    }
+   ]
+  },
+  {
+   "id": "mess2",
+   "role": "crew",
+   "label": "Crew",
+   "keys": [
+    {
+     "t": "06:00:00",
+     "level": "main",
+     "at": [
+      40,
+      -15
+     ],
+     "do": "sit"
+    },
+    {
+     "t": "21:49:00",
+     "level": "main",
+     "at": [
+      40,
+      -15
+     ],
+     "do": "sit"
+    },
+    {
+     "t": "21:49:05",
+     "level": "main",
+     "at": [
+      40,
+      -15
+     ],
+     "do": "crouch"
+    },
+    {
+     "t": "21:53:00",
+     "level": "main",
+     "at": [
+      48,
+      -5
+     ]
+    },
+    {
+     "t": "21:58:00",
+     "level": "main",
+     "at": [
+      56,
+      -26.5
+     ],
+     "do": "idle"
+    }
+   ]
+  },
+  {
+   "id": "mess3",
+   "role": "crew",
+   "label": "Crew",
+   "keys": [
+    {
+     "t": "06:00:00",
+     "level": "main",
+     "at": [
+      36,
+      -10
+     ],
+     "do": "sit"
+    },
+    {
+     "t": "21:49:00",
+     "level": "main",
+     "at": [
+      36,
+      -10
+     ],
+     "do": "sit"
+    },
+    {
+     "t": "21:49:05",
+     "level": "main",
+     "at": [
+      36,
+      -10
+     ],
+     "do": "crouch"
+    },
+    {
+     "t": "21:53:00",
+     "level": "main",
+     "at": [
+      48,
+      -4
+     ]
+    },
+    {
+     "t": "21:58:00",
+     "level": "main",
+     "at": [
+      56,
+      -25.0
+     ],
+     "do": "idle"
+    }
+   ]
+  },
+  {
    "id": "driller",
    "role": "crew",
    "label": "Driller",
@@ -2996,6 +3354,24 @@
    "label": "Visitor",
    "keys": [
     {
+     "t": "17:30:00",
+     "level": "main",
+     "at": [
+      48,
+      4
+     ],
+     "hide": true
+    },
+    {
+     "t": "19:54:00",
+     "level": "main",
+     "at": [
+      48,
+      4
+     ],
+     "hide": true
+    },
+    {
      "t": "19:55:00",
      "level": "main",
      "at": [
@@ -3063,6 +3439,24 @@
    "role": "visitor",
    "label": "Visitor",
    "keys": [
+    {
+     "t": "17:30:00",
+     "level": "main",
+     "at": [
+      48,
+      5
+     ],
+     "hide": true
+    },
+    {
+     "t": "19:54:00",
+     "level": "main",
+     "at": [
+      48,
+      5
+     ],
+     "hide": true
+    },
     {
      "t": "19:55:00",
      "level": "main",
@@ -3132,6 +3526,24 @@
    "label": "Visitor",
    "keys": [
     {
+     "t": "17:30:00",
+     "level": "main",
+     "at": [
+      48,
+      6
+     ],
+     "hide": true
+    },
+    {
+     "t": "19:54:00",
+     "level": "main",
+     "at": [
+      48,
+      6
+     ],
+     "hide": true
+    },
+    {
      "t": "19:55:00",
      "level": "main",
      "at": [
@@ -3199,6 +3611,24 @@
    "role": "visitor",
    "label": "Visitor",
    "keys": [
+    {
+     "t": "17:30:00",
+     "level": "main",
+     "at": [
+      48,
+      7
+     ],
+     "hide": true
+    },
+    {
+     "t": "19:54:00",
+     "level": "main",
+     "at": [
+      48,
+      7
+     ],
+     "hide": true
+    },
     {
      "t": "19:55:00",
      "level": "main",

@@ -1,0 +1,102 @@
+{
+  "topic": "deepwater-horizon",
+  "title": "The Last Hour of Deepwater Horizon, Minute by Minute",
+  "title_tests": [
+    "The Well Warned Them for an Hour. Nobody Stopped It.",
+    "11 Men, 1 Hour: How Deepwater Horizon Exploded"
+  ],
+  "intro": "At 9:47 p.m. on April 20, 2010, a gas alarm went off on the Deepwater Horizon drilling rig in the Gulf of Mexico. Two minutes later the rig exploded. Eleven men died, and the Macondo well poured oil into the Gulf for 87 days: the largest marine oil spill in history.\n\nThis is that night, minute by minute, rebuilt in 3D from the National Commission and Chemical Safety Board reports and survivor testimony: the skipped cement test, the pressure reading that made no sense, the warnings on the screens, the Mayday, and the blowout preventer that did not close.",
+  "cold_open": "a gas alarm, two minutes, eleven men",
+  "tags": [
+    "Deepwater Horizon",
+    "Deepwater Horizon explosion",
+    "BP oil spill",
+    "Macondo well",
+    "oil rig explosion",
+    "Gulf of Mexico oil spill",
+    "disaster documentary",
+    "minute by minute",
+    "3D reconstruction",
+    "Mike Williams",
+    "Andrea Fleytas",
+    "engineering disaster"
+  ],
+  "category_id": "27",
+  "disclaimer": "Reconstructions are our own 3D illustrations based on the official investigation reports and survivor testimony listed below. Depths below the sea surface are compressed; people's exact positions are approximate.",
+  "thumbnails": [
+    {
+      "id": "one-hour",
+      "layout": "hero",
+      "bg": "orange",
+      "hero": {
+        "img": "@uscg-fire",
+        "kind": "photo",
+        "glow": "bad"
+      },
+      "lines": [
+        {
+          "t": "ONE",
+          "c": "text"
+        },
+        {
+          "t": "HOUR",
+          "c": "marker"
+        }
+      ]
+    },
+    {
+      "id": "warned",
+      "layout": "hero",
+      "bg": "purple",
+      "hero": {
+        "img": "@dwh-fire-aerial",
+        "kind": "photo",
+        "glow": "bad"
+      },
+      "lines": [
+        {
+          "t": "IT",
+          "c": "text"
+        },
+        {
+          "t": "WARNED",
+          "c": "marker"
+        },
+        {
+          "t": "THEM",
+          "c": "text"
+        }
+      ]
+    },
+    {
+      "id": "9-47",
+      "layout": "hero",
+      "bg": "teal",
+      "hero": {
+        "img": "@dwh-rig-day",
+        "kind": "photo"
+      },
+      "lines": [
+        {
+          "t": "9:47",
+          "c": "marker"
+        },
+        {
+          "t": "PM",
+          "c": "text"
+        }
+      ]
+    }
+  ],
+  "thumbnail_pick": "one-hour",
+  "keyword": "Deepwater Horizon",
+  "hashtags": [
+    "#deepwaterhorizon"
+  ],
+  "playlist": "Disasters, Minute by Minute",
+  "altered_content": {
+    "value": true,
+    "reason": "Detailed 3D reconstructions of the real rig on the night of the disaster could be taken for real footage; YouTube asks for disclosure of realistic altered scenes of real events."
+  },
+  "pinned_question": "The pressure test showed 1,400 psi and they called it a pass. Where would you have stopped the job? Tell me below."
+}

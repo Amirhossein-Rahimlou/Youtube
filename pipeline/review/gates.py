@@ -74,6 +74,11 @@ EDIT_DEFAULTS = {
 }
 
 
+# Effects that may run to 2.5 s: risers and booms, and the in-world (diegetic) sounds of film mode, which play
+# under the scene rather than as punctuation (docs/23).
+LONG_FX = ("riser", "boom", "fire", "explosion", "alarm", "engine", "rumble", "helicopter", "waves")
+
+
 def edit_profile(vdir):
     prof = dict(EDIT_DEFAULTS)
     try:
@@ -242,7 +247,7 @@ def plan_gates(vdir, pub):
     # G6e: effects are short punctuation. No effect over 2.5 s, none under the voice longer than 1.5 s
     # except risers/booms, and the same effect never stacks within 0.3 s (owner feedback 2026-11-17).
     long_fx = [f"{x['id']}@{x['at']:.1f}s ({x.get('len', 8):.1f}s)" for x in plan["sfx"]
-               if x.get("len", 8) > (2.5 if x["id"] in ("riser", "boom", "fire") else 1.5)]
+               if x.get("len", 8) > (2.5 if x["id"] in LONG_FX else 1.5)]
     last, stacked = {}, 0
     for x in sorted(plan["sfx"], key=lambda x: x["at"]):
         if x["at"] - last.get(x["id"], -9) < 0.3:

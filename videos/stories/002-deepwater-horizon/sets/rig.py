@@ -19,6 +19,7 @@ LOWER = MAIN - 7.5           # machinery deck inside the deck box (engine rooms,
 Q2 = MAIN + 3.2              # second deck of the living quarters (cabins)
 BRIDGE = MAIN + 6.4          # bridge on top of the quarters
 DRILL = MAIN + 10.0          # drill floor, raised over the moonpool
+HELI = BRIDGE + 4.2           # helideck surface (helideck prop: lift BRIDGE + 1, deck 3 m up on its frame)
 FLOOR = -160.0               # sea floor (compressed: real depth 1,522 m)
 WELL = FLOOR - 120.0         # bottom of the well (compressed: real about 4,000 m below the sea floor)
 
@@ -167,7 +168,20 @@ visitors = [[{"t": "19:55:00", "level": "main", "at": [48, 4 + k]}, {"t": "20:05
 crew = [[{"t": "21:30:00", "level": "main", "at": [-40 + 6 * k, -10 - 3 * k], "do": "idle"}, {"t": "21:50:00", "level": "main", "at": [-40 + 6 * k, -10 - 3 * k]},
          {"t": "21:51:30", "level": "main", "at": [20, -20 + 2 * k]}, {"t": "21:54:00", "level": "main", "at": [56, -32 + 1.5 * k], "do": "idle"}] for k in range(6)]
 
+schlumberger = [[{"t": "10:40:00", "level": "main", "at": [48, -4 + 2 * k], "do": "talk"}, {"t": "11:00:00", "level": "main", "at": [48, -4 + 2 * k]},
+                 {"t": "11:05:00", "level": "heli", "at": [58, -3 + 2.5 * k]}, {"t": "11:14:00", "level": "heli", "at": [61, -2 + 2 * k], "do": "idle"},
+                 {"t": "11:15:00", "level": "heli", "at": [61, -2 + 2 * k], "hide": True}] for k in range(3)]
+mess = [[{"t": "06:00:00", "level": "main", "at": [36 + 4 * (k % 2), -15 + 5 * (k // 2)], "do": "sit"},
+         {"t": "21:49:00", "level": "main", "at": [36 + 4 * (k % 2), -15 + 5 * (k // 2)], "do": "sit"},
+         {"t": "21:49:05", "level": "main", "at": [36 + 4 * (k % 2), -15 + 5 * (k // 2)], "do": "crouch"},
+         {"t": "21:53:00", "level": "main", "at": [48, -6 + k]}, {"t": "21:58:00", "level": "main", "at": [56, -28 + 1.5 * k], "do": "idle"}] for k in range(3)]
+for v in visitors:  # the visitors flew in at the end of the afternoon
+    v.insert(0, {"t": "17:30:00", "level": "main", "at": v[0]["at"], "hide": True})
+    v.insert(1, {"t": "19:54:00", "level": "main", "at": v[1]["at"], "hide": True})
+
 actors = [
+    *[{"id": f"slb{k + 1}", "role": "visitor", "label": "Schlumberger crew", "keys": v} for k, v in enumerate(schlumberger)],
+    *[{"id": f"mess{k + 1}", "role": "crew", "label": "Crew", "keys": v} for k, v in enumerate(mess)],
     {"id": "driller", "role": "crew", "label": "Driller", "keys": driller},
     {"id": "assistant", "role": "crew", "label": "Assistant driller", "keys": assistant},
     {"id": "floorhand", "role": "driller", "label": "Floorhand", "keys": floorhand},
@@ -196,6 +210,7 @@ practicals = [
     {"kind": "AREA", "at": [47, 0, 3.0], "level": "bridge", "color": TUBE, "energy": 400, "size": 6.0, "bulb": False},
     {"kind": "POINT", "at": [53, 6, 1.4], "level": "bridge", "color": (1.0, 0.15, 0.08), "energy": 80, "bulb": False, "id": "alarmglow"},
     {"kind": "POINT", "at": [53, -6, 1.4], "level": "bridge", "color": SCREEN, "energy": 60, "bulb": False},
+    {"kind": "SPOT", "at": [56, -8, 7.0], "level": "heli", "aim": [61, 0, HELI], "color": SODIUM, "energy": 20000, "cone": 90},
     *[{"kind": "POINT", "at": [62 + 13 * math.cos(k * 0.785), 13 * math.sin(k * 0.785), BRIDGE + 4.3 - MAIN],
        "level": "main", "color": (0.3, 1.0, 0.4), "energy": 40, "soft": 0.1} for k in range(8)],
 ]
@@ -211,6 +226,7 @@ setj = {
         {"id": "main", "z": MAIN, "h": 3.0, "slab": 0.3, "rooms": main_rooms, "doors": main_doors},
         {"id": "q2", "z": Q2, "h": 3.0, "slab": 0.25, "rooms": q2_rooms, "doors": q2_doors},
         {"id": "bridge", "z": BRIDGE, "h": 3.2, "slab": 0.25, "rooms": bridge_rooms, "doors": bridge_doors},
+        {"id": "heli", "z": HELI, "h": 3.0, "slab": 0.0, "rooms": [rect("helipad", "Helideck", 51, 73, -10, 10, "steel", open=True, nofloor=True)], "doors": []},
         {"id": "drill", "z": DRILL, "h": 3.5, "slab": 0.3, "rooms": drill_rooms, "doors": drill_doors},
     ],
     "props": props,

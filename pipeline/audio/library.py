@@ -52,12 +52,25 @@ SFX = {
     "phone":      (["phone", "ringtone"], ["phone ring", "old phone", "ring"], 4),
     "notify":     (["notification", "interface"], ["notification", "alert"], 2),
     "boom":       (["cinematic", "impact", "explosion"], ["low boom", "deep", "bass", "boom"], 5),
+    # In-world (diegetic) sounds for film mode (docs/23): the scene's own sound carries the cut, not a whoosh.
+    "alarm":      (["alarm", "emergency"], ["alarm beep", "warning", "alarm", "siren"], 3),
+    "engine":     (["engine", "machine"], ["diesel engine", "generator", "engine", "machine"], 4),
+    "explosion":  (["explosion", "cinematic"], ["distant explosion", "explosion", "blast"], 5),
+    "rumble":     (["cinematic", "earthquake", "thunder"], ["rumble", "low rumble", "earthquake"], 5),
+    "hiss":       (["air", "steam", "gas"], ["gas leak", "steam hiss", "hiss", "air release"], 3),
+    "creak":      (["metal", "door"], ["metal creak", "creak", "metal"], 3),
+    "beep":       (["beep", "technology", "interface"], ["beep", "monitor beep", "computer beep"], 1.5),
+    "radio":      (["radio", "static"], ["radio static", "walkie talkie", "radio"], 3),
+    "helicopter": (["helicopter", "aircraft"], ["helicopter", "rotor"], 5),
+    "splash":     (["water", "splash"], ["water splash", "splash", "body splash"], 2),
+    "waves":      (["sea", "water", "ocean"], ["sea waves", "ocean waves", "waves"], 5),
+    "door":       (["door"], ["metal door", "door slam", "door"], 2),
 }
 VARIANTS = 5  # takes kept per effect id; the renderer rotates them so no take repeats within 20 s (G6f)
 # Words that mark a trailer-style, attention-grabbing take. Allowed only for riser/boom/impact, never for the
 # everyday transition and texture ids that fire dozens of times per video.
 AVOID = ("trailer", "epic", "big ", "huge", "massive", "explosion", "heartbeat", "horror", "scream")
-LOUD_OK = {"riser", "boom", "impact"}
+LOUD_OK = {"riser", "boom", "impact", "explosion", "rumble", "alarm"}
 
 # Music: a pool of several songs per mood, so no two videos open with the same song or share most of their
 # soundtrack (owner feedback 2026-11-20: video 002 opened with the same song, same length, same feel as 001, and

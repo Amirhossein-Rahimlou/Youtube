@@ -88,7 +88,7 @@ def craft_gates(R, vdir, plan, edit, film):
             continue
         _, ta0, _, ta1 = cam_ends(a["props"]["cam"])
         _, tb0, _, _ = cam_ends(b["props"]["cam"])
-        if _d(ta1[:2], tb0[:2]) > 15:
+        if _d(ta1, tb0) > 15:
             continue
         ya, yb = yaw(a["props"]["cam"])[1], yaw(b["props"]["cam"])[0]
         if abs((yb - ya + 180) % 360 - 180) > 150:

@@ -119,6 +119,9 @@ const duration = narrationEnd + END_HOLD;
 const sfx = [];
 const add = (id, at, vol = 0.5) => { if (at >= 0) sfx.push({ id, at: +at.toFixed(3), vol }); };
 const IN_SFX = { whip: ["whip", 0.5], whipL: ["whip", 0.5], zoom: ["whoosh", 0.45], push: ["whoosh2", 0.4], flash: ["shutter", 0.45] };
+const SRC_BY_ID = Object.fromEntries(edit.shots.map((e, i) => [e.id || `s${String(i + 1).padStart(3, "0")}`, e]));
+const FX_SFX = { fire: ["fire", 2, 0.4], alarm: ["alarm", 3, 0.35], gas: ["hiss", 4, 0.3], mud: ["rumble", 0, 0.45],
+  dark: ["creak", 8, 0.3], slick: ["waves", 2, 0.3] };
 const drops = [];
 for (const s of shots) {
   const t = s.from;
@@ -140,7 +143,16 @@ for (const s of shots) {
     case "line": add("whoosh2", fr(8), 0.2); break;
     // A cut inside the same 3D world is a film cut: silent (the scene's own sound carries it). Only entering the
     // world from another kind of shot gets a soft whoosh (owner feedback 2026-11-25: too many transition sounds).
-    case "scene3d": { const pv = shots[shots.indexOf(s) - 1]; if (!(pv && pv.kind === "scene3d" && pv.props?.set === p.set)) add("whoosh2", fr(1), 0.25); break; }
+    case "scene3d": {
+      const i3 = shots.indexOf(s), pv = shots[i3 - 1];
+      if (!(pv && pv.kind === "scene3d" && pv.props?.set === p.set)) add("whoosh2", fr(1), 0.25);
+      // Film mode: the scene's own sound (docs/23). A new effect in the scene sounds on the cut; while it lasts it
+      // returns every third shot, so the world keeps breathing without a sound on every cut.
+      const lk = (sh) => (sh && SRC_BY_ID[sh.id]?.props?.look) || {};  // look is stripped from render props
+      const fx = lk(s).fx, pfx = lk(pv).fx;
+      if (FX_SFX[fx] && (fx !== pfx || i3 % 3 === 0)) add(FX_SFX[fx][0], fr(FX_SFX[fx][1]), FX_SFX[fx][2]);
+      break;
+    }
     case "plan": add("whoosh2", fr(2), 0.3); if ((p.active || []).length) add("tick", fr(15), 0.4); (p.marks || []).forEach((_, i) => add(i % 2 ? "tick" : "pop", fr(24 + i * 6), 0.3)); break;
   }
   if (s.reveal) { add("riser", t - 1.6, 0.4); drops.push(t); }
@@ -237,7 +249,9 @@ for (let f = 0; f < N; f++) {
 const SFX_FILE_LUFS = -20;
 const SFX_LU = { whoosh: -12, whoosh2: -13, whip: -12, riser: -12, boom: -10, impact: -8, hit: -9, stamp: -7, gavel: -8,
   paper: -11, page: -11, typewriter: -13, shutter: -10, click: -12, pop: -11, tick: -14, cash: -9, coins: -10,
-  glitch: -11, static: -14, fire: -14, phone: -8, notify: -10 }; // LU relative to the narration (R10 checks the result)
+  glitch: -11, static: -14, fire: -14, phone: -8, notify: -10,
+  alarm: -14, engine: -16, explosion: -9, rumble: -14, hiss: -16, creak: -15, beep: -15, radio: -14, helicopter: -14,
+  splash: -12, waves: -17, door: -11 }; // LU relative to the narration (R10 checks the result)
 const UNDER_WORD = -4;
 const REUSE_GAP = 20; // seconds before the same take may play again (gate G6f)
 const alock = fs.existsSync(path.join(pub, "audio.lock.json")) ? JSON.parse(fs.readFileSync(path.join(pub, "audio.lock.json"), "utf8")) : { sfx: {} };

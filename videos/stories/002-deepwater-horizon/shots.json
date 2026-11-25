@@ -1,0 +1,7442 @@
+{
+ "endcard": {
+  "line": "Another disaster, minute by minute."
+ },
+ "clock": [
+  {
+   "at": "At nine forty seven",
+   "label": "9:47 PM",
+   "sub": "April 20, 2010 \u00b7 Gulf of Mexico"
+  },
+  {
+   "at": "The Deepwater Horizon was",
+   "label": "7:00 AM",
+   "sub": "Mississippi Canyon 252"
+  },
+  {
+   "at": "That morning, a team",
+   "label": "11:15 AM",
+   "sub": "Helideck"
+  },
+  {
+   "at": "In the afternoon, the",
+   "label": "5:00 PM",
+   "sub": "Drill shack"
+  },
+  {
+   "at": "But at around eight",
+   "label": "~8:00 PM",
+   "sub": "Test accepted"
+  },
+  {
+   "at": "That evening there were",
+   "label": "8:00 PM",
+   "sub": "Visitors on board"
+  },
+  {
+   "at": "At one minute past",
+   "label": "9:01 PM",
+   "sub": "Drill pipe pressure rising"
+  },
+  {
+   "at": "At nine oh eight",
+   "label": "9:08 PM",
+   "sub": "Returns over the side"
+  },
+  {
+   "at": "At nine thirty, the",
+   "label": "9:30 PM",
+   "sub": "Pumps stopped"
+  },
+  {
+   "at": "At around nine forty",
+   "label": "9:40 PM",
+   "sub": "Mud on the drill floor"
+  },
+  {
+   "at": "At nine forty five",
+   "label": "9:45 PM",
+   "sub": "Call to the toolpusher"
+  },
+  {
+   "at": "At about nine forty",
+   "label": "9:49 PM",
+   "sub": "Explosion"
+  },
+  {
+   "at": "On the bridge, a",
+   "label": "9:52 PM",
+   "sub": "Mayday"
+  },
+  {
+   "at": "At around nine fifty",
+   "label": "9:56 PM",
+   "sub": "Emergency disconnect"
+  },
+  {
+   "at": "On the deck, people",
+   "label": "~10:00 PM",
+   "sub": "Lifeboats"
+  },
+  {
+   "at": "On the morning of",
+   "label": "APRIL 22",
+   "sub": "10:22 AM"
+  },
+  {
+   "at": "For eighty seven days",
+   "label": "DAY 87",
+   "sub": "July 15, 2010 \u00b7 well capped"
+  },
+  {
+   "at": "Eleven men died on",
+   "label": "TODAY",
+   "sub": "Mississippi Canyon 252"
+  }
+ ],
+ "music": [
+  {
+   "at": "At nine forty seven",
+   "track": "tension"
+  },
+  {
+   "at": "The Deepwater Horizon was",
+   "track": "warm"
+  },
+  {
+   "at": "That morning, a team",
+   "track": "pulse"
+  },
+  {
+   "at": "In the afternoon, the",
+   "track": "dark"
+  },
+  {
+   "at": "That evening there were",
+   "track": "warm"
+  },
+  {
+   "at": "At one minute past",
+   "track": "tension"
+  },
+  {
+   "at": "At around nine forty",
+   "track": "rise"
+  },
+  {
+   "at": "On the bridge, a",
+   "track": "pulse"
+  },
+  {
+   "at": "On the deck, people",
+   "track": "dark"
+  },
+  {
+   "at": "So, what went wrong",
+   "track": "resolve"
+  }
+ ],
+ "look": {
+  "accent": "orange",
+  "paper": "slate",
+  "chapter": "band",
+  "ledger": "stamps",
+  "number": "tag",
+  "kinetic": "focus",
+  "photo": "plate",
+  "grade": "cool"
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "kind": "scene3d",
+   "shows": "aerial: the rig lit on a black sea, supply ship alongside",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:00",
+     "21:47:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -161.95,
+       -28.56,
+       84.85
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -154.53,
+       -56.24,
+       84.85
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "waves",
+     0.0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "s002",
+   "at": "a gas alarm went",
+   "kind": "scene3d",
+   "shows": "close: the first gas alarm lamp on the bridge panel turns red",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:05",
+     "21:47:11"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       49.59,
+       8.39,
+       26.68
+      ],
+      "at": [
+       53,
+       6,
+       26.1
+      ]
+     },
+     "to": {
+      "pos": [
+       50.07,
+       8.05,
+       26.6
+      ],
+      "at": [
+       53,
+       6,
+       26.1
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s003",
+   "at": "Eleven men on board",
+   "kind": "scene3d",
+   "shows": "medium: the drill floor under floodlights, figures at work",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:10",
+     "21:47:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -15.68,
+       -6.08,
+       35.13
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -14.46,
+       -5.23,
+       34.34
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s004",
+   "at": "The gas came from",
+   "kind": "scene3d",
+   "shows": "underwater: down the riser into the dark",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:15",
+     "21:47:21"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -8.04,
+       -11.89,
+       -61.25
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "to": {
+      "pos": [
+       -8.04,
+       -11.89,
+       -58.25
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s005",
+   "at": "It came up a",
+   "kind": "scene3d",
+   "shows": "medium: the gas shimmer rolls over the main deck",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:20",
+     "21:47:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -19.6,
+       -14.48,
+       25.13
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -18.26,
+       -13.85,
+       24.34
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s006",
+   "at": "The engines.",
+   "kind": "scene3d",
+   "shows": "close: a diesel engine, air intake breathing the shimmer",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:25",
+     "21:47:31"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -44.92,
+       -10.02,
+       13.58
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -45.07,
+       -9.45,
+       13.5
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 5.0,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true,
+   "sfx": [
+    [
+     "engine",
+     0.0,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "s007",
+   "at": "The engines began to",
+   "kind": "scene3d",
+   "shows": "medium: engine room, the engines racing",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:30",
+     "21:47:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -35.86,
+       -9.69,
+       19.74
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -35.38,
+       -7.87,
+       19.74
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 5.0,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "engine",
+     0.2,
+     0.45
+    ]
+   ],
+   "in": "whip"
+  },
+  {
+   "id": "s008",
+   "at": "The lights grew brighter",
+   "kind": "scene3d",
+   "shows": "close: corridor lights flare too bright",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:00",
+     "21:49:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       40.94,
+       -2.44,
+       23.28
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       40.53,
+       -2.03,
+       23.2
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s009",
+   "at": "And then the lights",
+   "kind": "scene3d",
+   "shows": "wide: the rig goes dark",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:10",
+     "21:49:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -12.29,
+       -42.29,
+       46.63
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "to": {
+      "pos": [
+       -9.17,
+       -39.17,
+       43.18
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s010",
+   "at": "What happened next started",
+   "kind": "scene3d",
+   "shows": "aerial: the rig now a column of fire",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:55:00",
+     "21:55:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -71.62,
+       -153.59,
+       100.45
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -82.36,
+       -176.62,
+       111.77
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 40,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s011",
+   "at": "This is the night",
+   "kind": "scene3d",
+   "shows": "aerial title: the burning rig, title over it",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:55:10",
+     "21:55:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -170.82,
+       14.33,
+       109.85
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "to": {
+      "pos": [
+       -170.82,
+       14.33,
+       153.6
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": [
+     {
+      "text": "THE LAST HOUR OF DEEPWATER HORIZON",
+      "sub": "April 20, 2010 \u00b7 Gulf of Mexico",
+      "at": [
+       -7,
+       0,
+       80
+      ]
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s012",
+   "at": "And by the end",
+   "kind": "scene3d",
+   "shows": "close: the pressure screen in the drill shack, one number climbing",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:01:00",
+     "21:01:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -6.76,
+       12.63,
+       30.38
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -6.51,
+       13.16,
+       30.3
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s013",
+   "at": "So why did nobody",
+   "kind": "scene3d",
+   "shows": "medium: the drill shack, two men watching other screens",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:05:00",
+     "21:05:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -11.74,
+       4.37,
+       35.23
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -9.92,
+       4.04,
+       35.23
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "push"
+  },
+  {
+   "id": "s014",
+   "at": "The Deepwater Horizon was",
+   "kind": "scene3d",
+   "shows": "aerial: the rig at dawn, whole",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:00:00",
+     "07:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -141.76,
+       -99.26,
+       117.02
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -122.37,
+       -122.37,
+       117.02
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s015",
+   "at": "It was something in",
+   "kind": "scene3d",
+   "shows": "wide: the hull, columns and pontoons at the waterline",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:00:10",
+     "07:00:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       15.47,
+       -51.03,
+       50.37
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "to": {
+      "pos": [
+       15.47,
+       -51.03,
+       60.97
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s016",
+   "at": "A floating drilling rig",
+   "kind": "scene3d",
+   "shows": "wide: up the derrick to its crown",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:00:20",
+     "07:00:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -27.25,
+       -24.14,
+       78.37
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "to": {
+      "pos": [
+       -27.25,
+       -24.14,
+       88.97
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s017",
+   "at": "Transocean owned it.",
+   "kind": "scene3d",
+   "shows": "medium: the main deck, cranes and pipe racks",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:00:30",
+     "07:00:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -11.87,
+       -20.62,
+       26.24
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -11.61,
+       -19.14,
+       25.3
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s018",
+   "at": "On this day, one",
+   "kind": "scene3d",
+   "shows": "wide: crew across the deck at morning",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:00:40",
+     "07:00:46"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       86.4,
+       -27.25,
+       44.13
+      ],
+      "at": [
+       55,
+       -30,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       85.45,
+       -21.84,
+       44.13
+      ],
+      "at": [
+       55,
+       -30,
+       19.5
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s019",
+   "at": "Life on the rig",
+   "kind": "scene3d",
+   "shows": "medium: the galley, crew at breakfast",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:01:00",
+     "07:01:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       39.84,
+       -20.43,
+       25.13
+      ],
+      "at": [
+       38,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       39.58,
+       -18.97,
+       24.34
+      ],
+      "at": [
+       38,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "main"
+     ],
+     "cut": 2.6
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whipL"
+  },
+  {
+   "id": "s020",
+   "at": "There was a galley",
+   "kind": "scene3d",
+   "shows": "medium: the little cinema room",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:01:10",
+     "07:01:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       41.08,
+       1.32,
+       25.13
+      ],
+      "at": [
+       35,
+       10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       42.49,
+       2.51,
+       25.13
+      ],
+      "at": [
+       35,
+       10,
+       19.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "main"
+     ],
+     "cut": 2.6
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s021",
+   "at": "For most of the",
+   "kind": "scene3d",
+   "shows": "close: a crewman eating, hard hat on the table",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:01:20",
+     "07:01:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       41.95,
+       -11.84,
+       20.43
+      ],
+      "at": [
+       38,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       41.39,
+       -11.58,
+       20.3
+      ],
+      "at": [
+       38,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "main"
+     ],
+     "cut": 2.6
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s022",
+   "at": "One of them was",
+   "kind": "scene3d",
+   "shows": "medium: Mike Williams at his workbench",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:02:00",
+     "07:02:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -14.94,
+       1.58,
+       17.73
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "to": {
+      "pos": [
+       -16.42,
+       1.71,
+       16.94
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 3.0
+    },
+    "labels": [
+     {
+      "text": "Mike Williams",
+      "sub": "chief electronics technician",
+      "actor": "williams"
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s023",
+   "at": "His workshop sat close",
+   "kind": "scene3d",
+   "shows": "wide: the workshop and the engine rooms beside it",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:02:10",
+     "07:02:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -26.0,
+       -29.84,
+       45.23
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -23.0,
+       -33.42,
+       50.06
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 5.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s024",
+   "at": "He knew every sound",
+   "kind": "scene3d",
+   "shows": "close: Williams listening, tools in hand",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:02:20",
+     "07:02:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -22.7,
+       5.84,
+       13.03
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "to": {
+      "pos": [
+       -23.09,
+       5.37,
+       12.9
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s025",
+   "at": "Later he would say",
+   "kind": "scene3d",
+   "shows": "close: the workshop door, still",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:02:30",
+     "07:02:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -21.25,
+       4.05,
+       13.4
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "to": {
+      "pos": [
+       -21.58,
+       4.76,
+       13.4
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "zoom"
+  },
+  {
+   "id": "s026",
+   "at": "Below the rig, a",
+   "kind": "scene3d",
+   "shows": "underwater: the riser descending into black water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:03:00",
+     "07:03:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       25.48,
+       -27.25,
+       -60.0
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "to": {
+      "pos": [
+       25.48,
+       -27.25,
+       -49.4
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s027",
+   "at": "There it met a",
+   "kind": "scene3d",
+   "shows": "underwater: the blowout preventer on the sea floor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:03:10",
+     "07:03:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -1.96,
+       -10.82,
+       -153.25
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -2.66,
+       -9.3,
+       -153.08
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": [
+     {
+      "text": "Blowout preventer",
+      "sub": "5,000 ft down",
+      "at": [
+       -7,
+       0,
+       -143.0
+      ]
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s028",
+   "at": "And below that, the",
+   "kind": "scene3d",
+   "shows": "cross-section: the well below the sea floor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:03:20",
+     "07:03:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       29.05,
+       -16.81,
+       -278.18
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       29.05,
+       -16.81,
+       -268.18
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s029",
+   "at": "It went down more",
+   "kind": "scene3d",
+   "shows": "cross-section: the pocket of oil and gas at the bottom",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:03:30",
+     "07:03:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       4.02,
+       6.36,
+       -274.0
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       2.47,
+       5.47,
+       -274.0
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s030",
+   "at": "The well had been",
+   "kind": "scene3d",
+   "shows": "medium: the drill floor, men at the rotary",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:04:00",
+     "07:04:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -7.0,
+       -10.79,
+       36.24
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -7.0,
+       -9.28,
+       35.3
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s031",
+   "at": "The rig was weeks",
+   "kind": "scene3d",
+   "shows": "close: a schedule board in the shack, the shape of a plan running late",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:04:10",
+     "07:04:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -6.2,
+       11.26,
+       30.53
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -6.59,
+       11.73,
+       30.4
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whip"
+  },
+  {
+   "id": "s032",
+   "at": "The plan was simple",
+   "kind": "scene3d",
+   "shows": "medium: down the well, a pale band of cement at the bottom",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:04:20",
+     "07:04:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.48,
+       0.0,
+       -272.7
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.11,
+       0.0,
+       -272.88
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s033",
+   "at": "Another rig would come",
+   "kind": "scene3d",
+   "shows": "aerial: the rig, calm, ordinary",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "07:04:30",
+     "07:04:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -16.91,
+       -193.31,
+       95.63
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -19.45,
+       -222.3,
+       106.22
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 40,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s034",
+   "at": "That morning, a team",
+   "kind": "chapter",
+   "shows": "chapter 1: The test that was skipped",
+   "props": {
+    "n": 1,
+    "title": "The test that was skipped",
+    "sub": "11:15 AM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s035",
+   "at": "They had been flown",
+   "kind": "scene3d",
+   "shows": "wide: the Schlumberger team with equipment cases on the helideck",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:13:00",
+     "11:13:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       29.6,
+       -2.75,
+       54.73
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "to": {
+      "pos": [
+       34.0,
+       -2.36,
+       51.28
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "helicopter",
+     0.5,
+     0.35
+    ]
+   ]
+  },
+  {
+   "id": "s036",
+   "at": "It checks whether the",
+   "kind": "scene3d",
+   "shows": "close: down the well to the cement band",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:13:10",
+     "11:13:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -3.85,
+       3.76,
+       -273.31
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -4.29,
+       3.23,
+       -273.41
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s037",
+   "at": "BP decided the test",
+   "kind": "scene3d",
+   "shows": "medium: the helideck, the team waits",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:14:00",
+     "11:14:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       55.61,
+       -9.34,
+       36.84
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "to": {
+      "pos": [
+       57.31,
+       -10.14,
+       36.84
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "push"
+  },
+  {
+   "id": "s038",
+   "at": "The cement job had",
+   "kind": "scene3d",
+   "shows": "close: the cement band, tiny bubbles inside it",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:14:10",
+     "11:14:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -3.85,
+       -2.64,
+       -273.13
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -4.29,
+       -2.27,
+       -273.25
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s039",
+   "at": "So the team went",
+   "kind": "scene3d",
+   "shows": "wide: the helideck empty after the helicopter leaves",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:15:30",
+     "11:15:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       34.05,
+       -15.56,
+       62.33
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "to": {
+      "pos": [
+       30.01,
+       -17.89,
+       67.16
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "helicopter",
+     0.0,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "s040",
+   "at": "Investigators would later find",
+   "kind": "scene3d",
+   "shows": "close: foamed cement, bubbles",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:16:00",
+     "11:16:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.87,
+       1.11,
+       -272.77
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.12,
+       1.81,
+       -272.77
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s041",
+   "at": "Lab tests before the",
+   "kind": "scene3d",
+   "shows": "medium: the cement band in the dark rock",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "11:16:10",
+     "11:16:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       3.24,
+       8.59,
+       -275.4
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       1.81,
+       7.39,
+       -275.21
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s042",
+   "at": "Nobody on the rig",
+   "kind": "scene3d",
+   "shows": "aerial: the rig at midday",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "12:00:00",
+     "12:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -159.26,
+       13.93,
+       96.18
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -159.26,
+       -13.93,
+       96.18
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s043",
+   "at": "In the afternoon, the",
+   "kind": "chapter",
+   "shows": "chapter 2: The number that did not make sense",
+   "props": {
+    "n": 2,
+    "title": "The number that did not make sense",
+    "sub": "5:00 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s044",
+   "at": "The negative pressure test",
+   "kind": "scene3d",
+   "shows": "medium: drill shack, driller and assistant at the consoles",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:00:00",
+     "17:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -7.11,
+       3.89,
+       37.5
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -7.38,
+       5.39,
+       36.39
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s045",
+   "at": "The idea is simple",
+   "kind": "scene3d",
+   "shows": "close: the pressure screen, two gauges",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:00:10",
+     "17:00:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.82,
+       12.63,
+       30.73
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.13,
+       13.16,
+       30.6
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s046",
+   "at": "If the cement holds",
+   "kind": "scene3d",
+   "shows": "close: the cement band at the bottom of the well, still",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:00:20",
+     "17:00:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.32,
+       -1.25,
+       -272.97
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -2.97,
+       -1.08,
+       -273.11
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s047",
+   "at": "It did not stay",
+   "kind": "scene3d",
+   "shows": "close: the drill pipe gauge climbs to 1,400",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:01:00",
+     "17:01:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -5.0,
+       11.88,
+       31.1
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.0,
+       12.51,
+       30.92
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": [
+     {
+      "text": "Drill pipe 1,400 psi",
+      "sub": "kill line 0",
+      "at": [
+       -5,
+       16.6,
+       30.1
+      ]
+     }
+    ]
+   },
+   "match": "own",
+   "reveal": true,
+   "sfx": [
+    [
+     "beep",
+     0.5,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "s048",
+   "at": "On a second line",
+   "kind": "scene3d",
+   "shows": "close: the kill line gauge holds at 0",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:01:10",
+     "17:01:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -1.24,
+       13.25,
+       30.49
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -0.75,
+       13.95,
+       30.49
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s049",
+   "at": "The men argued about",
+   "kind": "scene3d",
+   "shows": "medium: figures around the screen, one points, one shakes his head",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:30:00",
+     "17:30:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       1.83,
+       8.35,
+       36.25
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       2.75,
+       10.32,
+       36.25
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whipL"
+  },
+  {
+   "id": "s050",
+   "at": "A senior toolpusher offered",
+   "kind": "scene3d",
+   "shows": "close: the toolpusher explains",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:30:10",
+     "17:30:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -11.05,
+       11.04,
+       30.47
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -10.77,
+       11.54,
+       30.35
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s051",
+   "at": "It would explain everything",
+   "kind": "scene3d",
+   "shows": "medium: the drill shack, nods",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "17:30:20",
+     "17:30:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -4.65,
+       5.27,
+       37.08
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -4.0,
+       3.87,
+       38.2
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s052",
+   "at": "Investigators later found no",
+   "kind": "scene3d",
+   "shows": "close: the 1,400 still glowing on the screen",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "19:55:00",
+     "19:55:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -7.64,
+       13.25,
+       30.67
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -7.27,
+       13.69,
+       30.55
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s053",
+   "at": "The well, everyone agreed",
+   "kind": "scene3d",
+   "shows": "wide: the drill floor at dusk",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "19:56:00",
+     "19:56:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -22.56,
+       -26.95,
+       61.73
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -22.56,
+       -26.95,
+       72.93
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s054",
+   "at": "It was not.",
+   "kind": "scene3d",
+   "shows": "close: at the bottom, oil and gas pressing against the cement",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "19:56:10",
+     "19:56:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -4.98,
+       3.5,
+       -272.84
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.26,
+       3.01,
+       -273.0
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s055",
+   "at": "This was one of",
+   "kind": "scene3d",
+   "shows": "medium: the crew on the drill floor, confident",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "19:57:00",
+     "19:57:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.72,
+       -11.75,
+       36.15
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -0.75,
+       -10.83,
+       36.15
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "zoom"
+  },
+  {
+   "id": "s056",
+   "at": "So how did they",
+   "kind": "scene3d",
+   "shows": "close: the driller's face lit by screens",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "19:58:00",
+     "19:58:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -5.43,
+       11.61,
+       30.25
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.93,
+       12.02,
+       30.16
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s057",
+   "at": "The answer, investigators found",
+   "kind": "scene3d",
+   "shows": "medium: the shack from outside, men turned toward each other",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "19:58:10",
+     "19:58:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -10.05,
+       2.64,
+       37.1
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -10.2,
+       0.84,
+       38.23
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s058",
+   "at": "That evening there were",
+   "kind": "chapter",
+   "shows": "chapter 3: Guests on board",
+   "props": {
+    "n": 3,
+    "title": "Guests on board",
+    "sub": "8:00 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s059",
+   "at": "Senior managers from BP",
+   "kind": "scene3d",
+   "shows": "medium: the visitors in clean coveralls cross the deck",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:04:00",
+     "20:04:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -16.99,
+       -18.33,
+       27.4
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -16.01,
+       -17.16,
+       26.29
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s060",
+   "at": "One reason: the rig",
+   "kind": "scene3d",
+   "shows": "close: a visitor laughing",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:04:10",
+     "20:04:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -9.15,
+       -14.83,
+       20.19
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -9.27,
+       -14.16,
+       20.09
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s061",
+   "at": "They toured the drill",
+   "kind": "scene3d",
+   "shows": "medium: the visitors on the drill floor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:30:00",
+     "20:30:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -16.56,
+       -3.48,
+       35.86
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -15.81,
+       -5.09,
+       35.86
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whip"
+  },
+  {
+   "id": "s062",
+   "at": "They visited the bridge",
+   "kind": "scene3d",
+   "shows": "medium: the visitors on the bridge",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:10:00",
+     "21:10:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       41.92,
+       8.68,
+       31.73
+      ],
+      "at": [
+       48,
+       0,
+       26.1
+      ]
+     },
+     "to": {
+      "pos": [
+       42.77,
+       7.46,
+       30.94
+      ],
+      "at": [
+       48,
+       0,
+       26.1
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s063",
+   "at": "Down below, the crew",
+   "kind": "scene3d",
+   "shows": "wide: the mud pits, pumps starting",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:02:00",
+     "20:02:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -26.32,
+       54.57,
+       44.13
+      ],
+      "at": [
+       -13,
+       26,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -26.32,
+       54.57,
+       54.13
+      ],
+      "at": [
+       -13,
+       26,
+       19.5
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s064",
+   "at": "They began pumping seawater",
+   "kind": "scene3d",
+   "shows": "underwater: seawater replacing mud in the riser",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:02:10",
+     "20:02:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.43,
+       -12.56,
+       -58.6
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.07,
+       -10.8,
+       -58.79
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s065",
+   "at": "Every barrel of mud",
+   "kind": "scene3d",
+   "shows": "close: the well column getting lighter",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:30:00",
+     "20:30:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.61,
+       0.38,
+       -273.38
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -2.74,
+       1.14,
+       -273.38
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s066",
+   "at": "A little less able",
+   "kind": "scene3d",
+   "shows": "close: the cement band, a first bubble slips through",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "20:50:00",
+     "20:50:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.73,
+       -1.72,
+       -273.02
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.33,
+       -1.48,
+       -273.16
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s067",
+   "at": "At one minute past",
+   "kind": "chapter",
+   "shows": "chapter 4: The warnings",
+   "props": {
+    "n": 4,
+    "title": "The warnings",
+    "sub": "9:01 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s068",
+   "at": "the pressure on the",
+   "kind": "scene3d",
+   "shows": "close: the drill pipe gauge starts to climb",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:01:00",
+     "21:01:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -3.89,
+       12.27,
+       31.03
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -4.05,
+       12.85,
+       30.86
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "beep",
+     0.4,
+     0.3
+    ]
+   ]
+  },
+  {
+   "id": "s069",
+   "at": "That should not happen",
+   "kind": "scene3d",
+   "shows": "close: the drill pipe pressure rising on the screen",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:01:00",
+     "21:01:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.01,
+       12.83,
+       30.45
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -2.42,
+       13.33,
+       30.36
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s070",
+   "at": "It is one of",
+   "kind": "scene3d",
+   "shows": "medium: the shack, the screen in a corner of the shot",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:01:10",
+     "21:01:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       0.12,
+       11.28,
+       36.65
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       0.56,
+       12.91,
+       36.65
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s071",
+   "at": "Nobody reacted.",
+   "kind": "scene3d",
+   "shows": "close: the driller looking at another screen",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:01:20",
+     "21:01:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -7.86,
+       10.34,
+       30.22
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -8.02,
+       10.94,
+       30.13
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s072",
+   "at": "The numbers were on",
+   "kind": "scene3d",
+   "shows": "close: many screens",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:01:30",
+     "21:01:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -6.25,
+       11.72,
+       30.83
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.42,
+       11.57,
+       30.83
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s073",
+   "at": "At nine oh eight",
+   "kind": "scene3d",
+   "shows": "medium: the mud returns sent over the side",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:08:00",
+     "21:08:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -3.92,
+       5.44,
+       26.13
+      ],
+      "at": [
+       -3,
+       16,
+       20.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.79,
+       6.92,
+       25.34
+      ],
+      "at": [
+       -3,
+       16,
+       20.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "push"
+  },
+  {
+   "id": "s074",
+   "at": "That meant the gauges",
+   "kind": "scene3d",
+   "shows": "close: the mud pit gauges flat",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:08:10",
+     "21:08:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -17.29,
+       26.76,
+       20.43
+      ],
+      "at": [
+       -13,
+       26,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -16.69,
+       26.65,
+       20.3
+      ],
+      "at": [
+       -13,
+       26,
+       19.5
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s075",
+   "at": "For several minutes, nobody",
+   "kind": "scene3d",
+   "shows": "wide: the rig's side at night, returns pouring overboard",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:10:00",
+     "21:10:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -0.64,
+       -49.24,
+       54.23
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "to": {
+      "pos": [
+       4.6,
+       -50.65,
+       54.23
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s076",
+   "at": "Three miles down, oil",
+   "kind": "scene3d",
+   "shows": "cross-section: gas rising past the cement",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:12:00",
+     "21:12:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       4.81,
+       7.67,
+       -272.52
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       4.81,
+       7.67,
+       -268.98
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s077",
+   "at": "At nine thirty, the",
+   "kind": "scene3d",
+   "shows": "medium: the shack, the men stop the pumps and lean in",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:30:00",
+     "21:30:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -11.37,
+       3.45,
+       36.72
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -11.04,
+       5.01,
+       35.73
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s078",
+   "at": "They talked.",
+   "kind": "scene3d",
+   "shows": "close: two men at the screen",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:31:00",
+     "21:31:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -5.75,
+       11.12,
+       30.97
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -6.21,
+       11.6,
+       30.77
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s079",
+   "at": "They were still trying",
+   "kind": "scene3d",
+   "shows": "medium: the shack from the drill floor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:39:00",
+     "21:39:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -9.66,
+       -9.94,
+       36.98
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -7.9,
+       -10.25,
+       36.98
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whipL"
+  },
+  {
+   "id": "s080",
+   "at": "By then, the gas",
+   "kind": "scene3d",
+   "shows": "underwater: the gas rising up the riser, faster",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:39:10",
+     "21:39:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       6.23,
+       -4.82,
+       -61.48
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "to": {
+      "pos": [
+       6.23,
+       -4.82,
+       -57.94
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s081",
+   "at": "And as it rose",
+   "kind": "scene3d",
+   "shows": "close: the shimmer swelling inside the riser",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:39:20",
+     "21:39:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -8.41,
+       -3.86,
+       -59.13
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "to": {
+      "pos": [
+       -8.21,
+       -3.32,
+       -59.25
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s082",
+   "at": "At around nine forty",
+   "kind": "chapter",
+   "shows": "chapter 5: Blowout",
+   "props": {
+    "n": 5,
+    "title": "Blowout",
+    "sub": "9:40 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s083",
+   "at": "Then it shot up",
+   "kind": "scene3d",
+   "shows": "wide: mud bursts out of the floor and up the derrick",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:40:20",
+     "21:40:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -36.24,
+       -10.64,
+       82.23
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "to": {
+      "pos": [
+       -36.24,
+       -10.64,
+       93.43
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "mud"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s084",
+   "at": "Out of the floor",
+   "kind": "scene3d",
+   "shows": "medium: mud raining on the deck, workers run",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:40:25",
+     "21:40:31"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -4.94,
+       -11.69,
+       35.81
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.23,
+       -10.05,
+       34.93
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "mud"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s085",
+   "at": "The crew tried to",
+   "kind": "scene3d",
+   "shows": "close: hands on the driller's controls",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:41:00",
+     "21:41:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -8.06,
+       10.55,
+       30.18
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -8.2,
+       11.11,
+       30.1
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "zoom"
+  },
+  {
+   "id": "s086",
+   "at": "They closed valves in",
+   "kind": "scene3d",
+   "shows": "underwater: rams in the blowout preventer start to close",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:41:10",
+     "21:41:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       5.53,
+       -2.21,
+       -152.0
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       3.77,
+       -1.9,
+       -152.0
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s087",
+   "at": "They sent the flow",
+   "kind": "scene3d",
+   "shows": "medium: the mud-gas separator shaking",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:42:00",
+     "21:42:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       5.26,
+       9.07,
+       27.24
+      ],
+      "at": [
+       -3,
+       16,
+       20.5
+      ]
+     },
+     "to": {
+      "pos": [
+       4.11,
+       10.04,
+       26.3
+      ],
+      "at": [
+       -3,
+       16,
+       20.5
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "mud"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s088",
+   "at": "It could not handle",
+   "kind": "scene3d",
+   "shows": "close: the separator vent overflowing",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:42:10",
+     "21:42:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -1.45,
+       11.75,
+       21.8
+      ],
+      "at": [
+       -3,
+       16,
+       20.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -1.67,
+       12.35,
+       21.62
+      ],
+      "at": [
+       -3,
+       16,
+       20.5
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s089",
+   "at": "The gas spilled out",
+   "kind": "scene3d",
+   "shows": "wide: the shimmer spreads low across the deck",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:43:00",
+     "21:43:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -39.27,
+       -15.16,
+       46.27
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -37.93,
+       -20.17,
+       46.27
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s090",
+   "at": "At nine forty five",
+   "kind": "scene3d",
+   "shows": "medium: a cabin, the senior toolpusher answers the phone",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:45:00",
+     "21:45:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       37.48,
+       0.8,
+       28.33
+      ],
+      "at": [
+       33,
+       10.4,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       36.85,
+       2.14,
+       27.54
+      ],
+      "at": [
+       33,
+       10.4,
+       22.7
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6
+    },
+    "labels": [
+     {
+      "text": "Randy Ezell",
+      "sub": "senior toolpusher",
+      "actor": "ezell"
+     }
+    ]
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "phone",
+     0.2,
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "s091",
+   "at": "The well, he said",
+   "kind": "scene3d",
+   "shows": "close: Ezell on the phone",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:45:10",
+     "21:45:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       37.29,
+       9.64,
+       23.63
+      ],
+      "at": [
+       33,
+       10.4,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       36.69,
+       9.75,
+       23.5
+      ],
+      "at": [
+       33,
+       10.4,
+       22.7
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whip"
+  },
+  {
+   "id": "s092",
+   "at": "On the bridge, gas",
+   "kind": "scene3d",
+   "shows": "medium: the bridge, alarm panel lighting up",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:00",
+     "21:47:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       37.21,
+       0.0,
+       32.84
+      ],
+      "at": [
+       48,
+       0,
+       26.1
+      ]
+     },
+     "to": {
+      "pos": [
+       38.72,
+       0.0,
+       31.9
+      ],
+      "at": [
+       48,
+       0,
+       26.1
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s093",
+   "at": "Then so many that",
+   "kind": "scene3d",
+   "shows": "close: the whole panel red",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:47:30",
+     "21:47:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       48.91,
+       4.51,
+       27.03
+      ],
+      "at": [
+       53,
+       6,
+       26.1
+      ]
+     },
+     "to": {
+      "pos": [
+       49.23,
+       3.82,
+       27.03
+      ],
+      "at": [
+       53,
+       6,
+       26.1
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s094",
+   "at": "And the gas reached",
+   "kind": "scene3d",
+   "shows": "medium: the engine room, shimmer pouring through the intake",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:48:00",
+     "21:48:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -33.5,
+       -6.0,
+       19.65
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -35.25,
+       -6.0,
+       18.72
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 5.0,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s095",
+   "at": "The engines began to",
+   "kind": "chapter",
+   "shows": "chapter 6: The explosion",
+   "props": {
+    "n": 6,
+    "title": "The explosion",
+    "sub": "9:49 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s096",
+   "at": "Lights flared and burst",
+   "kind": "scene3d",
+   "shows": "close: bulbs bursting down the cabin corridor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:48:50",
+     "21:48:56"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       42.29,
+       1.26,
+       23.63
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       42.09,
+       1.99,
+       23.63
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s097",
+   "at": "At about nine forty",
+   "kind": "scene3d",
+   "shows": "aerial: the first explosion, a flash, then fire on the drill floor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:00",
+     "21:49:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -105.28,
+       -125.47,
+       112.09
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -121.07,
+       -144.29,
+       125.15
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 40,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "flash",
+   "reveal": true,
+   "sfx": [
+    [
+     "explosion",
+     0.0,
+     0.6
+    ]
+   ]
+  },
+  {
+   "id": "s098",
+   "at": "Then it exploded again",
+   "kind": "scene3d",
+   "shows": "wide: the second blast",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:10",
+     "21:49:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -19.72,
+       -34.95,
+       79.06
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "to": {
+      "pos": [
+       -21.63,
+       -40.19,
+       83.42
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "explosion",
+     0.3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "s099",
+   "at": "Walls came down.",
+   "kind": "scene3d",
+   "shows": "medium: the cabin corridor, ceiling panels fallen",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:20",
+     "21:49:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       48.22,
+       -3.22,
+       30.6
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       46.79,
+       -2.7,
+       29.49
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s100",
+   "at": "The power failed, and",
+   "kind": "scene3d",
+   "shows": "wide: the rig dark except for the fire",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:30",
+     "21:49:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       28.6,
+       -52.21,
+       51.06
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "to": {
+      "pos": [
+       33.91,
+       -48.49,
+       51.06
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s101",
+   "at": "In his workshop, Mike",
+   "kind": "scene3d",
+   "shows": "medium: the workshop door blasts in; Williams thrown to the floor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:49:03",
+     "21:49:09"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -21.22,
+       14.25,
+       18.75
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "to": {
+      "pos": [
+       -21.82,
+       12.6,
+       17.82
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": [
+     {
+      "text": "Mike Williams",
+      "actor": "williams"
+     }
+    ]
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "door",
+     0.3,
+     0.5
+    ]
+   ]
+  },
+  {
+   "id": "s102",
+   "at": "He crawled out into",
+   "kind": "scene3d",
+   "shows": "close: a flashlight beam through smoke",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:53:30",
+     "21:53:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -21.64,
+       1.09,
+       12.97
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "to": {
+      "pos": [
+       -21.45,
+       1.79,
+       12.97
+      ],
+      "at": [
+       -25.5,
+       2.5,
+       12.1
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s103",
+   "at": "He would later say",
+   "kind": "scene3d",
+   "shows": "medium: the machinery corridor, smoke, engines still screaming",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:53:40",
+     "21:53:46"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -46.0,
+       -16.18,
+       19.36
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -46.0,
+       -14.75,
+       18.47
+      ],
+      "at": [
+       -46,
+       -6,
+       13.0
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "lower"
+     ],
+     "cut": 5.0,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "push"
+  },
+  {
+   "id": "s104",
+   "at": "The senior toolpusher, Randy",
+   "kind": "scene3d",
+   "shows": "medium: Ezell under debris in his corridor",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:50:00",
+     "21:50:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       48.83,
+       6.75,
+       29.35
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       47.31,
+       5.88,
+       28.42
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s105",
+   "at": "Two crewmates found him",
+   "kind": "scene3d",
+   "shows": "close: two flashlights, a panel lifted",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:57:00",
+     "21:57:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       40.05,
+       -3.06,
+       23.57
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "to": {
+      "pos": [
+       39.77,
+       -2.56,
+       23.45
+      ],
+      "at": [
+       38,
+       0.5,
+       22.7
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "q2"
+     ],
+     "cut": 2.6,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s106",
+   "at": "Eleven men were on",
+   "kind": "scene3d",
+   "shows": "wide: the drill floor in flames, the camera stays far and still",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:51:00",
+     "21:51:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -31.8,
+       -24.8,
+       61.08
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -35.52,
+       -28.52,
+       65.82
+      ],
+      "at": [
+       -7,
+       0,
+       29.5
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s107",
+   "at": "None of them survived",
+   "kind": "scene3d",
+   "shows": "aerial: the burning derrick, silent",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:51:10",
+     "21:51:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -34.93,
+       10.17,
+       76.77
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "to": {
+      "pos": [
+       -36.27,
+       5.16,
+       76.77
+      ],
+      "at": [
+       -7,
+       0,
+       50
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s108",
+   "at": "For the hundred and",
+   "kind": "scene3d",
+   "shows": "medium: figures moving forward along the deck",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:51:30",
+     "21:51:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -14.35,
+       -19.33,
+       26.98
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -13.74,
+       -18.02,
+       25.93
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s109",
+   "at": "How do you get",
+   "kind": "scene3d",
+   "shows": "wide: the forward deck, lifeboats, orange light",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:54:00",
+     "21:54:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       70.75,
+       -2.71,
+       47.87
+      ],
+      "at": [
+       55,
+       -30,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       70.75,
+       -2.71,
+       58.47
+      ],
+      "at": [
+       55,
+       -30,
+       19.5
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true,
+   "in": "whipL"
+  },
+  {
+   "id": "s110",
+   "at": "On the bridge, a",
+   "kind": "chapter",
+   "shows": "chapter 7: Mayday",
+   "props": {
+    "n": 7,
+    "title": "Mayday",
+    "sub": "9:52 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s111",
+   "at": "picked up the radio",
+   "kind": "scene3d",
+   "shows": "medium: Andrea Fleytas at the radio desk",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:52:00",
+     "21:52:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       47.03,
+       -2.74,
+       31.63
+      ],
+      "at": [
+       36.8,
+       0,
+       26.0
+      ]
+     },
+     "to": {
+      "pos": [
+       45.6,
+       -2.36,
+       30.84
+      ],
+      "at": [
+       36.8,
+       0,
+       26.0
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": [
+     {
+      "text": "Andrea Fleytas",
+      "sub": "bridge officer, 23",
+      "actor": "fleytas"
+     }
+    ]
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "radio",
+     0.5,
+     0.4
+    ]
+   ]
+  },
+  {
+   "id": "s112",
+   "at": "She did it without",
+   "kind": "scene3d",
+   "shows": "close: Fleytas on the radio",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:52:10",
+     "21:52:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       40.14,
+       2.8,
+       26.93
+      ],
+      "at": [
+       36.8,
+       0,
+       26.0
+      ]
+     },
+     "to": {
+      "pos": [
+       39.67,
+       2.41,
+       26.8
+      ],
+      "at": [
+       36.8,
+       0,
+       26.0
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s113",
+   "at": "She was later criticized",
+   "kind": "scene3d",
+   "shows": "medium: the bridge in red light",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:52:20",
+     "21:52:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       38.58,
+       5.44,
+       34.0
+      ],
+      "at": [
+       48,
+       0,
+       26.1
+      ]
+     },
+     "to": {
+      "pos": [
+       37.78,
+       3.72,
+       34.0
+      ],
+      "at": [
+       48,
+       0,
+       26.1
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s114",
+   "at": "Many think she was",
+   "kind": "scene3d",
+   "shows": "close: Fleytas, the handset at her ear",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:52:30",
+     "21:52:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       41.25,
+       0.79,
+       27.3
+      ],
+      "at": [
+       36.8,
+       0,
+       26.0
+      ]
+     },
+     "to": {
+      "pos": [
+       40.63,
+       0.68,
+       27.12
+      ],
+      "at": [
+       36.8,
+       0,
+       26.0
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s115",
+   "at": "At around nine fifty",
+   "kind": "scene3d",
+   "shows": "close: a hand lifts a cover and presses the disconnect button",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:56:00",
+     "21:56:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       43.76,
+       -7.73,
+       26.58
+      ],
+      "at": [
+       42,
+       -11.5,
+       26.0
+      ]
+     },
+     "to": {
+      "pos": [
+       43.51,
+       -8.26,
+       26.5
+      ],
+      "at": [
+       42,
+       -11.5,
+       26.0
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "bridge"
+     ],
+     "cut": 2.8,
+     "fx": "alarm"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "click",
+     1.2,
+     0.45
+    ]
+   ],
+   "in": "zoom"
+  },
+  {
+   "id": "s116",
+   "at": "It was meant to",
+   "kind": "scene3d",
+   "shows": "underwater: down the riser to the blowout preventer",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:56:05",
+     "21:56:11"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       17.19,
+       -34.54,
+       -55.57
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "to": {
+      "pos": [
+       17.19,
+       -34.54,
+       -44.97
+      ],
+      "at": [
+       -7,
+       0,
+       -60
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s117",
+   "at": "Nothing happened.",
+   "kind": "scene3d",
+   "shows": "underwater: the blowout preventer, flow still pouring through",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:56:10",
+     "21:56:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       3.24,
+       -8.59,
+       -150.6
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       1.81,
+       -7.39,
+       -150.79
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s118",
+   "at": "The blowout preventer, the",
+   "kind": "scene3d",
+   "shows": "close: the shear rams stall",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:56:20",
+     "21:56:26"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.17,
+       0.85,
+       -151.31
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -2.84,
+       0.73,
+       -151.41
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s119",
+   "at": "Investigators later found the",
+   "kind": "scene3d",
+   "shows": "close: the bent drill pipe off center between the blades",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:56:30",
+     "21:56:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -6.29,
+       -4.05,
+       -151.13
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.59,
+       -3.86,
+       -151.13
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s120",
+   "at": "On the deck, people",
+   "kind": "chapter",
+   "shows": "chapter 8: Off the rig",
+   "props": {
+    "n": 8,
+    "title": "Off the rig",
+    "sub": "10:00 PM"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s121",
+   "at": "Some were injured.",
+   "kind": "scene3d",
+   "shows": "medium: the crowd at the lifeboats in life vests",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:58:00",
+     "21:58:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       64.42,
+       -24.56,
+       27.4
+      ],
+      "at": [
+       55,
+       -30,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       63.1,
+       -25.32,
+       26.29
+      ],
+      "at": [
+       55,
+       -30,
+       19.5
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whip"
+  },
+  {
+   "id": "s122",
+   "at": "The lifeboats were lowered",
+   "kind": "scene3d",
+   "shows": "wide: a lifeboat swaying down toward the black water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:00:00",
+     "22:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       85.45,
+       -44.16,
+       44.63
+      ],
+      "at": [
+       55,
+       -36,
+       20.0
+      ]
+     },
+     "to": {
+      "pos": [
+       85.45,
+       -44.16,
+       54.63
+      ],
+      "at": [
+       55,
+       -36,
+       20.0
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "creak",
+     0.5,
+     0.35
+    ]
+   ]
+  },
+  {
+   "id": "s123",
+   "at": "Others did not wait",
+   "kind": "scene3d",
+   "shows": "medium: the rail, a man looks down",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:07:00",
+     "22:07:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       69.2,
+       -28.48,
+       25.33
+      ],
+      "at": [
+       59.6,
+       -24,
+       19.7
+      ]
+     },
+     "to": {
+      "pos": [
+       67.86,
+       -27.85,
+       24.54
+      ],
+      "at": [
+       59.6,
+       -24,
+       19.7
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s124",
+   "at": "Some fell sixty feet",
+   "kind": "scene3d",
+   "shows": "wide: the burning sea below the rig",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:07:10",
+     "22:07:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       44.55,
+       -31.84,
+       25.13
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       43.6,
+       -37.25,
+       25.13
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s125",
+   "at": "Mike Williams was one",
+   "kind": "scene3d",
+   "shows": "medium: Williams at the rail",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:08:00",
+     "22:08:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       68.94,
+       -18.61,
+       26.44
+      ],
+      "at": [
+       59.6,
+       -24,
+       19.7
+      ]
+     },
+     "to": {
+      "pos": [
+       67.63,
+       -19.36,
+       25.5
+      ],
+      "at": [
+       59.6,
+       -24,
+       19.7
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": [
+     {
+      "text": "Mike Williams",
+      "actor": "williams"
+     }
+    ]
+   },
+   "match": "own"
+  },
+  {
+   "id": "s126",
+   "at": "He reached the edge",
+   "kind": "scene3d",
+   "shows": "close: Williams looks down at the water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:08:30",
+     "22:08:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       64.12,
+       -24.0,
+       21.0
+      ],
+      "at": [
+       59.6,
+       -24,
+       19.7
+      ]
+     },
+     "to": {
+      "pos": [
+       63.49,
+       -24.0,
+       20.82
+      ],
+      "at": [
+       59.6,
+       -24,
+       19.7
+      ]
+     },
+     "lens": 50,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "sfx": [
+    [
+     "splash",
+     3.0,
+     0.45
+    ]
+   ]
+  },
+  {
+   "id": "s127",
+   "at": "He swam away from",
+   "kind": "scene3d",
+   "shows": "close: Williams swimming between burning patches",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:12:00",
+     "22:12:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       71.66,
+       -42.8,
+       1.43
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       72.13,
+       -42.41,
+       1.3
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "push"
+  },
+  {
+   "id": "s128",
+   "at": "The supply ship next",
+   "kind": "scene3d",
+   "shows": "aerial: the supply ship turns toward the fire",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:15:00",
+     "22:15:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -47.67,
+       -177.9,
+       92.04
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -16.05,
+       -183.48,
+       92.04
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s129",
+   "at": "Its crew pulled people",
+   "kind": "scene3d",
+   "shows": "medium: hands pull a man from the water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:20:00",
+     "22:20:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       64.29,
+       -41.89,
+       8.4
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       62.69,
+       -42.17,
+       9.58
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s130",
+   "at": "One hundred and fifteen",
+   "kind": "scene3d",
+   "shows": "aerial: the rig burning, the ship standing off",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:40:00",
+     "22:40:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -177.27,
+       -64.52,
+       108.99
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -203.86,
+       -74.2,
+       121.59
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 40,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s131",
+   "at": "The Coast Guard arrived",
+   "kind": "photo",
+   "shows": "real US Coast Guard photo of the burning rig at night",
+   "props": {
+    "img": "@uscg-fire",
+    "style": "full",
+    "credit": "US Coast Guard (public domain)"
+   },
+   "match": "exact"
+  },
+  {
+   "id": "s132",
+   "at": "By then, the whole",
+   "kind": "scene3d",
+   "shows": "medium: fire across the whole deck",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "22:45:00",
+     "22:45:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -10.0,
+       -21.87,
+       25.81
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "to": {
+      "pos": [
+       -7.94,
+       -21.69,
+       25.81
+      ],
+      "at": [
+       -10,
+       -10,
+       19.5
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s133",
+   "at": "The Deepwater Horizon burned",
+   "kind": "scene3d",
+   "shows": "aerial: grey dawn, fireboats spraying the rig",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:00",
+     "23:59:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       13.47,
+       -153.93,
+       107.16
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       39.99,
+       -149.25,
+       107.16
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whipL"
+  },
+  {
+   "id": "s134",
+   "at": "On the morning of",
+   "kind": "scene3d",
+   "shows": "wide: the rig lists and slips under",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:30",
+     "23:59:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -15.74,
+       -34.86,
+       48.77
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "to": {
+      "pos": [
+       -19.6,
+       -37.09,
+       52.78
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "fire"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s135",
+   "at": "The well kept flowing",
+   "kind": "scene3d",
+   "shows": "underwater: the broken riser on the sea floor, oil pouring out",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:40",
+     "23:59:46"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       31.22,
+       -17.82,
+       -147.57
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       31.22,
+       -17.82,
+       -136.97
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s136",
+   "at": "For eighty seven days",
+   "kind": "scene3d",
+   "shows": "underwater: the plume; the story clock runs from day 1 to day 87",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:50",
+     "23:59:56"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       6.37,
+       0.0,
+       -153.4
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       6.16,
+       2.32,
+       -153.4
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "gas"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s137",
+   "at": "Around four million barrels",
+   "kind": "scene3d",
+   "shows": "aerial: a dark slick spreading on the 3D sea",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:55",
+     "24:00:01"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       56.4,
+       -72.21,
+       29.56
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       53.61,
+       -77.04,
+       33.92
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "lens": 24,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "slick"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s138",
+   "at": "It reached the coasts",
+   "kind": "scene3d",
+   "shows": "aerial: the slick reaching the edge of the world",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:58",
+     "24:00:04"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -133.53,
+       -112.05,
+       88.44
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -153.56,
+       -128.85,
+       97.96
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 40,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "slick"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s139",
+   "at": "So, what went wrong",
+   "kind": "chapter",
+   "shows": "chapter 9: What the well was saying",
+   "props": {
+    "n": 9,
+    "title": "What the well was saying"
+   },
+   "in": "dip"
+  },
+  {
+   "id": "s140",
+   "at": "Investigators from the government",
+   "kind": "scene3d",
+   "shows": "wide: the rig as a dark model, the investigation begins",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:00",
+     "21:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       7.43,
+       -49.34,
+       52.5
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "to": {
+      "pos": [
+       12.57,
+       -49.34,
+       52.5
+      ],
+      "at": [
+       10,
+       -20,
+       22
+      ]
+     },
+     "lens": 26,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s141",
+   "at": "It was not one",
+   "kind": "scene3d",
+   "shows": "aerial: the rig rebuilt as a dark model floating in empty space",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:00",
+     "21:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -174.47,
+       -40.28,
+       104.72
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -164.82,
+       -69.96,
+       104.72
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s142",
+   "at": "The cement at the",
+   "kind": "scene3d",
+   "shows": "close: the cement band lights up, then dims",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:05",
+     "21:00:11"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -2.85,
+       0.22,
+       -273.42
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.43,
+       0.19,
+       -273.5
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s143",
+   "at": "The test that might",
+   "kind": "scene3d",
+   "shows": "medium: the empty helideck lights up, then dims",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:10",
+     "21:00:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       58.83,
+       -12.31,
+       36.75
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "to": {
+      "pos": [
+       59.13,
+       -10.59,
+       35.82
+      ],
+      "at": [
+       61,
+       0,
+       30.1
+      ]
+     },
+     "lens": 35,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s144",
+   "at": "The pressure test that",
+   "kind": "scene3d",
+   "shows": "close: the 1,400 on the screen lights up",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:15",
+     "21:00:21"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -1.5,
+       14.38,
+       30.96
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -1.99,
+       14.66,
+       30.8
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 55,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s145",
+   "at": "For forty minutes, the",
+   "kind": "scene3d",
+   "shows": "medium: the drill shack, screens glowing, chairs empty",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:00:00",
+     "23:00:06"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       0.61,
+       9.7,
+       36.34
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       1.32,
+       11.45,
+       36.34
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "zoom"
+  },
+  {
+   "id": "s146",
+   "at": "And when the moment",
+   "kind": "scene3d",
+   "shows": "medium: the blowout preventer lights up, then dims",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:25",
+     "21:00:31"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       1.12,
+       -11.6,
+       -152.0
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "to": {
+      "pos": [
+       -0.02,
+       -9.98,
+       -152.0
+      ],
+      "at": [
+       -7,
+       0,
+       -152.0
+      ]
+     },
+     "lens": 32,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s147",
+   "at": "The well did not",
+   "kind": "scene3d",
+   "shows": "wide: up from the well to the rig in one line",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:30",
+     "21:00:36"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       18.52,
+       33.86,
+       -274.0
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "to": {
+      "pos": [
+       18.52,
+       33.86,
+       -263.4
+      ],
+      "at": [
+       -7,
+       0,
+       -274.0
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "underwater": true,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s148",
+   "at": "It warned them.",
+   "kind": "scene3d",
+   "shows": "close: the drill pipe gauge, still 1,400",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:35",
+     "21:00:41"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -4.62,
+       12.01,
+       30.42
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "to": {
+      "pos": [
+       -3.86,
+       12.14,
+       30.42
+      ],
+      "at": [
+       -5,
+       16.4,
+       29.8
+      ]
+     },
+     "lens": 65,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "reveal": true
+  },
+  {
+   "id": "s149",
+   "at": "BP later pleaded guilty",
+   "kind": "scene3d",
+   "shows": "medium: the empty drill shack, the dial dims",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:00:10",
+     "23:00:16"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -13.94,
+       4.91,
+       37.5
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -13.25,
+       6.27,
+       36.39
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 40,
+     "fstop": 5.6
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s150",
+   "at": "In the end, the",
+   "kind": "scene3d",
+   "shows": "close: a single figure sits down at the console, seen from behind",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "21:00:40",
+     "21:00:46"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -6.7,
+       10.27,
+       30.29
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "to": {
+      "pos": [
+       -5.98,
+       10.73,
+       30.29
+      ],
+      "at": [
+       -9,
+       14.6,
+       29.6
+      ]
+     },
+     "lens": 70,
+     "fstop": 2.8
+    },
+    "look": {
+     "xray": true,
+     "exterior": false,
+     "levels": [
+      "drill"
+     ],
+     "cut": 3.0,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s151",
+   "at": "Eleven men died on",
+   "kind": "scene3d",
+   "shows": "aerial: night, calm sea, the empty spot where the rig was, one light on the water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:59",
+     "24:00:05"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       49.26,
+       -25.14,
+       27.27
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "to": {
+      "pos": [
+       45.4,
+       -22.91,
+       31.28
+      ],
+      "at": [
+       75,
+       -40,
+       0.5
+      ]
+     },
+     "lens": 28,
+     "fstop": 11
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own",
+   "in": "whip"
+  },
+  {
+   "id": "s152",
+   "at": "Jason Anderson, Aaron Dale",
+   "kind": "scene3d",
+   "shows": "aerial: the camera rises slowly over the empty water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:59",
+     "24:00:05"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -68.3,
+       -169.05,
+       121.95
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -68.3,
+       -169.05,
+       173.57
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 40,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  },
+  {
+   "id": "s153",
+   "at": "Their bodies were never",
+   "kind": "scene3d",
+   "shows": "aerial: hold on the water",
+   "props": {
+    "set": "sets/rig.json",
+    "story": [
+     "23:59:59",
+     "24:00:05"
+    ],
+    "cam": {
+     "from": {
+      "pos": [
+       -129.59,
+       -101.24,
+       84.85
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "to": {
+      "pos": [
+       -149.02,
+       -116.43,
+       93.83
+      ],
+      "at": [
+       0,
+       0,
+       25
+      ]
+     },
+     "lens": 35,
+     "fstop": 11,
+     "dof": false
+    },
+    "look": {
+     "xray": false,
+     "fx": "dark"
+    },
+    "labels": []
+   },
+   "match": "own"
+  }
+ ]
+}
