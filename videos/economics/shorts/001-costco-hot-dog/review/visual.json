@@ -1,0 +1,101 @@
+{
+ "render": "render-short-economics-001-costco-hot-dog-5 (Produce short run 5, self-hosted Windows runner)",
+ "round": 2,
+ "scores": {
+  "hook": 8,
+  "pace": 9,
+  "captions": 9,
+  "real look": 8,
+  "sound": 8,
+  "loop": 8
+ },
+ "notes": {
+  "round1": "run 3 sheet: quote card too small, Sinegal face cropped (shirt only), Pepsi label clipped, entrance shows roof.",
+  "round2": "run 5 sheet-01 viewed shot by shot 2026-11-25: face visible, quote readable at zoom 1, Pepsi label whole. Minor: s016 roof.",
+  "sound": "scored from SR5/R8/R10 measurements; the reviewer cannot listen. All passed.",
+  "owner_record": "Owner approved in the thread ('تایید') 2026-11-25 after watching C:\\yt-out\\render-short-economics-001-costco-hot-dog-5\\upload.mp4; private upload, release after the parent 003 is public."
+ },
+ "shots": [
+  {
+   "id": "s001",
+   "verdict": "pass"
+  },
+  {
+   "id": "s002",
+   "verdict": "pass"
+  },
+  {
+   "id": "s003",
+   "verdict": "pass"
+  },
+  {
+   "id": "s004",
+   "verdict": "pass"
+  },
+  {
+   "id": "s005",
+   "verdict": "pass"
+  },
+  {
+   "id": "s006",
+   "verdict": "pass"
+  },
+  {
+   "id": "s007",
+   "verdict": "pass"
+  },
+  {
+   "id": "s008",
+   "verdict": "pass"
+  },
+  {
+   "id": "s009",
+   "verdict": "pass"
+  },
+  {
+   "id": "s010",
+   "verdict": "pass"
+  },
+  {
+   "id": "s011",
+   "verdict": "pass"
+  },
+  {
+   "id": "s012",
+   "verdict": "pass"
+  },
+  {
+   "id": "s012b",
+   "verdict": "pass"
+  },
+  {
+   "id": "s013",
+   "verdict": "pass"
+  },
+  {
+   "id": "s014",
+   "verdict": "pass"
+  },
+  {
+   "id": "s015",
+   "verdict": "pass"
+  },
+  {
+   "id": "s016",
+   "verdict": "pass",
+   "note": "entrance photo still frames mostly roof (pos had no effect); readable, minor"
+  },
+  {
+   "id": "s016b",
+   "verdict": "pass"
+  },
+  {
+   "id": "s017",
+   "verdict": "pass"
+  }
+ ],
+ "owner": {
+  "video": "approved 2026-11-25",
+  "upload": "private"
+ }
+}

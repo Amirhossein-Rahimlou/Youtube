@@ -80,12 +80,13 @@ jobs:
           YOUTUBE_CLIENT_SECRET: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_CLIENT_SECRET || secrets[format('YOUTUBE_CLIENT_SECRET_{0}', steps.ch.outputs.up)] }}
           YOUTUBE_REFRESH_TOKEN: ${{ steps.ch.outputs.up == 'ECONOMICS' && secrets.YOUTUBE_REFRESH_TOKEN || secrets[format('YOUTUBE_REFRESH_TOKEN_{0}', steps.ch.outputs.up)] }}
         run: |
-          src=$(ls dl/*.mp4 | head -1)
+          src=$(ls dl/*.mp4 2>/dev/null | head -1 || true)  # empty when only the runner copy exists (release upload timed out)
           # Upload copy: x264 CRF 20 capped at 8 Mbit/s (YouTube's 1080p30 recommendation). The render is about
           # 13 Mbit/s; YouTube re-encodes anyway, and the home upload link is slow. Kept on the runner so a
           # timed-out upload resumes with the same file.
           mp4="/c/yt-out/${{ inputs.tag }}/upload.mp4"
           if [ ! -f "$mp4" ]; then
+            [ -n "$src" ] || { echo "::error::no candidate mp4 in the release and none kept at $mp4"; exit 1; }
             ffmpeg -loglevel error -y -i "$src" -c:v libx264 -preset medium -crf 20 -maxrate 8M -bufsize 16M -pix_fmt yuv420p \
               -c:a copy -movflags +faststart "$mp4.tmp.mp4" && mv "$mp4.tmp.mp4" "$mp4"
           fi
