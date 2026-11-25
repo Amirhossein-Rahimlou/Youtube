@@ -48,7 +48,8 @@ def channel_of(vdir):
 
 def parse_script(text):
     """Split script.md into sections of narration paragraphs and visual cues."""
-    body = text.split("\n---\n", 1)[1]
+    # Header ends at the first "---" line; a script without one starts at its first "## " section.
+    body = text.split("\n---\n", 1)[1] if "\n---\n" in text else text[text.find("\n## "):]
     sections = []
     for line in body.splitlines():
         line = line.strip()

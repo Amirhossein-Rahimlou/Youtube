@@ -4,6 +4,8 @@ Status: sample Short for the system test (docs/22); voice not generated yet. Par
 Format: price-why. Hook type: number. Target 30-40 s, about 100 words.
 Narration only is read by the voice; lines in [brackets] are visual cues. Every number has a row in sources.md.
 
+---
+
 ## Short
 
 [Food court sign close up: hot dog and soda $1.50. Hook line on screen: still $1.50.]

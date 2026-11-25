@@ -86,6 +86,8 @@ Target: {lo}-{hi} s, about {wlo}-{whi} words. Narration only is read by the voic
 Rules: docs/22 section 3. First sentence <= 14 words with the number, name or conflict. No greeting, no "did you know",
 no subscribe line. The last line runs back into the first (loop). Every number has a row in sources.md.
 
+---
+
 ## Short
 
 {beats}
