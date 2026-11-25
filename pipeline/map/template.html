@@ -1,0 +1,93 @@
+<title>نقشه خط تولید</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an internal map Amir reads at a glance
+   IDEA a metro line map: the video travels one line through stations; each station lists its checkpoints
+   PICTURE the line itself, top to bottom, stations coloured by layer (core vs channel)
+   COLOUR white ground, ink black, line red #e3262f for core, teal #0f8b8d for channel-only stations
+   TYPE Vazirmatn (Persian) + JetBrains Mono for gate ids and file names
+   LAYOUT laptop: summary row, then line with station cards, side column for channels and changes; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121314);--ink:light-dark(#141414,#ececec);--muted:light-dark(#5d5f63,#a3a6ab);--rule:light-dark(#e3e4e6,#2a2c2f);--core:light-dark(#e3262f,#ff5a5f);--chan:light-dark(#0f8b8d,#3cc3c5);--chip:light-dark(#f4f4f5,#1d1f21);--card:light-dark(#ffffff,#17191b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.7 Vazirmatn,Tahoma,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,4vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.15;margin:0 0 6px;font-weight:800}
+.sub{color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:12px;margin-top:22px}
+.stat{border-top:3px solid var(--ink);padding-top:8px}
+.stat b{display:block;font-size:34px;line-height:1.1;font-weight:800}
+.stat span{color:var(--muted);font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:18px;margin-top:18px;font-size:14px;color:var(--muted)}
+.legend i{display:inline-block;width:14px;height:14px;border-radius:50%;vertical-align:-2px;margin-left:6px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}
+@media(min-width:980px){.grid{grid-template-columns:minmax(0,1fr) 340px}}
+.line{position:relative;list-style:none;margin:0;padding:0 46px 0 0}
+.line::before{content:"";position:absolute;right:15px;top:10px;bottom:10px;width:8px;border-radius:4px;background:var(--core)}
+.st{position:relative;margin:0 0 18px}
+.st::before{content:"";position:absolute;right:-41px;top:12px;width:22px;height:22px;border-radius:50%;background:var(--bg);border:6px solid var(--core)}
+.st.channel::before{border-color:var(--chan)}
+.card{background:var(--card);border:1px solid var(--rule);border-radius:10px;padding:14px 16px}
+.st.channel .card{border-color:color-mix(in srgb,var(--chan) 45%,var(--rule))}
+.head{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px}
+.n{font-weight:800;color:var(--core);font-size:15px}
+.st.channel .n{color:var(--chan)}
+h2{font-size:20px;margin:0;font-weight:800}
+.tag{font:500 12px/1.4 "JetBrains Mono",monospace;color:var(--muted);direction:ltr;unicode-bidi:isolate;overflow-wrap:anywhere}
+.do{margin:6px 0 10px;color:var(--ink)}
+.gates{display:flex;flex-wrap:wrap;gap:6px}
+.g{display:inline-flex;gap:6px;align-items:baseline;background:var(--chip);border-radius:6px;padding:3px 8px;font-size:13.5px;line-height:1.5}
+.g code{font:500 12px "JetBrains Mono",monospace;direction:ltr;unicode-bidi:isolate;color:var(--core)}
+.st.channel .g code{color:var(--chan)}
+.g.new{outline:2px solid var(--core)}
+.side h3{font-size:18px;margin:0 0 10px;font-weight:800}
+.ch{border-right:6px solid var(--chan);padding:4px 12px 4px 0;margin-bottom:16px}
+.ch:first-of-type{border-color:var(--core)}
+.ch b{display:block}
+.ch .nm{font:500 12px "JetBrains Mono",monospace;color:var(--muted);direction:ltr;unicode-bidi:isolate}
+.ch ul{margin:6px 0 0;padding:0 18px 0 0;font-size:14.5px}
+.log{list-style:none;margin:0;padding:0;font-size:14.5px}
+.log li{padding:8px 0;border-bottom:1px solid var(--rule)}
+.log time{display:block;color:var(--muted);font-size:13px}
+.end{color:var(--muted);font-size:13px;margin-top:10px}
+@media(max-width:600px){.line{padding-right:36px}.line::before{right:10px}.st::before{right:-34px;width:20px;height:20px}}
+</style>
+<div dir="rtl" lang="fa">
+<header class="band"><div class="wrap">
+<h1 id="t"></h1>
+<p class="sub" id="upd"></p>
+<div class="stats" id="stats"></div>
+<div class="legend"><span><i style="background:var(--core)"></i>هسته: برای همه کانال‌ها</span><span><i style="background:var(--chan)"></i>مخصوص کانال</span><span><i style="outline:2px solid var(--core);background:transparent;border-radius:3px"></i>گیت تازه (۷ روز اخیر)</span></div>
+</div></header>
+<main class="band" style="padding-top:0"><div class="wrap grid">
+<ol class="line" id="line"></ol>
+<aside class="side">
+<h3>کانال‌ها</h3><div id="chans"></div>
+<h3 style="margin-top:24px">آخرین تغییرها</h3><ul class="log" id="log"></ul>
+<p class="end">این صفحه از فایل نقشه در مخزن ساخته می‌شود و با هر تغییر قانون دوباره منتشر می‌شود.</p>
+</aside>
+</div></main>
+</div>
+<script>
+{
+const D = /*DATA*/null;
+const esc = (x) => String(x).replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
+const fa = (n) => String(n).replace(/\d/g, (d) => "۰۱۲۳۴۵۶۷۸۹"[d]);
+const fresh = new Set(D.new_gates || []);
+document.getElementById("t").textContent = D.title;
+document.getElementById("upd").textContent = "به‌روزرسانی: " + fa(D.updated);
+const nG = D.stages.reduce((a, s) => a + Object.keys(s.gates).length, 0);
+document.getElementById("stats").innerHTML = [[D.stages.length, "ایستگاه"], [nG, "گیت کنترل کیفیت"], [D.channels.length, "کانال فعال"], [fresh.size, "گیت تازه"]]
+  .map(([v, l]) => `<div class="stat"><b>${fa(v)}</b><span>${esc(l)}</span></div>`).join("");
+document.getElementById("line").innerHTML = D.stages.map((s, i) => `<li class="st ${s.layer === "channel" ? "channel" : ""}"><div class="card">
+  <div class="head"><span class="n">${fa(i + 1)}</span><h2>${esc(s.fa)}</h2><span class="tag">${esc(s.where)}</span></div>
+  <p class="do">${esc(s.do)}</p>
+  <div class="gates">${Object.entries(s.gates).map(([k, v]) => `<span class="g${fresh.has(k) ? " new" : ""}"><code>${esc(k)}</code>${esc(v)}</span>`).join("")}</div>
+</div></li>`).join("");
+document.getElementById("chans").innerHTML = D.channels.map((c) => `<div class="ch"><b>${esc(c.fa)}</b><span class="nm">${esc(c.name)}</span><ul>${c.style.map((x) => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
+document.getElementById("log").innerHTML = D.changes.map((c) => `<li><time>${fa(c.date)}</time>${esc(c.fa)}</li>`).join("");
+}
+</script>
