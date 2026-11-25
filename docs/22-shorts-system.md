@@ -110,7 +110,8 @@ Shorts follow on the Shorts slots of the next days, each linking it.
 - Ending: no end card, no logo at the end, <= 0.6 s after the last word, last shot <= 3 s (S6). The last shot may
   return to the first picture: that is the loop, the only allowed repeat (S10a).
 - Sound: the long-form rules apply (G6e, G11, G14, R8, R10): serious songs only, music under the voice, effects
-  subtle and never the same take within 20 s (S10b). Song not used by the channel's last 3 Shorts (S8c).
+  subtle and never the same take within 20 s (S10b). Music arc of a Short: hook, then a peak that lifts at least 1 LU
+  over it (R8d Short variant; Short levels hook -21, peak -18 LU under the voice); effects 1.5 dB lower than long-form. Song not used by the channel's last 3 Shorts (S8c).
 - Channel signature carries over: Minute Zero Shorts show the story clock from the first 3 s (S9a) and use the case's
   3D set when the long video has one (S9b), with a vertical camera.
 - Look: shots.json `look` changes >= half the slots from the previous Short (S8d; shorts.py picks one); the first four

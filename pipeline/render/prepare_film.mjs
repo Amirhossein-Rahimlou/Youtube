@@ -159,6 +159,9 @@ const clock = stamps.map((c, i) => ({ ...c, from: +c.from.toFixed(3), to: +(i + 
 // so "bed at -24" means the same for a piano piece and an orchestra (owner feedback 2026-11-20: 002's music was too
 // epic and too loud under the explanation).
 const LEVEL = { hook: -18, bed: -25, build: -22, peak: -19, outro: -21 }; // under speech
+// A Short has no explaining bed: hook then peak (docs/22). The peak must lift over the hook (gate R8d), and the
+// whole Short sits a little lower because its captions and cuts are denser.
+if (SHORT) Object.assign(LEVEL, { hook: -21, peak: -18, outro: -22 });
 const GAP_LIFT = 7;     // dB the music comes up in pauses >= 0.6 s, and in the planned breaths after reveals
 const SOLO_LIFT = 13;   // dB before the first word and over the end card (music alone)
 const CEIL = -6;        // music never goes above voice - 6 LU, even alone
@@ -255,8 +258,11 @@ for (const x of sfx) {
   x.len = (it.variants?.[k]?.seconds ?? it.seconds) ?? 1.0;
   // Small pitch and level variation per hit (+-1 semitone, +-1.5 dB): the same take never sounds identical twice.
   x.rate = +(Math.pow(2, (rnd() * 2 - 1) / 12)).toFixed(3);
-  const f = Math.round(x.at * FPS);
-  const under = f >= 0 && f < N && rawSpeech[f] ? UNDER_WORD : 0;
+  // Under a word anywhere in the effect's own length (not only at its start): R10a measures the whole tail.
+  const f0 = Math.max(0, Math.round(x.at * FPS)), f1 = Math.min(N, Math.ceil((x.at + x.len / x.rate) * FPS));
+  let under = 0;
+  for (let f = f0; f < f1; f++) if (rawSpeech[f]) { under = UNDER_WORD; break; }
+  if (SHORT) under -= 1.5; // dense captions and cuts: effects stay further back
   const nudge = Math.max(-3, Math.min(3, 20 * Math.log10((x.vol || 0.5) / 0.45)));
   const db = voiceLufs + (SFX_LU[x.id] ?? -18) - SFX_FILE_LUFS + under + nudge + (rnd() * 3 - 1.5);
   x.vol = +Math.min(1, Math.pow(10, db / 20)).toFixed(4);

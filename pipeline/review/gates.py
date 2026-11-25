@@ -452,9 +452,14 @@ def mix_gates(R, vdir, pub, stem):
         if xs:
             by.setdefault(c.get("role"), []).extend(xs)
     medr = {r: st.median(x) for r, x in by.items()}
-    ok = "bed" in medr and medr.get("peak", 99) - medr["bed"] >= 3 and medr.get("hook", 99) - medr["bed"] >= 2
+    if plan.get("format") == "short":  # a Short has no bed: hook, then the peak lifts over it (docs/22)
+        ok = "hook" in medr and medr.get("peak", 99) - medr["hook"] >= 1
+        target = "peak >= hook + 1 LU (Short)"
+    else:
+        ok = "bed" in medr and medr.get("peak", 99) - medr["bed"] >= 3 and medr.get("hook", 99) - medr["bed"] >= 2
+        target = "peak >= bed + 3 LU, hook >= bed + 2 LU"
     R.gate("R8d", "Music follows the story (bed calm, hook and peak lift)", ok,
-           ", ".join(f"{r} {x:.1f}" for r, x in sorted(medr.items())) + " LUFS", "peak >= bed + 3 LU, hook >= bed + 2 LU",
+           ", ".join(f"{r} {x:.1f}" for r, x in sorted(medr.items())) + " LUFS", target,
            ["Check the cue roles in music.json and the LEVEL table in prepare_film.mjs"])
 
 
