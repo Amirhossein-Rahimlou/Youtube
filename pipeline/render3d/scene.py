@@ -404,7 +404,7 @@ def apply_fx(setj, look, coll, frames, fps=30):
                 g.scale = tuple(v * (0.8 if f == 0 else 1.15) for v in e.get("size", [20, 20, 2]))
                 g.keyframe_insert("scale", frame=f + 1)
     if fx == "mud":  # mud blasting up out of the drill floor and through the derrick
-        mud = mat("mud", (0.12, 0.08, 0.05), 0.35)
+        mud = mat("mud", (0.34, 0.23, 0.12), 0.15)  # wet drilling mud, light enough to read at night
         for i, e in enumerate(src.get("mud", [])):
             for k in range(7):
                 bpy.ops.mesh.primitive_cylinder_add(radius=0.6 + 0.25 * k, depth=1.0, location=(e["at"][0], e["at"][1], z0(e)), vertices=16)

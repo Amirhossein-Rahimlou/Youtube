@@ -216,7 +216,7 @@ s3d("And as it rose", "close: the shimmer swelling inside the riser", "riser", "
 
 # ---------------- 9:40 PM: blowout ----------------
 chap("At around nine forty", 5, "Blowout", "9:40 PM")
-s3d("Then it shot up", "wide: mud bursts out of the floor and up the derrick", "derrick", "wide", "21:40:20", "crane", fx="mud", reveal=True)
+s3d("Then it shot up", "wide: mud bursts out of the floor and up the derrick", "derrick", "wide", "21:40:20", "pull", fx="mud")
 s3d("Out of the floor", "medium: mud raining on the deck, workers run", "floor", "medium", "21:40:25", fx="mud")
 s3d("The crew tried to", "close: hands on the driller's controls", "shack", "close", "21:41:00", fx="alarm")
 s3d("They closed valves in", "underwater: rams in the blowout preventer start to close", "bop", "medium", "21:41:10")
