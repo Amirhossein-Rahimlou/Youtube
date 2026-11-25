@@ -317,6 +317,123 @@ def lights(setj, hl, coll):
         box("lamp-head", (hx, hy, 6.85), (0.6, 0.3, 0.1), mat("lamp", (1.0, 0.72, 0.42), 0.3, 8.0), arm, coll)
 
 
+# ---------------- scene effects (look.fx; sources from the set's "fx") ----------------
+def _vol_mat(name, color, density, emit=0.0):
+    m = bpy.data.materials.new(name)
+    m.use_nodes = True
+    nt = m.node_tree
+    for n in list(nt.nodes):
+        if n.type != "OUTPUT_MATERIAL":
+            nt.nodes.remove(n)
+    v = nt.nodes.new("ShaderNodeVolumePrincipled")
+    v.inputs["Color"].default_value = (*color, 1)
+    v.inputs["Density"].default_value = density
+    if emit:
+        v.inputs["Emission Strength"].default_value = emit
+        v.inputs["Emission Color"].default_value = (*color, 1)
+    nt.links.new(v.outputs[0], nt.nodes["Material Output"].inputs["Volume"])
+    return m
+
+
+def apply_fx(setj, look, coll, frames, fps=30):
+    """Story effects for one shot: fire, alarm, gas, mud, dark, slick (docs/23). Places come from setj["fx"]."""
+    fx = look.get("fx")
+    if not fx:
+        return
+    src = setj.get("fx", {})
+    zl = {l["id"]: l.get("z", 0.0) for l in setj.get("levels", [])}
+    z0 = lambda e: zl.get(e.get("level"), 0.0) + e["at"][2]
+    if fx in ("dark", "fire", "alarm"):  # the power fails after the blast: practicals drop to emergency light
+        cut = 0.06 if fx in ("dark", "fire") else 0.5
+        for o in coll.all_objects:
+            if o.name.startswith("practical-") and o.type == "LIGHT":
+                o.data.energy *= cut
+    if fx == "fire":
+        flame = mat("flame", (1.0, 0.42, 0.08), 0.5, 40.0)
+        smoke = _vol_mat("smoke", (0.05, 0.045, 0.04), 0.06)
+        for i, e in enumerate(src.get("fire", [])):
+            x, y, z, r, h = e["at"][0], e["at"][1], z0(e), e.get("r", 3.0), e.get("h", 8.0)
+            for k in range(5):  # a cluster of flame tongues, each breathing on its own phase
+                bpy.ops.mesh.primitive_cone_add(radius1=r * (0.5 + 0.12 * k), depth=h * (0.6 + 0.1 * k),
+                                                location=(x + math.cos(k * 1.3) * r * 0.5, y + math.sin(k * 1.3) * r * 0.5, z + h * 0.3))
+                t = bpy.context.active_object
+                t.data.materials.append(flame)
+                for c in t.users_collection:
+                    c.objects.unlink(t)
+                coll.objects.link(t)
+                for f in range(0, frames, 3):
+                    t.scale = (1, 1, 0.8 + 0.35 * math.sin(f * 0.45 + k * 1.7) ** 2)
+                    t.keyframe_insert("scale", frame=f + 1)
+            l = bpy.data.lights.new(f"firelight-{i}", "POINT")
+            l.color = (1.0, 0.45, 0.12)
+            l.shadow_soft_size = r
+            lo = bpy.data.objects.new(l.name, l)
+            lo.location = (x, y, z + h * 0.6)
+            coll.objects.link(lo)
+            for f in range(0, frames, 2):  # flicker
+                l.energy = e.get("energy", 400000) * (0.75 + 0.25 * math.sin(f * 0.9 + i) * math.sin(f * 0.37 + 2 * i))
+                l.keyframe_insert("energy", frame=f + 1)
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(x, y, z + h + e.get("smoke", 30) / 2))
+            sm = bpy.context.active_object
+            sm.scale = (r * 5, r * 5, e.get("smoke", 30))
+            sm.data.materials.append(smoke)
+            for c in sm.users_collection:
+                c.objects.unlink(sm)
+            coll.objects.link(sm)
+    if fx == "alarm":
+        for i, e in enumerate(src.get("alarm", [])):
+            l = bpy.data.lights.new(f"alarmlight-{i}", "POINT")
+            l.color = (1.0, 0.08, 0.04)
+            lo = bpy.data.objects.new(l.name, l)
+            lo.location = (e["at"][0], e["at"][1], z0(e))
+            coll.objects.link(lo)
+            for f in range(0, frames, 3):  # slow beacon pulse, about 1 Hz
+                l.energy = e.get("energy", 300) * (0.15 + 0.85 * max(0.0, math.sin(f / fps * 2 * math.pi)))
+                l.keyframe_insert("energy", frame=f + 1)
+    if fx == "gas":  # the gas: a low amber shimmer, faintly glowing so it reads in the dark
+        gas = _vol_mat("gas", (0.95, 0.62, 0.2), 0.035, 0.6)
+        for i, e in enumerate(src.get("gas", [])):
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(e["at"][0], e["at"][1], z0(e)))
+            g = bpy.context.active_object
+            g.scale = tuple(e.get("size", [20, 20, 2]))
+            g.data.materials.append(gas)
+            for c in g.users_collection:
+                c.objects.unlink(g)
+            coll.objects.link(g)
+            for f in (0, frames - 1):  # it creeps outward through the shot
+                g.scale = tuple(v * (0.8 if f == 0 else 1.15) for v in e.get("size", [20, 20, 2]))
+                g.keyframe_insert("scale", frame=f + 1)
+    if fx == "mud":  # mud blasting up out of the drill floor and through the derrick
+        mud = mat("mud", (0.12, 0.08, 0.05), 0.35)
+        for i, e in enumerate(src.get("mud", [])):
+            for k in range(7):
+                bpy.ops.mesh.primitive_cylinder_add(radius=0.6 + 0.25 * k, depth=1.0, location=(e["at"][0], e["at"][1], z0(e)), vertices=16)
+                c3 = bpy.context.active_object
+                c3.data.materials.append(mud)
+                for c in c3.users_collection:
+                    c.objects.unlink(c3)
+                coll.objects.link(c3)
+                top = e.get("h", 60.0) * (1 - 0.12 * k)
+                for f in range(0, frames, 4):
+                    u = min(1.0, (f / fps) / 1.2)  # reaches full height in 1.2 s
+                    c3.scale = (1, 1, max(0.01, top * u))
+                    c3.location = (e["at"][0], e["at"][1], z0(e) + top * u / 2)
+                    c3.keyframe_insert("scale", frame=f + 1)
+                    c3.keyframe_insert("location", frame=f + 1)
+    if fx == "slick":
+        sl = mat("slick", (0.006, 0.005, 0.004), 0.05)
+        for e in src.get("slick", []):
+            bpy.ops.mesh.primitive_cylinder_add(radius=1.0, depth=0.05, location=(e["at"][0], e["at"][1], 0.02), vertices=48)
+            o = bpy.context.active_object
+            o.data.materials.append(sl)
+            for c in o.users_collection:
+                c.objects.unlink(o)
+            coll.objects.link(o)
+            for f, r in ((0, e.get("r0", 60)), (frames - 1, e.get("r1", 400))):
+                o.scale = (r, r * 0.7, 1)
+                o.keyframe_insert("scale", frame=f + 1)
+
+
 # ---------------- actors and vehicles ----------------
 def place_at(keys, levels, t):
     """Position at story time t (seconds) from keys [{t, level, at}] (linear, held at the ends)."""

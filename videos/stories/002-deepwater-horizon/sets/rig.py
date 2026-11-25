@@ -220,6 +220,20 @@ setj = {
     "people": "rig",
     "sea": {"z": 0.0, "floor": FLOOR, "size": [2400, 2400]},
     "practicals": practicals,
+    # where each story effect happens (scene.apply_fx): fire on the drill floor and the derrick, then forward along the
+    # deck; the gas cloud over the deck and in the engine rooms; mud out of the rotary; the slick around the wreck
+    "fx": {
+        "fire": [{"at": [-7, 0, 0.5], "level": "drill", "r": 6, "h": 30, "smoke": 60, "energy": 900000},
+                 {"at": [-7, 0, 30], "level": "drill", "r": 4, "h": 18, "smoke": 40},
+                 {"at": [-25, -10, 0.5], "level": "main", "r": 5, "h": 12},
+                 {"at": [10, 12, 0.5], "level": "main", "r": 4, "h": 10}],
+        "alarm": [{"at": [53, 6, 2.6], "level": "bridge"}, {"at": [40, 0, 2.6], "level": "q2"}, {"at": [-9, 14, 3.0], "level": "drill"},
+                  {"at": [-46, -6, 5.5], "level": "lower"}],
+        "gas": [{"at": [-10, 0, 1.0], "level": "main", "size": [60, 50, 2.5]}, {"at": [-46, -6, 2.0], "level": "lower", "size": [24, 48, 4]},
+                {"at": [-7, 0, -80], "size": [2, 2, 140]}, {"at": [-7, 0, -210], "size": [3, 3, 120]}],
+        "mud": [{"at": [-7, 0, 0.3], "level": "drill", "h": 61}],
+        "slick": [{"at": [0, 0, 0]}],
+    },
     "haze": {"density": 0.0015, "color": [0.55, 0.62, 0.75]},
     "levels": [
         {"id": "lower", "z": LOWER, "h": 6.5, "slab": 0.3, "rooms": lower_rooms, "doors": lower_doors},

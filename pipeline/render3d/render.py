@@ -187,6 +187,7 @@ def render_shot(vdir, sid, spec, frames, args, deadline):
     t0, t1 = (S.secs(x) for x in spec.get("story", ["00:00", "00:00"]))
     S.animate_actors(setj, root, t0, t1, frames)
     S.animate_vehicles(setj, root, t0, t1, frames)
+    S.apply_fx(setj, spec.get("look", {}), root, frames)
     S.camera(spec["cam"], frames)
     setup_render(spec.get("engine", "eevee"), spec.get("samples"), args["preview"] or args["still"], str(cdir / "frames" / "####"))
 
