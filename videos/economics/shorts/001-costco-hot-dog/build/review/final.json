@@ -1,0 +1,47 @@
+{
+ "stage": "final",
+ "pass": true,
+ "gates": [
+  {
+   "id": "F-plan",
+   "name": "plan gates passed",
+   "ok": true,
+   "value": "pass",
+   "target": "pass",
+   "blocker": true
+  },
+  {
+   "id": "F-render",
+   "name": "render gates passed",
+   "ok": true,
+   "value": "pass",
+   "target": "pass",
+   "blocker": true
+  },
+  {
+   "id": "F-shots",
+   "name": "Every shot passes visual review",
+   "ok": true,
+   "value": "0 failed",
+   "target": "0",
+   "blocker": true
+  },
+  {
+   "id": "F-scores",
+   "name": "Craft scores",
+   "ok": true,
+   "value": "{\"hook\": 8, \"pace\": 9, \"captions\": 9, \"real look\": 8, \"sound\": 8, \"loop\": 8}",
+   "target": "every axis >= 8/10 (hook, pace, captions, real look, sound, loop)",
+   "blocker": true
+  },
+  {
+   "id": "F-owner",
+   "name": "Owner approved the Short",
+   "ok": true,
+   "value": "{\"video\": \"approved 2026-11-25\", \"upload\": \"private\"}",
+   "target": "owner.video 'approved <date>' only after the owner says so",
+   "blocker": true
+  }
+ ],
+ "fixes": []
+}
