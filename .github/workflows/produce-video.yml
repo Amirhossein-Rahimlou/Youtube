@@ -136,7 +136,8 @@ jobs:
           bash ../render3d/runner.sh "../../$V" "${{ inputs.budget_3d }}"
 
       - name: Pipeline map matches the code (docs/pipeline-map.json; warning only)
-        run: python pipeline/map/build_map.py --check || echo "::warning::pipeline map out of date: update docs/pipeline-map.json and republish docs/pipeline-map.url"
+        run: |
+          python pipeline/map/build_map.py --check || echo "::warning::pipeline map out of date: update docs/pipeline-map.json and republish docs/pipeline-map.url"
       - name: Plan gates
         working-directory: pipeline/render
         run: |
