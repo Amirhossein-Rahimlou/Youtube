@@ -53,6 +53,39 @@ class Report:
         print("\n".join(L))
 
 
+# ---------- core thresholds vs channel style (owner rule 2026-11-25) ----------
+# The core keeps the rules every channel shares (sources, legal, loudness, no repetition). How a channel EDITS (shot
+# cadence, which shot types dominate, how much 3D) is the channel's own business: channels/<name>/channel.yaml
+# `edit:` overrides these defaults. The defaults are the explainer cadence of the benchmark channels (docs/11).
+EDIT_DEFAULTS = {
+    "mode": "explainer",        # explainer | film
+    "median_shot_max": 4.0,     # G1a
+    "long_shot_max": 6.5,       # G1b photo/clip
+    "long_data_max": 9.0,       # G1b data and 3D shots
+    "hook_shots_min": 9,        # G1d shots in the first 30 s
+    "kinds_min": 9,             # G2a
+    "top_kind_max": 0.35,       # G2c
+    "triple_ok": ["photo", "clip"],  # G2b kinds that may run 3x in a row
+    "scene3d_share_min": 0.0,   # G13a / G15a
+    "graphics_share_max": 1.0,  # G15b kinetic/number/chapter/docket/... share of runtime
+    "photo_share_max": 1.0,     # G15b photo/clip share of runtime
+    "main_set_share_min": 0.0,  # G15c 3D shots inside the story's main set (one continuous world)
+}
+
+
+def edit_profile(vdir):
+    prof = dict(EDIT_DEFAULTS)
+    try:
+        chan = Path(vdir).resolve().parent.name
+        cy = ROOT / "channels" / chan / "channel.yaml"
+        if cy.exists():
+            import yaml
+            prof.update((yaml.safe_load(cy.read_text(encoding="utf8")) or {}).get("edit") or {})
+    except Exception as e:  # never let a config read error silently relax a gate
+        print(f"warning: channel edit profile not read ({e}); using core defaults")
+    return prof
+
+
 def plan_gates(vdir, pub):
     R = Report("plan")
     plan = json.loads((pub / "plan.json").read_text())
@@ -89,26 +122,44 @@ def plan_gates(vdir, pub):
                "run the Channel review workflow (mode learn) first")
 
     # G1 cadence: visuals change every 2-5 s, like the benchmark channels; data shots may hold longer.
+    P = edit_profile(vdir)
     med = st.median(lens)
-    R.gate("G1a", "Median shot length", med <= 4.0, f"{med:.2f} s", "<= 4.0 s")
+    R.gate("G1a", "Median shot length", med <= P["median_shot_max"], f"{med:.2f} s", f"<= {P['median_shot_max']} s ({P['mode']})")
     # 3D reconstructions move (camera, people, trails) and carry labels, so they may hold like data shots.
-    long_ = [s for s in shots if (s["to"] - s["from"]) > (9.0 if s["kind"] in DATA_KINDS | {"scene3d"} else 6.5)]
-    R.gate("G1b", "No over-long shot", not long_, f"{len(long_)} too long", "photo/clip <= 6.5 s, data and 3D <= 9 s",
+    long_ = [s for s in shots if (s["to"] - s["from"]) > (P["long_data_max"] if s["kind"] in DATA_KINDS | {"scene3d"} else P["long_shot_max"])]
+    R.gate("G1b", "No over-long shot", not long_, f"{len(long_)} too long", f"photo/clip <= {P['long_shot_max']} s, data and 3D <= {P['long_data_max']} s",
            [f"{s['id']} ({s['kind']}) holds {s['to'] - s['from']:.1f} s: split it or add a second visual" for s in long_])
     short = [s for s in shots if (s["to"] - s["from"]) < 0.9]
     R.gate("G1c", "No flash-frame shots", not short, f"{len(short)} under 0.9 s", ">= 0.9 s", [f"{s['id']} is {s['to'] - s['from']:.2f} s" for s in short])
     first30 = [s for s in shots if s["from"] < 30]
-    R.gate("G1d", "Hook density (first 30 s)", len(first30) >= 9, f"{len(first30)} shots", ">= 9 shots in 0:00-0:30")
+    R.gate("G1d", "Hook density (first 30 s)", len(first30) >= P["hook_shots_min"], f"{len(first30)} shots", f">= {P['hook_shots_min']} shots in 0:00-0:30")
     R.gate("G1e", "First visual change", len(shots) > 1 and shots[1]["from"] <= 3.0, f"{shots[1]['from']:.1f} s" if len(shots) > 1 else "none", "<= 3.0 s")
 
     # G2 variety: no template look.
     kinds = [s["kind"] for s in shots]
-    R.gate("G2a", "Distinct shot types", len(set(kinds)) >= 9, f"{len(set(kinds))}", ">= 9")
-    runs = [(i, kinds[i]) for i in range(2, len(kinds)) if kinds[i] == kinds[i - 1] == kinds[i - 2] and kinds[i] not in ("photo", "clip")]
+    R.gate("G2a", "Distinct shot types", len(set(kinds)) >= P["kinds_min"], f"{len(set(kinds))}", f">= {P['kinds_min']}")
+    runs = [(i, kinds[i]) for i in range(2, len(kinds)) if kinds[i] == kinds[i - 1] == kinds[i - 2] and kinds[i] not in P["triple_ok"]]
     R.gate("G2b", "No graphic type 3x in a row", not runs, f"{len(runs)} runs", "0", [f"{shots[i]['id']}: third '{k}' in a row" for i, k in runs])
     share = {k: sum(l for s, l in zip(shots, lens) if s["kind"] == k) / runtime for k in set(kinds)}
     top = max(share.items(), key=lambda kv: kv[1])
-    R.gate("G2c", "No type dominates", top[1] <= 0.35, f"{top[0]} {top[1] * 100:.0f}%", "<= 35% of runtime")
+    R.gate("G2c", "No type dominates", top[1] <= P["top_kind_max"], f"{top[0]} {top[1] * 100:.0f}%", f"<= {P['top_kind_max'] * 100:.0f}% of runtime")
+    # G15 film mode (channel edit.mode: film, owner 2026-11-25): the story plays inside one continuous 3D world;
+    # photos and text cards are rare inserts, not the backbone.
+    if P["mode"] == "film":
+        sh3 = share.get("scene3d", 0)
+        R.gate("G15a", "The film is the 3D world", sh3 >= P["scene3d_share_min"], f"{sh3 * 100:.0f}% scene3d",
+               f">= {P['scene3d_share_min'] * 100:.0f}% of runtime", ["Turn photo/text beats into scene3d shots inside the set"])
+        gfx = sum(v for k, v in share.items() if k in ("kinetic", "number", "docket", "headline", "ledger", "bars", "line", "quote", "timeline", "plan", "map", "logo"))
+        ph = sum(v for k, v in share.items() if k in ("photo", "clip"))
+        R.gate("G15b", "Photos and text cards are rare inserts", gfx <= P["graphics_share_max"] and ph <= P["photo_share_max"],
+               f"graphics {gfx * 100:.0f}%, photos/clips {ph * 100:.0f}%",
+               f"graphics <= {P['graphics_share_max'] * 100:.0f}%, photos/clips <= {P['photo_share_max'] * 100:.0f}%",
+               ["Move the fact into the 3D scene (a label, a prop, a document on a desk) instead of a card"])
+        sets3 = [src_by_id.get(s["id"], {}).get("props", {}).get("set") for s in shots if s["kind"] == "scene3d"]
+        main = max(set(sets3), key=sets3.count) if sets3 else None
+        ms = sets3.count(main) / len(sets3) if sets3 else 0
+        R.gate("G15c", "One continuous world", ms >= P["main_set_share_min"], f"{ms * 100:.0f}% of 3D shots in {main}",
+               f">= {P['main_set_share_min'] * 100:.0f}%", ["Keep the story inside the main set; other places are short establishing shots"])
     ins = [s["in"] for s in shots]
     cut_share = ins.count("cut") / len(ins)
     R.gate("G2d", "Transition mix", 0.5 <= cut_share <= 0.88, f"{cut_share * 100:.0f}% hard cuts", "50-88% cuts, rest motivated transitions")

@@ -20,8 +20,25 @@ voice:
   style: Read this as the lead narrator of a premium true-crime documentary, a deep, warm, magnetic male voice, low and intimate, tense but controlled, slow deliberate pacing with dramatic pauses before reveals, never theatrical
   accent: american
 voice_license: commercial   # Gemini TTS output may be used commercially (docs/15 2a)
+# Edit profile (owner decision 2026-11-25, from video 002 on): a film, not an explainer. The whole story plays inside
+# one continuous 3D world (the building, the ship, the vault) and the camera follows events step by step, like an
+# animated documentary (benchmark: Fern). Photos and text cards are rare inserts. Read by pipeline/review/gates.py
+# edit_profile(); the core defaults are the explainer cadence used by Priced In.
+edit:
+  mode: film
+  scene3d_share_min: 0.70
+  graphics_share_max: 0.12
+  photo_share_max: 0.12
+  main_set_share_min: 0.75
+  median_shot_max: 5.5
+  long_shot_max: 6.5
+  long_data_max: 12.0
+  hook_shots_min: 7
+  kinds_min: 5
+  top_kind_max: 0.85
+  triple_ok: [photo, clip, scene3d]
 style:
-  visuals: real archive photos and documents (FBI, NTSB, NASA, court records, public domain press photos), maps, routes and 3D reconstructions of places and machines; no AI images of real people
+  visuals: one continuous 3D reconstruction of the place built from real published plans, with stylized animated people (no faces of real people), lit for mood; rare inserts of real archive photos and documents (FBI, NTSB, court records, public domain press photos); no AI images of real people
   tone: calm, precise, tense; facts first, no gore, no speculation presented as fact
   signature: on-screen clock (T-minus / time of day) that runs through the whole story
 rules:

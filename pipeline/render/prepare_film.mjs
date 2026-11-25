@@ -131,7 +131,9 @@ for (const s of shots) {
     case "photo": if (p.style === "print" || p.style === "pair") add("paper", fr(0), 0.3); break;
     case "bars": add("whoosh2", fr(16), 0.25); break;
     case "line": add("whoosh2", fr(8), 0.2); break;
-    case "scene3d": add("whoosh2", fr(1), 0.25); break;
+    // A cut inside the same 3D world is a film cut: silent (the scene's own sound carries it). Only entering the
+    // world from another kind of shot gets a soft whoosh (owner feedback 2026-11-25: too many transition sounds).
+    case "scene3d": { const pv = shots[shots.indexOf(s) - 1]; if (!(pv && pv.kind === "scene3d" && pv.props?.set === p.set)) add("whoosh2", fr(1), 0.25); break; }
     case "plan": add("whoosh2", fr(2), 0.3); if ((p.active || []).length) add("tick", fr(15), 0.4); (p.marks || []).forEach((_, i) => add(i % 2 ? "tick" : "pop", fr(24 + i * 6), 0.3)); break;
   }
   if (s.reveal) { add("riser", t - 1.6, 0.4); drops.push(t); }
