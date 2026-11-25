@@ -8,14 +8,15 @@
  "notes": [
   "thumbnail set",
   "captions uploaded",
-  "added to playlist 'Business Breakdowns: Why Companies Rise and Fall'"
+  "added to playlist 'Business Breakdowns: Why Companies Rise and Fall'",
+  "2026-11-25 Studio (via owner's Chrome): claims none; end screen best-for-viewer video + subscribe over 10:49-11:09 aligned to the end card boxes; info card to Nvidia video at 9:40 ('How Nvidia made $65 billion')."
  ],
  "publish_at": "",
  "playlist": "Business Breakdowns: Why Companies Rise and Fall",
  "manual": {
-  "checks_clear": false,
-  "end_screen": false,
-  "cards": false,
+  "checks_clear": true,
+  "end_screen": true,
+  "cards": true,
   "test_compare": false,
   "pinned_comment": false
  }
