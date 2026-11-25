@@ -41,7 +41,9 @@ function anchor(at, label) {
   for (let k = cursor; k <= nw.length - needle.length; k++) {
     if (needle.every((n, j) => nw[k + j] === n)) {
       cursor = k;
-      return Math.max(0, words[k].s - 0.08 + off);
+      // Lead in by up to 0.08 s, never back into the previous word (a cut or music change there lands mid-word).
+      const lead = k > 0 ? Math.min(0.08, Math.max(0, words[k].s - words[k - 1].e)) : 0.08;
+      return Math.max(0, words[k].s - lead + off);
     }
   }
   throw new Error(`Anchor not found for ${label}: "${phrase}" (after word ${cursor}: "${words[cursor]?.w}")`);

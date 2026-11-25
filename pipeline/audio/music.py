@@ -90,7 +90,8 @@ def anchor_all(words, ats, first_zero=False):
         for k in range(cur, len(nw) - len(need) + 1):
             if nw[k:k + len(need)] == need:
                 cur = k
-                out.append(max(0.0, words[k]["s"] - 0.08 + off))
+                lead = min(0.08, max(0.0, words[k]["s"] - words[k - 1]["e"])) if k else 0.08  # never back into the previous word
+                out.append(max(0.0, words[k]["s"] - lead + off))
                 break
         else:
             out.append(None)
