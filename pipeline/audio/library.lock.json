@@ -1,20 +1,64 @@
 {
  "sfx": {
   "whoosh": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/1491/1491-preview.mp3",
-   "title": "Cinematic whoosh fast transition",
-   "source": "mixkit",
-   "page": "https://mixkit.co/free-sound-effects/whoosh/",
-   "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
-  },
-  "whoosh2": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
    "title": "Air woosh",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/whoosh/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1492/1492-preview.mp3",
+     "title": "Air woosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2909/2909-preview.mp3",
+     "title": "Air zoom vacuum"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1146/1146-preview.mp3",
+     "title": "Transition windy swoosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2630/2630-preview.mp3",
+     "title": "Vacuum swoosh transition"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2638/2638-preview.mp3",
+     "title": "Fast transitions swoosh"
+    }
+   ]
+  },
+  "whoosh2": {
+   "url": "https://assets.mixkit.co/active_storage/sfx/2350/2350-preview.mp3",
+   "title": "Explainer video pops whoosh light pop",
+   "source": "mixkit",
+   "page": "https://mixkit.co/free-sound-effects/whoosh/",
+   "license": "Mixkit Sound Effects Free License",
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2350/2350-preview.mp3",
+     "title": "Explainer video pops whoosh light pop"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2291/2291-preview.mp3",
+     "title": "Mighty mysterious swoosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1491/1491-preview.mp3",
+     "title": "Cinematic whoosh fast transition"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1714/1714-preview.mp3",
+     "title": "Arrow whoosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1490/1490-preview.mp3",
+     "title": "Fast rocket whoosh"
+    }
+   ]
   },
   "whip": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1486/1486-preview.mp3",
@@ -22,39 +66,141 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/swoosh/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1486/1486-preview.mp3",
+     "title": "Fast small sweep transition"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1467/1467-preview.mp3",
+     "title": "Quick swoosh accent"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1487/1487-preview.mp3",
+     "title": "Fast transitions swoosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/869/869-preview.mp3",
+     "title": "Flying fast swoosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/168/168-preview.mp3",
+     "title": "Fast sweep transition"
+    }
+   ]
   },
   "impact": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/2908/2908-preview.mp3",
-   "title": "Big cinematic impact",
+   "url": "https://assets.mixkit.co/active_storage/sfx/784/784-preview.mp3",
+   "title": "Shot light energy flowing",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/impact/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/784/784-preview.mp3",
+     "title": "Shot light energy flowing"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2152/2152-preview.mp3",
+     "title": "Impact of a blow"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2183/2183-preview.mp3",
+     "title": "Fast impact blow"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3",
+     "title": "Cinematic whoosh deep impact"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/488/488-preview.mp3",
+     "title": "Cinematic whoosh deep impact"
+    }
+   ]
   },
   "hit": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/2182/2182-preview.mp3",
-   "title": "Strong punches to the body",
+   "url": "https://assets.mixkit.co/active_storage/sfx/833/833-preview.mp3",
+   "title": "Soft quick punch",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/hit/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/833/833-preview.mp3",
+     "title": "Soft quick punch"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2795/2795-preview.mp3",
+     "title": "Knocking sub bass"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/677/677-preview.mp3",
+     "title": "Wood hard hit"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2198/2198-preview.mp3",
+     "title": "Cinematic glass hit suspense"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/565/565-preview.mp3",
+     "title": "Cartoon dazzle hit and birds"
+    }
+   ]
   },
   "riser": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/2350/2350-preview.mp3",
-   "title": "Cinematic trailer riser",
+   "url": "https://assets.mixkit.co/active_storage/sfx/561/561-preview.mp3",
+   "title": "Short space stutter intro riser",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/cinematic/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/561/561-preview.mp3",
+     "title": "Short space stutter intro riser"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2289/2289-preview.mp3",
+     "title": "Cinematic drama riser"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/742/742-preview.mp3",
+     "title": "Tension and suspense drum roll"
+    }
+   ]
   },
   "stamp": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/2198/2198-preview.mp3",
-   "title": "Cinematic glass hit suspense",
+   "url": "https://assets.mixkit.co/active_storage/sfx/2150/2150-preview.mp3",
+   "title": "Metal hammer hit",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/office/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2150/2150-preview.mp3",
+     "title": "Metal hammer hit"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2637/2637-preview.mp3",
+     "title": "Air in a hit"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2153/2153-preview.mp3",
+     "title": "Exciting fast hit"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2907/2907-preview.mp3",
+     "title": "Body punch quick hit"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2980/2980-preview.mp3",
+     "title": "Glass hitting a metal"
+    }
+   ]
   },
   "paper": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1104/1104-preview.mp3",
@@ -62,7 +208,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/paper/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1104/1104-preview.mp3",
+     "title": "Paper slide"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1107/1107-preview.mp3",
+     "title": "Papers being moved or wrinkling"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1101/1101-preview.mp3",
+     "title": "Paper quick movement"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2385/2385-preview.mp3",
+     "title": "Quick paper crumple sound"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1108/1108-preview.mp3",
+     "title": "Paper crinkle"
+    }
+   ]
   },
   "page": {
    "url": "https://assets.mixkit.co/active_storage/sfx/2379/2379-preview.mp3",
@@ -70,7 +238,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/paper/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2379/2379-preview.mp3",
+     "title": "Page turn single"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2380/2380-preview.mp3",
+     "title": "Page forward single chime"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2369/2369-preview.mp3",
+     "title": "Page back chime"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2384/2384-preview.mp3",
+     "title": "Browsing book by pages"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/386/386-preview.mp3",
+     "title": "Pages of paper moving"
+    }
+   ]
   },
   "typewriter": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1119/1119-preview.mp3",
@@ -78,7 +268,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/typewriter/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1119/1119-preview.mp3",
+     "title": "Typewriter soft click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1372/1372-preview.mp3",
+     "title": "Hard typewriter click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1376/1376-preview.mp3",
+     "title": "Old typewriter typing"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1377/1377-preview.mp3",
+     "title": "Typewriter return bell"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1365/1365-preview.mp3",
+     "title": "Typing on an electric typewriter"
+    }
+   ]
   },
   "click": {
    "url": "https://assets.mixkit.co/active_storage/sfx/275/275-preview.mp3",
@@ -86,15 +298,59 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/click/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/275/275-preview.mp3",
+     "title": "Camera shutter click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1109/1109-preview.mp3",
+     "title": "Fast double click on mouse"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/900/900-preview.mp3",
+     "title": "Select click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2531/2531-preview.mp3",
+     "title": "Sci fi click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1113/1113-preview.mp3",
+     "title": "Cool interface click tone"
+    }
+   ]
   },
   "pop": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
-   "title": "Long pop",
+   "url": "https://assets.mixkit.co/active_storage/sfx/2357/2357-preview.mp3",
+   "title": "Explainer video pops whoosh light pop",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/pop/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2357/2357-preview.mp3",
+     "title": "Explainer video pops whoosh light pop"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2354/2354-preview.mp3",
+     "title": "Long pop"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2364/2364-preview.mp3",
+     "title": "Message pop alert"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/3005/3005-preview.mp3",
+     "title": "Hard pop click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2356/2356-preview.mp3",
+     "title": "Bubble pop up alert notification"
+    }
+   ]
   },
   "shutter": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1430/1430-preview.mp3",
@@ -102,7 +358,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/camera/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1430/1430-preview.mp3",
+     "title": "Camera shutter click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1438/1438-preview.mp3",
+     "title": "Camera shutter hard click"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1432/1432-preview.mp3",
+     "title": "Vintage camera shutter"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1437/1437-preview.mp3",
+     "title": "Nikon camera shutter"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1440/1440-preview.mp3",
+     "title": "Camera digital shutter"
+    }
+   ]
   },
   "cash": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1999/1999-preview.mp3",
@@ -110,7 +388,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/cash-register/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1999/1999-preview.mp3",
+     "title": "Clinking coins"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1996/1996-preview.mp3",
+     "title": "Coins handling"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1936/1936-preview.mp3",
+     "title": "Coins sound"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1990/1990-preview.mp3",
+     "title": "Casino jackpot alarm and coins"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2846/2846-preview.mp3",
+     "title": "Casino win alarm and coins"
+    }
+   ]
   },
   "coins": {
    "url": "https://assets.mixkit.co/active_storage/sfx/866/866-preview.mp3",
@@ -118,7 +418,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/coins/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/866/866-preview.mp3",
+     "title": "Clinking coins"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/216/216-preview.mp3",
+     "title": "Coins handling"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2068/2068-preview.mp3",
+     "title": "Casino jackpot alarm and coins"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2061/2061-preview.mp3",
+     "title": "Bag of coins touch"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/253/253-preview.mp3",
+     "title": "Winning a coin, video game"
+    }
+   ]
   },
   "tick": {
    "url": "https://assets.mixkit.co/active_storage/sfx/988/988-preview.mp3",
@@ -126,7 +448,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/clock/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/988/988-preview.mp3",
+     "title": "Wall clock tick tock"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1061/1061-preview.mp3",
+     "title": "Fast wall clock ticking"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1046/1046-preview.mp3",
+     "title": "Clock ticker single"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1045/1045-preview.mp3",
+     "title": "Tick tock clock close up"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1060/1060-preview.mp3",
+     "title": "Tick tock clock timer"
+    }
+   ]
   },
   "glitch": {
    "url": "https://assets.mixkit.co/active_storage/sfx/2566/2566-preview.mp3",
@@ -134,7 +478,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/glitch/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2566/2566-preview.mp3",
+     "title": "Small electric glitch"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2563/2563-preview.mp3",
+     "title": "Glitch static"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/679/679-preview.mp3",
+     "title": "Glitch roar"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2594/2594-preview.mp3",
+     "title": "Glitchy cinematic suspense hit"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1093/1093-preview.mp3",
+     "title": "Electric buzz glitch"
+    }
+   ]
   },
   "static": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1095/1095-preview.mp3",
@@ -142,15 +508,43 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/tv/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1095/1095-preview.mp3",
+     "title": "Radio static fx"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2558/2558-preview.mp3",
+     "title": "Radio static fx"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2601/2601-preview.mp3",
+     "title": "Radio noise static and crackles"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1455/1455-preview.mp3",
+     "title": "Static electricity presentation"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2564/2564-preview.mp3",
+     "title": "Static electric crackles"
+    }
+   ]
   },
   "gavel": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/2183/2183-preview.mp3",
-   "title": "Knocking sub bass",
+   "url": "https://assets.mixkit.co/active_storage/sfx/2920/2920-preview.mp3",
+   "title": "Knocking on wood with jungle ambience",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/gavel/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2920/2920-preview.mp3",
+     "title": "Knocking on wood with jungle ambience"
+    }
+   ]
   },
   "fire": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1345/1345-preview.mp3",
@@ -158,7 +552,29 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/fire/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1345/1345-preview.mp3",
+     "title": "Campfire crackles"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1328/1328-preview.mp3",
+     "title": "Short fire whoosh"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1736/1736-preview.mp3",
+     "title": "Fire swoosh burning"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1329/1329-preview.mp3",
+     "title": "Campfire night wind"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2653/2653-preview.mp3",
+     "title": "Campfire burning crackles"
+    }
+   ]
   },
   "phone": {
    "url": "https://assets.mixkit.co/active_storage/sfx/1393/1393-preview.mp3",
@@ -166,23 +582,85 @@
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/phone/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1393/1393-preview.mp3",
+     "title": "Vintage telephone ringtone"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1359/1359-preview.mp3",
+     "title": "Office telephone ring"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1361/1361-preview.mp3",
+     "title": "Old telephone ring"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2862/2862-preview.mp3",
+     "title": "Toy telephone ring"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1354/1354-preview.mp3",
+     "title": "Marimba ringtone"
+    }
+   ]
   },
   "notify": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/900/900-preview.mp3",
+   "url": "https://assets.mixkit.co/active_storage/sfx/2574/2574-preview.mp3",
    "title": "Bell notification",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/notification/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2574/2574-preview.mp3",
+     "title": "Bell notification"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2575/2575-preview.mp3",
+     "title": "Bubble pop up alert notification"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/2867/2867-preview.mp3",
+     "title": "Dry pop up notification alert"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/914/914-preview.mp3",
+     "title": "Happy bells notification"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/946/946-preview.mp3",
+     "title": "Melodical flute music notification"
+    }
+   ]
   },
   "boom": {
-   "url": "https://assets.mixkit.co/active_storage/sfx/788/788-preview.mp3",
-   "title": "Cinematic transition swoosh heartbeat trailer",
+   "url": "https://assets.mixkit.co/active_storage/sfx/1144/1144-preview.mp3",
+   "title": "Deep heartbeat impact",
    "source": "mixkit",
    "page": "https://mixkit.co/free-sound-effects/cinematic/",
    "license": "Mixkit Sound Effects Free License",
-   "license_url": "https://mixkit.co/license/#sfxFree"
+   "license_url": "https://mixkit.co/license/#sfxFree",
+   "variants": [
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1144/1144-preview.mp3",
+     "title": "Deep heartbeat impact"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/489/489-preview.mp3",
+     "title": "Drum deep impact"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1469/1469-preview.mp3",
+     "title": "Deep cinematic wind hum"
+    },
+    {
+     "url": "https://assets.mixkit.co/active_storage/sfx/1687/1687-preview.mp3",
+     "title": "Deep heartbeat impact"
+    }
+   ]
   }
  },
  "music": {
@@ -199,13 +677,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -24.3,
     "len": 379.7,
@@ -592,7 +1063,14 @@
     ],
     "attack": 81.7,
     "presence": -15.7
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "darkling": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkling.mp3",
@@ -607,11 +1085,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -9.8,
     "len": 169.7,
@@ -788,7 +1261,12 @@
     ],
     "attack": 133.6,
     "presence": -7.9
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "static-motion": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Static%20Motion.mp3",
@@ -803,13 +1281,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -17.9,
     "len": 188.7,
@@ -1005,7 +1476,14 @@
     ],
     "attack": 97.6,
     "presence": -15.0
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "decisions": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Decisions.mp3",
@@ -1019,11 +1497,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -19.9,
     "len": 88.5,
@@ -1119,7 +1592,12 @@
     ],
     "attack": 166.1,
     "presence": -12.3
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "unanswered-questions": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Unanswered%20Questions.mp3",
@@ -1135,13 +1613,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -15.5,
     "len": 164.4,
@@ -1313,7 +1784,14 @@
     ],
     "attack": 116.1,
     "presence": -23.1
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "gathering-darkness": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
@@ -1328,13 +1806,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -16.3,
     "len": 264.8,
@@ -1606,7 +2077,14 @@
     ],
     "attack": 56.9,
     "presence": -3.9
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "oppressive-gloom": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Oppressive%20Gloom.mp3",
@@ -1621,13 +2099,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -17.3,
     "len": 199.3,
@@ -1834,7 +2305,14 @@
     ],
     "attack": 103.6,
     "presence": -14.2
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "crypto": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crypto.mp3",
@@ -1849,13 +2327,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -17.6,
     "len": 204.0,
@@ -2066,7 +2537,14 @@
     ],
     "attack": 152.6,
     "presence": -15.5
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "stay-the-course": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Stay%20the%20Course.mp3",
@@ -2081,13 +2559,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -21.4,
     "len": 272.0,
@@ -2366,7 +2837,14 @@
     ],
     "attack": 86.7,
     "presence": -20.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "aggressor": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aggressor.mp3",
@@ -2380,11 +2858,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -10.6,
     "len": 238.8,
@@ -2630,7 +3103,12 @@
     ],
     "attack": 313.6,
     "presence": -7.1
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "exit-the-premises": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Exit%20the%20Premises.mp3",
@@ -2644,13 +3122,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -10.6,
     "len": 210.0,
@@ -2867,7 +3338,14 @@
     ],
     "attack": 99.4,
     "presence": -7.6
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "ether-vox": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ether%20Vox.mp3",
@@ -2882,11 +3360,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -14.1,
     "len": 206.0,
@@ -3099,7 +3572,12 @@
     ],
     "attack": 78.3,
     "presence": -12.8
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "night-on-the-docks-sax": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Night%20on%20the%20Docks%20-%20Sax.mp3",
@@ -3114,11 +3592,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -23.8,
     "len": 174.0,
@@ -3299,7 +3772,12 @@
     ],
     "attack": 16.9,
     "presence": -9.7
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "impact-prelude": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Prelude.mp3",
@@ -3313,13 +3791,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -17.8,
     "len": 202.9,
@@ -3529,7 +4000,14 @@
     ],
     "attack": 153.8,
     "presence": -13.4
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-moderato": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Moderato.mp3",
@@ -3543,13 +4021,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -16.0,
     "len": 75.6,
@@ -3632,7 +4103,14 @@
     ],
     "attack": 227.0,
     "presence": -14.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-andante": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Andante.mp3",
@@ -3647,11 +4125,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -17.6,
     "len": 168.7,
@@ -3827,7 +4300,12 @@
     ],
     "attack": 86.8,
     "presence": -7.8
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "prelude-and-action": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Prelude%20and%20Action.mp3",
@@ -3842,8 +4320,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 5,
-   "roles": [],
    "profile": {
     "I": -13.1,
     "len": 98.7,
@@ -3949,7 +4425,9 @@
     ],
     "attack": 218.8,
     "presence": -14.1
-   }
+   },
+   "energy": 5,
+   "roles": []
   },
   "ascending-the-vale": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
@@ -3964,11 +4442,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -18.9,
     "len": 247.5,
@@ -4223,7 +4696,12 @@
     ],
     "attack": 18.9,
     "presence": -9.4
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "ossuary-6-air": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
@@ -4237,13 +4715,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -22.4,
     "len": 250.0,
@@ -4500,7 +4971,14 @@
     ],
     "attack": 23.8,
     "presence": -26.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "ossuary-5-rest": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%205%20-%20Rest.mp3",
@@ -4515,11 +4993,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -18.1,
     "len": 235.7,
@@ -4762,7 +5235,12 @@
     ],
     "attack": 6.9,
     "presence": -16.7
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "long-note-four": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Four.mp3",
@@ -4776,12 +5254,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -27.3,
     "len": 600.0,
@@ -5388,7 +5860,13 @@
     ],
     "attack": 26.2,
     "presence": -7.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "long-note-three": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Three.mp3",
@@ -5403,13 +5881,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -24.4,
     "len": 192.0,
@@ -5608,7 +6079,14 @@
     ],
     "attack": 11.6,
     "presence": -22.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "darkest-child": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
@@ -5622,13 +6100,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -12.6,
     "len": 238.6,
@@ -5874,7 +6345,14 @@
     ],
     "attack": 23.1,
     "presence": -8.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "dark-fog": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Fog.mp3",
@@ -5888,13 +6366,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -13.2,
     "len": 238.9,
@@ -6140,7 +6611,14 @@
     ],
     "attack": 214.7,
     "presence": -20.7
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "dark-times": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Times.mp3",
@@ -6155,12 +6633,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -22.6,
     "len": 183.6,
@@ -6351,7 +6823,13 @@
     ],
     "attack": 2.6,
     "presence": -13.0
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "clean-soul": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clean%20Soul.mp3",
@@ -6366,11 +6844,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -25.6,
     "len": 306.6,
@@ -6684,7 +7157,12 @@
     ],
     "attack": 15.5,
     "presence": -25.3
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "heartbreaking": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartbreaking.mp3",
@@ -6698,12 +7176,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -31.2,
     "len": 96.0,
@@ -6806,7 +7278,13 @@
     ],
     "attack": 83.8,
     "presence": -2.6
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "healing": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Healing.mp3",
@@ -6821,11 +7299,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -16.4,
     "len": 520.0,
@@ -7352,7 +7825,12 @@
     ],
     "attack": 54.9,
     "presence": -8.1
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "bittersweet": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bittersweet.mp3",
@@ -7366,11 +7844,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -16.3,
     "len": 202.0,
@@ -7579,7 +8052,12 @@
     ],
     "attack": 13.1,
     "presence": -17.9
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "lasting-hope": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3",
@@ -7594,13 +8072,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -17.0,
     "len": 143.8,
@@ -7751,7 +8222,14 @@
     ],
     "attack": 60.9,
     "presence": -13.9
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "impact-lento": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Impact%20Lento.mp3",
@@ -7766,13 +8244,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -22.8,
     "len": 210.5,
@@ -7990,7 +8461,14 @@
     ],
     "attack": 53.9,
     "presence": -12.8
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "long-note-one": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20One.mp3",
@@ -8005,13 +8483,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -19.7,
     "len": 440.0,
@@ -8458,7 +8929,14 @@
     ],
     "attack": 22.5,
     "presence": -17.6
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "long-note-two": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Note%20Two.mp3",
@@ -8473,13 +8951,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -25.6,
     "len": 462.0,
@@ -8948,7 +9419,14 @@
     ],
     "attack": 19.0,
     "presence": -7.9
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "awkward-meeting": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Awkward%20Meeting.mp3",
@@ -8965,13 +9443,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -24.3,
     "len": 84.0,
@@ -9062,7 +9533,14 @@
     ],
     "attack": 17.9,
     "presence": -10.8
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "blue-feather": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Blue%20Feather.mp3",
@@ -9078,11 +9556,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -20.8,
     "len": 278.0,
@@ -9367,7 +9840,12 @@
     ],
     "attack": 42.9,
     "presence": -11.2
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "controlled-chaos": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Controlled%20Chaos.mp3",
@@ -9383,13 +9861,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -11.3,
     "len": 352.1,
@@ -9749,7 +10220,14 @@
     ],
     "attack": 69.9,
     "presence": -5.6
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "seven-off": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Seven%20Off.mp3",
@@ -9765,13 +10243,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -23.4,
     "len": 54.9,
@@ -9833,7 +10304,14 @@
     ],
     "attack": 31.7,
     "presence": -5.8
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "bent-and-broken": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bent%20and%20Broken.mp3",
@@ -9849,13 +10327,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -13.4,
     "len": 267.4,
@@ -10130,7 +10601,14 @@
     ],
     "attack": 75.2,
     "presence": -13.9
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "controlled-chaos-no-percussion": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Controlled%20Chaos%20-%20no%20percussion.mp3",
@@ -10146,13 +10624,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -14.5,
     "len": 350.7,
@@ -10510,7 +10981,14 @@
     ],
     "attack": 64.2,
     "presence": -4.2
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "darkening-developments": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkening%20Developments.mp3",
@@ -10526,13 +11004,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -17.3,
     "len": 132.4,
@@ -10672,7 +11143,14 @@
     ],
     "attack": 96.5,
     "presence": -11.3
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "day-of-chaos": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Day%20of%20Chaos.mp3",
@@ -10687,13 +11165,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -20.4,
     "len": 249.6,
@@ -10950,7 +11421,14 @@
     ],
     "attack": 116.1,
     "presence": -9.1
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "devastation-and-revenge": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Devastation%20and%20Revenge.mp3",
@@ -10967,11 +11445,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -17.6,
     "len": 185.1,
@@ -11164,7 +11637,12 @@
     ],
     "attack": 60.0,
     "presence": -4.3
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "dreamlike": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamlike.mp3",
@@ -11179,13 +11657,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -16.3,
     "len": 98.5,
@@ -11291,7 +11762,14 @@
     ],
     "attack": 12.2,
     "presence": -8.8
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "evening-of-chaos": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening%20of%20Chaos.mp3",
@@ -11306,13 +11784,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -18.5,
     "len": 282.0,
@@ -11601,7 +12072,14 @@
     ],
     "attack": 154.9,
     "presence": -9.7
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "expeditionary": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Expeditionary.mp3",
@@ -11617,13 +12095,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -22.1,
     "len": 189.3,
@@ -11820,7 +12291,14 @@
     ],
     "attack": 128.7,
     "presence": -15.4
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "gagool": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gagool.mp3",
@@ -11835,13 +12313,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -19.8,
     "len": 344.5,
@@ -12193,7 +12664,14 @@
     ],
     "attack": 59.4,
     "presence": -9.1
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "gnarled-situation": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gnarled%20Situation.mp3",
@@ -12209,13 +12687,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -16.6,
     "len": 84.4,
@@ -12307,7 +12778,14 @@
     ],
     "attack": 7.1,
     "presence": -8.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "inexorable": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Inexorable.mp3",
@@ -12323,13 +12801,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -15.7,
     "len": 389.3,
@@ -12726,7 +13197,14 @@
     ],
     "attack": 11.1,
     "presence": -10.6
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "mystic-force": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mystic%20Force.mp3",
@@ -12742,13 +13220,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -14.7,
     "len": 223.7,
@@ -12979,7 +13450,14 @@
     ],
     "attack": 93.6,
     "presence": -11.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "ossuary-2-turn": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%202%20-%20Turn.mp3",
@@ -12995,11 +13473,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -15.7,
     "len": 288.0,
@@ -13294,7 +13767,12 @@
     ],
     "attack": 90.4,
     "presence": -8.8
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "overriding-concern": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Overriding%20Concern.mp3",
@@ -13310,11 +13788,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -15.7,
     "len": 182.8,
@@ -13504,7 +13977,12 @@
     ],
     "attack": 203.2,
     "presence": -6.5
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "phantasm": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Phantasm.mp3",
@@ -13519,13 +13997,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -11.8,
     "len": 219.0,
@@ -13751,7 +14222,14 @@
     ],
     "attack": 10.4,
     "presence": -18.1
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "private-reflection": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Private%20Reflection.mp3",
@@ -13767,11 +14245,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -16.7,
     "len": 90.8,
@@ -13869,7 +14342,12 @@
     ],
     "attack": 86.6,
     "presence": -8.8
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "redletter": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Redletter.mp3",
@@ -13885,13 +14363,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -19.2,
     "len": 268.1,
@@ -14167,7 +14638,14 @@
     ],
     "attack": 26.6,
     "presence": -6.0
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "satiate": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Satiate.mp3",
@@ -14184,13 +14662,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -14.4,
     "len": 192.0,
@@ -14389,7 +14860,14 @@
     ],
     "attack": 88.4,
     "presence": -11.9
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "shamanistic": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shamanistic.mp3",
@@ -14406,13 +14884,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -17.3,
     "len": 182.1,
@@ -14602,7 +15073,14 @@
     ],
     "attack": 147.0,
     "presence": -18.8
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "spacial-harvest": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spacial%20Harvest.mp3",
@@ -14618,13 +15096,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -16.6,
     "len": 654.0,
@@ -15285,7 +15756,14 @@
     ],
     "attack": 4.6,
     "presence": -6.1
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "spellbound": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spellbound.mp3",
@@ -15301,13 +15779,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -13.6,
     "len": 229.7,
@@ -15544,7 +16015,14 @@
     ],
     "attack": 131.6,
     "presence": -6.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "spider-eyes": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spider%20Eyes.mp3",
@@ -15559,13 +16037,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -19.9,
     "len": 215.2,
@@ -15788,7 +16259,14 @@
     ],
     "attack": 10.3,
     "presence": -11.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "the-chamber": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Chamber.mp3",
@@ -15804,13 +16282,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -22.4,
     "len": 113.4,
@@ -15931,7 +16402,14 @@
     ],
     "attack": 35.4,
     "presence": -8.0
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "the-house-of-leaves": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20House%20of%20Leaves.mp3",
@@ -15947,13 +16425,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -18.6,
     "len": 203.4,
@@ -16164,7 +16635,14 @@
     ],
     "attack": 67.3,
     "presence": -5.8
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "ujangong-mix": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ujangong%20Mix.mp3",
@@ -16181,11 +16659,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -15.8,
     "len": 172.7,
@@ -16365,7 +16838,12 @@
     ],
     "attack": 211.9,
     "presence": -12.4
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "a-singular-perversion": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/A%20Singular%20Perversion.mp3",
@@ -16380,13 +16858,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -14.9,
     "len": 56.1,
@@ -16450,7 +16921,14 @@
     ],
     "attack": 21.4,
     "presence": -6.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "air-prelude": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Air%20Prelude.mp3",
@@ -16466,13 +16944,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -28.8,
     "len": 341.1,
@@ -16821,7 +17292,14 @@
     ],
     "attack": 59.8,
     "presence": -4.0
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "an-upsetting-theme": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/An%20Upsetting%20Theme.mp3",
@@ -16837,13 +17315,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -24.5,
     "len": 63.1,
@@ -16914,7 +17385,14 @@
     ],
     "attack": 111.3,
     "presence": -15.7
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "angevin": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3",
@@ -16930,12 +17408,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -15.3,
     "len": 280.4,
@@ -17223,7 +17695,13 @@
     ],
     "attack": 93.5,
     "presence": -11.1
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "arid-foothills": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Arid%20Foothills.mp3",
@@ -17239,13 +17717,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -18.6,
     "len": 197.6,
@@ -17450,7 +17921,14 @@
     ],
     "attack": 86.2,
     "presence": -13.2
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "asian-drums": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Asian%20Drums.mp3",
@@ -17465,13 +17943,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -22.2,
     "len": 137.6,
@@ -17616,7 +18087,14 @@
     ],
     "attack": 150.4,
     "presence": -11.5
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "basement-floor": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Basement%20Floor.mp3",
@@ -17632,13 +18110,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -13.2,
     "len": 106.1,
@@ -17752,7 +18223,14 @@
     ],
     "attack": 141.4,
     "presence": -19.1
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "cambodian-odyssey": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cambodian%20Odyssey.mp3",
@@ -17769,13 +18247,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -13.6,
     "len": 74.2,
@@ -17857,7 +18328,14 @@
     ],
     "attack": 131.0,
     "presence": -16.3
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "chanter": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chanter.mp3",
@@ -17874,13 +18352,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -11.3,
     "len": 86.4,
@@ -17974,7 +18445,14 @@
     ],
     "attack": 116.0,
     "presence": -11.5
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "comfortable-mystery": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery.mp3",
@@ -17989,11 +18467,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -31.3,
     "len": 236.4,
@@ -18237,7 +18710,12 @@
     ],
     "attack": 30.5,
     "presence": -8.0
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "comfortable-mystery-2": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery%202.mp3",
@@ -18252,11 +18730,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -15.6,
     "len": 53.8,
@@ -18317,7 +18790,12 @@
     ],
     "attack": 20.1,
     "presence": -9.6
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "comfortable-mystery-3": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery%203.mp3",
@@ -18333,13 +18811,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -13.8,
     "len": 66.4,
@@ -18413,7 +18884,14 @@
     ],
     "attack": 23.5,
     "presence": -7.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "comfortable-mystery-4": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Comfortable%20Mystery%204.mp3",
@@ -18429,13 +18907,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -15.3,
     "len": 75.6,
@@ -18518,7 +18989,14 @@
     ],
     "attack": 22.2,
     "presence": -8.2
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "confused-state": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Confused%20State.mp3",
@@ -18534,13 +19012,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -21.5,
     "len": 174.3,
@@ -18722,7 +19193,14 @@
     ],
     "attack": 127.0,
     "presence": -7.4
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "constancy-part-one": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Constancy%20Part%20One.mp3",
@@ -18739,13 +19217,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -12.3,
     "len": 64.5,
@@ -18817,7 +19288,14 @@
     ],
     "attack": 72.6,
     "presence": -10.9
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "constancy-part-three": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Constancy%20Part%20Three.mp3",
@@ -18834,13 +19312,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -14.3,
     "len": 63.6,
@@ -18911,7 +19382,14 @@
     ],
     "attack": 62.3,
     "presence": -5.5
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "dama-may": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dama-May.mp3",
@@ -18926,13 +19404,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -13.8,
     "len": 314.4,
@@ -19254,7 +19725,14 @@
     ],
     "attack": 193.7,
     "presence": -12.3
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "dark-walk": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dark%20Walk.mp3",
@@ -19269,13 +19747,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -15.9,
     "len": 85.7,
@@ -19368,7 +19839,14 @@
     ],
     "attack": 22.4,
     "presence": -10.2
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "darkness-speaks": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkness%20Speaks.mp3",
@@ -19383,13 +19861,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -19.8,
     "len": 22.4,
@@ -19419,7 +19890,14 @@
     ],
     "attack": 13.4,
     "presence": -6.2
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "decay": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Decay.mp3",
@@ -19434,13 +19912,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -14.4,
     "len": 278.0,
@@ -19725,7 +20196,14 @@
     ],
     "attack": 24.4,
     "presence": -5.9
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "deep-noise": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Deep%20Noise.mp3",
@@ -19740,13 +20218,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -17.9,
     "len": 152.0,
@@ -19905,7 +20376,14 @@
     ],
     "attack": 112.5,
     "presence": -17.5
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "earth-prelude": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Earth%20Prelude.mp3",
@@ -19922,13 +20400,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -27.6,
     "len": 229.1,
@@ -20165,7 +20636,14 @@
     ],
     "attack": 40.6,
     "presence": -10.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "epic-unease": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Epic%20Unease.mp3",
@@ -20181,11 +20659,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -18.8,
     "len": 37.4,
@@ -20230,7 +20703,12 @@
     ],
     "attack": 52.9,
     "presence": -5.9
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "eyes-gone-wrong": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eyes%20Gone%20Wrong.mp3",
@@ -20245,13 +20723,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -20.3,
     "len": 17.8,
@@ -20276,7 +20747,14 @@
     ],
     "attack": 155.1,
     "presence": -14.0
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "fire-prelude": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fire%20Prelude.mp3",
@@ -20292,13 +20770,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -22.0,
     "len": 304.0,
@@ -20609,7 +21080,14 @@
     ],
     "attack": 80.7,
     "presence": -9.4
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "firesong": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Firesong.mp3",
@@ -20626,11 +21104,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -11.8,
     "len": 212.8,
@@ -20850,7 +21323,12 @@
     ],
     "attack": 243.3,
     "presence": -16.5
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "floating-cities": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Floating%20Cities.mp3",
@@ -20865,11 +21343,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -19.8,
     "len": 184.0,
@@ -21060,7 +21533,12 @@
     ],
     "attack": 65.5,
     "presence": -9.6
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "ghostpocalypse-4-temptress": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ghostpocalypse%20-%204%20Temptress.mp3",
@@ -21075,13 +21553,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -18.2,
     "len": 113.6,
@@ -21202,7 +21673,14 @@
     ],
     "attack": 98.2,
     "presence": -10.8
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "gloom-horizon": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gloom%20Horizon.mp3",
@@ -21218,13 +21696,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -16.5,
     "len": 127.8,
@@ -21359,7 +21830,14 @@
     ],
     "attack": 90.1,
     "presence": -8.9
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "greta-sting": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Greta%20Sting.mp3",
@@ -21374,11 +21852,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -16.8,
     "len": 18.1,
@@ -21404,7 +21877,12 @@
     ],
     "attack": 6.6,
     "presence": -8.2
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "griphop": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Griphop.mp3",
@@ -21419,8 +21897,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 5,
-   "roles": [],
    "profile": {
     "I": -16.5,
     "len": 206.6,
@@ -21634,7 +22110,9 @@
     ],
     "attack": 169.3,
     "presence": -11.7
-   }
+   },
+   "energy": 5,
+   "roles": []
   },
   "groove-grove": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Groove%20Grove.mp3",
@@ -21651,11 +22129,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -13.1,
     "len": 205.7,
@@ -21868,7 +22341,12 @@
     ],
     "attack": 40.5,
     "presence": -15.7
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   },
   "gustav-sting": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gustav%20Sting.mp3",
@@ -21884,11 +22362,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -13.7,
     "len": 18.1,
@@ -21914,7 +22387,12 @@
     ],
     "attack": 116.0,
     "presence": -12.9
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "gypsy-shoegazer": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gypsy%20Shoegazer.mp3",
@@ -21929,12 +22407,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -13.5,
     "len": 260.0,
@@ -22201,7 +22673,13 @@
     ],
     "attack": 42.7,
     "presence": -8.7
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "gypsy-shoegazer-no-voices": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gypsy%20Shoegazer%20No%20Voices.mp3",
@@ -22216,12 +22694,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -16.0,
     "len": 261.5,
@@ -22490,7 +22962,13 @@
     ],
     "attack": 54.8,
     "presence": -10.2
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "hand-balance-redux": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hand%20Balance%20Redux.mp3",
@@ -22507,13 +22985,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -20.0,
     "len": 437.1,
@@ -22958,7 +23429,14 @@
     ],
     "attack": 113.8,
     "presence": -11.2
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "heart-of-the-beast": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heart%20of%20the%20Beast.mp3",
@@ -22974,13 +23452,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 3,
-   "roles": [
-    "hook",
-    "build",
-    "peak",
-    "outro"
-   ],
    "profile": {
     "I": -18.3,
     "len": 297.3,
@@ -23285,7 +23756,14 @@
     ],
     "attack": 39.8,
     "presence": -6.9
-   }
+   },
+   "energy": 3,
+   "roles": [
+    "hook",
+    "build",
+    "peak",
+    "outro"
+   ]
   },
   "himalayan-atmosphere": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Himalayan%20Atmosphere.mp3",
@@ -23300,13 +23778,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -23.7,
     "len": 229.5,
@@ -23543,7 +24014,14 @@
     ],
     "attack": 83.4,
     "presence": -16.3
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "ice-demon": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ice%20Demon.mp3",
@@ -23558,13 +24036,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 2,
-   "roles": [
-    "hook",
-    "bed",
-    "build",
-    "outro"
-   ],
    "profile": {
     "I": -15.9,
     "len": 264.5,
@@ -23836,7 +24307,14 @@
     ],
     "attack": 28.6,
     "presence": -6.8
-   }
+   },
+   "energy": 2,
+   "roles": [
+    "hook",
+    "bed",
+    "build",
+    "outro"
+   ]
   },
   "ignosi": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ignosi.mp3",
@@ -23852,11 +24330,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 4,
-   "roles": [
-    "hook",
-    "peak"
-   ],
    "profile": {
     "I": -21.6,
     "len": 184.3,
@@ -24048,7 +24521,12 @@
     ],
     "attack": 35.8,
     "presence": -10.1
-   }
+   },
+   "energy": 4,
+   "roles": [
+    "hook",
+    "peak"
+   ]
   },
   "immersed": {
    "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Immersed.mp3",
@@ -24063,11 +24541,6 @@
    "page": "https://incompetech.com",
    "license": "CC BY 4.0",
    "license_url": "https://creativecommons.org/licenses/by/4.0/",
-   "energy": 1,
-   "roles": [
-    "bed",
-    "outro"
-   ],
    "profile": {
     "I": -21.5,
     "len": 248.9,
@@ -24323,7 +24796,12 @@
     ],
     "attack": 18.3,
     "presence": -11.7
-   }
+   },
+   "energy": 1,
+   "roles": [
+    "bed",
+    "outro"
+   ]
   }
  }
 }
