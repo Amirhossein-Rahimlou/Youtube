@@ -20,7 +20,7 @@ const CARD_SCALE = 0.8; // stage 1536 x 864, 228 px cropped each side (graphics 
 const CARD_TOP = 300;
 // Graphics that use the whole 16:9 width (quotes, timelines, charts, tables) keep all of it: cropping cut the quote
 // text on the first test render (2026-11-25). A shot can still set props.zoom.
-const CARD_ZOOM: Record<string, number> = { quote: 0.5625, timeline: 0.5625, line: 0.6, bars: 0.6, ledger: 0.6, headline: 0.6, plan: 0.6 };
+const CARD_ZOOM: Record<string, number> = { logo: 0.7, quote: 0.5625, timeline: 0.5625, line: 0.6, bars: 0.6, ledger: 0.6, headline: 0.6, plan: 0.6 };
 export const CAPTION_Y = 1250; // top of the caption block (65 %), under the card graphics (end 1164)
 
 const Stage: React.FC<{ s: Shot; dur: number }> = ({ s, dur }) => {
@@ -43,7 +43,8 @@ const Stage: React.FC<{ s: Shot; dur: number }> = ({ s, dur }) => {
     );
   }
   const k = p.zoom || CARD_ZOOM[s.kind] || CARD_SCALE;
-  const left = (SW - 1920 * k) / 2;
+  // props.cx (0..1) pans a zoomed card sideways, e.g. a quote at zoom 1 shows only its text (the face is the shot before).
+  const left = (SW - 1920 * k) * (typeof p.cx === "number" ? Math.min(1, Math.max(0, p.cx)) : 0.5);
   const top = p.top ?? CARD_TOP + (1080 * CARD_SCALE - 1080 * k) / 2; // smaller cards stay centred on the same band
   return (
     <AbsoluteFill style={{ background: `linear-gradient(180deg, ${COLOR.ink} 0%, ${COLOR.ink2} 55%, ${COLOR.ink} 100%)`, overflow: "hidden" }}>

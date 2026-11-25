@@ -121,7 +121,8 @@
    "props": {
     "img": "@jim-sinegal",
     "style": "full",
-    "vx": 0.5
+    "vx": 0.5,
+    "pos": "50% 12%"
    },
    "match": "exact"
   },
@@ -134,7 +135,9 @@
     "text": "If you raise the hot dog, I will kill you.",
     "by": "Jim Sinegal",
     "role": "as told by Craig Jelinek",
-    "img": "@jim-sinegal"
+    "img": "@jim-sinegal",
+    "zoom": 1,
+    "cx": 0.92
    },
    "src": "Hot dog quote"
   },
@@ -255,7 +258,8 @@
    "props": {
     "img": "@costco-exterior-2",
     "style": "full",
-    "vx": 0.5
+    "vx": 0.5,
+    "pos": "50% 85%"
    },
    "match": "exact"
   },
