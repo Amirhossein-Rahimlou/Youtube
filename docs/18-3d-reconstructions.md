@@ -79,6 +79,24 @@ Shot vocabulary (mix them, never the same move twice in a video):
 | G13a | casefile videos: >= 8 scene3d shots and >= 15% of narration runtime in 3D |
 | G13b | every set lists real sources (url or ref) |
 | G13c | no set geometry (rooms, walls, exterior, 10 cm rounding) and no camera move equal to any other video's; no camera move twice in one video |
+| G13d | film mode: people are animated rigs (characters.py), never `"people": "mannequin"` |
+| G13e | no person's route passes through a wall or furniture footprint (nav.py check) |
+| G13f | no person moves faster than 7 m/s on screen (story time runs near real time while people are seen) |
 
 Plus everything in docs/17: the 3D shots count toward shot-type mix (G2), the story clock (G10) runs over them,
 and the visual review loop judges each 3D shot like any other.
+
+## 6. Living people (owner feedback 2026-11-25)
+
+001's figures were static mannequins that slid through tables, because the story clock ran about 120x real time and
+moves were straight lines. Now:
+
+- `characters.py` loads the free CC0 Quaternius Universal Animation Library (one rigged humanoid, walk/jog/run/idle/
+  sit/crouch/fall/push and more). `runner.sh` downloads it once to `C:\yt-cache\chars` and sets `CHAR_LIB`.
+- `nav.py` routes every move around walls (doors are gaps) and furniture footprints (`FOOT`), with 0.3 m body
+  clearance. Chairs and other `WALKABLE` props are not obstacles.
+- The legs play an in-place cycle whose speed matches the body's ground speed (no foot sliding). Standing keys play
+  the key's `do` action: idle, sit, talk, phone, type, crouch, crawl, fall, lie, push, point, look.
+- Trails are off for rigs (set `"trails": true` to bring them back).
+- Plan so that a shot with people covers about as much story time as screen time. Long spans belong in shots without
+  people (aerials, the well, the sea).

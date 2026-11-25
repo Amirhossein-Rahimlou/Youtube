@@ -13,6 +13,12 @@ if [ ! -f "$venv/.ok" ]; then
   python -m uv pip install --python "$(cygpath -w $venv)/Scripts/python.exe" -q bpy==5.3.0
   touch "$venv/.ok"
 fi
+# Animated people (characters.py): free CC0 rig + clip library, downloaded once into C:\yt-cache\chars.
+chars=/c/yt-cache/chars
+if [ ! -f "$chars/lock.json" ]; then
+  "$venv/Scripts/python.exe" "$here/characters.py" fetch "$(cygpath -w $chars)"
+fi
+export CHAR_LIB="$(cygpath -w $chars)"
 set +e
 v=$1; b=${2:-180}; shift; [ $# -gt 0 ] && shift
 "$venv/Scripts/python.exe" "$here/render.py" "$v" --budget "$b" "$@"

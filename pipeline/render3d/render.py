@@ -31,7 +31,7 @@ ROOT = HERE.parent.parent
 PUB = ROOT / "pipeline" / "render" / "public"
 FPS = 30
 TAIL = 12  # extra frames so a dissolve into the next shot never runs out of picture
-CODE = "".join((HERE / f).read_text(encoding="utf-8") for f in ("scene.py", "props.py", "render.py"))
+CODE = "".join((HERE / f).read_text(encoding="utf-8") for f in ("scene.py", "props.py", "render.py", "nav.py", "characters.py"))
 
 
 def cache_root():
@@ -178,6 +178,7 @@ def render_shot(vdir, sid, spec, frames, args, deadline):
     import scene as S
     bpy.ops.wm.read_factory_settings(use_empty=True)
     S._mats.clear()
+    S._LIB = None  # the factory reset dropped the imported characters
     sc = bpy.context.scene
     sc.frame_start, sc.frame_end = 1, frames
     root = S.build(setj, spec.get("look", {}))

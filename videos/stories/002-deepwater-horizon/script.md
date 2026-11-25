@@ -1,11 +1,13 @@
 # 002 - The Last Hour of Deepwater Horizon, Minute by Minute
 
-Status: draft, waiting for owner approval
+Status: story approved by owner 2026-11-25 ("I like the story"); revised for living people and no cards
 Target: 13 to 15 minutes at about 150 words per minute. Narration only is read by the voice.
 Format: film mode (channels/stories/channel.yaml `edit.mode: film`). The whole story plays inside one 3D world: the
 rig, the sea around it, and the well below it. Lines in [brackets] are camera and sound cues for the edit, not
-narration. The story clock (shots.json "clock") runs on screen. Inserts (real photos, a document, a number) are marked
-INSERT and stay under 12% of the runtime.
+narration. The story clock (shots.json "clock") runs on screen. The camera never leaves this world: numbers
+and documents appear inside it (a gauge, a screen, the clock), not as cards. One real photo only (INSERT), under 6%
+of the runtime. People are animated characters (characters.py): they walk, run, sit, crouch, fall and push, along
+routes that go around the furniture (nav.py), with story time near real time whenever people are on screen.
 
 ---
 
@@ -109,8 +111,8 @@ in. The pressure stays at zero.
 
 It did not stay at zero. On the drill pipe, the pressure climbed to fourteen hundred psi.
 
-[INSERT: the pressure reading as a document card from the investigation report, two lines: drill pipe 1,400 psi,
-kill line 0 psi.]
+[Inside the scene: the camera pushes into the drill shack screen. Two gauges side by side: drill pipe 1,400, kill
+line 0. The 0 holds still while the 1,400 glows. No card: the numbers live on the screen in the room.]
 
 On a second line that should have shown the same thing, the pressure read zero.
 
@@ -306,15 +308,18 @@ of the blowout preventer in a dark, steady column.]
 
 The well kept flowing.
 
-[INSERT: Number card: 87 days.]
+[Sea floor: the broken wellhead pours oil and gas. The story clock in the corner runs forward, day 1, day 10,
+day 40, day 87, while the plume never stops. At day 87 a cap lowers onto the well and the plume cuts off.]
 
 For eighty seven days, oil poured out of the sea floor, until the well was capped on July fifteenth.
 
-[INSERT: Number card: about 4 million barrels.]
+[The camera rises with the oil to the surface. Seen from high above, a dark slick spreads across the 3D sea,
+growing with each beat of the narration.]
 
 Around four million barrels of oil reached the Gulf. It was the largest marine oil spill in history.
 
-[INSERT: two real public domain photos: an oil sheen from the air, a booms line on a beach.]
+[Still in the same world: the slick reaches a low, stylized coastline at the edge of the model. Small figures lay
+orange booms along the sand.]
 
 It reached the coasts of Louisiana, Mississippi, Alabama and Florida.
 
@@ -335,7 +340,7 @@ And when the moment came, the blowout preventer did not close.
 
 The well did not explode without warning. It warned them. Again and again. For almost an hour.
 
-[INSERT: Number card: $4 billion, criminal fine, 2012.]
+[Still in the empty drill shack. The dial dims. A single figure, seen from behind, sits down at the console.]
 
 BP later pleaded guilty to criminal charges, including eleven counts of manslaughter, and agreed to pay four billion
 dollars in criminal penalties. In the end, the disaster cost the company more than sixty billion dollars.

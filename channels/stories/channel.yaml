@@ -26,10 +26,10 @@ voice_license: commercial   # Gemini TTS output may be used commercially (docs/1
 # edit_profile(); the core defaults are the explainer cadence used by Priced In.
 edit:
   mode: film
-  scene3d_share_min: 0.70
-  graphics_share_max: 0.12
-  photo_share_max: 0.12
-  main_set_share_min: 0.75
+  scene3d_share_min: 0.85
+  graphics_share_max: 0.06
+  photo_share_max: 0.06
+  main_set_share_min: 0.85
   median_shot_max: 5.5
   long_shot_max: 6.5
   long_data_max: 12.0

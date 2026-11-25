@@ -130,39 +130,7 @@ def grid_mat(step):
 
 
 # ---------------- walls ----------------
-def wall_segments(level):
-    if level.get("walls"):
-        return [tuple(w[:4]) + ((w[4] if len(w) > 4 else 0.3),) for w in level["walls"]]
-    seen, out = set(), []
-    for r in level.get("rooms", []):
-        if r.get("open"):
-            continue
-        pts = r["poly"]
-        for i in range(len(pts)):
-            a, b = pts[i], pts[(i + 1) % len(pts)]
-            k = tuple(sorted([(round(a[0], 2), round(a[1], 2)), (round(b[0], 2), round(b[1], 2))]))
-            if k in seen:
-                continue
-            seen.add(k)
-            out.append((a[0], a[1], b[0], b[1], r.get("wall", 0.35)))
-    return out
-
-
-def openings_on(seg, items):
-    """Openings (doors/windows) that sit on this wall segment, as (start, end) distances along it."""
-    x1, y1, x2, y2, t = seg
-    L = math.hypot(x2 - x1, y2 - y1)
-    if L < 1e-6:
-        return L, []
-    ux, uy = (x2 - x1) / L, (y2 - y1) / L
-    out = []
-    for o in items:
-        px, py = o["at"]
-        s = (px - x1) * ux + (py - y1) * uy
-        d = abs((px - x1) * -uy + (py - y1) * ux)
-        if -0.01 <= s <= L + 0.01 and d <= max(0.5, t):
-            out.append((max(0, s - o["w"] / 2), min(L, s + o["w"] / 2), o))
-    return L, sorted(out, key=lambda x: x[0])
+from nav import wall_segments, openings_on  # one copy of the wall geometry, shared with the route finder
 
 
 def build_walls(level, coll, wall_mat, edge_mat, cut=None):
@@ -362,16 +330,44 @@ def actor(a, coll):
     return parent
 
 
+_LIB = None
+
+
+def char_library():
+    """Animated people library (characters.py), loaded once per Blender session. Missing library = hard stop."""
+    global _LIB
+    if _LIB is None:
+        import os
+        from pathlib import Path
+        import characters as C
+        root = Path(os.environ.get("CHAR_LIB") or ("C:/yt-cache/chars" if os.name == "nt" else "build/chars"))
+        if not (root / "lock.json").exists():
+            raise SystemExit(f"no character library at {root}: run python pipeline/render3d/characters.py fetch {root}")
+        _LIB = C.Library(root)
+    return _LIB
+
+
 def animate_actors(setj, coll, story0, story1, frames, fps=30):
-    """Key every frame: story time maps linearly from story0..story1 onto the shot's frames."""
+    """People walk routes from nav.py (around walls and furniture). Sets default to animated rigs; only old sets
+    marked "people": "mannequin" keep the simple figures. Trails are off unless the set asks ("trails": true)."""
+    import nav
     levels = setj.get("levels", [])
-    trails = []
+    zmap = {l["id"]: l.get("z", 0.0) for l in levels}
+    rigs = setj.get("people", "rig") != "mannequin"
+    lib = char_library() if rigs and setj.get("actors") else None
+    floors, trails = {}, []
     for a in setj.get("actors", []):
+        track = nav.actor_track(setj, a, floors)
+        if lib:
+            root, arm = lib.person(a, coll)
+            lib.animate(dict(a, _z=zmap), root, arm, track, nav.place, story0, story1, frames, fps)
+            continue
         o = actor(a, coll)
         pts = []
         for f in range(frames):
             t = story0 + (story1 - story0) * f / max(1, frames - 1)
-            p, heading, k = place_at(a["keys"], levels, t)
+            x, y, lv, heading, _sp, k = nav.place(track, t)
+            p = Vector((x, y, zmap.get(lv, 0.0)))
             o.location = p
             if heading is not None:
                 o.rotation_euler[2] = heading
@@ -383,6 +379,8 @@ def animate_actors(setj, coll, story0, story1, frames, fps=30):
             if s:  # no trail while hidden (driving in the car)
                 pts.append(p.copy())
         trails.append((a, pts))
+    if not setj.get("trails", not rigs):
+        return
     for a, pts in trails:  # glowing trail of where they walked during this shot
         if len(pts) < 2 or (pts[-1] - pts[0]).length < 0.2:
             continue

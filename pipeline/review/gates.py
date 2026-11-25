@@ -86,6 +86,9 @@ def edit_profile(vdir):
         sy = ROOT / "channels" / chan / "shorts.yaml"
         if short and sy.exists():  # a Short may override the channel's edit profile (shorts.yaml edit:)
             prof.update((yaml.safe_load(sy.read_text(encoding="utf8")) or {}).get("edit") or {})
+        sj = Path(vdir) / "shots.json"  # a video made under an older channel profile keeps it (shots.json "edit")
+        if sj.exists():
+            prof.update({k: v for k, v in (json.loads(sj.read_text(encoding="utf8")).get("edit") or {}).items() if k != "note"})
     except Exception as e:  # never let a config read error silently relax a gate
         print(f"warning: channel edit profile not read ({e}); using core defaults")
     return prof
@@ -596,6 +599,39 @@ def gates_3d(R, vdir, plan, edit):
     R.gate("G13c", "No 3D set or camera move reused whole", not reused and not dup_in,
            f"{len(reused)} reused, {len(dup_in)} repeated inside this video", "0",
            reused + [f"same camera: {', '.join(v)}" for v in dup_in] + ["Build this case's own set; vary camera paths"])
+    # G13d-f living people (owner feedback 2026-11-25: 001's figures were static mannequins that slid through tables).
+    # Film mode needs animated rigs; in every mode people walk around furniture and at a human speed on screen.
+    sys.path.insert(0, str(ROOT / "pipeline" / "render3d"))
+    import nav
+    film = edit_profile(vdir)["mode"] == "film"
+    dummies, hits, fast = [], [], []
+    for sp in sets:
+        f = vdir / sp
+        if not f.exists():
+            continue
+        j = json.loads(f.read_text())
+        if not j.get("actors"):
+            continue
+        if j.get("people", "rig") == "mannequin":
+            dummies.append(f"{sp}: \"people\": \"mannequin\"")
+        mine3 = []
+        for i, s in s3:
+            if s["props"].get("set") != sp or not s["props"].get("story"):
+                continue
+            sid = s.get("id") or f"s{i + 1:03d}"
+            if sid in by:
+                st = s["props"]["story"]
+                mine3.append((sid, nav.secs(st[0]), nav.secs(st[-1]), round((by[sid]["to"] - by[sid]["from"]) * 30)))
+        h, fa = nav.check(j, mine3)
+        hits += [f"{sp}: {x}" for x in h]
+        fast += fa
+    if film:
+        R.gate("G13d", "People are animated characters, not mannequins", not dummies, f"{len(dummies)} sets with mannequins", "0",
+               dummies + ["Drop \"people\": \"mannequin\" so the set uses the rigged, animated characters (characters.py)"])
+    R.gate("G13e", "Nobody walks through walls or furniture", not hits, f"{len(hits)} collisions", "0",
+           hits[:12] + ["Move the key positions off the furniture, or add a door gap; nav.py routes around everything else"])
+    R.gate("G13f", "People move at human speed on screen", not fast, f"{len(fast)} shots too fast", f"<= {nav.MAX_SPEED:.0f} m/s on screen",
+           fast[:12] + ["Give the shot more screen time or a shorter story span (story time should run close to real time)"])
 
 
 def ff(args):
