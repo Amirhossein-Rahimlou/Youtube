@@ -42,6 +42,8 @@ jobs:
       - name: ffmpeg (kept in C:\ffmpeg)
         run: cygpath -w /c/ffmpeg/bin >> "$GITHUB_PATH"
       - uses: actions/checkout@v5
+        with:
+          ref: main  # latest main, so a voice timing pushed by a Produce run queued ahead of this one is seen
       - name: Voice timing
         run: |
           test -f "$V/build/timeline.json" || { echo "::error::no voice timing yet: run Produce video first (it makes the voice-over)"; exit 1; }
