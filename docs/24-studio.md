@@ -135,7 +135,7 @@ an attempt counter and a lease. Workers heartbeat every 15 s.
 Task kinds (`studio/tasks/kinds.py`) map to the existing scripts: `research.topic`, `research.competitors`,
 `learn.channel`, `voice.generate`, `assets.scout`, `render.video` (`studio/scripts/produce.sh`, the same steps as
 produce-video.yml / produce-short.yml), `render.3d`, `gates.final`, `publish.upload_private`, `publish.golive`,
-`worker.selftest`. Workers build the command themselves from the kind and a validated payload; the controller never
+`worker.selftest`. The controller builds the command from the kind and a validated payload and sends it as an argument list; it never
 sends a shell string. Inputs (files the controller made, such as `script.md`) are downloaded before the run; outputs
 are uploaded after it, and only paths declared for that kind are accepted. The final video stays on the worker
 that rendered it; the upload task is sent to that same worker.
@@ -149,17 +149,51 @@ strong CPU box over a GPU box to keep the GPU free; same priority, the most cons
 Hard limits are never broken (tools, RAM, VRAM, disk, free slot). Scores use the latest heartbeat, so placement
 follows real load.
 
-### Add a worker (Windows or Linux)
+### Add a worker (Windows or Linux): installer, no repository
 
-1. Install Python 3.10+, Git, and the tools for the work it should do (ffmpeg, Node.js, Git Bash on Windows).
-2. Clone this repository and run `pip install -r studio/requirements.txt`.
-3. Put the API keys this PC may use in `studio/.env` (never in git), for example the `YOUTUBE_*` variables.
-4. In the dashboard: Workers, New join token. On the PC:
-   `python -m studio worker --server http://<controller-ip>:8765 --join <token> --name render-pc`
-5. To lend its GPU for models: run Ollama with `OLLAMA_HOST=0.0.0.0`, then add
-   `--ollama http://127.0.0.1:11434 --advertise-ollama http://<this-pc-lan-ip>:11434`. Only do this on a trusted
-   home network: Ollama itself has no authentication.
-6. Run a `worker.selftest` task from the Tasks API to check it.
+A worker PC needs no clone of the repository and no project files. It gets one file, the agent
+(`studio/workers/agent.py`, saved as `studio_worker.py`; Python standard library only), and the controller sends
+everything else over the worker API:
+
+- **Runtime bundle** (`studio/workers/bundle.py`): the code and small shared data the pipeline scripts need
+  (`pipeline/`, `channels/`, `studio/scripts/`, the text files under `research/`), about 2 MB, versioned by a hash
+  of its files. The heartbeat and every task answer carry the current version; the agent downloads a new bundle
+  only when the version changed and no task runs, installs `studio/worker-requirements.txt` into its own venv when
+  that file changed, and replaces itself when the bundle holds a newer agent (then restarts).
+- **Task workspace**: the folders a task works in (`videos/<channel>/<id>` for voice, scout, render, gates,
+  publish), sent as a tar for that task only, with its lease token. Video files (`*.mp4`, `*.mov`) and the 3D frame
+  cache are never sent. Outputs go back as before: only the paths declared for the kind are accepted.
+- **Run spec**: the controller builds the argument list from `studio/tasks/kinds.py` (`run_spec`) and sends it with
+  the task. The agent runs only lists that start with `{py}`, `{py_voice}` or `bash`, never a shell string, and
+  accepts only safe relative paths (tar members too: no links, no `..`, no absolute paths).
+
+Steps:
+
+1. Dashboard, Workers: type a PC name (optional), click **Add a worker**. The window shows a one-time join token
+   (one PC, 24 h) and three ways to install with it:
+   - Windows: **Download installer (.cmd)**, copy it to the PC, double-click it. Or paste the PowerShell line.
+   - Linux: the `curl ... | sh` line.
+2. The Windows installer (`studio/workers/install/worker.ps1`, per user, no administrator rights except what winget
+   asks for): finds Python 3.10+ (installs 3.12 with winget when missing), installs Git (for bash), FFmpeg and
+   Node.js LTS when missing (`-NoTools` skips this), makes `%LOCALAPPDATA%\StudioWorker` with a venv and the agent,
+   joins the controller, and adds the scheduled task `StudioWorker` that starts the agent hidden at log-on and
+   restarts it when it stops. Linux (`worker.sh`): `~/.studio-worker`, a systemd user service (or a @reboot cron
+   line).
+3. API keys this PC may use go in `worker.env` in that folder (`KEY=VALUE`; a template is written). Only the keys a
+   task kind declares are passed to that task. Restart the agent after a change.
+4. Run a `worker.selftest` task to check it. Log: `worker.log` in the same folder.
+5. Remove: the same installer command with `-Uninstall` (Linux `--uninstall`), then **Revoke** in the dashboard.
+
+The controller address in the commands is `server.public_url` when set, else the address the browser used, with
+`localhost` replaced by the controller's LAN address. Set `server.public_url` when workers reach the controller
+through a VPN or another address.
+
+To lend a worker's GPU for models: run Ollama with `OLLAMA_HOST=0.0.0.0` and put
+`STUDIO_OLLAMA_URL=http://127.0.0.1:11434` and `STUDIO_ADVERTISE_OLLAMA=http://<this-pc-lan-ip>:11434` in
+`worker.env`. Only on a trusted home network: Ollama itself has no authentication.
+
+Developer mode (a PC that already has a checkout, runs the checkout's code and pulls with git):
+`python -m studio worker --server http://<controller-ip>:8765 --join <token> --name dev-pc`.
 
 ## 7. Channels
 

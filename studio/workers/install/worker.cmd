@@ -1,0 +1,7 @@
+@echo off
+rem Studio worker installer. Made by the controller for one join token (one PC, valid 24 hours).
+rem Double-click it on the new PC. It installs the agent per user and starts it; see worker.ps1 for the steps.
+title Studio worker installer
+powershell -NoProfile -ExecutionPolicy Bypass -Command "$ErrorActionPreference='Stop'; try { $s=(Invoke-WebRequest -UseBasicParsing '__SERVER__/install/worker.ps1').Content; & ([scriptblock]::Create($s)) -Server '__SERVER__' -Join '__JOIN__' -Name '__NAME__' } catch { Write-Host ('[studio] FAILED: ' + $_) -ForegroundColor Red; exit 1 }"
+echo.
+pause

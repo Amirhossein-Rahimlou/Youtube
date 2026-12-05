@@ -8,13 +8,15 @@ import fnmatch
 import hashlib
 import hmac
 import os
+import re
 import secrets
+import socket
 import time
 import uuid
 from pathlib import Path
 
 from fastapi import Body, Depends, FastAPI, HTTPException, Request, Response
-from fastapi.responses import FileResponse, HTMLResponse
+from fastapi.responses import FileResponse, HTMLResponse, PlainTextResponse
 
 from studio import analytics, channels, scheduler
 from studio.config import load_dotenv
@@ -22,9 +24,12 @@ from studio.db import unj
 from studio.orchestrator import Studio, machine
 from studio.tasks import kinds
 from studio.tasks.queue import Conflict
+from studio.workers import bundle
 from studio.workers.registry import AuthError
 
 HERE = Path(__file__).parent
+INSTALL = HERE.parent / "workers" / "install"
+AGENT = HERE.parent / "workers" / "agent.py"
 REPO_READ = ("videos/", "research/", "channels/")
 MANUAL_KINDS = {"research.topic", "research.competitors", "learn.channel", "voice.generate", "assets.scout", "render.video", "render.3d",
                 "gates.final", "worker.selftest", "maint.backup", "maint.cleanup", "analytics.ingest", "ai.storyboard"}
@@ -49,12 +54,35 @@ def admin_token(root):
     return tok
 
 
+def lan_ip():
+    """This PC's address on the local network (no packet is sent)."""
+    try:
+        with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+            s.connect(("10.255.255.255", 1))
+            return s.getsockname()[0]
+    except OSError:
+        return "127.0.0.1"
+
+
+def public_url(settings, request):
+    """The controller URL a worker PC uses: server.public_url when set, else the address the browser used, with
+    localhost replaced by this PC's LAN address."""
+    url = str(settings.get("server.public_url", "") or "").strip().rstrip("/")
+    if url:
+        return url
+    host, port = request.url.hostname or "127.0.0.1", request.url.port
+    if host in ("localhost", "127.0.0.1", "::1", "0.0.0.0"):
+        host = lan_ip()
+    return f"{request.url.scheme}://{host}" + (f":{port}" if port else "")
+
+
 def create_app(studio=None, start_loop=True):
     st = studio or Studio()
     app = FastAPI(title="Studio controller", docs_url=None, redoc_url=None)
     app.state.st = st
     ADMIN = admin_token(st.root)
     art_dir = st.settings.path_setting("server.artifacts_dir")
+    runtime = bundle.Runtime(st.root)
 
     if start_loop:
         @app.on_event("startup")
@@ -110,7 +138,7 @@ def create_app(studio=None, start_loop=True):
     @app.post("/api/workers/heartbeat")
     def heartbeat(body: dict = Body(...), wid=Depends(worker)):
         st.registry.heartbeat(wid, body.get("hw"), body.get("caps"), body.get("metrics"), body.get("os"), body.get("max_tasks"))
-        return {"stop": st.queue.renew(wid, list(body.get("running") or []))}
+        return {"stop": st.queue.renew(wid, list(body.get("running") or [])), "runtime": runtime.version()}
 
     @app.get("/api/workers/next")
     def next_task(wid=Depends(worker)):
@@ -119,9 +147,26 @@ def create_app(studio=None, start_loop=True):
         dispatch(st.db, st.queue)
         t = st.db.one("SELECT id FROM tasks WHERE worker_id=? AND status='assigned' ORDER BY priority DESC, updated_at LIMIT 1", (wid,))
         if not t:
-            return {"task": None}
+            return {"task": None, "runtime": runtime.version()}
         full = st.queue.get(t["id"])
-        return {"task": {k: full[k] for k in ("id", "kind", "payload", "timeout_s", "lease_token", "attempts", "channel", "content_id")}}
+        task = {k: full[k] for k in ("id", "kind", "payload", "timeout_s", "lease_token", "attempts", "channel", "content_id")}
+        try:
+            task["run"] = kinds.run_spec(full["kind"], full["payload"])
+        except (KeyError, ValueError) as e:  # a bad payload fails the task here, not on the worker
+            st.queue.fail(full["id"], wid, full["lease_token"], f"bad task: {e}", False)
+            return {"task": None, "runtime": runtime.version()}
+        return {"task": task, "runtime": runtime.version()}
+
+    @app.get("/api/workers/runtime")
+    def w_runtime(wid=Depends(worker)):
+        version, data = runtime.get()
+        return Response(data, media_type="application/gzip", headers={"X-Runtime-Version": version})
+
+    @app.get("/api/workers/tasks/{tid}/workspace")
+    def w_workspace(tid: str, token: str, wid=Depends(worker)):
+        t = held(tid, wid, token)
+        dirs = kinds.run_spec(t["kind"], st.queue.get(tid)["payload"])["workspace"]
+        return Response(bundle.workspace_tar(st.root, dirs), media_type="application/gzip")
 
     def held(tid, wid, token):
         t = st.db.one("SELECT worker_id, lease_token, status, kind FROM tasks WHERE id=?", (tid,))
@@ -257,8 +302,39 @@ def create_app(studio=None, start_loop=True):
         return rows
 
     @app.post("/api/workers/join-token")
-    def join(_=A):
-        return {"token": st.registry.join_token(), "expires_hours": 24}
+    def join(request: Request, body: dict = Body(default={}), _=A):
+        name = re.sub(r"[^A-Za-z0-9_-]", "", str((body or {}).get("name") or ""))[:40]
+        tok, url = st.registry.join_token(), public_url(st.settings, request)
+        q = f"join={tok}" + (f"&name={name}" if name else "")
+        n = f" --name {name}" if name else ""
+        return {"token": tok, "expires_hours": 24, "server": url,
+                "install": {
+                    "windows_file": f"{url}/install/worker.cmd?{q}",
+                    "windows_powershell": f"& ([scriptblock]::Create((irm {url}/install/worker.ps1))) -Server {url} -Join {tok}"
+                                          + (f" -Name {name}" if name else ""),
+                    "linux": f"curl -fsSL {url}/install/worker.sh | sh -s -- --server {url} --join {tok}{n}"}}
+
+    # ---------- installer (no login: these files hold no project data; enrollment needs a join token) ----------
+    @app.get("/install/agent.py")
+    def i_agent():
+        return FileResponse(AGENT, media_type="text/x-python", filename="studio_worker.py")
+
+    @app.get("/install/worker.ps1")
+    def i_ps1():
+        return PlainTextResponse((INSTALL / "worker.ps1").read_text(encoding="utf-8"))
+
+    @app.get("/install/worker.sh")
+    def i_sh():
+        return PlainTextResponse((INSTALL / "worker.sh").read_text(encoding="utf-8"))
+
+    @app.get("/install/worker.cmd")
+    def i_cmd(request: Request, join: str, name: str = ""):
+        if not re.fullmatch(r"join_[A-Za-z0-9_-]{10,80}", join) or not re.fullmatch(r"[A-Za-z0-9_-]{0,40}", name):
+            raise HTTPException(400, "bad join token or name")
+        url = public_url(st.settings, request)
+        text = (INSTALL / "worker.cmd").read_text(encoding="utf-8").replace("__SERVER__", url).replace("__JOIN__", join).replace("__NAME__", name)
+        return Response(text.replace("\r\n", "\n").replace("\n", "\r\n"), media_type="application/octet-stream",
+                        headers={"Content-Disposition": 'attachment; filename="install-studio-worker.cmd"'})
 
     @app.post("/api/workers/{wid}")
     def worker_set(wid: str, body: dict = Body(...), _=A):

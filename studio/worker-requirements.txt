@@ -1,0 +1,9 @@
+# Python packages of an installed worker (studio_worker.py installs them into its own venv and again when this
+# file changes). The worker agent itself needs only the standard library; psutil gives better usage numbers.
+psutil>=5.9
+pyyaml>=6.0
+pillow>=10.0
+numpy>=1.26
+tzdata>=2024.1
+yt-dlp>=2024.1
+faster-whisper>=1.0    # voice.generate: word timings of the Gemini narration
