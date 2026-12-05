@@ -12,3 +12,7 @@ __pycache__/
 
 # 3D render frame cache when not on the runner (docs/18)
 build/3d-cache/
+
+# Studio controller runtime data (database, backups, artifacts, admin token) and local secrets
+studio/data/
+studio/.env
