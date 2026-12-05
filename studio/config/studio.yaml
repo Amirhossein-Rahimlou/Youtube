@@ -1,0 +1,74 @@
+# Studio controller settings (docs/24). Values here are defaults; the dashboard Settings page stores
+# overrides in the database (table settings), and the database wins. Secrets never go in this file:
+# they come from environment variables or studio/.env (git-ignored).
+
+server:
+  host: 0.0.0.0
+  port: 8765
+  db_path: studio/data/studio.db        # relative to the repository root
+  artifacts_dir: studio/data/artifacts  # files uploaded by workers (task outputs)
+  backups_dir: studio/data/backups
+  backup_keep: 14                       # daily database backups kept
+
+ai:
+  # fully_offline: local models only, research reads only the local cache, no cloud AI ever.
+  # offline_first: local models first; cloud only after local fallbacks fail, only within budget (default).
+  # hybrid: capabilities marked cloud_preferred may go to the cloud first, within budget.
+  # cloud_fallback_disabled: local models only, but web research is allowed.
+  mode: offline_first
+  cache: true                 # identical prompts are answered from the cache, not the model
+  max_repairs: 1              # re-asks with the validation error before moving to the next model
+  providers:
+    ollama:
+      kind: ollama
+      base_url: http://127.0.0.1:11434
+      timeout_s: 600
+      local: true
+    # Any OpenAI-compatible local server (llama.cpp server, LM Studio, vLLM) can be added like this:
+    # llamacpp:
+    #   kind: openai
+    #   base_url: http://127.0.0.1:8080/v1
+    #   local: true
+    # External AI Supervisor (cloud). Off until a key exists and the budget is above zero.
+    supervisor:
+      kind: openai
+      base_url: https://api.openai.com/v1
+      api_key_env: OPENAI_API_KEY
+      local: false
+      # USD per 1M tokens, used for the cost estimate before every call.
+      price_in_per_m: 2.5
+      price_out_per_m: 10.0
+  models:
+    # Tiers are what the controller reasons with. Swap a model here (or in Settings) without code changes.
+    small: {provider: ollama, model: "qwen3.5:4b", ctx: 8192, vram_gb: 3.5, think: false}
+    large: {provider: ollama, model: "qwen3.5:9b", ctx: 8192, vram_gb: 6.5, think: false}
+    cloud: {provider: supervisor, model: "gpt-4.1"}
+  cloud:
+    monthly_budget_usd: 0.0     # 0 = no paid request is ever sent; raise it in Settings to allow the supervisor
+    per_call_max_usd: 0.25
+    on_budget_exhausted: hold   # hold = stop the task for the owner; local = keep the best local result
+
+scheduler:
+  tick_seconds: 300
+  horizon_days: 7
+  max_active_productions: 4     # whole studio; raised automatically only by measured capacity
+  default_cadence: [long, short] # per channel, overridable in channels/<c>/channel.yaml studio.cadence
+  lead_days: {long: 3, short: 1} # production must start this many days before the publish slot
+  min_topic_score: 75            # same pass mark as pipeline/research/research.py
+
+workers:
+  heartbeat_s: 15
+  offline_after_s: 60           # no heartbeat for this long = offline, its tasks move to another worker
+  lease_s: 90                   # a claimed task must be heartbeated within this window
+  temp_keep_hours: 24           # failed task work folders are kept this long for debugging
+
+qa:
+  max_fix_attempts: 3
+  script:
+    min_words_long: 1200
+    min_words_short: 80
+    max_hook_words: 70
+    min_sources: 5
+
+publishing:
+  require_owner_approval: true   # public release needs the owner; channels may opt in to auto_publish later

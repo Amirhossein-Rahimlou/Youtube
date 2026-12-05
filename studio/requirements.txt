@@ -1,0 +1,8 @@
+# Controller and workers (Python 3.10+; Windows and Linux)
+fastapi>=0.110
+uvicorn>=0.29
+pyyaml>=6.0
+psutil>=5.9        # worker hardware/usage probe (falls back to the standard library without it)
+# tests only
+pytest>=8.0
+httpx>=0.27        # fastapi TestClient
