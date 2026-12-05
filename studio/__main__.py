@@ -36,6 +36,8 @@ def main(argv=None):
     w.add_argument("--advertise-ollama", default=None, help="URL the controller uses to reach this Ollama (LAN address)")
     w.add_argument("--state")
     w.add_argument("--once", action="store_true")
+    rs = sub.add_parser("relay-setup", help="make relay.php for shared web hosting (workers anywhere)")
+    rs.add_argument("--url", required=True, help="address where relay.php will be, e.g. https://studio.example.com")
     sub.add_parser("worker-token")
     sub.add_parser("ai-check")
     sub.add_parser("tick")
@@ -60,6 +62,12 @@ def main(argv=None):
         if os.name == "nt":
             print(f"if a worker PC cannot connect, allow the port once (PowerShell as administrator):\n"
                   f"  New-NetFirewallRule -DisplayName 'Studio {port}' -Direction Inbound -Protocol TCP -LocalPort {port} -Action Allow", flush=True)
+        from studio import relay
+        rcfg = relay.load(st.settings.path_setting("server.db_path").parent)
+        if rcfg:
+            os.environ.setdefault("STUDIO_PUBLIC_URL", rcfg["url"])
+            st.relay = relay.Relay(rcfg["url"], rcfg["key"], port).start()
+            print(f"relay: workers and dashboard anywhere use {rcfg['url']}", flush=True)
         if a.tunnel or str(st.settings.get("server.tunnel", "") or "").lower() == "cloudflare":
             from studio.tunnel import Tunnel
             st.tunnel = Tunnel(port, st.settings.path_setting("server.db_path").parent,
@@ -69,6 +77,16 @@ def main(argv=None):
             else:
                 print("tunnel not up yet; it keeps trying (see messages above)", flush=True)
         uvicorn.run(create_app(st), host=a.host or st.settings.get("server.host", "0.0.0.0"), port=port, log_level="warning")
+        return
+    if a.cmd == "relay-setup":
+        from studio import relay
+        from studio.config import Settings
+        out = relay.setup(Settings().path_setting("server.db_path").parent, a.url)
+        print(f"relay files made in {out}")
+        print(f"1. Upload relay.php and .htaccess from that folder into the folder of {a.url} on your host (file manager).")
+        print("   Keep relay.php private: it holds the relay key.")
+        print("2. Start the controller: python -m studio serve  (it connects to the relay by itself)")
+        print(f"3. Open {a.url} in a browser: the dashboard opens; add workers there.")
         return
     if a.cmd == "restore":
         from studio.config import Settings

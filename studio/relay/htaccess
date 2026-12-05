@@ -1,0 +1,11 @@
+# Studio relay: send every request in this folder to relay.php, and keep the Authorization header
+# (many shared hosts drop it before PHP sees it). Upload this file as ".htaccess" next to relay.php.
+Options -Indexes
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^relay-data/ - [F,L]
+RewriteCond %{REQUEST_URI} !relay\.php
+RewriteRule ^(.*)$ relay.php [QSA,L]
+</IfModule>
+SetEnvIf Authorization "(.*)" HTTP_AUTHORIZATION=$1

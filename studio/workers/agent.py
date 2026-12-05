@@ -186,7 +186,9 @@ class Api:
         self.server, self.token = server.rstrip("/"), token
 
     def _open(self, method, path, body=None, raw=None, timeout=60):
-        headers = {"Authorization": f"Bearer {self.token}"} if self.token else {}
+        # X-Worker-Token too: some shared hosts drop Authorization before the relay sees it
+        headers = {"Authorization": f"Bearer {self.token}", "X-Worker-Token": self.token} if self.token else {}
+        headers["User-Agent"] = f"studio-worker/{AGENT_VERSION}"
         data = None
         if raw is not None:
             data, headers["Content-Type"] = raw, "application/octet-stream"

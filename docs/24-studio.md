@@ -184,6 +184,27 @@ Steps:
 4. Run a `worker.selftest` task to check it. Log: `worker.log` in the same folder.
 5. Remove: the same installer command with `-Uninstall` (Linux `--uninstall`), then **Revoke** in the dashboard.
 
+#### Workers in other places through your web hosting (shared hosting, PHP only)
+
+Ordinary web hosting (a file manager and PHP, no shell) cannot run the controller, and the controller must stay on
+the owner's PC next to the local models. The host then serves as a meeting point: `studio/relay/relay.php`.
+
+1. On the controller PC: `python -m studio relay-setup --url https://studio.example.com` (the address where the
+   file will be: a subdomain, or a folder such as `https://example.com/studio`). It writes `relay.php` with a new
+   random relay key and `.htaccess` into `studio/data/relay/`, and remembers address and key in
+   `studio/data/relay.json`.
+2. Upload both files into an empty folder or subdomain with the host's file manager. Keep `relay.php` private.
+3. `python -m studio serve`. The controller connects to the relay by itself (4 long-polling connections) and uses
+   the relay address in installer links. Open the relay address in a browser for the dashboard.
+
+How it works: a worker's or browser's request to the relay is stored as a file in `relay-data/` (closed to the
+web); the controller collects it with the relay key, answers it from its local server, and sends the answer back in
+4 MB chunks; the relay returns it to the waiting client and deletes the files. Every PC only connects out; the
+address never changes. Worker and admin tokens pass through and are checked by the controller, not the relay.
+Some hosts drop the `Authorization` header, so workers also send `X-Worker-Token`. A big answer (a task workspace
+of about 25 MB) takes as long as the controller PC's upload needs; the relay keeps the client waiting while the
+answer grows. Tested with PHP 8.3 (built-in server); needs PHP 7.4+ and `mod_rewrite` (or the `relay.php/...` form).
+
 #### Controller on your own server (recommended when you have one)
 
 Clone the repository on the server (Linux, systemd), then:

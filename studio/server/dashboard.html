@@ -42,20 +42,23 @@ pre{background:#0b0d11;border:1px solid var(--line);border-radius:8px;padding:10
 </div>
 <div id="modal" onclick="if(event.target.id=='modal')closeM()"><div class="box" id="mbox"></div></div>
 <script>
+// Paths relative to the page, so the dashboard also works under a folder (relay on shared hosting).
+const BASE=location.pathname.replace(/[^/]*$/,"");const U=p=>BASE+p.replace(/^\//,"");
+
 async function addWorker(){const n=($("#wname")||{}).value||"";const r=await api('/api/workers/join-token',{method:'POST',body:{name:n}});
 M(`<h2>Add a worker</h2><p class=dim>One PC, valid ${r.expires_hours} h. The PC needs no repository and no project files: the controller sends the code and each task's files.</p>
 <h2>Windows</h2><p><a class="a p" href="${esc(r.install.windows_file)}">Download installer (.cmd)</a></p><p class=dim>Copy the file to the PC and double-click it. Or paste this in PowerShell on that PC:</p><pre>${esc(r.install.windows_powershell)}</pre>
 <h2>Linux</h2><pre>${esc(r.install.linux)}</pre>
-<p class=dim>Controller address used: <b>${esc(r.server)}</b>. Check it first: open ${esc(r.server)}/api/health in a browser on the new PC. For PCs in other places, start the controller with <code>python -m studio serve --tunnel</code>: the address is then a public https one. Same network only: if the check fails, the firewall blocks port 8765.${r.other_addresses&&r.other_addresses.length?" Other addresses of this PC: "+r.other_addresses.map(esc).join(", ")+".":""} Fix the address in Settings: server.public_url. API keys for the PC go in its worker.env file (the installer shows where). Remove: run the installer command with -Uninstall, then Revoke here.</p>
+<p class=dim>Controller address used: <b>${esc(r.server)}</b>. Check it first: open ${esc(r.server)}/api/health in a browser on the new PC. For PCs in other places, use the relay on your web hosting (<code>python -m studio relay-setup</code>, docs/24) or <code>python -m studio serve --tunnel</code>. Same network only: if the check fails, the firewall blocks port 8765.${r.other_addresses&&r.other_addresses.length?" Other addresses of this PC: "+r.other_addresses.map(esc).join(", ")+".":""} Fix the address in Settings: server.public_url. API keys for the PC go in its worker.env file (the installer shows where). Remove: run the installer command with -Uninstall, then Revoke here.</p>
 <button class=a onclick=closeM()>Close</button>`)}
 const TABS=["Overview","Channels","Workers","Tasks","AI","Calendar","Settings"];let tab="Overview",timer=null;
 const $=s=>document.querySelector(s);const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const ago=t=>{if(!t)return"-";const s=Date.now()/1000-t;return s<60?Math.round(s)+"s":s<3600?Math.round(s/60)+"m":s<86400?Math.round(s/3600)+"h":Math.round(s/86400)+"d"};
 const pill=s=>`<span class="pill s-${esc(s)}">${esc(s)}</span>`;
-async function api(p,o={}){const r=await fetch(p,{headers:{"Content-Type":"application/json"},credentials:"same-origin",...o,body:o.body?JSON.stringify(o.body):undefined});
+async function api(p,o={}){const r=await fetch(U(p),{headers:{"Content-Type":"application/json"},credentials:"same-origin",...o,body:o.body?JSON.stringify(o.body):undefined});
  if(r.status==401){show(false);throw new Error("login")}const ct=r.headers.get("content-type")||"";const d=ct.includes("json")?await r.json():await r.text();
  if(!r.ok){alert((d&&d.detail)||d||r.status);throw new Error(d.detail||r.status)}return d}
-async function login(){const r=await fetch("/api/login",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({token:$("#tok").value})});
+async function login(){const r=await fetch(U("/api/login"),{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({token:$("#tok").value})});
  if(r.ok){show(true)}else $("#lerr").textContent="Wrong token"}
 async function logout(){await api("/api/logout",{method:"POST"});show(false)}
 function show(ok){$("#login").style.display=ok?"none":"block";$("#app").style.display=ok?"block":"none";if(ok)go(tab)}
@@ -148,7 +151,7 @@ async function content(id){const c=await api("/api/content/"+id);M(`<h2>${esc(c.
  ${c.note?`<p class=err>${esc(c.note)}</p>`:''}<div class=row>${c.stages.map(s=>`<span class="pill ${s==c.stage?'s-active':''}">${s}</span>`).join("")}</div>
  ${c.qa?`<h2>Quality</h2><pre>${esc(JSON.stringify(c.qa.scorecard||c.qa.gates||c.qa,null,1))}</pre>`:''}
  <h2>Tasks</h2><table>${c.tasks.map(t=>`<tr><td><a href="#" onclick="task('${t.id}');return false">${esc(t.kind)}</a></td><td>${pill(t.status)}</td><td>${t.attempts}</td><td class=err>${esc((t.error||'').slice(0,140))}</td></tr>`).join("")}</table>
- <h2>Files</h2><div>${c.files.map(f=>/\.(md|json|txt|srt)$/.test(f)?`<a href="/api/content/${id}/file?path=${encodeURIComponent(f)}" target=_blank>${esc(f)}</a>`:esc(f)).join(" · ")}</div>
+ <h2>Files</h2><div>${c.files.map(f=>/\.(md|json|txt|srt)$/.test(f)?`<a href="${U('/api/content/'+id+'/file')}?path=${encodeURIComponent(f)}" target=_blank>${esc(f)}</a>`:esc(f)).join(" · ")}</div>
  <p><button class=a onclick="if(confirm('Cancel this content?'))api('/api/content/${id}/cancel',{method:'POST'}).then(closeM)">Cancel content</button> <button class=a onclick=closeM()>Close</button></p>`)}
 async function chan(id){const c=await api("/api/channels/"+id);const p=c.profile;M(`<h2>${esc(p.name)}</h2><div class=dim>${esc(p.niche)} · ${esc(p.audience)} · ${esc(p.language)}</div>
  <h2>Studio settings (channels/${esc(id)}/channel.yaml)</h2><pre>${esc(JSON.stringify(p.studio,null,1))}</pre>
@@ -159,7 +162,7 @@ async function chan(id){const c=await api("/api/channels/"+id);const p=c.profile
  <h2>Topic bank</h2><table>${c.topics.map(t=>`<tr><td>${esc(t.slug)}<div class=dim>${esc(t.title||'')}</div></td><td>${t.format}</td><td>${t.score}</td><td>${pill(t.status)}</td></tr>`).join("")||'<tr><td class=dim>empty</td></tr>'}</table>
  <h2>Content</h2><table>${c.content.map(x=>`<tr><td><a href="#" onclick="content(${x.id});return false">${esc(x.slug)}</a></td><td>${x.format}</td><td>${pill(x.stage)}</td><td>${pill(x.status)}</td></tr>`).join("")||'<tr><td class=dim>none</td></tr>'}</table>
  <button class=a onclick=closeM()>Close</button>`)}
-fetch("/api/overview",{credentials:"same-origin"}).then(r=>show(r.ok));
+fetch(U("/api/overview"),{credentials:"same-origin"}).then(r=>show(r.ok));
 </script>
 </body>
 </html>

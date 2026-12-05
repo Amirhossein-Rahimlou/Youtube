@@ -132,7 +132,8 @@ def create_app(studio=None, start_loop=True):
 
     def worker(request: Request):
         try:
-            return st.registry.auth(request.headers.get("Authorization", "").removeprefix("Bearer ").strip())
+            tok = request.headers.get("Authorization", "").removeprefix("Bearer ").strip() or request.headers.get("X-Worker-Token", "").strip()
+            return st.registry.auth(tok)
         except AuthError as e:
             raise HTTPException(401, str(e))
 
