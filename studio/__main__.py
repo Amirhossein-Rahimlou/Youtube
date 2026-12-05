@@ -26,6 +26,7 @@ def main(argv=None):
     s = sub.add_parser("serve")
     s.add_argument("--host")
     s.add_argument("--port", type=int)
+    s.add_argument("--tunnel", action="store_true", help="public https address via a free Cloudflare quick tunnel (workers anywhere)")
     w = sub.add_parser("worker")
     w.add_argument("--server", required=True)
     w.add_argument("--join")
@@ -59,6 +60,14 @@ def main(argv=None):
         if os.name == "nt":
             print(f"if a worker PC cannot connect, allow the port once (PowerShell as administrator):\n"
                   f"  New-NetFirewallRule -DisplayName 'Studio {port}' -Direction Inbound -Protocol TCP -LocalPort {port} -Action Allow", flush=True)
+        if a.tunnel or str(st.settings.get("server.tunnel", "") or "").lower() == "cloudflare":
+            from studio.tunnel import Tunnel
+            st.tunnel = Tunnel(port, st.settings.path_setting("server.db_path").parent,
+                               st.settings.get("server.relay", "https://ntfy.sh")).start()
+            if st.tunnel.ready.wait(60):
+                print(f"worker PCs anywhere use: {st.tunnel.url}  (dashboard there too; log in with the admin token)", flush=True)
+            else:
+                print("tunnel not up yet; it keeps trying (see messages above)", flush=True)
         uvicorn.run(create_app(st), host=a.host or st.settings.get("server.host", "0.0.0.0"), port=port, log_level="warning")
         return
     if a.cmd == "restore":

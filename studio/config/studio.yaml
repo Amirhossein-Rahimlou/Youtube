@@ -6,6 +6,8 @@ server:
   host: 0.0.0.0
   port: 8765
   public_url: ""                        # URL worker PCs use, e.g. http://192.168.1.20:8765 (empty: detected)
+  tunnel: ""                            # cloudflare: public https address for workers anywhere (docs/24)
+  relay: https://ntfy.sh                # where the signed new-address notice goes when the tunnel address changes
   db_path: studio/data/studio.db        # relative to the repository root
   artifacts_dir: studio/data/artifacts  # files uploaded by workers (task outputs)
   backups_dir: studio/data/backups

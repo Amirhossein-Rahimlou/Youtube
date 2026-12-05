@@ -22,6 +22,7 @@ whole process tree.
 import argparse
 import glob
 import hashlib
+import hmac
 import io
 import json
 import os
@@ -271,15 +272,67 @@ class Worker:
             r = self.api.call("POST", "/api/workers/enroll", {
                 "join_token": join, "name": name or platform.node() or "worker",
                 "os": sys.platform, "hw": hardware(str(self.repo)), "caps": self.caps()})
-            state = {"worker_id": r["worker_id"], "token": r["token"], "name": r["name"], "server": server.rstrip("/")}
-            self.state_file.parent.mkdir(parents=True, exist_ok=True)
-            self.state_file.write_text(json.dumps(state))
-            try:
-                os.chmod(self.state_file, 0o600)
-            except OSError:
-                pass
+            state = {"worker_id": r["worker_id"], "token": r["token"], "name": r["name"], "server": server.rstrip("/"),
+                     "rendezvous": r.get("rendezvous"), "server_ts": int(time.time())}
             self.api.token = r["token"]
+        self.state = state
+        self.save_state()
         self.name = state.get("name")
+        self.fail_since = None
+
+    def save_state(self):
+        self.state_file.parent.mkdir(parents=True, exist_ok=True)
+        self.state_file.write_text(json.dumps(self.state))
+        try:
+            os.chmod(self.state_file, 0o600)
+        except OSError:
+            pass
+
+    # ----- finding the controller again after its tunnel address changed -----
+    def discover(self):
+        """Reads the signed address notices on the controller's relay topic. Switches to the newest valid address
+        that is newer than the current one. Returns True when the address changed."""
+        rv = self.state.get("rendezvous")
+        if not rv:
+            return False
+        try:
+            with urllib.request.urlopen(f"{rv['relay']}/{rv['topic']}/json?poll=1&since=24h", timeout=20) as r:
+                lines = r.read().decode("utf-8", "replace").splitlines()
+        except (OSError, ValueError, KeyError) as e:
+            print(f"address relay not reachable: {e}", flush=True)
+            return False
+        best = None
+        for line in lines:
+            try:
+                n = json.loads(json.loads(line).get("message", ""))
+                good = hmac.new(rv["key"].encode(), f"{n['url']}|{int(n['ts'])}".encode(), hashlib.sha256).hexdigest()
+            except (ValueError, TypeError, KeyError, AttributeError):
+                continue
+            if hmac.compare_digest(good, str(n.get("sig", ""))) and str(n["url"]).startswith("https://"):
+                if int(n["ts"]) > int(self.state.get("server_ts", 0)) and (not best or n["ts"] > best["ts"]):
+                    best = n
+        if not best or best["url"].rstrip("/") == self.api.server:
+            return False
+        self.api.server = best["url"].rstrip("/")
+        self.state.update(server=self.api.server, server_ts=int(best["ts"]))
+        self.save_state()
+        print(f"controller moved: now {self.api.server}", flush=True)
+        return True
+
+    def note_failure(self):
+        """Called after a failed call to the controller: after 90 s without contact, look for a new address."""
+        now = time.time()
+        if self.fail_since is None:
+            self.fail_since = now
+        elif now - self.fail_since > 90 and self.discover():
+            self.fail_since = None
+
+    def note_success(self, r):
+        self.fail_since = None
+        rv = r.get("rendezvous") if isinstance(r, dict) else None
+        if rv and rv != self.state.get("rendezvous"):
+            self.state["rendezvous"] = rv
+            self.save_state()
 
     def caps(self):
         c = capabilities(self.ollama_url, self.advertise_ollama)
@@ -357,6 +410,7 @@ class Worker:
         if full:
             body.update(hw=hardware(str(self.repo)), caps=self.caps())
         r = self.api.call("POST", "/api/workers/heartbeat", body)
+        self.note_success(r)
         if r.get("runtime"):
             self.remote_runtime = r["runtime"]
         for tid in r.get("stop", []):
@@ -374,6 +428,8 @@ class Worker:
                 self.heartbeat(full=(n % 20 == 0))  # full probe every ~5 min, metrics every beat
             except (urllib.error.URLError, OSError, ValueError) as e:
                 print(f"heartbeat failed: {e}", flush=True)
+                if not isinstance(e, urllib.error.HTTPError):
+                    self.note_failure()
             n += 1
             self.stop_all.wait(self.heartbeat_s)
 
@@ -512,6 +568,7 @@ class Worker:
                 print(f"controller answered {e.code}; retrying in {delay}s", flush=True)
             except (urllib.error.URLError, OSError, ValueError) as e:
                 print(f"controller not reachable ({e}); retrying in {delay}s", flush=True)
+                self.note_failure()
             self.stop_all.wait(delay)
             delay = min(delay * 2, 60)
 

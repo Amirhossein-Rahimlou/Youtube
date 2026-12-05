@@ -184,6 +184,23 @@ Steps:
 4. Run a `worker.selftest` task to check it. Log: `worker.log` in the same folder.
 5. Remove: the same installer command with `-Uninstall` (Linux `--uninstall`), then **Revoke** in the dashboard.
 
+#### Workers in other places (different networks, no shared router)
+
+Start the controller with `python -m studio serve --tunnel` (or set `server.tunnel: cloudflare`). The controller
+then runs a free Cloudflare quick tunnel (`cloudflared`, downloaded once into `studio/data/bin` when it is not
+installed): it connects out to Cloudflare and gets a public https address such as
+`https://<words>.trycloudflare.com`. No account, no domain, no port opening on the router. The installer commands
+and the dashboard use that address, and the dashboard works from anywhere too (admin token login).
+
+A quick-tunnel address changes when the controller restarts. The controller then posts the new address as a notice
+signed with a random key on a random topic of a free relay (`server.relay`, default `https://ntfy.sh`), and again
+every 6 hours. Workers get the topic and key over their authenticated heartbeat. A worker without contact for
+90 s reads the topic, accepts only a correctly signed notice newer than its current address, and switches. Code:
+`studio/tunnel.py`; the agent part is `Worker.discover`.
+
+Limits: quick tunnels have no uptime guarantee and a 100 MB request limit (task files are far smaller; the final
+video never leaves the worker). Everything on the controller faces the internet: keep the generated admin token.
+
 The controller address in the commands is `server.public_url` when set, else the address the browser used, with
 `localhost` replaced by the controller's LAN address. Set `server.public_url` when workers reach the controller
 through a VPN or another address.

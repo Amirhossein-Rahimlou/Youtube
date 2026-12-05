@@ -87,9 +87,11 @@ def lan_ip():
     return lan_ips()[0]
 
 
-def public_url(settings, request):
-    """The controller URL a worker PC uses: server.public_url when set, else the address the browser used, with
-    localhost replaced by this PC's LAN address."""
+def public_url(settings, request, tunnel=None):
+    """The controller URL a worker PC uses: the tunnel address when a tunnel runs (workers anywhere), else
+    server.public_url when set, else the address the browser used, with localhost replaced by a LAN address."""
+    if tunnel is not None and tunnel.url:
+        return tunnel.url
     url = str(settings.get("server.public_url", "") or "").strip().rstrip("/")
     if url:
         return url
@@ -106,6 +108,11 @@ def create_app(studio=None, start_loop=True):
     ADMIN = admin_token(st.root)
     art_dir = st.settings.path_setting("server.artifacts_dir")
     runtime = bundle.Runtime(st.root)
+
+    def rendezvous_info():
+        """Where a worker finds the controller's new address after a tunnel restart (only with a tunnel)."""
+        t = getattr(st, "tunnel", None)
+        return dict(t.rv) if t is not None else None
 
     if start_loop:
         @app.on_event("startup")
@@ -156,12 +163,13 @@ def create_app(studio=None, start_loop=True):
             wid, tok, name = st.registry.enroll(body.get("join_token", ""), str(body.get("name", "worker")), body.get("os"), body.get("hw"), body.get("caps"))
         except AuthError as e:
             raise HTTPException(401, str(e))
-        return {"worker_id": wid, "token": tok, "name": name}
+        return {"worker_id": wid, "token": tok, "name": name, "rendezvous": rendezvous_info()}
 
     @app.post("/api/workers/heartbeat")
     def heartbeat(body: dict = Body(...), wid=Depends(worker)):
         st.registry.heartbeat(wid, body.get("hw"), body.get("caps"), body.get("metrics"), body.get("os"), body.get("max_tasks"))
-        return {"stop": st.queue.renew(wid, list(body.get("running") or [])), "runtime": runtime.version()}
+        return {"stop": st.queue.renew(wid, list(body.get("running") or [])), "runtime": runtime.version(),
+                "rendezvous": rendezvous_info()}
 
     @app.get("/api/workers/next")
     def next_task(wid=Depends(worker)):
@@ -327,7 +335,7 @@ def create_app(studio=None, start_loop=True):
     @app.post("/api/workers/join-token")
     def join(request: Request, body: dict = Body(default={}), _=A):
         name = re.sub(r"[^A-Za-z0-9_-]", "", str((body or {}).get("name") or ""))[:40]
-        tok, url = st.registry.join_token(), public_url(st.settings, request)
+        tok, url = st.registry.join_token(), public_url(st.settings, request, getattr(st, 'tunnel', None))
         q = f"join={tok}" + (f"&name={name}" if name else "")
         n = f" --name {name}" if name else ""
         port = request.url.port
@@ -356,7 +364,7 @@ def create_app(studio=None, start_loop=True):
     def i_cmd(request: Request, join: str, name: str = ""):
         if not re.fullmatch(r"join_[A-Za-z0-9_-]{10,80}", join) or not re.fullmatch(r"[A-Za-z0-9_-]{0,40}", name):
             raise HTTPException(400, "bad join token or name")
-        url = public_url(st.settings, request)
+        url = public_url(st.settings, request, getattr(st, 'tunnel', None))
         text = (INSTALL / "worker.cmd").read_text(encoding="utf-8").replace("__SERVER__", url).replace("__JOIN__", join).replace("__NAME__", name)
         return Response(text.replace("\r\n", "\n").replace("\n", "\r\n"), media_type="application/octet-stream",
                         headers={"Content-Disposition": 'attachment; filename="install-studio-worker.cmd"'})

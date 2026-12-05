@@ -22,6 +22,7 @@ param(
 # under Stop. Each step checks its own result instead.
 $ErrorActionPreference = 'Continue'
 $ProgressPreference = 'SilentlyContinue'
+[Net.ServicePointManager]::SecurityProtocol = [Net.ServicePointManager]::SecurityProtocol -bor 3072  # TLS 1.2 for https tunnel addresses
 $Dir = Join-Path $env:LOCALAPPDATA 'StudioWorker'
 $TaskName = 'StudioWorker'
 function Say($m) { Write-Host "[studio] $m" -ForegroundColor Cyan }
