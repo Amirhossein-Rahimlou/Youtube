@@ -10,6 +10,7 @@
   python -m studio backup | restore <file>                   database backup / restore (restore needs the server stopped)
 """
 import argparse
+import os
 import json
 import shutil
 import sys
@@ -51,9 +52,14 @@ def main(argv=None):
         import uvicorn
         from studio.orchestrator import Studio
         from studio.server.app import create_app
+        from studio.server.app import lan_ips
         st = Studio()
-        uvicorn.run(create_app(st), host=a.host or st.settings.get("server.host", "0.0.0.0"),
-                    port=a.port or int(st.settings.get("server.port", 8765)), log_level="warning")
+        port = a.port or int(st.settings.get("server.port", 8765))
+        print(f"dashboard: http://127.0.0.1:{port}   worker PCs use: " + ", ".join(f"http://{ip}:{port}" for ip in lan_ips()), flush=True)
+        if os.name == "nt":
+            print(f"if a worker PC cannot connect, allow the port once (PowerShell as administrator):\n"
+                  f"  New-NetFirewallRule -DisplayName 'Studio {port}' -Direction Inbound -Protocol TCP -LocalPort {port} -Action Allow", flush=True)
+        uvicorn.run(create_app(st), host=a.host or st.settings.get("server.host", "0.0.0.0"), port=port, log_level="warning")
         return
     if a.cmd == "restore":
         from studio.config import Settings

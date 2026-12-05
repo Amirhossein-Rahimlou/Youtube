@@ -46,7 +46,7 @@ async function addWorker(){const n=($("#wname")||{}).value||"";const r=await api
 M(`<h2>Add a worker</h2><p class=dim>One PC, valid ${r.expires_hours} h. The PC needs no repository and no project files: the controller sends the code and each task's files.</p>
 <h2>Windows</h2><p><a class="a p" href="${esc(r.install.windows_file)}">Download installer (.cmd)</a></p><p class=dim>Copy the file to the PC and double-click it. Or paste this in PowerShell on that PC:</p><pre>${esc(r.install.windows_powershell)}</pre>
 <h2>Linux</h2><pre>${esc(r.install.linux)}</pre>
-<p class=dim>Controller address used: ${esc(r.server)} (change it in Settings: server.public_url). API keys for the PC go in its worker.env file (the installer shows where). Remove: run the installer command with -Uninstall, then Revoke here.</p>
+<p class=dim>Controller address used: <b>${esc(r.server)}</b>. Check it first: open ${esc(r.server)}/api/health in a browser on the new PC. If that fails, the firewall of this PC blocks port 8765 or the PCs are on different networks (a VPN can change the address).${r.other_addresses&&r.other_addresses.length?" Other addresses of this PC: "+r.other_addresses.map(esc).join(", ")+".":""} Fix the address in Settings: server.public_url. API keys for the PC go in its worker.env file (the installer shows where). Remove: run the installer command with -Uninstall, then Revoke here.</p>
 <button class=a onclick=closeM()>Close</button>`)}
 const TABS=["Overview","Channels","Workers","Tasks","AI","Calendar","Settings"];let tab="Overview",timer=null;
 const $=s=>document.querySelector(s);const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));

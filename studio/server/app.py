@@ -54,14 +54,37 @@ def admin_token(root):
     return tok
 
 
-def lan_ip():
-    """This PC's address on the local network (no packet is sent)."""
+def lan_ips():
+    """This PC's IPv4 addresses, home-network ones first (192.168.x, then 10.x, then 172.16-31.x). A VPN adapter
+    can own the default route, so the route's address is only one candidate. No packet is sent."""
+    found = []
     try:
         with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
             s.connect(("10.255.255.255", 1))
-            return s.getsockname()[0]
+            found.append(s.getsockname()[0])
     except OSError:
-        return "127.0.0.1"
+        pass
+    try:
+        found += [a[4][0] for a in socket.getaddrinfo(socket.gethostname(), None, socket.AF_INET)]
+    except OSError:
+        pass
+
+    def rank(ip):
+        o = [int(x) for x in ip.split(".")]
+        if o[0] == 192 and o[1] == 168:
+            return 0
+        if o[0] == 10:
+            return 1
+        if o[0] == 172 and 16 <= o[1] <= 31:
+            return 2
+        return 3
+
+    ips = [ip for ip in dict.fromkeys(found) if not ip.startswith(("127.", "169.254.", "0."))]
+    return sorted(ips, key=rank) or ["127.0.0.1"]
+
+
+def lan_ip():
+    return lan_ips()[0]
 
 
 def public_url(settings, request):
@@ -307,7 +330,9 @@ def create_app(studio=None, start_loop=True):
         tok, url = st.registry.join_token(), public_url(st.settings, request)
         q = f"join={tok}" + (f"&name={name}" if name else "")
         n = f" --name {name}" if name else ""
-        return {"token": tok, "expires_hours": 24, "server": url,
+        port = request.url.port
+        others = [f"{request.url.scheme}://{ip}" + (f":{port}" if port else "") for ip in lan_ips()]
+        return {"token": tok, "expires_hours": 24, "server": url, "other_addresses": [u for u in others if u != url],
                 "install": {
                     "windows_file": f"{url}/install/worker.cmd?{q}",
                     "windows_powershell": f"& ([scriptblock]::Create((irm {url}/install/worker.ps1))) -Server {url} -Join {tok}"
