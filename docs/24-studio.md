@@ -184,6 +184,18 @@ Steps:
 4. Run a `worker.selftest` task to check it. Log: `worker.log` in the same folder.
 5. Remove: the same installer command with `-Uninstall` (Linux `--uninstall`), then **Revoke** in the dashboard.
 
+#### Controller on your own server (recommended when you have one)
+
+Clone the repository on the server (Linux, systemd), then:
+`sudo bash studio/deploy/install-controller.sh --domain studio.example.com` (HTTPS with a free certificate through
+Caddy; the domain's DNS record must point at the server) or `--ip` (plain HTTP on the server's public IP and port
+8765; tokens are then not encrypted on the way). The script makes the venv, the admin token in `studio/.env`, the
+`studio` systemd service and the firewall rules, and sets `STUDIO_PUBLIC_URL`, so installer links use that address.
+No tunnel is needed. Five wrong admin tokens from one address block login for 10 minutes.
+
+Model calls go from the controller to Ollama. On a server, either run Ollama on the server itself or on a machine
+the server can reach; a worker's Ollama behind a home router is not reachable from the server.
+
 #### Workers in other places (different networks, no shared router)
 
 Start the controller with `python -m studio serve --tunnel` (or set `server.tunnel: cloudflare`). The controller

@@ -92,7 +92,7 @@ def public_url(settings, request, tunnel=None):
     server.public_url when set, else the address the browser used, with localhost replaced by a LAN address."""
     if tunnel is not None and tunnel.url:
         return tunnel.url
-    url = str(settings.get("server.public_url", "") or "").strip().rstrip("/")
+    url = str(os.environ.get("STUDIO_PUBLIC_URL") or settings.get("server.public_url", "") or "").strip().rstrip("/")
     if url:
         return url
     host, port = request.url.hostname or "127.0.0.1", request.url.port
@@ -136,10 +136,21 @@ def create_app(studio=None, start_loop=True):
         except AuthError as e:
             raise HTTPException(401, str(e))
 
+    failed_logins = {}  # client address -> recent failure times (the dashboard may face the internet)
+
     @app.post("/api/login")
-    def login(response: Response, body: dict = Body(...)):
+    def login(request: Request, response: Response, body: dict = Body(...)):
+        ip = request.client.host if request.client else "?"
+        if ip in ("127.0.0.1", "::1"):  # behind the local HTTPS proxy: the real client is in the proxy header
+            ip = request.headers.get("X-Forwarded-For", "").split(",")[-1].strip() or ip
+        now = time.time()
+        recent = [t for t in failed_logins.get(ip, []) if now - t < 600]
+        if len(recent) >= 5:
+            raise HTTPException(429, "too many wrong tokens; wait 10 minutes")
         if not hmac.compare_digest(str(body.get("token", "")), ADMIN):
+            failed_logins[ip] = recent + [now]
             raise HTTPException(401, "wrong token")
+        failed_logins.pop(ip, None)
         response.set_cookie("studio_admin", ADMIN, httponly=True, samesite="strict", max_age=30 * 86400)
         return {"ok": True}
 
