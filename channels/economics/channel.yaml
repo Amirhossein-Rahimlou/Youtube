@@ -29,3 +29,21 @@ drive_folder_id: 1t6YrZFE8xz2YBDdGiY1f7Z-tmXg8jEQn
 
 edit:
   craft_from: 6  # G16/G17 (docs/23) start with video 006; 004-005 were scripted before them
+
+# Studio controller settings (docs/24). Read by studio/channels.py; the pipeline scripts ignore this block.
+studio:
+  active: true
+  cadence: [long, short]   # owner default: a long video one day, a Short the next; analytics may add Shorts
+  max_per_day: 1
+  auto_publish: false      # public release always waits for the owner
+  human_gates: [topic, script, final]
+  strategy: "Company rise-and-fall stories and money explainers with a concrete number in every title; no investment advice."
+  topic_seeds:
+    - what happened to intel
+    - why prices never come back down
+    - why so many companies are going bankrupt
+    - what happened to starbucks
+    - what happened to nike
+    - how shein came crashing down
+    - why is tesla losing sales
+    - what happened to sears

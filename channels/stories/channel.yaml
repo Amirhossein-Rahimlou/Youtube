@@ -49,3 +49,21 @@ rules:
   - reconstructions labelled "reconstruction"; altered-content disclosure when it could look real
   - no shock or misleading thumbnails (advertiser-friendly guidelines)
 drive_folder_id: ""
+
+# Studio controller settings (docs/24). Read by studio/channels.py; the pipeline scripts ignore this block.
+studio:
+  active: true
+  cadence: [long, short]
+  max_per_day: 1
+  auto_publish: false
+  human_gates: [topic, script, final]
+  strategy: "One real event reconstructed minute by minute in a continuous 3D world; documented sources only."
+  topic_seeds:
+    - challenger disaster
+    - db cooper hijacking
+    - madoff ponzi scheme
+    - chernobyl disaster minute by minute
+    - apollo 13 what went wrong
+    - antwerp diamond heist
+    - piper alpha disaster
+    - the great train robbery 1963
