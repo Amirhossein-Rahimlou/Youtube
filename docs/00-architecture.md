@@ -3,6 +3,9 @@
 The production system (stages, standards, gates, review loop) is specified in
 [10-production-system.md](10-production-system.md). Benchmark of the top channels: [11](11-competitor-benchmark.md).
 
+Since 2026-12-05 the stages can also be run by the studio controller (local models, worker PCs, scheduler,
+dashboard): [24-studio.md](24-studio.md). The GitHub workflows below still work unchanged.
+
 ## Pipeline per video (summary)
 
 | # | Stage | Who | Tool |

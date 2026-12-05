@@ -23,9 +23,16 @@ Everything is automated except three human checkpoints:
 channels/<channel>/channel.yaml   channel identity, voice, style, schedule
 videos/<channel>/<id>/            one folder per video: brief, script, metadata
 pipeline/                         code for each pipeline stage
+studio/                           controller, local-AI gateway, task queue, workers, scheduler, dashboard
 .github/workflows/                automation (render, upload, reports)
 docs/                             step-by-step rebuild guide and setup log
 ```
+
+## Studio controller (local AI, workers, many channels)
+
+`studio/` runs the whole line from one PC with local models (Ollama), extra worker PCs and a dashboard,
+on top of the same `pipeline/` scripts and gates. Start with [docs/24-studio.md](docs/24-studio.md):
+`pip install -r studio/requirements.txt`, then `python -m studio serve`.
 
 ## Rebuild from scratch
 
